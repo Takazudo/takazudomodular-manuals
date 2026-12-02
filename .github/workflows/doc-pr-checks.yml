@@ -1,6 +1,6 @@
 # PR checks and preview deployment for the docs site.
 #
-# Triggered on pull requests that touch files under doc/.
+# Triggered on pull requests that touch documentation build inputs.
 # Jobs:
 #   1. doc-build-check: Build docs to verify no build errors (all PRs).
 #   2. doc-preview-deploy: Build docs and deploy a preview to Cloudflare Workers
@@ -22,6 +22,11 @@ on:
     types: [opened, synchronize, reopened]
     paths:
       - 'doc/**'
+      - '.claude/**'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - 'pnpm-workspace.yaml'
+      - 'scripts/md-formatter/package.json'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
