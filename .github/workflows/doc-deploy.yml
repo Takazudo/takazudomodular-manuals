@@ -1,6 +1,6 @@
 # Production deployment workflow for the zmanuals-doc site.
 #
-# Triggered on every push to `main` that touches files under doc/.
+# Triggered on every push to `main` that touches documentation build inputs.
 # The pipeline:
 #   1. Builds the docs (zfb build inside doc/)
 #   2. Deploys to Cloudflare Workers (wrangler deploy, pinned version from root package.json)
@@ -26,6 +26,11 @@ on:
       - main
     paths:
       - 'doc/**'
+      - '.claude/**'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - 'pnpm-workspace.yaml'
+      - 'scripts/md-formatter/package.json'
 
 concurrency:
   group: doc-production-deploy
