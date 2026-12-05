@@ -6,7 +6,7 @@ Where each committed manual's currently-published revision lives, per brand — 
 
 ## Table of contents
 
-- [ADDAC System (27)](#addac-system-27)
+- [ADDAC System (28)](#addac-system-28)
 - [Weston Precision Audio (10)](#weston-precision-audio-10)
 - [OXI Instruments (7)](#oxi-instruments-7)
 - [AI Synthesis (6)](#ai-synthesis-6)
@@ -14,7 +14,7 @@ Where each committed manual's currently-published revision lives, per brand — 
 - [Recovery Effects And Devices (3)](#recovery-effects-and-devices-3)
 - [Single-manual brands (4)](#single-manual-brands-4)
 
-## ADDAC System (27)
+## ADDAC System (28)
 
 - **Site**: www.addacsystem.com — custom site (NOT Wix). User manuals are static links under `https://www.addacsystem.com/contents/productdownload/<FILENAME>.pdf`; DIY/assembly guides under `https://media.addacsystem.com/diy_guides/<MODULE>_DIYkit.pdf`.
 - **Versioning — two parallel schemes**: analogue modules print `Revision.NN` on the cover with a letter-generation filename suffix (`A_0`, `A_1`, `B_0`); microcontroller modules (ADDAC112, ADDAC207, ADDAC511) are **firmware-tied** — the product page lists one guide per firmware release (`FW1.6` … `FW2.0`) and keeps ALL older editions online. "Current" must be read from the newest product-page link text, never inferred from a filename.
@@ -41,6 +41,7 @@ Where each committed manual's currently-published revision lives, per brand — 
 | addac218-atten | .../addac200-series/addac218 | contents/productdownload/ADDAC218_Attenuverters_A_0-compressed.pdf |
 | addac219in-stereo-diy | .../addac200-series/addac219in | media.addacsystem.com/diy_guides/ADDAC219IN_DIYkit.pdf |
 | addac219out-stereo-diy | .../addac200-series/addac219out | media.addacsystem.com/diy_guides/ADDAC219OUT_DIYkit.pdf |
+| addac222-cv-to-notes | .../addac200-series/addac222 | contents/productdownload/ADDAC222_UsersGuide_0.pdf — Revision.01, August 2019; 6 pages; verified as the product page's only User's Guide link 2026-12-05. Page also links ADDAC222_SignalFlow.pdf (a separate diagram, not ours) |
 | addac304-manualgates-diy | .../addac300-series/addac304 | media.addacsystem.com/diy_guides/ADDAC304_DIYkit.pdf |
 | addac305-latches-diy | .../addac300-series/addac305 | media.addacsystem.com/diy_guides/ADDAC305_DIYkit.pdf |
 | addac511-svgen | .../addac500-series/addac511 | contents/productdownload/ADDAC511_VCSVGenerator_FW20.pdf — firmware-tied, newest link wins |

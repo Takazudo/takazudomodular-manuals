@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-05T08:35:00.195Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac222-cv-to-notes/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\n\nADDAC222 1V/OCT TO MIDI NOTES\n\nユーザーガイド . REV01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System</p>\n<p>ADDAC222 1V/OCT TO MIDI NOTES</p>\n<p>ユーザーガイド . REV01</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac222-cv-to-notes/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC222 1V/OCT TO MIDI NOTES ユーザーガイドへようこそ\n\nRevision.01 2019年8月\n\nコントロールの説明\n\n**MIDI Channel：**\n各チャンネルは、それぞれ独立したMIDIチャンネル（1〜9）に設定できます。\n\n**VELOCITY：**\n生成されるMIDIノートのVelocityを設定します。\n\n**TRANSPOSE：**\n入力されるCVに対して、0〜+12半音のオフセットを加えます。\n\n**ADJ. TRIMMER：**\n1V/octave入力をキャリブレーションします。\n\n**1V/OCTAVE CV INPUTS：**\n1V/octave CV入力です。\n\n**VELOCITY CV INPUTS：**\nVelocity CV入力です。\n\n**NOTE OFF TRIGGER/GATE INPUTS：**\nNOTE OFF用のTrigger/Gate入力です。\n\n**NOTE 1 OFF：**\n選択しているModeに応じて、最も古いアクティブなノートをキャンセルするか、ノートをサステインします。\n\n**OCTAVE Offset & VOICES：**\n入力されるCVに対して、0〜+2オクターブのオフセットを加えます。また、同時に発音できるノート数を設定します。\n\n**USB MIDI IN/OUT：**\nUSB MIDIの入出力です。\n\n**ALL NOTES OFF / NOTE ONs：**\n選択しているModeに応じて、すべてのアクティブなノートをキャンセルするか、新しいノートをトリガーします。\n\n**DIN5 MIDI IN/OUT：**\nDIN5 MIDIの入出力です。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC222 1V/OCT TO MIDI NOTES ユーザーガイドへようこそ</p>\n<p>Revision.01 2019年8月</p>\n<p>コントロールの説明</p>\n<p><strong>MIDI Channel：</strong>\n各チャンネルは、それぞれ独立したMIDIチャンネル（1〜9）に設定できます。</p>\n<p><strong>VELOCITY：</strong>\n生成されるMIDIノートのVelocityを設定します。</p>\n<p><strong>TRANSPOSE：</strong>\n入力されるCVに対して、0〜+12半音のオフセットを加えます。</p>\n<p><strong>ADJ. TRIMMER：</strong>\n1V/octave入力をキャリブレーションします。</p>\n<p><strong>1V/OCTAVE CV INPUTS：</strong>\n1V/octave CV入力です。</p>\n<p><strong>VELOCITY CV INPUTS：</strong>\nVelocity CV入力です。</p>\n<p><strong>NOTE OFF TRIGGER/GATE INPUTS：</strong>\nNOTE OFF用のTrigger/Gate入力です。</p>\n<p><strong>NOTE 1 OFF：</strong>\n選択しているModeに応じて、最も古いアクティブなノートをキャンセルするか、ノートをサステインします。</p>\n<p><strong>OCTAVE Offset &#x26; VOICES：</strong>\n入力されるCVに対して、0〜+2オクターブのオフセットを加えます。また、同時に発音できるノート数を設定します。</p>\n<p><strong>USB MIDI IN/OUT：</strong>\nUSB MIDIの入出力です。</p>\n<p><strong>ALL NOTES OFF / NOTE ONs：</strong>\n選択しているModeに応じて、すべてのアクティブなノートをキャンセルするか、新しいノートをトリガーします。</p>\n<p><strong>DIN5 MIDI IN/OUT：</strong>\nDIN5 MIDIの入出力です。</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac222-cv-to-notes/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "動作原理\n\n本モジュールは、CV信号をMIDIノートのストリームに変換します。\n\nMIDIノートは、MIDIチャンネル、ノートナンバー、Velocityの3つの要素で定義されます。\n\nMIDIチャンネルは1〜9に設定できます。\n\nノートナンバーは1V/octave CV入力から変換され、最も近いMIDIノートにクオンタイズされます。\n\nVelocityコントロールの値は、新しいノートが生成された瞬間に読み取られます。\n\nノートのストリームをどのように生成するかは、それぞれ異なるOperation Modeによって決まります。\n\n1V/octave CV入力信号には、ノート生成の前にOctaveスイッチ（0〜+2オクターブ）とSemitoneノブ（0〜+12半音）でオフセットを加えられます。\n\nADJ.（ADJUST）トリマーは1V/octave CV入力をキャリブレーションします。このコントロールは出荷時にキャリブレーション済みで、調整は必要な場合に限って行ってください。\n\nADJUSTトリマー\n\nこれらのトリマーは当社で精密にキャリブレーションされており、変更が必要になることはほとんどありません。ただし、特定のクオンタイザーやキーボードに合わせて変換精度を高めるために調整することは可能です。作業に集中できる状況でない限り、むやみに変更しないでください。たとえば、ライブの直前に試すのは避けてください！\n\nキャリブレーションは、正確な1Vと4Vを入力し、MIDI出力がいずれもCのノート（3オクターブ差）になることを確認する方法で行えます。4VでBやC#が出る場合は、4VでCが出るようになるまでトリマーを上下どちらかに回して調整してください。\n\nボイスの動作\n\nボイスは昔ながらのシンセサイザーと同様に、ラップアラウンド方式で動作します。\n\nたとえば、シーケンサーからCV信号を送っている場合、シーケンサーが新しいステップに進むたびに新しいノートが演奏されます。1ボイスに設定すると、シーケンサーから新しいノートが届くたびに、MIDI出力は新しいノートを演奏し、直前のノートをキャンセルします。3ボイスモードでは、1回目のCV変化で1つ目のノート、2回目のCV変化で2つ目のノート、3回目のCV変化で3つ目のノートが出力され、この時点で3つのノートが同時に鳴っています。4回目のCV変化が来ると、モジュールは1つ目のノートをキャンセルして4回目のCV入力値のノートに置き換え、5回目のCV変化では2つ目のノートを置き換え、以降も同様に続きます。\n\n6ボイスでも同じ方式ですが、ラップアラウンドは6回のCV変化の後に起こるため、6つのノートを同時に鳴らせます。\n\n3ボイスおよび6ボイスのモードは、ポリフォニックMIDI機器でのみ機能します。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>動作原理</p>\n<p>本モジュールは、CV信号をMIDIノートのストリームに変換します。</p>\n<p>MIDIノートは、MIDIチャンネル、ノートナンバー、Velocityの3つの要素で定義されます。</p>\n<p>MIDIチャンネルは1〜9に設定できます。</p>\n<p>ノートナンバーは1V/octave CV入力から変換され、最も近いMIDIノートにクオンタイズされます。</p>\n<p>Velocityコントロールの値は、新しいノートが生成された瞬間に読み取られます。</p>\n<p>ノートのストリームをどのように生成するかは、それぞれ異なるOperation Modeによって決まります。</p>\n<p>1V/octave CV入力信号には、ノート生成の前にOctaveスイッチ（0〜+2オクターブ）とSemitoneノブ（0〜+12半音）でオフセットを加えられます。</p>\n<p>ADJ.（ADJUST）トリマーは1V/octave CV入力をキャリブレーションします。このコントロールは出荷時にキャリブレーション済みで、調整は必要な場合に限って行ってください。</p>\n<p>ADJUSTトリマー</p>\n<p>これらのトリマーは当社で精密にキャリブレーションされており、変更が必要になることはほとんどありません。ただし、特定のクオンタイザーやキーボードに合わせて変換精度を高めるために調整することは可能です。作業に集中できる状況でない限り、むやみに変更しないでください。たとえば、ライブの直前に試すのは避けてください！</p>\n<p>キャリブレーションは、正確な1Vと4Vを入力し、MIDI出力がいずれもCのノート（3オクターブ差）になることを確認する方法で行えます。4VでBやC#が出る場合は、4VでCが出るようになるまでトリマーを上下どちらかに回して調整してください。</p>\n<p>ボイスの動作</p>\n<p>ボイスは昔ながらのシンセサイザーと同様に、ラップアラウンド方式で動作します。</p>\n<p>たとえば、シーケンサーからCV信号を送っている場合、シーケンサーが新しいステップに進むたびに新しいノートが演奏されます。1ボイスに設定すると、シーケンサーから新しいノートが届くたびに、MIDI出力は新しいノートを演奏し、直前のノートをキャンセルします。3ボイスモードでは、1回目のCV変化で1つ目のノート、2回目のCV変化で2つ目のノート、3回目のCV変化で3つ目のノートが出力され、この時点で3つのノートが同時に鳴っています。4回目のCV変化が来ると、モジュールは1つ目のノートをキャンセルして4回目のCV入力値のノートに置き換え、5回目のCV変化では2つ目のノートを置き換え、以降も同様に続きます。</p>\n<p>6ボイスでも同じ方式ですが、ラップアラウンドは6回のCV変化の後に起こるため、6つのノートを同時に鳴らせます。</p>\n<p>3ボイスおよび6ボイスのモードは、ポリフォニックMIDI機器でのみ機能します。</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac222-cv-to-notes/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "Operation Mode\n\nOperation ModeにはContinuous、Triggered、Gatedの3種類があります。\n\n**MODE 1 - Continuous：**\nこのModeでは、1V/oct CV入力でCVの変化が検出されるたびに新しいノートが生成されます。\n\n[NOTE1 OFF]プッシュボタンとTrigger入力は、最も古いアクティブなノートをキャンセルします。\n\n[ALL NOTES OFF / NOTE ONs] Trigger入力は、アクティブなノートをすべて一度にキャンセルします。\n\n**MODE 2 - Triggered：**\nこのModeでは、[ALL NOTES OFF / NOTE ONs]入力でTriggerが検出されるたびに新しいノートが生成されます。\n\n[NOTE1 OFF]プッシュボタンとTrigger入力は、最も古いアクティブなノートをキャンセルします。\n\n**MODE 3 - Gated：**\nこのModeでは、[ALL NOTES OFF / NOTE ONs]入力でGateが検出されるたびに新しいノートが生成されます。このノートは入力GateがOffになるまでサステインされ、Offになるとキャンセルされます。\n\n[NOTE1 OFF]プッシュボタンとGate入力は、GateがOffになるまでノートをサステインし、[ALL NOTES OFF / NOTE ONs]のGate Offによるノートのキャンセルよりも優先されます。\n\nModeメニュー\n\nまず、NOTE OFF 1〜4のジャックに何も接続されていないことを確認してください。\n\nModeメニューに入るには、4つのNOTE1 OFFボタンをすべて3秒間長押しします。\n\nボタンのライトが変化し、メニューの状態を表示します。\n\n- MODE 1 = ボタンのLEDが消灯\n- MODE 2 = ボタンのLEDが点灯\n- MODE 3 = ボタンのLEDが点滅\n\n設定したいチャンネルのボタンを押して、目的のModeまで進めます。\n\n5秒間ボタンが押されないと、メニューは自動的に終了します。\n\n設定はメニュー終了時に保存され、電源を切った後も次回の起動時に呼び出されます。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Operation Mode</p>\n<p>Operation ModeにはContinuous、Triggered、Gatedの3種類があります。</p>\n<p><strong>MODE 1 - Continuous：</strong>\nこのModeでは、1V/oct CV入力でCVの変化が検出されるたびに新しいノートが生成されます。</p>\n<p>[NOTE1 OFF]プッシュボタンとTrigger入力は、最も古いアクティブなノートをキャンセルします。</p>\n<p>[ALL NOTES OFF / NOTE ONs] Trigger入力は、アクティブなノートをすべて一度にキャンセルします。</p>\n<p><strong>MODE 2 - Triggered：</strong>\nこのModeでは、[ALL NOTES OFF / NOTE ONs]入力でTriggerが検出されるたびに新しいノートが生成されます。</p>\n<p>[NOTE1 OFF]プッシュボタンとTrigger入力は、最も古いアクティブなノートをキャンセルします。</p>\n<p><strong>MODE 3 - Gated：</strong>\nこのModeでは、[ALL NOTES OFF / NOTE ONs]入力でGateが検出されるたびに新しいノートが生成されます。このノートは入力GateがOffになるまでサステインされ、Offになるとキャンセルされます。</p>\n<p>[NOTE1 OFF]プッシュボタンとGate入力は、GateがOffになるまでノートをサステインし、[ALL NOTES OFF / NOTE ONs]のGate Offによるノートのキャンセルよりも優先されます。</p>\n<p>Modeメニュー</p>\n<p>まず、NOTE OFF 1〜4のジャックに何も接続されていないことを確認してください。</p>\n<p>Modeメニューに入るには、4つのNOTE1 OFFボタンをすべて3秒間長押しします。</p>\n<p>ボタンのライトが変化し、メニューの状態を表示します。</p>\n<ul>\n<li>MODE 1 = ボタンのLEDが消灯</li>\n<li>MODE 2 = ボタンのLEDが点灯</li>\n<li>MODE 3 = ボタンのLEDが点滅</li>\n</ul>\n<p>設定したいチャンネルのボタンを押して、目的のModeまで進めます。</p>\n<p>5秒間ボタンが押されないと、メニューは自動的に終了します。</p>\n<p>設定はメニュー終了時に保存され、電源を切った後も次回の起動時に呼び出されます。</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac222-cv-to-notes/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "チートシート\n\n**MIDI CHANNEL**\n\n- BANK A：CHANNEL 1 / CHANNEL 2 / CHANNEL 3\n- BANK B：CHANNEL 4 / CHANNEL 5 / CHANNEL 6\n- BANK C：CHANNEL 7 / CHANNEL 8 / CHANNEL 9\n\n**NOTE1 OFF**\n\n- MODE 1：Triggerで最も古いノートをキャンセル\n- MODE 2：Triggerで最も古いノートをキャンセル\n- MODE 3：Gate Onの間ノートをサステイン\n\n**OCTAVES**\n\n- +1 OCTAVE（+1オクターブ）\n- NO OFFSET（オフセットなし）\n- +2 OCTAVES（+2オクターブ）\n\n**VOICES**\n\n- 1 VOICE（1ボイス）\n- 3 VOICES（3ボイス）\n- 6 VOICES（6ボイス）\n\n**ALL NOTES OFF / NOTE ONs**\n\n- MODE 1：アクティブなノートをすべてキャンセル\n- MODE 2：Triggerで新しいノートをオン\n- MODE 3：Gate Onの間、新しいノートを発音",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>チートシート</p>\n<p><strong>MIDI CHANNEL</strong></p>\n<ul>\n<li>BANK A：CHANNEL 1 / CHANNEL 2 / CHANNEL 3</li>\n<li>BANK B：CHANNEL 4 / CHANNEL 5 / CHANNEL 6</li>\n<li>BANK C：CHANNEL 7 / CHANNEL 8 / CHANNEL 9</li>\n</ul>\n<p><strong>NOTE1 OFF</strong></p>\n<ul>\n<li>MODE 1：Triggerで最も古いノートをキャンセル</li>\n<li>MODE 2：Triggerで最も古いノートをキャンセル</li>\n<li>MODE 3：Gate Onの間ノートをサステイン</li>\n</ul>\n<p><strong>OCTAVES</strong></p>\n<ul>\n<li>+1 OCTAVE（+1オクターブ）</li>\n<li>NO OFFSET（オフセットなし）</li>\n<li>+2 OCTAVES（+2オクターブ）</li>\n</ul>\n<p><strong>VOICES</strong></p>\n<ul>\n<li>1 VOICE（1ボイス）</li>\n<li>3 VOICES（3ボイス）</li>\n<li>6 VOICES（6ボイス）</li>\n</ul>\n<p><strong>ALL NOTES OFF / NOTE ONs</strong></p>\n<ul>\n<li>MODE 1：アクティブなノートをすべてキャンセル</li>\n<li>MODE 2：Triggerで新しいノートをオン</li>\n<li>MODE 3：Gate Onの間、新しいノートを発音</li>\n</ul>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac222-cv-to-notes/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "ご意見、ご感想、不具合などについては、以下までお問い合わせください：\naddac@addacsystem.com\n\nADDAC2222 ユーザーガイド\n\nRevision.01 2019年8月",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、不具合などについては、以下までお問い合わせください：\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC2222 ユーザーガイド</p>\n<p>Revision.01 2019年8月</p>"
+    }
+  ]
+}
