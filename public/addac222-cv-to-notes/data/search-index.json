@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC System ADDAC222 1V/OCT TO MIDI NOTES ユーザーガイド . REV01",
+    "url": "/addac222-cv-to-notes/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ADDAC222 1V/OCT TO MIDI NOTES ユーザーガイドへようこそ Revision.01 2019年8月 コントロールの説明 MIDI Channel： 各チャンネルは、それぞれ独立したMIDIチャンネル（1〜9）に設定できます。 VELOCITY： 生成されるMIDIノートのVelocityを設定します。 TRANSPOSE： 入力されるCVに対して、0〜+12半音のオフセットを加えます。 ADJ. TRIMMER： 1V/octave入力をキャリブレーションします。 1V/OCTAVE CV INPUTS： 1V/octave CV入力です。 VELOCITY CV INPUTS： Velocity CV入力です。 NOTE OFF TRIGGER/GATE INPUTS： NOTE OFF用のTrigger/Gate入力です。 NOTE 1 OFF： 選択しているModeに応じて、最も古いアクティブなノートをキャンセルするか、ノートをサステインします。 OCTAVE Offset & VOICES：",
+    "url": "/addac222-cv-to-notes/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "動作原理 本モジュールは、CV信号をMIDIノートのストリームに変換します。 MIDIノートは、MIDIチャンネル、ノートナンバー、Velocityの3つの要素で定義されます。 MIDIチャンネルは1〜9に設定できます。 ノートナンバーは1V/octave CV入力から変換され、最も近いMIDIノートにクオンタイズされます。 Velocityコントロールの値は、新しいノートが生成された瞬間に読み取られます。 ノートのストリームをどのように生成するかは、それぞれ異なるOperation Modeによって決まります。 1V/octave CV入力信号には、ノート生成の前にOctaveスイッチ（0〜+2オクターブ）とSemitoneノブ（0〜+12半音）でオフセットを加えられます。 ADJ.（ADJUST）トリマーは1V/octave CV入力をキャリブレーションします。このコントロールは出荷時にキャリブレーション済みで、調整は必要な場合に限って行ってください。 ADJUSTトリマー",
+    "url": "/addac222-cv-to-notes/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "Operation Mode Operation ModeにはContinuous、Triggered、Gatedの3種類があります。 MODE 1 - Continuous： このModeでは、1V/oct CV入力でCVの変化が検出されるたびに新しいノートが生成されます。 [NOTE1 OFF]プッシュボタンとTrigger入力は、最も古いアクティブなノートをキャンセルします。 [ALL NOTES OFF / NOTE ONs] Trigger入力は、アクティブなノートをすべて一度にキャンセルします。 MODE 2 - Triggered： このModeでは、[ALL NOTES OFF / NOTE ONs]入力でTriggerが検出されるたびに新しいノートが生成されます。 [NOTE1 OFF]プッシュボタンとTrigger入力は、最も古いアクティブなノートをキャンセルします。 MODE 3 - Gated： このModeでは、[ALL NOTES OFF / NOTE",
+    "url": "/addac222-cv-to-notes/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "チートシート MIDI CHANNEL BANK A：CHANNEL 1 / CHANNEL 2 / CHANNEL 3 BANK B：CHANNEL 4 / CHANNEL 5 / CHANNEL 6 BANK C：CHANNEL 7 / CHANNEL 8 / CHANNEL 9 NOTE1 OFF MODE 1：Triggerで最も古いノートをキャンセル MODE 2：Triggerで最も古いノートをキャンセル MODE 3：Gate Onの間ノートをサステイン OCTAVES +1 OCTAVE（+1オクターブ） NO OFFSET（オフセットなし） +2 OCTAVES（+2オクターブ） VOICES 1 VOICE（1ボイス） 3 VOICES（3ボイス） 6 VOICES（6ボイス） ALL NOTES OFF / NOTE ONs MODE 1：アクティブなノートをすべてキャンセル MODE 2：Triggerで新しいノートをオン MODE 3：Gate Onの間、新しいノートを発音",
+    "url": "/addac222-cv-to-notes/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "ご意見、ご感想、不具合などについては、以下までお問い合わせください： addac@addacsystem.com ADDAC2222 ユーザーガイド Revision.01 2019年8月",
+    "url": "/addac222-cv-to-notes/page/6"
+  }
+]

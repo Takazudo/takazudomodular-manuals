@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-05T08:35:00.195Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac222-cv-to-notes/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\n\nADDAC222 1V/OCT TO MIDI NOTES\n\nUSER'S GUIDE . REV01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System</p>\n<p>ADDAC222 1V/OCT TO MIDI NOTES</p>\n<p>USER'S GUIDE . REV01</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac222-cv-to-notes/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to: ADDAC222 1V/OCT TO MIDI NOTES USER'S GUIDE\n\nRevision.01 August.2019\n\nCONTROLS DESCRIPTION\n\n**MIDI Channel:**\nEach channel can be set to an independent MIDI Channel - from 1 to 9\n\n**VELOCITY:**\nSets the Velocity of the generated MIDI notes.\n\n**TRANSPOSE:**\nSets an offset from 0 to +12 semitones to the incoming CV input.\n\n**ADJ. TRIMMER:**\nCalibrates the 1v/oct input\n\n**1V/OCTAVE CV INPUTS**\n\n**VELOCITY CV INPUTS**\n\n**NOTE OFF TRIGGER/GATE INPUTS**\n\n**NOTE 1 OFF:**\nDepending on the Mode selected, either cancels the oldest active note or sustains notes\n\n**OCTAVE Offset & VOICES:**\nSets an offset from 0 to +2 octaves to the incoming CV input. Sets the number of possible active notes.\n\n**USB MIDI IN/OUT**\n\n**ALL NOTES OFF / NOTE ONs:**\nDepending on the Mode selected, either cancels all active notes or triggers new notes.\n\n**DIN5 MIDI IN/OUT**",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to: ADDAC222 1V/OCT TO MIDI NOTES USER'S GUIDE</p>\n<p>Revision.01 August.2019</p>\n<p>CONTROLS DESCRIPTION</p>\n<p><strong>MIDI Channel:</strong>\nEach channel can be set to an independent MIDI Channel - from 1 to 9</p>\n<p><strong>VELOCITY:</strong>\nSets the Velocity of the generated MIDI notes.</p>\n<p><strong>TRANSPOSE:</strong>\nSets an offset from 0 to +12 semitones to the incoming CV input.</p>\n<p><strong>ADJ. TRIMMER:</strong>\nCalibrates the 1v/oct input</p>\n<p><strong>1V/OCTAVE CV INPUTS</strong></p>\n<p><strong>VELOCITY CV INPUTS</strong></p>\n<p><strong>NOTE OFF TRIGGER/GATE INPUTS</strong></p>\n<p><strong>NOTE 1 OFF:</strong>\nDepending on the Mode selected, either cancels the oldest active note or sustains notes</p>\n<p><strong>OCTAVE Offset &#x26; VOICES:</strong>\nSets an offset from 0 to +2 octaves to the incoming CV input. Sets the number of possible active notes.</p>\n<p><strong>USB MIDI IN/OUT</strong></p>\n<p><strong>ALL NOTES OFF / NOTE ONs:</strong>\nDepending on the Mode selected, either cancels all active notes or triggers new notes.</p>\n<p><strong>DIN5 MIDI IN/OUT</strong></p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac222-cv-to-notes/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "OPERATION PRINCIPLE\n\nThis module allows the conversion of CV signals to a stream of MIDI notes.\n\nA MIDI Note is defined by 3 variables, MIDI Channel, Note Number and Velocity.\n\nThe MIDI Channel can be set from 1 to 9.\n\nThe Note Number is converted from the 1v/octave CV input and quantized to the closest MIDI note.\n\nThe Velocity control is read at the moment of the new note generation.\n\nDiferent Operation Modes define how the stream of notes will be generated.\n\nThe 1v/octave CV Input signal can be offsetted prior to the note generation with the Octave switches (from 0 to +2 octaves) and with the Semitone konb (from 0 to +12 semitones)\n\nThe ADJ. (ADJUST) Trimmer calibrates the 1v/octave CV input. This control comes calibrated and should only be trimmed\n\nADJUST TRIMMERS\n\nThese went through precision calibration at our office and most probably won't need any change, however it can be adjusted for better conversion of a specific quantizer or keyboard. Beware not to change them without your mind set to the task ahead, for example don't try it before a gig!\n\nCalibration can be made by sending precision 1v and 4v while always expecting a C note on MIDI out (3 octaves apart). If a B or C# comes on at 4v then you should rotate the trimmer accordingly to go up or down until a C comes on at 4v.\n\nVOICES OPERATION\n\nThe voices operate in an old school synth fashion, in wrap-around mode.\n\nFor ex. Imagine you're sending a cv signal from a sequencer every time the sequencer goes to a new step you'll hear a new note being played. If you set it to 1 voice, then every time a new note comes in from the sequencer the midi output plays the new note and cancels the previous note. In 3 voice mode the module will output the first note on the first cv change, a second note on the second cv change, a third note on the third cv change. By now all 3 notes will be heard. Once the fourth cv change comes in the module will cancel the first note and change it to the fourth cv input value, then the fifth cv change will replace the second note and so on and on...\n\nThis will be the same method as for 6 voices but the wrap-around will happen after 6 cv changes allowing 6 notes to be heard at the same time.\n\nThe 3 and 6 voices modes will only work with polyphonic midi devices.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OPERATION PRINCIPLE</p>\n<p>This module allows the conversion of CV signals to a stream of MIDI notes.</p>\n<p>A MIDI Note is defined by 3 variables, MIDI Channel, Note Number and Velocity.</p>\n<p>The MIDI Channel can be set from 1 to 9.</p>\n<p>The Note Number is converted from the 1v/octave CV input and quantized to the closest MIDI note.</p>\n<p>The Velocity control is read at the moment of the new note generation.</p>\n<p>Diferent Operation Modes define how the stream of notes will be generated.</p>\n<p>The 1v/octave CV Input signal can be offsetted prior to the note generation with the Octave switches (from 0 to +2 octaves) and with the Semitone konb (from 0 to +12 semitones)</p>\n<p>The ADJ. (ADJUST) Trimmer calibrates the 1v/octave CV input. This control comes calibrated and should only be trimmed</p>\n<p>ADJUST TRIMMERS</p>\n<p>These went through precision calibration at our office and most probably won't need any change, however it can be adjusted for better conversion of a specific quantizer or keyboard. Beware not to change them without your mind set to the task ahead, for example don't try it before a gig!</p>\n<p>Calibration can be made by sending precision 1v and 4v while always expecting a C note on MIDI out (3 octaves apart). If a B or C# comes on at 4v then you should rotate the trimmer accordingly to go up or down until a C comes on at 4v.</p>\n<p>VOICES OPERATION</p>\n<p>The voices operate in an old school synth fashion, in wrap-around mode.</p>\n<p>For ex. Imagine you're sending a cv signal from a sequencer every time the sequencer goes to a new step you'll hear a new note being played. If you set it to 1 voice, then every time a new note comes in from the sequencer the midi output plays the new note and cancels the previous note. In 3 voice mode the module will output the first note on the first cv change, a second note on the second cv change, a third note on the third cv change. By now all 3 notes will be heard. Once the fourth cv change comes in the module will cancel the first note and change it to the fourth cv input value, then the fifth cv change will replace the second note and so on and on...</p>\n<p>This will be the same method as for 6 voices but the wrap-around will happen after 6 cv changes allowing 6 notes to be heard at the same time.</p>\n<p>The 3 and 6 voices modes will only work with polyphonic midi devices.</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac222-cv-to-notes/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "OPERATION MODES\n\nThere are 3 Operation Modes: Continuous, Triggered and Gated.\n\n**MODE 1 - Continuous:**\nIn this Mode a new note will be generated every time a CV change is detected at the 1v/oct CV input.\n\nThe [NOTE1 OFF] push buttons and trigger inputs will cancel the oldest active note.\n\nThe [ALL NOTES OFF / NOTE ONs] trigger inputs will cancel every note active at once.\n\n**MODE 2 - Triggered**\nIn this Mode a new note will be generated every time a Trigger is detected at the [ALL NOTES OFF / NOTE ONs] inputs.\n\nThe [NOTE1 OFF] push buttons and Trigger inputs will cancel the oldest active note.\n\n**MODE 3 - Gated**\nIn this Mode a new note will be generated every time a Gate is detected at the [ALL NOTES OFF / NOTE ONs] inputs. This note will be sustained until the input Gate goes Off, then the note will be canceled.\n\nThe [NOTE1 OFF] push buttons and Gate inputs will Sustain notes until the Gate is Off, overriding the canceling of notes coming from the [ALL NOTES OFF / NOTE ONs] Gate Offs.\n\nMODES MENU\n\nFirst make sure no inputs are connected to the NOTE OFF 1 to 4 jacks.\n\nTo enter the Mode Menu press and hold all four NOTE1 OFF buttons for 3 seconds.\n\nThe button lights will change and show the menu state:\n\n- MODE 1 = Button led is off\n- MODE 2 = Button led is on\n- MODE 3 = Button led is flashing\n\nPress the desired button channel to advance to the desired Mode.\n\nThe Menu will exit itself when no button is pressed for 5 seconds.\n\nThe settings are saved once it exits the menu and will be stored to be recalled the next session even after powering down.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OPERATION MODES</p>\n<p>There are 3 Operation Modes: Continuous, Triggered and Gated.</p>\n<p><strong>MODE 1 - Continuous:</strong>\nIn this Mode a new note will be generated every time a CV change is detected at the 1v/oct CV input.</p>\n<p>The [NOTE1 OFF] push buttons and trigger inputs will cancel the oldest active note.</p>\n<p>The [ALL NOTES OFF / NOTE ONs] trigger inputs will cancel every note active at once.</p>\n<p><strong>MODE 2 - Triggered</strong>\nIn this Mode a new note will be generated every time a Trigger is detected at the [ALL NOTES OFF / NOTE ONs] inputs.</p>\n<p>The [NOTE1 OFF] push buttons and Trigger inputs will cancel the oldest active note.</p>\n<p><strong>MODE 3 - Gated</strong>\nIn this Mode a new note will be generated every time a Gate is detected at the [ALL NOTES OFF / NOTE ONs] inputs. This note will be sustained until the input Gate goes Off, then the note will be canceled.</p>\n<p>The [NOTE1 OFF] push buttons and Gate inputs will Sustain notes until the Gate is Off, overriding the canceling of notes coming from the [ALL NOTES OFF / NOTE ONs] Gate Offs.</p>\n<p>MODES MENU</p>\n<p>First make sure no inputs are connected to the NOTE OFF 1 to 4 jacks.</p>\n<p>To enter the Mode Menu press and hold all four NOTE1 OFF buttons for 3 seconds.</p>\n<p>The button lights will change and show the menu state:</p>\n<ul>\n<li>MODE 1 = Button led is off</li>\n<li>MODE 2 = Button led is on</li>\n<li>MODE 3 = Button led is flashing</li>\n</ul>\n<p>Press the desired button channel to advance to the desired Mode.</p>\n<p>The Menu will exit itself when no button is pressed for 5 seconds.</p>\n<p>The settings are saved once it exits the menu and will be stored to be recalled the next session even after powering down.</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac222-cv-to-notes/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "CHEAT SHEET\n\n**MIDI CHANNEL**\n\n- BANK A: CHANNEL 1 / CHANNEL 2 / CHANNEL 3\n- BANK B: CHANNEL 4 / CHANNEL 5 / CHANNEL 6\n- BANK C: CHANNEL 7 / CHANNEL 8 / CHANNEL 9\n\n**NOTE1 OFF**\n\n- MODE 1: TRIGGER CANCELS OLDEST NOTE\n- MODE 2: TRIGGER CANCELS OLDEST NOTE\n- MODE 3: SUSTAIN NOTES WHILE GATE ON\n\n**OCTAVES**\n\n- +1 OCTAVE\n- NO OFFSET\n- +2 OCTAVES\n\n**VOICES**\n\n- 1 VOICE\n- 3 VOICES\n- 6 VOICES\n\n**ALL NOTES OFF / NOTE ONs**\n\n- MODE 1: CANCELS ALL ACTIVE NOTES\n- MODE 2: NEW NOTE ON TRIGGER\n- MODE 3: NEW NOTE WHILE GATE ON",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CHEAT SHEET</p>\n<p><strong>MIDI CHANNEL</strong></p>\n<ul>\n<li>BANK A: CHANNEL 1 / CHANNEL 2 / CHANNEL 3</li>\n<li>BANK B: CHANNEL 4 / CHANNEL 5 / CHANNEL 6</li>\n<li>BANK C: CHANNEL 7 / CHANNEL 8 / CHANNEL 9</li>\n</ul>\n<p><strong>NOTE1 OFF</strong></p>\n<ul>\n<li>MODE 1: TRIGGER CANCELS OLDEST NOTE</li>\n<li>MODE 2: TRIGGER CANCELS OLDEST NOTE</li>\n<li>MODE 3: SUSTAIN NOTES WHILE GATE ON</li>\n</ul>\n<p><strong>OCTAVES</strong></p>\n<ul>\n<li>+1 OCTAVE</li>\n<li>NO OFFSET</li>\n<li>+2 OCTAVES</li>\n</ul>\n<p><strong>VOICES</strong></p>\n<ul>\n<li>1 VOICE</li>\n<li>3 VOICES</li>\n<li>6 VOICES</li>\n</ul>\n<p><strong>ALL NOTES OFF / NOTE ONs</strong></p>\n<ul>\n<li>MODE 1: CANCELS ALL ACTIVE NOTES</li>\n<li>MODE 2: NEW NOTE ON TRIGGER</li>\n<li>MODE 3: NEW NOTE WHILE GATE ON</li>\n</ul>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac222-cv-to-notes/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com\n\nADDAC2222 USER'S GUIDE\n\nRevision.01 August.2019",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC2222 USER'S GUIDE</p>\n<p>Revision.01 August.2019</p>"
+    }
+  ]
+}
