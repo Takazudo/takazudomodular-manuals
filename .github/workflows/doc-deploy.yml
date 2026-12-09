@@ -3,7 +3,7 @@
 # Triggered on every push to `main` that touches documentation build inputs.
 # The pipeline:
 #   1. Builds the docs (zfb build inside doc/)
-#   2. Deploys to Cloudflare Workers (wrangler deploy, pinned version from root package.json)
+#   2. Deploys to Cloudflare Workers (pinned Cloudflare CLI)
 #
 # The docs site is a pure-static deployment — no _worker.js is emitted by the
 # doc build, so no .assetsignore preparation step is needed here.
@@ -31,6 +31,8 @@ on:
       - 'pnpm-lock.yaml'
       - 'pnpm-workspace.yaml'
       - 'scripts/md-formatter/package.json'
+      - 'tools/cf-docs/**'
+      - '.github/workflows/doc-deploy.yml'
 
 concurrency:
   group: doc-production-deploy
@@ -72,20 +74,26 @@ jobs:
       - name: Build docs
         run: pnpm run doc:build
 
-      - name: Deploy to Cloudflare Workers (production)
-        # Wrangler lives in the root devDependencies. Run via npx pinned to the
-        # package.json devDependency version so production deploys use the same
-        # wrangler the check:wrangler-pin gate validates.
-        # Deploy from within doc/ so wrangler picks up doc/wrangler.toml and
-        # resolves the [assets] directory = "./dist" relative to doc/.
+      - name: Verify the documentation deployment without credentials
         run: |
-          WRANGLER_VERSION=$(node -p "require('./package.json').devDependencies.wrangler")
-          cd doc
-          npx "wrangler@${WRANGLER_VERSION}" deploy
+          pnpm --dir tools/cf-docs install --frozen-lockfile
+          pnpm --dir tools/cf-docs exec cf deploy ../../doc/dist --no-provision --dry-run
+          node tools/cf-docs/verify-doc-assets.mjs
+
+      - name: Deploy to Cloudflare Workers (production)
+        run: pnpm --dir tools/cf-docs exec cf deploy ../../doc/dist --no-provision
         env:
           # CLOUDFLARE_API_TOKEN requires Workers: Edit scope (NOT Pages: Edit)
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      - name: Verify the documentation routes
+        run: |
+          base=https://doc-manuals.takazudomodular.com
+          curl --fail --retry 15 --retry-delay 3 --retry-all-errors --silent --show-error -o /dev/null "$base/"
+          curl --fail --retry 15 --retry-delay 3 --retry-all-errors --silent --show-error -o /dev/null "$base/docs/"
+          code=$(curl --silent --show-error -o /dev/null -w '%{http_code}' "$base/moya-docs-missing-route/")
+          test "$code" = 404
 
       - name: Record deployment status
         if: always()

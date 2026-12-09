@@ -1,0 +1,9 @@
+{
+  "name": "zmanuals-doc-static-deploy",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.32.0",
+  "dependencies": {
+    "cf": "1.0.0"
+  }
+}

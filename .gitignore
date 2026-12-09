@@ -106,3 +106,5 @@ zfb-tailwind-entry-*.css
 
 # Harness-internal isolated agent worktrees (runtime state)
 .claude/worktrees/
+
+/tools/cf-docs/.cloudflare/

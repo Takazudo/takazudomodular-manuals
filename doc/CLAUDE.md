@@ -39,6 +39,13 @@ Docs deploy independently to a dedicated Cloudflare Worker (`zmanuals-doc`) at:
 
 **https://doc-manuals.takazudomodular.com/**
 
+The two docs workflows use pinned `cf` from `tools/cf-docs`, with no
+Wrangler dependency in that tool directory. They verify the exact static
+files from `doc/dist` without Cloudflare credentials. Existing custom
+domain and `doc-pr-N` version aliases are unchanged. The separate manual
+viewer and its Wrangler scripts are not part of this deployment; retain
+`doc/wrangler.toml` as a rollback reference.
+
 ## Content Structure
 
 ```
