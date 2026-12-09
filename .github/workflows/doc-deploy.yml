@@ -90,10 +90,9 @@ jobs:
       - name: Verify the documentation routes
         run: |
           base=https://doc-manuals.takazudomodular.com
-          curl --fail --retry 15 --retry-delay 3 --retry-all-errors --silent --show-error -o /dev/null "$base/"
-          curl --fail --retry 15 --retry-delay 3 --retry-all-errors --silent --show-error -o /dev/null "$base/docs/"
-          code=$(curl --silent --show-error -o /dev/null -w '%{http_code}' "$base/moya-docs-missing-route/")
-          test "$code" = 404
+          bash tools/cf-docs/smoke-url.sh "$base/" 200
+          bash tools/cf-docs/smoke-url.sh "$base/docs/" 200
+          bash tools/cf-docs/smoke-url.sh "$base/moya-docs-missing-route/" 404
 
       - name: Record deployment status
         if: always()
