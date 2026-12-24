@@ -75,21 +75,22 @@ import m53 from '@/public/ryk-m185-diy-build-main/data/manifest.json';
 import m54 from '@/public/ryk-m185-diy-build-panel/data/manifest.json';
 import m55 from '@/public/ryk-night-rider/data/manifest.json';
 import m56 from '@/public/ryk-night-rider-diy/data/manifest.json';
-import m57 from '@/public/ryk-time-slice/data/manifest.json';
-import m58 from '@/public/ryk-vector-wave/data/manifest.json';
-import m59 from '@/public/ryk-vector-wave-diy/data/manifest.json';
-import m60 from '@/public/shik-n32b-slim/data/manifest.json';
-import m61 from '@/public/weston-2v2/data/manifest.json';
-import m62 from '@/public/weston-h1/data/manifest.json';
-import m63 from '@/public/weston-hv1/data/manifest.json';
-import m64 from '@/public/weston-m3s/data/manifest.json';
-import m65 from '@/public/weston-pa0/data/manifest.json';
-import m66 from '@/public/weston-se1/data/manifest.json';
-import m67 from '@/public/weston-sf1/data/manifest.json';
-import m68 from '@/public/weston-sv1/data/manifest.json';
-import m69 from '@/public/weston-trivium/data/manifest.json';
-import m70 from '@/public/weston-tz0/data/manifest.json';
-import m71 from '@/public/wingie2/data/manifest.json';
+import m57 from '@/public/ryk-side-fx/data/manifest.json';
+import m58 from '@/public/ryk-time-slice/data/manifest.json';
+import m59 from '@/public/ryk-vector-wave/data/manifest.json';
+import m60 from '@/public/ryk-vector-wave-diy/data/manifest.json';
+import m61 from '@/public/shik-n32b-slim/data/manifest.json';
+import m62 from '@/public/weston-2v2/data/manifest.json';
+import m63 from '@/public/weston-h1/data/manifest.json';
+import m64 from '@/public/weston-hv1/data/manifest.json';
+import m65 from '@/public/weston-m3s/data/manifest.json';
+import m66 from '@/public/weston-pa0/data/manifest.json';
+import m67 from '@/public/weston-se1/data/manifest.json';
+import m68 from '@/public/weston-sf1/data/manifest.json';
+import m69 from '@/public/weston-sv1/data/manifest.json';
+import m70 from '@/public/weston-trivium/data/manifest.json';
+import m71 from '@/public/weston-tz0/data/manifest.json';
+import m72 from '@/public/wingie2/data/manifest.json';
 
 // ── pages-ja.json (~4MB total) ─────────────────────────────────────────────
 import p0 from '@/public/4ms-leqa/data/pages-ja.json';
@@ -149,21 +150,22 @@ import p53 from '@/public/ryk-m185-diy-build-main/data/pages-ja.json';
 import p54 from '@/public/ryk-m185-diy-build-panel/data/pages-ja.json';
 import p55 from '@/public/ryk-night-rider/data/pages-ja.json';
 import p56 from '@/public/ryk-night-rider-diy/data/pages-ja.json';
-import p57 from '@/public/ryk-time-slice/data/pages-ja.json';
-import p58 from '@/public/ryk-vector-wave/data/pages-ja.json';
-import p59 from '@/public/ryk-vector-wave-diy/data/pages-ja.json';
-import p60 from '@/public/shik-n32b-slim/data/pages-ja.json';
-import p61 from '@/public/weston-2v2/data/pages-ja.json';
-import p62 from '@/public/weston-h1/data/pages-ja.json';
-import p63 from '@/public/weston-hv1/data/pages-ja.json';
-import p64 from '@/public/weston-m3s/data/pages-ja.json';
-import p65 from '@/public/weston-pa0/data/pages-ja.json';
-import p66 from '@/public/weston-se1/data/pages-ja.json';
-import p67 from '@/public/weston-sf1/data/pages-ja.json';
-import p68 from '@/public/weston-sv1/data/pages-ja.json';
-import p69 from '@/public/weston-trivium/data/pages-ja.json';
-import p70 from '@/public/weston-tz0/data/pages-ja.json';
-import p71 from '@/public/wingie2/data/pages-ja.json';
+import p57 from '@/public/ryk-side-fx/data/pages-ja.json';
+import p58 from '@/public/ryk-time-slice/data/pages-ja.json';
+import p59 from '@/public/ryk-vector-wave/data/pages-ja.json';
+import p60 from '@/public/ryk-vector-wave-diy/data/pages-ja.json';
+import p61 from '@/public/shik-n32b-slim/data/pages-ja.json';
+import p62 from '@/public/weston-2v2/data/pages-ja.json';
+import p63 from '@/public/weston-h1/data/pages-ja.json';
+import p64 from '@/public/weston-hv1/data/pages-ja.json';
+import p65 from '@/public/weston-m3s/data/pages-ja.json';
+import p66 from '@/public/weston-pa0/data/pages-ja.json';
+import p67 from '@/public/weston-se1/data/pages-ja.json';
+import p68 from '@/public/weston-sf1/data/pages-ja.json';
+import p69 from '@/public/weston-sv1/data/pages-ja.json';
+import p70 from '@/public/weston-trivium/data/pages-ja.json';
+import p71 from '@/public/weston-tz0/data/pages-ja.json';
+import p72 from '@/public/wingie2/data/pages-ja.json';
 
 export const REGISTRY: Record<string, RegistryEntry> = {
   '4ms-leqa': {
@@ -394,64 +396,68 @@ export const REGISTRY: Record<string, RegistryEntry> = {
     manifest: m56 as unknown as ManualManifest,
     pagesJa: p56 as unknown as ManualPagesData,
   },
-  'ryk-time-slice': {
+  'ryk-side-fx': {
     manifest: m57 as unknown as ManualManifest,
     pagesJa: p57 as unknown as ManualPagesData,
   },
-  'ryk-vector-wave': {
+  'ryk-time-slice': {
     manifest: m58 as unknown as ManualManifest,
     pagesJa: p58 as unknown as ManualPagesData,
   },
-  'ryk-vector-wave-diy': {
+  'ryk-vector-wave': {
     manifest: m59 as unknown as ManualManifest,
     pagesJa: p59 as unknown as ManualPagesData,
   },
-  'shik-n32b-slim': {
+  'ryk-vector-wave-diy': {
     manifest: m60 as unknown as ManualManifest,
     pagesJa: p60 as unknown as ManualPagesData,
   },
-  'weston-2v2': {
+  'shik-n32b-slim': {
     manifest: m61 as unknown as ManualManifest,
     pagesJa: p61 as unknown as ManualPagesData,
   },
-  'weston-h1': {
+  'weston-2v2': {
     manifest: m62 as unknown as ManualManifest,
     pagesJa: p62 as unknown as ManualPagesData,
   },
-  'weston-hv1': {
+  'weston-h1': {
     manifest: m63 as unknown as ManualManifest,
     pagesJa: p63 as unknown as ManualPagesData,
   },
-  'weston-m3s': {
+  'weston-hv1': {
     manifest: m64 as unknown as ManualManifest,
     pagesJa: p64 as unknown as ManualPagesData,
   },
-  'weston-pa0': {
+  'weston-m3s': {
     manifest: m65 as unknown as ManualManifest,
     pagesJa: p65 as unknown as ManualPagesData,
   },
-  'weston-se1': {
+  'weston-pa0': {
     manifest: m66 as unknown as ManualManifest,
     pagesJa: p66 as unknown as ManualPagesData,
   },
-  'weston-sf1': {
+  'weston-se1': {
     manifest: m67 as unknown as ManualManifest,
     pagesJa: p67 as unknown as ManualPagesData,
   },
-  'weston-sv1': {
+  'weston-sf1': {
     manifest: m68 as unknown as ManualManifest,
     pagesJa: p68 as unknown as ManualPagesData,
   },
-  'weston-trivium': {
+  'weston-sv1': {
     manifest: m69 as unknown as ManualManifest,
     pagesJa: p69 as unknown as ManualPagesData,
   },
-  'weston-tz0': {
+  'weston-trivium': {
     manifest: m70 as unknown as ManualManifest,
     pagesJa: p70 as unknown as ManualPagesData,
   },
-  wingie2: {
+  'weston-tz0': {
     manifest: m71 as unknown as ManualManifest,
     pagesJa: p71 as unknown as ManualPagesData,
+  },
+  wingie2: {
+    manifest: m72 as unknown as ManualManifest,
+    pagesJa: p72 as unknown as ManualPagesData,
   },
 };

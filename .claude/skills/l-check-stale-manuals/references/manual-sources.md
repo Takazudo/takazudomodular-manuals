@@ -10,7 +10,7 @@ Where each committed manual's currently-published revision lives, per brand — 
 - [Weston Precision Audio (10)](#weston-precision-audio-10)
 - [OXI Instruments (7)](#oxi-instruments-7)
 - [AI Synthesis (6)](#ai-synthesis-6)
-- [RYK Modular (14)](#ryk-modular-14)
+- [RYK Modular (15)](#ryk-modular-15)
 - [Recovery Effects And Devices (3)](#recovery-effects-and-devices-3)
 - [Single-manual brands (4)](#single-manual-brands-4)
 
@@ -112,7 +112,7 @@ Quick-start vs full manual are SEPARATE catalog entries here — match document 
 
 Known upstream quirk: the AI106 doc opens by calling itself the "AI022 Harmonic Mixer" — a manufacturer copy-paste error present in our committed copy too, NOT a staleness symptom.
 
-## RYK Modular (14)
+## RYK Modular (15)
 
 - **Site**: www.ryk-modular.com — product pages at `www.ryk-modular.com/product/<name>`. User-manual PDFs are not on those pages; they are Dropbox links on `/user-manuals`.
 - **Versioning**: firmware-tied for some products (Time Slice manual is titled by firmware, e.g. `TIME-SLICE-MANUAL_Firmware_V1_2.pdf`), plain doc versions for others (`ALGO-Manual-V1.pdf`, `ENVY-MACHINE-MANUAL-V1_4.pdf`).
@@ -124,6 +124,7 @@ Known upstream quirk: the AI106 doc opens by calling itself the "AI022 Harmonic 
 | ryk-envy | ryk-modular.com/product/envy-machine | ENVY-MACHINE-MANUAL-V1_4.pdf |
 | ryk-m185 | ryk-modular.com/product/m185-sequencer-eurorack-module | M185-Euro-Manual.pdf (hub file is `M185_Euro_Manual_V414.pdf`; bytes matched 2026-10-29) |
 | ryk-night-rider | ryk-modular.com/product/night-rider-quad-sequential-resonator | Night-Rider-Manual.pdf (hub file is `NIGHT_RIDER_MANUAL_V1.pdf`; bytes matched 2026-10-29) |
+| ryk-side-fx | ryk-modular.com/product/side-fx-eurorack-multi-effects-module | SIDE_FX-MANUAL_V1.pdf (added 2026-12-25) |
 | ryk-time-slice | ryk-modular.com/product/time-slice | TIME-SLICE-MANUAL_Firmware_V1_2.pdf |
 | ryk-vector-wave | ryk-modular.com/product/vector-wave | Vector-Wave-Manual.pdf (hub file is `Vector_Wave_Manual_V1.24.pdf`; bytes matched 2026-10-29) |
 

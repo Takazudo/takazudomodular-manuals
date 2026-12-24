@@ -1,0 +1,154 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "SIDE FX ユーザーマニュアル",
+    "url": "/ryk-side-fx/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "概要 SIDE FXでは、複数のFX BLOCKSを組み合わせて独自のPRESETエフェクトを作り、創造的で複雑なユニークなエフェクトを実現できます。 4つのカテゴリーからFX BLOCKSを選び、7つのALGORITHMSのいずれかを使って配置し、その結果を新しいPRESETとして保存します。 あるいは、多彩な内蔵PRESETエフェクトのいずれかを読み込むこともできます。耳をつんざくような荒々しい歪みからさりげない存在感、脳がとろけるような時空を超えた異次元サウンドまで、さらにその先も楽しめます。 内蔵のLFOs、Random Source、Envelope Followerでエフェクトに動きを与えたり、CV入力やMIDI CCsでモジュレーションをかけたりできます。 個々のFX BLOCKSにはSEND BUSがあり、手動または外部モジュレーションで切り替えて、ダブスタイルのエコーバーストを作れます。 すべてのFX BLOCKSはステレオ処理に対応しています。ALGORITHMSの6と7は、デュアルモノのエフェクトチェーンに対応しています。 技術仕様 寸法 幅14 HP",
+    "url": "/ryk-side-fx/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "PRESETボタン ノブ x 4 MIDI入力 オーディオ入力 オーディオ出力 クロック入力 モジュレーション入力 x 4 パラメーターボタン x 4 レイアウト",
+    "url": "/ryk-side-fx/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "クイックスタート シンセやドラムなどのオーディオソースを、オーディオ入力（IN1、IN2）に接続します。 オーディオ出力（OUT1、OUT2）をミキサーやアンプなどに接続します。 赤いPRESETボタンを押して、PRESETページを開きます。 LOADノブを回して、PRESETのいずれかを選びます。ここでは「DIGIFUZZ ECHO」を選びます。 ノブを押して読み込みます。 エフェクトを編集するには、点灯しているPARAMETERボタンを押します。 TEXTUREボタンを押してみましょう。このPRESETでは、ここにWAVESHAPERエフェクトがあります。AMNTノブを回して、BIT CRUSHの量によってディレイの繰り返し音がどう変化するかを聴いてみてください。 DELAYのPARAMETERボタンを押し、DELAYノブ（L/R）を調整して、ディレイタイムを短くしたり長くしたりします。",
+    "url": "/ryk-side-fx/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "PRESET内のFX BLOCKを変更するには、PRESETボタンを2回押して、PRESET EDITページを開きます。 WAVESHAPERブロックのノブを回して、PITCH SHIFTを選択します。ノブを押して、この変更を確定します。 PITCHボタンを押して、PITCH SHIFTのパラメーターを編集します。PITCHの値を調整して、ディレイの繰り返し音にどう影響するかを聴いてみてください。 作成した内容を残したい場合は、編集したPRESETを保存できます。 PRESETボタンを2回押して、PRESETページを開きます。SAVEノブを回してファイル名を選び、ノブを押して保存します。",
+    "url": "/ryk-side-fx/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "ARCHITECTURE PRESET INPUT OUTPUT MIX SEND MUTES FX BLOCKS CHOOSE: PITCH SHIFT DELAYS GRANULATOR REVERBS WAVESHAPERS ETC. MODULATORS ALGORITHM",
+    "url": "/ryk-side-fx/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "ALGORITHMSは、FX BLOCK間の信号の流れを設定します。 信号は各FX BLOCKを直列に通過し、最後のFX BLOCKから出力されます。 2つのFX BLOCKからなる直列チェインが2系統あります。出力は、各チェインの終端をミックスしたものです。 最初のFX BLOCKが、他の各FX BLOCKの入力に信号を送ります。出力は、後の3つのFX BLOCKをミックスしたものです。 最初の3つのFX BLOCKは並列で、それぞれがドライ入力信号を受け取ります。それらの出力をミックスした信号が、最後のFX BLOCKに入力されます。最終出力は、最後のFX BLOCKからの出力です。 4つのFX BLOCKすべてがドライ入力を並列で処理し、出力は4つのFX BLOCKすべてをミックスしたものです。 Left入力信号は、前半の2つのFX BLOCKのチェインで処理されます。Right入力信号は、後半の2つのFX",
+    "url": "/ryk-side-fx/page/7"
+  },
+  {
+    "id": "8",
+    "pageNum": 8,
+    "title": "Page 8",
+    "sectionName": null,
+    "body": "PRESET BUTTON タップ: PRESETページとPRESET EDITページを切り替えます 1秒長押し: MODULATORSページを開きます 4秒長押し: SETTINGSページを開きます 4.1 PRESETページ LOAD – PRESETを選び、ノブを押して読み込みます。 SAVE – PRESET名を選び、ノブを押して保存します。 ALGO – FXチェインのアルゴリズムを選択します。 MIX – 全体のDry/Wetミックスを設定します。0 = ドライ、100% = ウェットです。 4.2 PRESET EDITページ PRESETには4つのFX BLOCKがあります。 各スロットは、それぞれ異なるカテゴリーのエフェクトを使用します。 ノブを回してエフェクトを選び、ノブを押して確定します。 ノブを押しながら回すと、FX BLOCKを別のFX BLOCKと入れ替えられます。 エフェクトを外すには、--- (BLANK)を選びます。 入れ替えや編集を行った後は、必ずノブを押して変更を確定してください。",
+    "url": "/ryk-side-fx/page/8"
+  },
+  {
+    "id": "9",
+    "pageNum": 9,
+    "title": "Page 9",
+    "sectionName": null,
+    "body": "4.3 MODULATORSページ PRESET Buttonを1秒間押すとMODULATORSページが開き、内部モジュレーションソースを調整できます。 周波数の編集と波形の編集を切り替えるには、ノブを押します。操作対象の値は白色で表示されます。 LFO1/2 – 波形を可変できるLFO RND – ランダムソース(周波数をゼロより下に回すと、クロック同期に基づくタイムを使用できます) ENV – Envelope Follower(ノブで感度を調整します) PRESET Buttonを押すと、PRESETページに戻ります。 4.4 SETTINGSページ PRESET Buttonを4秒間押すとSETTINGSページが開きます。もう一度押すと2つのページが切り替わります。1秒より長く押すと、PRESETページに戻ります。 MIDI CH – SIDE FXが使用するMIDIチャンネルを選択します。 CLOCK – Clock Inputの分割(サブディビジョン)を設定します。 SEND XXXX - FXカテゴリーのSENDをトリガーするCV入力を選択します。",
+    "url": "/ryk-side-fx/page/9"
+  },
+  {
+    "id": "10",
+    "pageNum": 10,
+    "title": "Page 10",
+    "sectionName": null,
+    "body": "PARAMETERS 点灯しているPARAMETER Buttonを押すと、そのカテゴリーのFXパラメーターを編集できます。 一部のFX BLOCKには、パラメーターページが複数あります。PARAMETER Buttonをもう一度押すと、ページが切り替わります。 ノブを回して、パラメーターの値を調整します。 PITCH SHIFTやDELAYなど一部のFX BLOCKには、LeftチャンネルとRightチャンネルの設定があります。両方のノブを同時に押すと、これらをリンクできます。 ほとんどのパラメーターは、CV、内部モジュレーター、またはMIDI CCでモジュレーションできます。 ノブを1秒間押して、M1(CV input 1)などのモジュレーションソースを選択します。 ノブを短く押してソースを確定してから、モジュレーション量を調整します。モジュレーション量はバイポーラです。 ノブをもう一度押すと、パラメーターの編集に戻ります。 モジュレーションソースを解除するには、ノブを1秒間押し、ソースをM?に合わせてから、もう一度ノブを押してパラメーター編集に戻ります。 TIP:",
+    "url": "/ryk-side-fx/page/10"
+  },
+  {
+    "id": "11",
+    "pageNum": 11,
+    "title": "Page 11",
+    "sectionName": null,
+    "body": "SEND MUTE 個々のFX BLOCKへの入力信号は、スタジオミキサーのfxセンドボタンのように、ミュートしたりミュート解除したりできます。 SEND MUTEを有効にするには、PRESET Buttonを押したまま、該当するPARAMETER Buttonを押します。 SEND MUTEオプションを有効にすると、Modulators、外部CV、またはMIDI CCで切り替えられるようになります。これらの割り当てについてはSETTINGS Pagesを参照してください。 SEND MUTESはfxカテゴリーに基づいています。 例えば、TAPE DELAY FX BLOCKでSEND MUTEを有効にするには、PRESET ButtonとDELAY Buttonを押すだけです。 FX BLOCKがSEND MUTEモードのときは、該当するPARAMETER Buttonが点滅します。ミュートを解除するには、上記のボタンの組み合わせをもう一度押すだけです。 また、CVでSENDを切り替えたい場合は、M1などのCV入力に信号を接続し、SETTINGS",
+    "url": "/ryk-side-fx/page/11"
+  },
+  {
+    "id": "12",
+    "pageNum": 12,
+    "title": "Page 12",
+    "sectionName": null,
+    "body": "FX BLOCKS一覧 PRESETSの作成には、以下のFX BLOCKSを使用できます。 7.1 PITCHカテゴリー PITCH SHIFT – デュアル/ステレオのPitch Shift Delayです。 ピッチの値はセント単位で調整できます。PITCH Buttonを押しながら調整すると、値が半音単位に固定されます。LとRの両パラメーターをリンクするには、両方のKnobを同時に押します。 Pitch Shiftは、トランペットなどの音程のある楽器に2声のハーモニーを加えるのに便利です。さりげないコーラス/ダブルトラッキング効果には、Lを-0.10、Rを-0.05にしてみてください。 ステレオディレイラインを内蔵しており、ピッチが連なっていくディレイを作れます。ディレイ値をマイナスにすると、リバースディレイ効果になります。 Clock Syncを使うと、ディレイタイムを外部クロックに同期できます。 TIP: Pitchパラメーターは1V/OCTのCVでモジュレーションできるため、キーボードなどからピッチシフトを演奏できます。 GRANULATOR –",
+    "url": "/ryk-side-fx/page/12"
+  },
+  {
+    "id": "13",
+    "pageNum": 13,
+    "title": "Page 13",
+    "sectionName": null,
+    "body": "7.2 DELAYカテゴリー DUAL DELAY – デュアル/ステレオのDigital Delayです。 ディレイタイムは最大6秒までミリ秒単位で設定するか、Clock Syncを使って設定できます。両方のDELAY Knobを押すと、ディレイのコントロールがリンクします。 Filterパラメーターは、ディレイ経路内のローパスフィルターのカットオフを設定し、より温かみのあるリピートを作ります。 Clock SlopはClock Syncにタイミングのずれを加え、機械的すぎない、より自然な響きのディレイにします。 BAND DELAYS – それぞれにチューニング可能なバンドパスフィルターを備えた、6本の独立したディレイラインです。 Master Delayはディレイタイムを、Master Frequencyはフィルターの中心周波数をスケーリングします。 Internal Feedbackは個々のディレイラインのフィードバックを調整します。これとは別の出力ディレイラインには、バンドパスフィルターのミックスが送られます。",
+    "url": "/ryk-side-fx/page/13"
+  },
+  {
+    "id": "14",
+    "pageNum": 14,
+    "title": "Page 14",
+    "sectionName": null,
+    "body": "モジュレーションLFOをスケーリングします。 TIP: クラシックなコーラス効果には、遅めのRate 1.0と小さめのDepth 0.05を試してみてください。 TAP DELAYS – タップのゲインレベルとディレイタイムを調整できる、最大48タップのステレオディレイです。 Timeは全タップを合わせた合計ディレイタイムを設定します。単位はミリ秒、Clock Sync選択時は拍です。 Delay Shapeはタップの間隔を調整します。0ではすべてのタップが等間隔になり、0より大きい値では間隔が徐々に広がり、0より小さい値では徐々に狭くなります。-1未満の値ではランダムな間隔になります。 Level Shapeはタップのゲインを調整します。0ではすべてのタップが同じゲインになります。0より大きい値では徐々に小さくなり、0より小さい値ではゼロから徐々に大きくなります。 Diffusionはタップのトランジェントを柔らかくします。フィードバックと組み合わせると、リバーブ風の効果を作れます。 TIP: リバースリバーブ系の効果には、Level Shapeをマイナスの値にしてください。",
+    "url": "/ryk-side-fx/page/14"
+  },
+  {
+    "id": "15",
+    "pageNum": 15,
+    "title": "Page 15",
+    "sectionName": null,
+    "body": "TIP: ひと味違う風変わりなモジュレーションには、Depthをゼロにして、Phase LとRのパラメーターをRandom Sourceでモジュレーションしてみてください。 RESONATOR – オーバードライブコントロールを備えた4バンドのレゾネーターです。 Master Frequencyはフィルターの中心周波数を、Master Resonanceはフィルターのレゾナンスをスケーリングします。 Driveは信号をサチュレーションさせ、サウンドに荒々しさを加えます。 TIP: ギターアンプシミュレーション風の効果には、Resonanceをやや低め、Driveをやや高めにしてみてください。 TIP: Master Frequencyパラメーターは1V/OCTのCVでモジュレーションできるため、キーボードなどから音程のあるレゾナンスを演奏できます。 TAPE EFFECT – 古く不安定なテープ録音を再現する劣化エフェクトです。 Creaseは傷んだテープを再現し、周波数特性とレベルに揺らぎを生じさせます。",
+    "url": "/ryk-side-fx/page/15"
+  },
+  {
+    "id": "16",
+    "pageNum": 16,
+    "title": "Page 16",
+    "sectionName": null,
+    "body": "7.4 REVERB CATEGORY REVERB PLATE – 80年代のクラシックなプレートリバーブ・アルゴリズムです。ステレオ入力と可変サイズに対応し、大きく豊かなリバーブ・エフェクトに適しています。 Decay：リバーブタイムを設定します。 High Frequency Damping：リバーブの高域成分と温かみをコントロールします。 Low Cut：リバーブ入力の低域をカットします。バスドラムなど、大きめのリバーブで生じる濁りを抑えるのに役立ちます。 Pre Delay：リバーブが立ち上がるまでの時間を設定します。より自然なホールのような空間を作るには、20～60 msを試してください。 Scale：リバーブ空間の見かけの大きさを変更します。60%未満では、次第に金属的な共鳴が強く非現実的な音になります。これはDecayを低くして小さな金属的空間を作る場合に役立ちます。 REVERB FDN – 密度が高く大きなリバーブ・エフェクトを生み出す、モダンなFDNマトリックス・スタイルのリバーブです。 Decay：リバーブタイムを設定します。 High Frequency",
+    "url": "/ryk-side-fx/page/16"
+  },
+  {
+    "id": "17",
+    "pageNum": 17,
+    "title": "Page 17",
+    "sectionName": null,
+    "body": "TIP：パーカッションのループに100% Wetでかけ、Gainの量とディレイタイムをいろいろ変えると、ユニークな加工ができます。 REVERB MODAL – 大規模なレゾネーター群を使ってごく小さな空間をシミュレートする、実験的なモーダルリバーブです。 Decay：リバーブタイムを設定します。 High Frequency Damping：リバーブの高域成分と温かみをコントロールします。 Low Cut：リバーブ入力の低域をカットして、濁りを抑えます。 TIP：Decayを低く保ち、MIXを60%前後にすると、ドライな信号に小部屋のような存在感を加えられます。",
+    "url": "/ryk-side-fx/page/17"
+  },
+  {
+    "id": "18",
+    "pageNum": 18,
+    "title": "Page 18",
+    "sectionName": null,
+    "body": "PRESETS SIDE FXには多数のPRESET FXが内蔵されています。ここでは、お気に入りをいくつか紹介します！ BEHIND YOU - TAPE DELAYからPLATE REVERBへ送るだけの、とてもシンプルなエフェクトです。しかし、TAPE DELAYのフィードバックが92%という非常に高い値に設定されているため、かなりワイルドなサウンドになります。 このプリセットの巧妙な仕掛けは、ENVELOPE FOLLOWERを使ってFeedback量をネガティブ方向にモジュレートしている点です。エフェクトに音を入力すると、ENVELOPE FOLLOWERがエコーのフィードバックを抑え込みます。 短いキーボードの音や散発的なノイズで試してみてください。フィードバックがとんでもないレベルまで膨らむのを待ってから次の音を鳴らすと、エコーのフィードバックがクリアされます。 DOOM VERB - 重々しい破滅感に満ちた大きなリバーブで、何を弾いても破滅の響きに染まります！これは、TAPE ECHOのエフェクトブロックをPITCH",
+    "url": "/ryk-side-fx/page/18"
+  },
+  {
+    "id": "19",
+    "pageNum": 19,
+    "title": "Page 19",
+    "sectionName": null,
+    "body": "FreezeはネガティブのENVELOPE FOLLOWERでモジュレートされています。そのため、音が一定のレベルを下回るとFreezeがオンになります。また、RANDOM SOURCEがフリーズされた音の雲のMix Levelをモジュレートしています。GRANULATORは大きくて心地よいPLATE REVERBブロックに送られ、雰囲気を加えます。 音の合間に隙間があるサウンドなら何にでも合い、その隙間からゴーストが姿を現します。 HASSELL - このPRESETは、独自のサウンドのためにピッチシフターを多用した、偉大なる故トランペット奏者John Hassellへのトリビュートです。PITCH SHIFTブロックはピッチオフセットを-5と+7半音に設定し、ドライ信号とミックスすることで、4度と5度の平行ハーモニーを作ります。これをTAPE DELAYに送り、最後にPLATE REVERBでサウンドに夢のようなアンビエンスを加えます。 ゆったりとした、間のある音程のはっきりした音によく合います。 8.1 LIST OF PRESETS Anxious echo Atari",
+    "url": "/ryk-side-fx/page/19"
+  }
+]
