@@ -1,0 +1,258 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "Stereo Triggered Sampler 4ms Company ユーザーマニュアル 1.1 – 2022年3月7日 ファームウェア v1.5 対応 Stereo Triggered Samplerは、高忠実度の2チャンネル・ステレオオーディオ録音／再生モジュールです。STSは、2つの異なるステレオファイルを同時に再生しながら、高品質なステレオWAVファイルを録音できます。取り外し・交換可能なmicroSDカードから、最大96kHz/32-bit/ステレオWAVまでのさまざまなフォーマットのサンプルを、一度に最大600個読み込めます。すべてのサンプルパラメーター（1V/octピッチ、サンプルファイルの選択、Length、Start Position）はCVでコントロールでき、再生、録音、リバース用のトリガージャックによって同期が可能です。本体の編集ツールを使うと、ループ／トリムポイントやゲインを設定したり、サンプルをバンクやスロットに割り当てたりできます。 2つの独立したステレオ再生チャンネルで、600個のサンプルのどれでも同時に再生できます",
+    "url": "/4ms-sts/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "目次 Stereo Triggered Samplerのセットアップ — 3 概要 — 3 電気的・機械的仕様 — 5 チュートリアル1：基本の再生 — 6 チュートリアル2：バンクの移動 — 7 Quick Bank Select — 8 Stereo/Monoモード — 9 チャンネル再生ボリューム — 9 チュートリアル3：サンプルの録音 — 10 録音を有効にする — 10 録音の開始／停止 — 10 録音したファイルはどこに？ — 10 Rec Bankへ瞬間移動 — 10 チュートリアル4：microSDカードへのファイルの読み込み — 11 WAVファイルのフォルダをコピーしてバンクを作成 — 12 色の名前が付いたフォルダ — 13 新規／移動したファイルの自動読み込み — 13 サンプルリストHTMLファイル — 13 Editモード：ゲイン、ループ／トリムポイント — 14 保存と復元 — 15 コピー — 15 チュートリアル5：スライスの作成 — 16 パッチ例：STSをシーケンスする — 17 パッチ例：グラニュラースクラビング — 18",
+    "url": "/4ms-sts/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "Stereo Triggered Samplerのセットアップ Stereo Triggered Sampler（STS）を箱と静電気防止袋から取り出します。STSのRAMチップは静電気で破損する可能性があるため、回路基板に触れないように注意してください。 電源ケーブルの空いている側を、電源分配システムの16ピンEurorack電源ヘッダーに、赤いストライプが-12V側になるように接続します。電源ケーブルのもう一方の端は10ピンコネクターで、赤いストライプがモジュールの下側を向くようにSTSにあらかじめ接続されているはずです（下側は白いストライプと「POWER」という文字で示されています）。注意：STSには逆極性保護がありますが、他のモジュールが誤って接続されていると、電源バス上のあらゆる機器が破損する可能性があります。 STSに初めて電源を入れる前に、microSDカードをバックアップしてください！",
+    "url": "/4ms-sts/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "ヒント：Bankを押しながらSampleノブを回すと、バンクをすばやく選択できます Editボタンで、本体の基本的な編集機能を使えます： Scrub StartとScrub Endでループ／トリムポイントを設定 Gainを設定（10%〜500%のブースト／カット） Next Fileでサンプルを再編成 - バンク内でサンプルを移動 - microSDカード上の任意のフォルダのファイルを、任意のサンプルスロットに割り当て（サブフォルダは無視されます） サンプルを複数のスロットにCopyし、それぞれに個別のループ／トリム／ゲイン設定を持たせる Reverse+Start Posのボタン／ノブの組み合わせで、各チャンネルのボリュームを個別に設定できます。 再生できる最大ファイルサイズ：1ファイルあたり4GB（44.1kHz/16b/ステレオで1ファイルあたり6.7時間） Busyライトが消灯していれば、microSDカードはホットスワップ可能です：カード交換の際に電源を切る必要はありません メモリにプリロードされたサンプルは、カードを取り外しても再生を継続できます 録音チャンネル：",
+    "url": "/4ms-sts/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "電気的・機械的仕様 20HP Eurorackフォーマットモジュール 最大奥行き 0.98インチ（25mm） 10ピンEurorack電源ヘッダー 消費電力（最大値）：+12V@145mA、-12V@39mA、+5Vレールは不使用 オーディオOUTジャック Out:File = 0Hz（DC） - 22kHzで最大偏差 -1.8dB 21Vピーク・トゥ・ピーク = フルスケール オーディオRecordジャック Out:In = 最大 -1.0dB 3Hz-6kHz、-3dB 6k-11k、-7.6dB 11k-20k クリッピングまで最大21Vピーク・トゥ・ピーク End Outジャック +10Vトリガーパルス パルス幅 13ms（標準、サンプルループ時間 > 17ms） パルス幅 2.75ms（最小、最速のサンプルループ時間 = 8ms のとき） 1V/OCT CVジャック -5V〜+5Vの範囲で、-5〜+5オクターブのシフト",
+    "url": "/4ms-sts/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "チュートリアル1：基本の再生 Stereo Triggered Samplerには2つの再生チャンネルがあります。各チャンネルにはPLAYボタンがあります。PLAYボタンをタップすると、そのチャンネルで現在選択されているバンクの、現在選択されているサンプルが再生されます。何度もタップするとサンプルが再トリガーされます。 さっそく試してみましょう！左チャンネルのコントロールを図のように設定してください： Pitchノブを中央に Start Posを0%に Lengthを100%に OUT(L)とOUT(R)ジャックを、出力ミキサーの左右のチャンネルにパッチします。モノラルスピーカーしかない場合は、OUT(L)だけを使用してください スピーカーへ（左） スピーカーへ（右） Sampleノブは、現在のバンク内のどのサンプルを再生するかを選択します。1バンクにはサンプル用のスロットが10個あります。ノブを回してみてください。新しいスロット番号（1–10）に回すと、PLAYボタンがちらつくことに注目してください。これは新しいサンプルを選択したことを示します。もう一度PLAYボタンを押すと、新しい",
+    "url": "/4ms-sts/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "Start Posはサンプルウィンドウ全体（開始点と終了点）を移動します Lengthは終了点を変えます PitchはLength > 50%のときウィンドウを伸縮します Start Posを変えてもテンポは変わらないことに注目してください。ループの開始点と終了点が一緒に移動し、時間は一定に保たれます。一方、Lengthは開始点を固定したまま終了位置を変えることで、全体の時間を変化させます。 PitchとLengthがループのテンポとどう関係するか、実験してみましょう。サンプルをループさせながら、Lengthを75%に設定し、Pitchをいくつかの異なる位置に回してみてください。Pitchを変えるとループのテンポが変わるのがわかりますか？ Pitchが高くなるほど短くなるはずです。次にLengthを約40%に設定してPitchを操作してみてください。ループのテンポが変わらないのがわかりますか？",
+    "url": "/4ms-sts/page/7"
+  },
+  {
+    "id": "8",
+    "pageNum": 8,
+    "title": "Page 8",
+    "sectionName": null,
+    "body": "White、Red、Orange、Yellow、Green、Cyan、Blue、Magenta、Lavender、Pearl Bankボタンをタップすると、WhiteからPearlの順にバンクを移動します。Pearlに達すると再びWhiteに戻りますが、このWhiteは少し違い、約1秒ごとに1回消灯して点滅します。さらに進むと、1秒ごとに2回消灯して点滅する別のWhiteバンクが現れます。デフォルトのサンプルパックが入った新品のSTSを使っている場合、バンクが埋まっているのは2回点滅のGreenまでです（これを「Green 2 blinks」、略して「Green-2」と呼びます）。その後は点灯のWhiteに戻ります。 カードにサンプルを追加していくと、最大60バンクまで埋めることができます。色は10色あるので、各色は0回（点灯）から5回の点滅を持つことができます。5回点滅では、Bankボタンはほぼ絶えず点滅している状態になります。Bankボタンでバンクを順に切り替える際、空のバンクはスキップされます。 開始バンク 点灯 1回点滅 2回点滅 3回点滅 4回点滅 常時点滅",
+    "url": "/4ms-sts/page/8"
+  },
+  {
+    "id": "9",
+    "pageNum": 9,
+    "title": "Page 9",
+    "sectionName": null,
+    "body": "Stereo/Mono Mode STSはstereoモードまたはmonoモードで動作します。 Mono mode: 再生する各サンプルはmonoにミックスされ、それぞれ専用のjackから出力されます。そのため、左のPLAYボタンを押すと、音はOUT(L) jackからのみ出力されます。同様に、右のPLAYボタンの場合はOUT(R) jackからのみ出力されます。 Stereo mode: 左右両方のPLAYチャンネルが、両方のOUT jackから出力されます。そのため、左のPLAYボタンを押すと、ファイルの左チャンネルがOUT(L) jackから、右チャンネルがOUT(R) jackから聞こえます。ファイルがmonoの場合でも、サンプルは両方のjackから再生されます。 Stereo/Monoモードの切り替え stereo/monoモードを切り替えるには、両方のBankボタンを約0.5秒間押し続けます。モジュールをよく見ると、目印として「Stereo」という文字がその位置に印刷されています。",
+    "url": "/4ms-sts/page/9"
+  },
+  {
+    "id": "10",
+    "pageNum": 10,
+    "title": "Page 10",
+    "sectionName": null,
+    "body": "Tutorial 3: サンプルの録音 録音の有効化 RECORDセクションを使うには、まずRECボタンを2秒間押し続けて録音を有効化（「arm」）する必要があります。これは誤って録音してしまうのを防ぐためです。録音がarmされると、RECボタンが点滅します。 青いMonitorライトが点灯することに注目してください。これは、RECORD inputに入っている信号がOUT(L)とOUT(R)に送られることを意味します。 mono信号の場合は、Left RECORD jackにパッチします。stereo信号の場合は、LeftとRight RECORD jackにパッチします。STSは常にstereoで録音します。Right jackに何も接続されていない場合、Leftの信号がRightにコピーされます。入力した音がOUT jackから聞こえるはずですが、まだ録音はされていません。モニタリングしているだけです。 録音の開始/停止 RECボタンをタップすると録音が始まります（またはRec",
+    "url": "/4ms-sts/page/10"
+  },
+  {
+    "id": "11",
+    "pageNum": 11,
+    "title": "Page 11",
+    "sectionName": null,
+    "body": "ノブを新しいslotに動かしてください。そうしないと、そのslotに上書き録音されます（ファイルは残りますが、どのslotにも割り当てられていない状態になります）。 電源を切った後のための保存 ここまでで、いくつかの新しいサンプルを複数のslotに録音できたはずです。WAVファイル自体はmicroSDカードに保存されており、STSは各ファイルをbank/slotに割り当てています。再生チャンネルでbankとslot番号に移動して、録音した各サンプルを再生する方法はもうおわかりでしょう。 この時点では、どのサンプルファイルがbank内のどのslotに割り当てられているかをSTSに伝える情報は、microSDカードに保存されていません。サンプルファイル自体は保存されていますが、STSは録音先のbank/slotに一時的に割り当てているだけであることを覚えておいてください。この一時的な割り当てを永続的なものにするには、保存が必要です。 サンプルのbank/slot割り当て情報を保存するには、Edit Sampleと左側のPLAYを0.5秒間押し続けます。保存中はライトが少し点滅します。",
+    "url": "/4ms-sts/page/11"
+  },
+  {
+    "id": "12",
+    "pageNum": 12,
+    "title": "Page 12",
+    "sectionName": null,
+    "body": "上図: 10個のWAVファイルが入ったフォルダをSTSのmicroSDカードにコピーしているところ。フォルダ名が「Green」という単語で始まるため、Green bankにロードされます。ファイルはアルファベット順にslot 1～10へロードされます。 WAVファイルのフォルダをコピーしてbankを作成する 自分のサンプルで新しいbankを作成するには、WAVファイルが入ったフォルダをSTSのmicroSDカードのルート階層にドラッグ/コピーするだけです。WAVファイルはフォルダの直下に置く必要があります。フォルダ内のフォルダ（サブフォルダ）はSTSに無視されます。 WAVファイルの入ったフォルダは、いくつでもコピーできます。一度にロードできるbankは60個までですが、それ以外のフォルダにもEdit+Next File機能を使ってSTSからアクセスできます。 既存のフォルダにサンプルをコピーすることもできます。そのフォルダの他のサンプルが、サンプル数10未満のbankに入っている場合、新しいファイルは自動的にそのbankにロードされます。bankに空きslotがない場合は、Edit+",
+    "url": "/4ms-sts/page/12"
+  },
+  {
+    "id": "13",
+    "pageNum": 13,
+    "title": "Page 13",
+    "sectionName": null,
+    "body": "どこにも見つけられない場合は、そのslotを埋める新しいファイルを探します。最初に探す場所は、元のファイルがあったフォルダです。つまり、気に入らないサンプルがあれば、そのファイルを削除して新しいファイルに置き換えられます。STSは削除されたファイルを見つけられないため、代わりに新しいファイルをロードします。複数のフォルダにまたがるサンプルを含むbankがあるような複雑なケースでは、STSは番号が最も小さいサンプルのファイルがあるフォルダを検索して、各bankの空きslotを埋めようとします。 色の名前が付いたフォルダ 7ページの一覧にある色の名前で始まるフォルダ名を付けると、そのフォルダは自動的にその色のbankにロードされます！例:「Orange - My Field Recordings」はOrange bankにロードされます。すでにOrange bankがある場合はどうなるでしょうか？Orange-1（Orangeで1回点滅）に繰り下げられます。Orange-1も存在する場合はOrange-2に繰り下げられ、以降も同様です。 有効な色の名前は次のとおりです。 White",
+    "url": "/4ms-sts/page/13"
+  },
+  {
+    "id": "14",
+    "pageNum": 14,
+    "title": "Page 14",
+    "sectionName": null,
+    "body": "変更を加える前に、\\_STS.system/ フォルダをコンピュータにバックアップしてください！ 実際に故障することはありませんが、最悪の場合、サンプルのloop/trimポイント、gain設定、bank/slot割り当てがすべて失われる可能性があります。実際のサンプルファイルが変更されることは決してありません。 設定ファイルの編集に慣れている場合は、sample_index.datファイルをテキストエディタで開けます。構文は厳密なので、事前にバックアップを取ってください。 Edit Mode: Gain、Loop/Trimポイント コンピュータを使わずに、サンプルの一部の設定を編集できます。これらの編集は実際のWAVファイルを変更せず、STSが使うloopポイントとgain情報を別のファイルに保存するだけです。 これらの機能はすべてEditボタンを使い、左側にロードされたサンプルを変更します。その目印として、Editボタンの横に左向きの矢印があります。",
+    "url": "/4ms-sts/page/14"
+  },
+  {
+    "id": "15",
+    "pageNum": 15,
+    "title": "Page 15",
+    "sectionName": null,
+    "body": "これは、ループを作ったり、長いサンプルから「ヒット」や一部分を切り出したりするのに非常に便利なテクニックです。例えば、スピーチやオーディオブックからフレーズや単語を切り出したり、ポップソングからドラムループを作ったりできます。あるいは、サンプルを多数の小さなスライスに分割することもできます。サンプルファイルの先頭や末尾の無音やノイズを取り除くのにも便利です。 作業を忘れずにSaveしてください！Loop/Trimポイントは、STSの電源が入っている間は有効です。電源を切った後も残したい場合は、保存する必要があります。保存するには、EditとSave（左側のPLAY）を0.5秒間押し続けます。開始/終了ポイントを保存すると、Start PosとLengthノブをどう設定しても、サンプルの再生はそのポイントの範囲内に制限されます。loopポイントは、Editを押しながらScrub Startノブを左に素早く何回か回し、続いてScrub Endノブを右に素早く何回か回すことで、いつでもクリアできます。 Saving and Reverting（保存と復元）",
+    "url": "/4ms-sts/page/15"
+  },
+  {
+    "id": "16",
+    "pageNum": 16,
+    "title": "Page 16",
+    "sectionName": null,
+    "body": "コピーは左側から右側へ行われることを覚えておいてください。コピー前に右側にあったものは、押し出されます。コピー後の変更を次に電源を入れたときにも反映させるには、保存が必要です（前ページの「Saving and Reverting」セクション参照）。 コピーは、1つのサンプルから複数のインスタンスを作成できる強力な機能です。使用例: スネア音のコピーを作り、Gainを高く設定して「アクセント」バージョンを作る。 スピーチのサンプルをコピーし、各コピーにtrimポイントを設定して異なる単語を切り出す。 よく使うお気に入りのサンプルをコピーし、すぐ使えるように複数のbankに配置する。 他のbankに散らばっているサンプルを集めた新しいbankを作る。 1つのサンプルを複数のスライスやループにする。 Tutorial 5: スライスの作成 元のサンプル: 複数のslotにコピーする（Edit+Copyを使用） Edit+Scrub Start/Endを使ってさまざまなスライスを作成する",
+    "url": "/4ms-sts/page/16"
+  },
+  {
+    "id": "17",
+    "pageNum": 17,
+    "title": "Page 17",
+    "sectionName": null,
+    "body": "次に、それぞれのコピーにループ／トリムポイントを設定します: 左側で、右側と同じBankに移動します。 左のSampleノブを、編集したいスロットに合わせます。 Edit+Scrub Start（右のStart Posノブ）とEdit+Scrub End（右のLengthノブ）を使い、開始点と終了点をスクラブして探します。 好みの開始点／終了点が見つかったら、左のSampleノブを次のスロットに合わせ、手順8を繰り返します。 作業内容を保存したい場合は、忘れずにEdit+Saveを実行してください。 パッチ例: STSをシーケンスする STSは、一般的なCV/Gateシーケンサーとの相性が良好です。左の図は典型的なパッチ例です。 シーケンサーのTriggerまたはGate出力を、STSのPlay ⎍ 入力にパッチします。これにより、シーケンサーの各ステップでサンプルが発音されます。シーケンサーによってはGateリピート機能を備えており、その場合STSは1ステップにつき複数回サンプルを発音します。",
+    "url": "/4ms-sts/page/17"
+  },
+  {
+    "id": "18",
+    "pageNum": 18,
+    "title": "Page 18",
+    "sectionName": null,
+    "body": "STSをクロックソースにする: End Out->Clock In このパッチのバリエーションとして、End Outをシーケンサーのクロック入力にパッチし、STS自体をシーケンサーのクロックとして使う方法があります。シーケンサーは必ず外部クロックで動作するように設定してください。 パッチを開始するには、STSのPLAYを一度押します。End Outが発火してシーケンサーにクロックが送られ、STSのサンプルが再生されます。再生が終わるとSTSがEnd Outを出力し、シーケンサーが次に進みます。以降はこれが繰り返されます。STSのLengthコントロールがテンポを制御し、サンプルの長さが異なる場合はステップごとにテンポが変化します。このパッチで、シーケンサーのCV出力をSTSのSample CVに入力する方法も試してみてください。 注: パッチが少しの間動いてから停止するように見える場合は、シーケンサーのGateのパルス幅が原因で、新しいステップが発火できていない可能性があります。PWをTrigger程度まで短くするか、STSのPLAYを0.5秒間長押しして、STSのチャンネルをループさ",
+    "url": "/4ms-sts/page/18"
+  },
+  {
+    "id": "19",
+    "pageNum": 19,
+    "title": "Page 19",
+    "sectionName": null,
+    "body": "また、LFOをアッテネートしたり、Start Posノブを調整したりして、サンプルの特定の部分だけを選んで再生することもできます。 さまざまなLFO波形を試してみてください。下降ランプ波ではサンプルが逆再生され、三角波では順再生と逆再生を繰り返し、曲線的な波形では速度が変化しながら（ピッチは一定のまま）再生されます。 次に、あのバズ音の倍音を取り除きましょう。ランダムLFO（ランダムソースがない場合は単純な三角波でも可）をアッテネーターモジュールにパッチします。信号を大幅にアッテネートし、最大約+0.5Vまで下げます。アッテネートしたランダムLFO／ノイズをLength CVジャックにパッチします。Lengthノブは必ず完全に絞った状態にしてください。倍音が十分にランダム化され、聞こえなくなるはずです。アッテネート量、ランダムの速度、Lengthノブを好みに合わせて調整してください。 再生時間を変えずにピッチを変えるには、Pitchノブを調整する（または1V/OCTジャックを使う）だけです。再生時間はStart Pos",
+    "url": "/4ms-sts/page/19"
+  },
+  {
+    "id": "20",
+    "pageNum": 20,
+    "title": "Page 20",
+    "sectionName": null,
+    "body": "STSの出力を新しいサンプルとして録音する 巧みなボタン操作とノブさばき、そしてたくさんのCVケーブルを駆使すれば、どんなサンプルパックも、それ自体がサンプルにふさわしいオリジナル作品に作り変えられます。 STSは録音と再生を同時に行えるため、やり方は簡単です。出力を入力にパッチして、通常どおり録音するだけです。 注意しておくべき点がいくつかあります: 録音しながらモニターするには、出力をスプリットまたはマルチプルで分岐します。1本のケーブルをRECORD入力ジャックに、もう1本をミキサーに接続してください。右の図を参照してください。パッシブマルチプルや「スタックケーブル」が使えます。 録音をアームすると、STSは自動的にMonitoringをオンにします。このためフィードバックループ（out->in->out）が発生します。幸い、PLAYを押すとすぐにSTSはMonitoringを無効にします。フィードバック音が出始めたら、どちらかのPLAYボタンを押してMonitoringを無効にしてください。フィードバックを完全に避けるには、パッチを仕上げる前に録音をアームしておくのが最善です。",
+    "url": "/4ms-sts/page/20"
+  },
+  {
+    "id": "21",
+    "pageNum": 21,
+    "title": "Page 21",
+    "sectionName": null,
+    "body": "サンプルをBankとスロットに割り当てる サンプルのスロットへの再割り当て Bank／サンプルスロットに割り当てるサンプルファイルは変更できます。左側のチャンネルで、変更したいBankとサンプルスロットに移動します。Editを押しながらNext File（左側のReverse）をタップすると、新しいサンプルが再生されます。Editを押したままNext Fileをタップし続けると、microSDカード内のWAVファイルをスキャンしながら、次の順序で新しいファイルを1つずつ再生していきます: Re-assign current slot (Next File)（現在のスロットを再割り当て）: Edit Sample + Reverse (Next File) Files in current folder (alphabetically)（現在のフォルダ内のファイル／アルファベット順） Unused WAV files (scans entire card)（未使用のWAVファイル／カード全体をスキャン） All samples in all banks (normal",
+    "url": "/4ms-sts/page/21"
+  },
+  {
+    "id": "22",
+    "pageNum": 22,
+    "title": "Page 22",
+    "sectionName": null,
+    "body": "Edit+Next File機能の活用法 サンプルを異なるBankやスロットに再割り当てできるのは強力な機能で、コンピューターがなくてもSTS上でサンプルを整理できます。 セッションで使いたいサンプルを集めたBankを作る。 Bank内のサンプルの順序を変える。 複数のテイクを録音して、気に入ったものを選ぶ。 新しい録音を別のBankに移動する。 10個を超えるサンプルが入ったフォルダから、使いたいサンプルを選ぶ。 microSDカードに600個を超えるサンプルを入れておき、コンピューターを使わずに使いたいものを選ぶ。 どのBankにあるか思い出せないサンプルを探す。 サンプル割り当てのウォークスルー 例を見てみましょう。STSに付属するサンプルパックには、「Drum Hits (Electronic)」フォルダに15個のファイルがあります。サンプルスロット#1に別のサンプルを選んでみましょう: 左側の再生チャンネルで、Red Bankに移動します。 サンプル全体を聴けるように、Lengthを100%、Start Posを0%に設定します。",
+    "url": "/4ms-sts/page/22"
+  },
+  {
+    "id": "23",
+    "pageNum": 23,
+    "title": "Page 23",
+    "sectionName": null,
+    "body": "System Mode 再生／録音の設定 System Modeに入るには、2つのPLAYボタン、2つのReverseボタン、REC、REC Bankの6つのボタンを2秒間長押しします。ライトが変化したら、ボタンを離してかまいません。 ここでは、いくつかのボタンをタップして、以下の機能を変更できます: 左のPLAYボタン Blue: PLAYボタンはサンプルの開始／再スタートとして動作します Red: PLAYボタンは開始／再スタートとして動作します。ただしLengthが100%の場合は、開始／停止として動作します 右のPLAYボタン Green: 新しいサンプルに切り替えても、再生は中断されません Red: 新しいサンプルに切り替えると、常に再生が停止／再スタートします Blue: ループ中の場合にのみ、新しいサンプルに切り替えると再生が再スタートします RECボタン Blue: 24 bitsで録音 Orange: 16 bitsで録音 REC Bankボタン Orange: 44.1kHzで録音 Yellow: 48kHzで録音 Cyan: 88.1kHzで録音 Blue:",
+    "url": "/4ms-sts/page/23"
+  },
+  {
+    "id": "24",
+    "pageNum": 24,
+    "title": "Page 24",
+    "sectionName": null,
+    "body": "変更を保存するには、EditとSave（左側のPLAY）を0.5秒間長押しします。 System Modeに入る前の状態に戻すには、EditとRevert（右側のReverse）を長押しします。保存せずに終了するには、System Modeに入るときに使ったのと同じボタンを、ほんの短い間だけ押します。2秒以上押し続けると、変更が保存されて終了します。 LED Color Adjustment Mode System Modeで、LEDボタンの色を微調整できます。Bankの色を見分けにくい場合や、2つのBankボタンの色合いがわずかに異なる場合に特に便利です。 v1.5ファームウェアで出荷されるすべての新しいSTSは、工場でキャリブレーションされています。それ以前のSTSをお持ちの場合や、ご自身のユニットを微調整したい場合は、次の手順を実行してください: System Modeで、両方のPLAYボタンと両方のBankボタンを2秒間長押しし、ライトの色が変わったら離します。ライトは赤、緑、青、そして白の順に点灯します。",
+    "url": "/4ms-sts/page/24"
+  },
+  {
+    "id": "25",
+    "pageNum": 25,
+    "title": "Page 25",
+    "sectionName": null,
+    "body": "1V/OCT Tracking Compensation STSの1V/OCT jackは1 Volt = 1 Octaveの規格に準拠していますが、Eurorackではインピーダンスの違い、キャリブレーションされていない、または不十分なモジュール、passive mults/splitters、ユニティゲインではないbuffered multsなどにより、大きなばらつきがあります。こうした問題があってもチューニングを保てるよう、STSはその場でキャリブレーションして、他のどんな機器にも合わせたりチューニングしたりできます。操作は簡単で、演奏中でも行えます。各1V/OCT jackは個別にも、まとめてもキャリブレーションできます。次のボタン操作を行うと、その時点で再生中のチャンネルが調整されます: Edit + RECはtracking factorを -0.001V/oct 減少させます （その時点で再生中のチャンネルがキャリブレーションされます） Edit + REC Bankはtracking factorを +0.001V/oct 増加させます",
+    "url": "/4ms-sts/page/25"
+  },
+  {
+    "id": "26",
+    "pageNum": 26,
+    "title": "Page 26",
+    "sectionName": null,
+    "body": "Advanced Features Start-up banks 起動時に読み込むデフォルトのbankを設定できます。 Edit + Bank 1 + Bank 2 + 左側のPLAY (Save) buttonを1秒間押したままにします。両チャンネルの現在のbank選択が、電源投入後のデフォルトとして保存されます。 Adjustable Fade Time（よりスムーズなループ） STSはループ時に、再生の終わりでfade-down、始まりでfade-upを行います。fade timeの長さは0.36msから250msまで調整できます。デフォルト値は24msで、これは目立った「フェード」効果を生じさせずにクリックノイズを取り除けることが確認されている値です。 ループのfade timeを調整するには、Editを押したまま左側のLength knobを回します。knobを回している間、PLAY buttonが白く高速で点滅します。Lengthを最小まで回すと、fade",
+    "url": "/4ms-sts/page/26"
+  },
+  {
+    "id": "27",
+    "pageNum": 27,
+    "title": "Page 27",
+    "sectionName": null,
+    "body": "Envelopes on/off STSはサンプル再生に2種類のenvelopeを適用でき、どちらも個別にオン/オフできます。 Percussive envelopes: Lengthが50%未満のときに再生に適用されるdecay envelopeです（Reverseがオンの場合はattack envelopeになります）。このenvelopeは再生音に「パーカッシブ」な響きを与えます。 Fade in/out envelopes: Lengthが50%を超えるときに、再生の始まりと終わりに適用される非常に短いenvelopeです。開始、停止、ループ時のクリックノイズを低減し、特にサンプルファイルの途中で開始または終了する場合に効果的です。 「Granular」パッチ（Example patchesを参照）を作る場合は、Percussive envelopesをオフにすることが好まれる傾向にあります。ループのクリックをオーディオアーティファクトとして取り入れたい場合は、Fade in/out",
+    "url": "/4ms-sts/page/27"
+  },
+  {
+    "id": "28",
+    "pageNum": 28,
+    "title": "Page 28",
+    "sectionName": null,
+    "body": "レイテンシーに関する少し技術的な説明: 各sample slot（左側の1～10と右側の1～10）には、それぞれ約6秒分の超高速RAMキャッシュがあります。bank内のサンプルがキャッシュに読み込まれると、bank内の10個のサンプル（両側を数えると20サンプル）のどれでも、非常に低いレイテンシーでトリガーできます。唯一の制限は、サンプルファイルの最初の6秒分だけがキャッシュに読み込まれることです（この6秒間はStart Posの位置から始まります）。キャッシュへの読み込み処理により、bankを切り替えた後にサンプルを最初に再生する時に限り、通常5msのレイテンシーが加わります。サンプルを一度再生した後は、以降のレイテンシーは常に0.7msになります。サンプルがすでに読み込まれているかどうかは、再生してもBusy lightが点灯しないことで分かります。 Pro tip: サンプルを再生した後、Start Posを±6秒より大きく動かすと、新しいStart",
+    "url": "/4ms-sts/page/28"
+  },
+  {
+    "id": "29",
+    "pageNum": 29,
+    "title": "Page 29",
+    "sectionName": null,
+    "body": "Updating Firmware (Audio Bootloader) 特別なオーディオファイルをRecord jackに入力して再生することで、STSのfirmwareをアップデートできます。新しいfirmwareバージョンがリリースされると、firmwareのオーディオファイルは http://4mscompany.com/sts.php からダウンロードできます。firmwareアップグレードの公開情報を受け取るには、4msのTwitter、Facebook、InstagramのソーシャルメディアをCheck/Follow/Likeするか、メーリングリストへの登録を希望する場合はウェブサイトからメールでご連絡ください。 bootloaderモードに入るには、まずすべてのケーブルを抜きます。 前述の方法でSystem Modeに入ります（両方のPLAY、両方のReverse、REC、REC Bankを2秒間押したままにします）。ボタンを離します。 System Modeの状態で、左側のBank、右側のBank、REC、REC",
+    "url": "/4ms-sts/page/29"
+  },
+  {
+    "id": "30",
+    "pageNum": 30,
+    "title": "Page 30",
+    "sectionName": null,
+    "body": "microSD Card Specifications STSでの使用に理想的な種類のcardを同梱しています。追加のcardを購入する必要がある場合は、同じクラスのcardを購入することを強くおすすめします。STSはUHS Speed Class 3のcard（U3とも呼ばれ、UHS-Iタイプのcardの中で最速です）で最も良好に動作します。 cardに印刷されている次のマークを目印にしてください: cardの例: SanDisk Extreme microSDHC UHS-1 Card（「Read up to 60MB/sec, Write up to 40MB/sec」と表示されているもの） 「UHS Speed Class 3」が入手できない場合は、「Class 10」のcardでも使用できます（起動が遅くなり、高いPitch設定で96kHz/32-bit/stereoのファイルを再生する際にレイテンシーが増える場合があります） Class 10のcardはUHS Class 3のcardより低速です。class 6やclass 4は、class",
+    "url": "/4ms-sts/page/30"
+  },
+  {
+    "id": "31",
+    "pageNum": 31,
+    "title": "Page 31",
+    "sectionName": null,
+    "body": "File Formats STSは、ほとんどのWAVファイルを認識します。ファイルが次の条件を満たしていることを確認してください（それ以外のファイルはすべて無視されます）: フォーマット: WAVE ビット深度: 32-bit float、16、24、32-bit signed、8-bit unsigned チャンネル: StereoまたはMono サンプリングレート: 8kHz～96kHz ファイル名: .wavまたは.WAVで終わる必要があります フォルダ: ファイルはルート階層のフォルダに置く必要があります（サブフォルダは無視されます） ファイル名の制限: ファイル名とフルパスを合わせた長さは、最大80文字までです。80文字を超えるファイル名（「.wav」、フォルダ名、区切りの「/」を含む）は無視されます。",
+    "url": "/4ms-sts/page/31"
+  },
+  {
+    "id": "32",
+    "pageNum": 32,
+    "title": "Page 32",
+    "sectionName": null,
+    "body": "Chart of All Button Features Playback: Loop on/off 0.5秒間長押し: PLAY Stereo/Mono 0.5秒間長押し: Bank + Bank (Stereo) Channel Volume Reverseを押したまま… Start Pos.を回します Save Startup Bank 1秒間長押し: Edit + Bank + Bank + PLAY (Save) Navigating Banks: Next Bank Bank Prev Bank Reverse + Bank Go To Any Bank Bankを押したまま… Sample（左側）を回すと色… …および/またはSample（右側）を回すと点滅番号 Go To REC Bank 両方を0.5秒間長押し: REC Bank + Bank Recording: Arm Recording Toggle Monitoring 0.5秒間長押し: REC Editing Samples: Save Changes 両方を0.5秒間長押し: Edit + PLAY",
+    "url": "/4ms-sts/page/32"
+  }
+]
