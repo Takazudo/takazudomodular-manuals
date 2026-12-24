@@ -1,0 +1,111 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-24T23:30:23.060Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac102-fmradio/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC102 VC FM RADIO ユーザーズガイド（表紙）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC102 VC FM RADIO ユーザーズガイド（表紙）</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac102-fmradio/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC102 VC RADIO ユーザーズガイド\n\nAndré Gonçalves. 2012年2月\n\n目次\n\n3. RESET\n\n4. TUNE\n\n5. VOLUME\n\n6. SEEK\n\n7. SEARCH\n\n8. OUTPUTS\n\n9. TECH SPECS",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC102 VC RADIO ユーザーズガイド</p>\n<p>André Gonçalves. 2012年2月</p>\n<p>目次</p>\n<ol start=\"3\">\n<li>\n<p>RESET</p>\n</li>\n<li>\n<p>TUNE</p>\n</li>\n<li>\n<p>VOLUME</p>\n</li>\n<li>\n<p>SEEK</p>\n</li>\n<li>\n<p>SEARCH</p>\n</li>\n<li>\n<p>OUTPUTS</p>\n</li>\n<li>\n<p>TECH SPECS</p>\n</li>\n</ol>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac102-fmradio/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "RESET機能\n\nRESETは、内部のデジタルラジオを再起動するための機能です。\n\nシステムの電源を入れてもラジオがすぐに起動しない場合や、再生中に停止してしまった場合は、次の操作を行います。\n\n**SEEKボタンとMUTEボタンを同時に押します**\n\n4秒後に起動します。\n\nRESET COMBO（リセットの同時押し）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>RESET機能</p>\n<p>RESETは、内部のデジタルラジオを再起動するための機能です。</p>\n<p>システムの電源を入れてもラジオがすぐに起動しない場合や、再生中に停止してしまった場合は、次の操作を行います。</p>\n<p><strong>SEEKボタンとMUTEボタンを同時に押します</strong></p>\n<p>4秒後に起動します。</p>\n<p>RESET COMBO（リセットの同時押し）</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac102-fmradio/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "TUNE機能\n\nINITIAL KNOB\n\nチューニングの初期位置を設定するノブで、範囲は86〜106MHzです。\n\n例えば96に設定すると、CVは96〜106MHzの範囲だけを探索します。\n\nCV ATT（アッテネーター）KNOB\n\nCVのアッテネーター・ノブです。ボリュームノブのように動作し、右いっぱいに回すと減衰なしになります。\n\nPolarity Switch（極性スイッチ）\n\nTUNE CV INPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>TUNE機能</p>\n<p>INITIAL KNOB</p>\n<p>チューニングの初期位置を設定するノブで、範囲は86〜106MHzです。</p>\n<p>例えば96に設定すると、CVは96〜106MHzの範囲だけを探索します。</p>\n<p>CV ATT（アッテネーター）KNOB</p>\n<p>CVのアッテネーター・ノブです。ボリュームノブのように動作し、右いっぱいに回すと減衰なしになります。</p>\n<p>Polarity Switch（極性スイッチ）</p>\n<p>TUNE CV INPUT</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac102-fmradio/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "VOLUME機能\n\nINITIAL KNOB\n\n音量の初期設定です。半分の位置に設定すると、CVは残りの範囲だけに作用します。\n\nCV ATT（アッテネーター）KNOB\n\nCVのアッテネーター・ノブです。ボリュームノブのように動作し、右いっぱいに回すと減衰なしになります。\n\nPolarity Switch（極性スイッチ）\n\n0〜+10VのCVにはPOSITIVEを使用します。\n\n-10〜+10VのCVにはBIPOLARを使用します。\n\nVOLUME CV INPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>VOLUME機能</p>\n<p>INITIAL KNOB</p>\n<p>音量の初期設定です。半分の位置に設定すると、CVは残りの範囲だけに作用します。</p>\n<p>CV ATT（アッテネーター）KNOB</p>\n<p>CVのアッテネーター・ノブです。ボリュームノブのように動作し、右いっぱいに回すと減衰なしになります。</p>\n<p>Polarity Switch（極性スイッチ）</p>\n<p>0〜+10VのCVにはPOSITIVEを使用します。</p>\n<p>-10〜+10VのCVにはBIPOLARを使用します。</p>\n<p>VOLUME CV INPUT</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac102-fmradio/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "MUTEの状態\n\nMUTEはON/OFFの2状態を持ちます。\n\nMUTEの状態を切り替えるには、次のいずれかを行います。\n\n- SWITCHボタンを押す\n- GATE/TRIGGER信号を入力する\n\n操作を受けると、次のように切り替わります。\n\n- MUTEがONならOFFに\n- MUTEがOFFならONに\n\nMUTE SWITCH\n\nLEDが点灯しているとき、MUTEは有効（ON）です。\n\nMUTE GATE INPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>MUTEの状態</p>\n<p>MUTEはON/OFFの2状態を持ちます。</p>\n<p>MUTEの状態を切り替えるには、次のいずれかを行います。</p>\n<ul>\n<li>SWITCHボタンを押す</li>\n<li>GATE/TRIGGER信号を入力する</li>\n</ul>\n<p>操作を受けると、次のように切り替わります。</p>\n<ul>\n<li>MUTEがONならOFFに</li>\n<li>MUTEがOFFならONに</li>\n</ul>\n<p>MUTE SWITCH</p>\n<p>LEDが点灯しているとき、MUTEは有効（ON）です。</p>\n<p>MUTE GATE INPUT</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac102-fmradio/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "SEEK機能\n\nSEEK機能は、次の「良好な」放送局を探します。\n\nSTATE（状態）\n\nこの機能にはUPとDOWNの2つの状態があります。\n\n- UP: より高い周波数の放送局を探します\n- DOWN: より低い周波数の放送局を探します\n\nどちらの状態もラップアラウンドします。例えば上方向に探索して周波数の上限に達すると、下限の周波数に戻って上方向への探索を続けます（逆方向も同様です）。\n\n「GO」TRIGGER\n\nSTATEで設定した上下の方向へ、SEEK機能を「GO（実行）」させるトリガーです。\n\nSEEK STATE PUSH-SWITCH\n\n手動で状態を選ぶスイッチです。UPならDOWNに、DOWNならUPに切り替わります。\n\nSEEK STATE LED MONITOR: UPのときLEDが点灯し、DOWNのとき消灯します。\n\nSEEK「GO」PUSH-SWITCH\n\n選択している状態に従って、次または前の放送局へ移動する手動トリガーです。\n\nSTATE GATE INPUT\n\n状態の選択用のGATE/TRIGGER入力です。UPならDOWNに、DOWNならUPに切り替わります。\n\nTRIGGER「GO」CV INPUT\n\n「GO」機能用のGATE/TRIGGER入力です。UP/DOWNの状態に従って、次の「良好な」放送局へ移動します。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SEEK機能</p>\n<p>SEEK機能は、次の「良好な」放送局を探します。</p>\n<p>STATE（状態）</p>\n<p>この機能にはUPとDOWNの2つの状態があります。</p>\n<ul>\n<li>UP: より高い周波数の放送局を探します</li>\n<li>DOWN: より低い周波数の放送局を探します</li>\n</ul>\n<p>どちらの状態もラップアラウンドします。例えば上方向に探索して周波数の上限に達すると、下限の周波数に戻って上方向への探索を続けます（逆方向も同様です）。</p>\n<p>「GO」TRIGGER</p>\n<p>STATEで設定した上下の方向へ、SEEK機能を「GO（実行）」させるトリガーです。</p>\n<p>SEEK STATE PUSH-SWITCH</p>\n<p>手動で状態を選ぶスイッチです。UPならDOWNに、DOWNならUPに切り替わります。</p>\n<p>SEEK STATE LED MONITOR: UPのときLEDが点灯し、DOWNのとき消灯します。</p>\n<p>SEEK「GO」PUSH-SWITCH</p>\n<p>選択している状態に従って、次または前の放送局へ移動する手動トリガーです。</p>\n<p>STATE GATE INPUT</p>\n<p>状態の選択用のGATE/TRIGGER入力です。UPならDOWNに、DOWNならUPに切り替わります。</p>\n<p>TRIGGER「GO」CV INPUT</p>\n<p>「GO」機能用のGATE/TRIGGER入力です。UP/DOWNの状態に従って、次の「良好な」放送局へ移動します。</p>"
+    },
+    {
+      "pageNum": 8,
+      "image": "/addac102-fmradio/pages/page-008.png",
+      "title": "Page 8",
+      "sectionName": null,
+      "content": "SEARCH機能\n\nSEARCH機能は、周波数を上下に動かします。\n\nSTATE（状態）\n\nこの機能にはUPとDOWNの2つの状態があります。\n\n- UP: より高いチューニング周波数へ進みます\n- DOWN: より低いチューニング周波数へ戻ります\n\nどちらの状態もラップアラウンドします。例えば上方向に動かして周波数の上限に達すると、下限の周波数に戻って上方向への移動を続けます（逆方向も同様です）。\n\n「GO」TRIGGER\n\nSTATEで設定した上下の方向へ、SEARCH機能を「GO（実行）」させるトリガーです。\n\nSEARCH STATE PUSH-SWITCH\n\n手動で状態を選ぶスイッチです。UPならDOWNに、DOWNならUPに切り替わります。\n\nSEEK STATE LED MONITOR: UPのときLEDが点灯し、DOWNのとき消灯します。\n\nSEARCH「GO」PUSH-SWITCH\n\nUP/DOWNの状態に従って、チューニング周波数を上げる／下げる手動トリガーです。\n\nSTATE GATE INPUT\n\n状態の選択用のGATE/TRIGGER入力です。UPならDOWNに、DOWNならUPに切り替わります。\n\nTRIGGER「GO」CV INPUT\n\n「GO」機能用のGATE/TRIGGER入力です。UP/DOWNの状態に従って、チューニング周波数を上げる／下げます。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SEARCH機能</p>\n<p>SEARCH機能は、周波数を上下に動かします。</p>\n<p>STATE（状態）</p>\n<p>この機能にはUPとDOWNの2つの状態があります。</p>\n<ul>\n<li>UP: より高いチューニング周波数へ進みます</li>\n<li>DOWN: より低いチューニング周波数へ戻ります</li>\n</ul>\n<p>どちらの状態もラップアラウンドします。例えば上方向に動かして周波数の上限に達すると、下限の周波数に戻って上方向への移動を続けます（逆方向も同様です）。</p>\n<p>「GO」TRIGGER</p>\n<p>STATEで設定した上下の方向へ、SEARCH機能を「GO（実行）」させるトリガーです。</p>\n<p>SEARCH STATE PUSH-SWITCH</p>\n<p>手動で状態を選ぶスイッチです。UPならDOWNに、DOWNならUPに切り替わります。</p>\n<p>SEEK STATE LED MONITOR: UPのときLEDが点灯し、DOWNのとき消灯します。</p>\n<p>SEARCH「GO」PUSH-SWITCH</p>\n<p>UP/DOWNの状態に従って、チューニング周波数を上げる／下げる手動トリガーです。</p>\n<p>STATE GATE INPUT</p>\n<p>状態の選択用のGATE/TRIGGER入力です。UPならDOWNに、DOWNならUPに切り替わります。</p>\n<p>TRIGGER「GO」CV INPUT</p>\n<p>「GO」機能用のGATE/TRIGGER入力です。UP/DOWNの状態に従って、チューニング周波数を上げる／下げます。</p>"
+    },
+    {
+      "pageNum": 9,
+      "image": "/addac102-fmradio/pages/page-009.png",
+      "title": "Page 9",
+      "sectionName": null,
+      "content": "OUTPUTS（出力）\n\nオーディオ出力は2つあります: LEFTとRIGHT\n\nSTEREO LED\n\nSTEREO LEDは次のように点灯します。\n\n- ステレオで受信しているときON\n- モノラルで受信しているときOFF\n\nLEFT OUTPUT／RIGHT OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OUTPUTS（出力）</p>\n<p>オーディオ出力は2つあります: LEFTとRIGHT</p>\n<p>STEREO LED</p>\n<p>STEREO LEDは次のように点灯します。</p>\n<ul>\n<li>ステレオで受信しているときON</li>\n<li>モノラルで受信しているときOFF</li>\n</ul>\n<p>LEFT OUTPUT／RIGHT OUTPUT</p>"
+    },
+    {
+      "pageNum": 10,
+      "image": "/addac102-fmradio/pages/page-010.png",
+      "title": "Page 10",
+      "sectionName": null,
+      "content": "ADDAC102 VC FM RADIO ユーザーズガイド\n\n2012年2月",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC102 VC FM RADIO ユーザーズガイド</p>\n<p>2012年2月</p>"
+    }
+  ]
+}

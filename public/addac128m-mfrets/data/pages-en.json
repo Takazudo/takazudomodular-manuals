@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-24T23:30:25.377Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac128m-mfrets/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "INTRODUCING\n\nADDAC128M MiCROTONAL FRETS\n\nUSER’S GUIDE . REV01 August.2026\n\nInstruments for Sonic Expression. Est.2009\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>INTRODUCING</p>\n<p>ADDAC128M MiCROTONAL FRETS</p>\n<p>USER’S GUIDE . REV01 August.2026</p>\n<p>Instruments for Sonic Expression. Est.2009</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac128m-mfrets/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "WELCOME\n\n3HP, Passive module\n\nThis module creates a freted position anywhere on the frame, each module has four separate frets for each string which can be placed in the sloted grooves spaced out at 2mm intervals. The placement of each fret needs to be pressed into the slot and requires a tuner to get it to the right position for the intended pitch.\n\nIf using more than one module the overall height of each module is calibrated using the two screws on the front, for non buzzing efficiency each module needs to be slightly lower then the previous one. Once you set their order and heights the first time keep the same order for next the next uses as the plastic will slightly deform and may not recover from it’s first setup. We provide labeling circles for this purpose.\n\nSetup photo shown using ADDAC128 Frets",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>WELCOME</p>\n<p>3HP, Passive module</p>\n<p>This module creates a freted position anywhere on the frame, each module has four separate frets for each string which can be placed in the sloted grooves spaced out at 2mm intervals. The placement of each fret needs to be pressed into the slot and requires a tuner to get it to the right position for the intended pitch.</p>\n<p>If using more than one module the overall height of each module is calibrated using the two screws on the front, for non buzzing efficiency each module needs to be slightly lower then the previous one. Once you set their order and heights the first time keep the same order for next the next uses as the plastic will slightly deform and may not recover from it’s first setup. We provide labeling circles for this purpose.</p>\n<p>Setup photo shown using ADDAC128 Frets</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac128m-mfrets/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "ADDAC128M User’s Guide\n\nSetup photos shown using ADDAC128 Frets",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC128M User’s Guide</p>\n<p>Setup photos shown using ADDAC128 Frets</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac128m-mfrets/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at: addac@addacsystem.com\n\nADDAC128M USER’S GUIDE Revision.01 August.2026",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at: <a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC128M USER’S GUIDE Revision.01 August.2026</p>"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-24T23:30:31.868Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac120pr-palmrest/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "INTRODUCING\n\nADDAC120PR PALM REST\n\nUSER’S GUIDE . REV02 September.2026\n\nInstruments for Sonic Expression. Est.2009\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>INTRODUCING</p>\n<p>ADDAC120PR PALM REST</p>\n<p>USER’S GUIDE . REV02 September.2026</p>\n<p>Instruments for Sonic Expression. Est.2009</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac120pr-palmrest/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "WELCOME\n\n6HP, Passive module\n\nThis module allows the user to rest their palm when fingerpicking the strings.\n\nThe module is placed over the bridge module taking no extra HP space.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>WELCOME</p>\n<p>6HP, Passive module</p>\n<p>This module allows the user to rest their palm when fingerpicking the strings.</p>\n<p>The module is placed over the bridge module taking no extra HP space.</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac120pr-palmrest/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "page 3\tADDAC SYSTEM\nADDAC120PR User’s Guide\n\n-- 1 of 1 --",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>page 3\tADDAC SYSTEM\nADDAC120PR User’s Guide</p>\n<p>-- 1 of 1 --</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac120pr-palmrest/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at: addac@addacsystem.com\n\nADDAC120PR USER’S GUIDE Revision.01 September.2026",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at: <a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC120PR USER’S GUIDE Revision.01 September.2026</p>"
+    }
+  ]
+}

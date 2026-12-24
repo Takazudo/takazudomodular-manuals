@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-24T23:30:27.485Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac105-cluster/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC105 4 VOICE CLUSTER ユーザーズガイド（表紙）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC105 4 VOICE CLUSTER ユーザーズガイド（表紙）</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac105-cluster/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "全体の機能\n\nADDAC103 T-Networksに続くこの新しいモジュールは、そのシンプルさに着想を得ています。VCA、FMスイッチ、入力トリガーに対するスルー・ディケイを備えた4ボイスの矩形波オシレーターです。すべてのボイスはミックスされ、マルチモード・フィルターで処理されます。\n\n各ボイスには専用のVCA入力があり、どんな信号（Trigger、Gate、CV）でも受け付けます。[DECAY]は入力信号にかかるスルー・ディケイを設定し、[DECAY]を左いっぱいに回すとミュートとしても機能します。\n\n[FM ON]スイッチは、前のボイスから来るFM入力を有効／無効にします。ボイス1のFMはボイス4から、ボイス2のFMはボイス1から、というように来るため、4つすべてをFMループでつなぐことができます。\n\n4ボイスはすべて合算され、フィルターに送られます。フィルターには[CUTOFF]（CV入力用のアッテヌバーター付き）と[RESONANCE]のコントロールがあります。フィルター出力は[LOWPASS]、[BANDPASS]、[HIGHPASS]の3つです。\n\n[EXTERNAL IN]入力は、モジュール背面のジャンパーで次のどちらかへルーティングできます。\n\n1. フィルター入力: 外部オーディオソースを処理します。\n\n2. 4ボイスすべての周波数コントロール: 4ボイスのピッチを同時にCVで実験的にコントロールできます（回路の特性上、またモジュールを低価格に保つため、これらの入力は1V/octaveに校正されていません）。\n\nTech Specs:\n\n- 8HP\n- 奥行き4.5cm\n- 40mA +12V\n- 40mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>全体の機能</p>\n<p>ADDAC103 T-Networksに続くこの新しいモジュールは、そのシンプルさに着想を得ています。VCA、FMスイッチ、入力トリガーに対するスルー・ディケイを備えた4ボイスの矩形波オシレーターです。すべてのボイスはミックスされ、マルチモード・フィルターで処理されます。</p>\n<p>各ボイスには専用のVCA入力があり、どんな信号（Trigger、Gate、CV）でも受け付けます。[DECAY]は入力信号にかかるスルー・ディケイを設定し、[DECAY]を左いっぱいに回すとミュートとしても機能します。</p>\n<p>[FM ON]スイッチは、前のボイスから来るFM入力を有効／無効にします。ボイス1のFMはボイス4から、ボイス2のFMはボイス1から、というように来るため、4つすべてをFMループでつなぐことができます。</p>\n<p>4ボイスはすべて合算され、フィルターに送られます。フィルターには[CUTOFF]（CV入力用のアッテヌバーター付き）と[RESONANCE]のコントロールがあります。フィルター出力は[LOWPASS]、[BANDPASS]、[HIGHPASS]の3つです。</p>\n<p>[EXTERNAL IN]入力は、モジュール背面のジャンパーで次のどちらかへルーティングできます。</p>\n<ol>\n<li>\n<p>フィルター入力: 外部オーディオソースを処理します。</p>\n</li>\n<li>\n<p>4ボイスすべての周波数コントロール: 4ボイスのピッチを同時にCVで実験的にコントロールできます（回路の特性上、またモジュールを低価格に保つため、これらの入力は1V/octaveに校正されていません）。</p>\n</li>\n</ol>\n<p>Tech Specs:</p>\n<ul>\n<li>8HP</li>\n<li>奥行き4.5cm</li>\n<li>40mA +12V</li>\n<li>40mA -12V</li>\n</ul>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac105-cluster/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "コントロールの説明\n\n- Frequency: 各ボイスのピッチを調整します\n- 各ボイスのスルー・ディケイを設定します（DECAY）\n- FM on/offスイッチ\n- 独立したトリガー入力\n- フィルターのカットオフ周波数を設定します\n- フィルターのレゾナンスを設定します\n- Cutoff CV Attenuverter: 入力CVの極性とゲインを設定します\n- Filter Cutoff CV Input\n- この入力は次のどちらかへ送るようルーティングできます: 1. オーディオ信号をフィルターへ 2. CV信号を周波数コントロールへ\n- Lowpass Filter Output\n- Bandpass Filter Output\n- Highpass Filter Output",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>コントロールの説明</p>\n<ul>\n<li>Frequency: 各ボイスのピッチを調整します</li>\n<li>各ボイスのスルー・ディケイを設定します（DECAY）</li>\n<li>FM on/offスイッチ</li>\n<li>独立したトリガー入力</li>\n<li>フィルターのカットオフ周波数を設定します</li>\n<li>フィルターのレゾナンスを設定します</li>\n<li>Cutoff CV Attenuverter: 入力CVの極性とゲインを設定します</li>\n<li>Filter Cutoff CV Input</li>\n<li>この入力は次のどちらかへ送るようルーティングできます: 1. オーディオ信号をフィルターへ 2. CV信号を周波数コントロールへ</li>\n<li>Lowpass Filter Output</li>\n<li>Bandpass Filter Output</li>\n<li>Highpass Filter Output</li>\n</ul>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac105-cluster/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ADDAC105 4 VOICE CLUSTER シグナルフロー図\n\n各ボイス（VOICE 1〜4）の構成:\n\n- TRIGGER 1 → SLEW GENERATOR（DECAYで設定） → VCA\n- FREQUENCY → SQUARE OSCILLATOR → VCA\n- FM ON（ボイス4から） → オシレーター\n- FM 1 OUT（ボイス2へ）\n\n4つのVCA出力 → SUMMING MIXER → FILTER（CUTOFF、RESONANCE、CUTOFF CV INPUT + CUTOFF ATTENUVERTER） → LP OUTPUT／BP OUTPUT／HP OUTPUT\n\nEXTERNAL INPUT → ROUTING JUMPER → FREQUENCY CV またはフィルターへのオーディオ",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC105 4 VOICE CLUSTER シグナルフロー図</p>\n<p>各ボイス（VOICE 1〜4）の構成:</p>\n<ul>\n<li>TRIGGER 1 → SLEW GENERATOR（DECAYで設定） → VCA</li>\n<li>FREQUENCY → SQUARE OSCILLATOR → VCA</li>\n<li>FM ON（ボイス4から） → オシレーター</li>\n<li>FM 1 OUT（ボイス2へ）</li>\n</ul>\n<p>4つのVCA出力 → SUMMING MIXER → FILTER（CUTOFF、RESONANCE、CUTOFF CV INPUT + CUTOFF ATTENUVERTER） → LP OUTPUT／BP OUTPUT／HP OUTPUT</p>\n<p>EXTERNAL INPUT → ROUTING JUMPER → FREQUENCY CV またはフィルターへのオーディオ</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac105-cluster/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください: addac@addacsystem.com\n\nADDAC105 ユーザーズガイド Revision.01 2019年10月",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください: <a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC105 ユーザーズガイド Revision.01 2019年10月</p>"
+    }
+  ]
+}
