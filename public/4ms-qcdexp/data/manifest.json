@@ -1,0 +1,18 @@
+{
+  "title": "QCD Expander: Manual",
+  "brand": "4ms",
+  "productSlug": "qcd-expander",
+  "updatedAt": "20261224",
+  "version": "1.0.0",
+  "totalPages": 8,
+  "contentPages": 8,
+  "lastUpdated": "2026-12-24T23:16:58.397Z",
+  "source": {
+    "filename": "QCDEXP-manual-v1.1b.pdf",
+    "processedAt": "2026-12-24T23:16:57.873Z",
+    "imageDPI": 300,
+    "imageFormat": "png"
+  },
+  "hasEnglish": true,
+  "searchIndexVersion": "fed01012c592e7c38669f02fbd00f18c0e130058"
+}

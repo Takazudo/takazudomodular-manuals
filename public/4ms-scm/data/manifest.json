@@ -2,17 +2,17 @@
   "title": "Shuffling Clock Multiplier: Manual",
   "brand": "4ms",
   "productSlug": "shuffling-clock-multiplier",
-  "updatedAt": "20261224",
+  "updatedAt": "20150901",
   "version": "1.0.0",
   "totalPages": 4,
   "contentPages": 4,
-  "lastUpdated": "2026-12-24T23:10:29.874Z",
+  "lastUpdated": "2026-12-24T23:16:57.121Z",
   "source": {
-    "filename": "manual1.0.4.pdf",
-    "processedAt": "2026-12-24T23:09:39.146Z",
+    "filename": "SCM-manual-1.2.pdf",
+    "processedAt": "2026-12-24T23:16:56.485Z",
     "imageDPI": 300,
     "imageFormat": "png"
   },
   "hasEnglish": true,
-  "searchIndexVersion": "7fc4442e0ff1de730da8d1ffa0f80dabfa47b2dd"
+  "searchIndexVersion": "d1e3a5e07983c84ddc935b19469642d768b076b4"
 }
