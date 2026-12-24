@@ -1,0 +1,18 @@
+{
+  "title": "Rotating Clock Divider: Manual",
+  "brand": "4ms",
+  "productSlug": "rotating-clock-divider",
+  "updatedAt": "20261224",
+  "version": "1.0.0",
+  "totalPages": 8,
+  "contentPages": 8,
+  "lastUpdated": "2026-12-24T23:10:30.486Z",
+  "source": {
+    "filename": "RCD-manual-1.2.pdf",
+    "processedAt": "2026-12-24T23:09:45.829Z",
+    "imageDPI": 300,
+    "imageFormat": "png"
+  },
+  "hasEnglish": true,
+  "searchIndexVersion": "3af87bf00dd232ae62ce93e65dc28da9e0925778"
+}

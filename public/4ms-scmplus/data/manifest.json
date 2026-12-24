@@ -1,0 +1,18 @@
+{
+  "title": "SCM Plus: Manual",
+  "brand": "4ms",
+  "productSlug": "scm-plus",
+  "updatedAt": "20220913",
+  "version": "1.0.0",
+  "totalPages": 8,
+  "contentPages": 8,
+  "lastUpdated": "2026-12-24T23:10:29.374Z",
+  "source": {
+    "filename": "SCM-plus-manual-1.0.pdf",
+    "processedAt": "2026-12-24T23:09:32.104Z",
+    "imageDPI": 300,
+    "imageFormat": "png"
+  },
+  "hasEnglish": true,
+  "searchIndexVersion": "10984dd4348d56c802ff5d70b3ce6f0f0b72e9a2"
+}

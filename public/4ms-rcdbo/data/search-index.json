@@ -1,0 +1,10 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "Rotating Clock DividerとRCD Breakoutの接続方法 2010-11-30 Step 1: ケーブルをBreakoutに接続します 赤いストライプを上にして、Down-UpスイッチとGate-Trigスイッチの側に向けます Step 2（RCD PCB 1.0.2以降の場合）: 上の6列はブレイクアウトヘッダーに接続し、下の2列はどこにも接続せずに残します。 赤いストライプを上にします。 Step 2（RCD PCB 1.0.1の場合） Pin 1（赤いストライプ／矢印）は、YOURDUINOヘッダーの一番右の「GND」ピンに差します。 下の6列は「SWITCH」ヘッダーに接続します。",
+    "url": "/4ms-rcdbo/page/1"
+  }
+]

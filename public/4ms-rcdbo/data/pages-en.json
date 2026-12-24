@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-24T23:09:51.823Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/4ms-rcdbo/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "How to Connect your Rotating Clock Divider to your RCD Breakout\n\n2010-11-30\n\nStep 1: Connect cable to Breakout\n\nThe red stripe is up, towards the Down-Up and Gate-Trig switches\n\nStep 2 (for RCD PCB 1.0.2 and later):\n\nThe top 6 rows connect to the breakout header, and the bottom two rows are left hanging.\nRed stripe is up.\n\nStep 2 (for RCD PCB 1.0.1)\n\nPin 1 (Red Stripe/arrow) goes onto the rightmost “GND” pin of the YOURDUINO header.\n\nThe bottom 6 rows connect to the “SWITCH” header.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>How to Connect your Rotating Clock Divider to your RCD Breakout</p>\n<p>2010-11-30</p>\n<p>Step 1: Connect cable to Breakout</p>\n<p>The red stripe is up, towards the Down-Up and Gate-Trig switches</p>\n<p>Step 2 (for RCD PCB 1.0.2 and later):</p>\n<p>The top 6 rows connect to the breakout header, and the bottom two rows are left hanging.\nRed stripe is up.</p>\n<p>Step 2 (for RCD PCB 1.0.1)</p>\n<p>Pin 1 (Red Stripe/arrow) goes onto the rightmost “GND” pin of the YOURDUINO header.</p>\n<p>The bottom 6 rows connect to the “SWITCH” header.</p>"
+    }
+  ]
+}
