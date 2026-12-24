@@ -1,0 +1,211 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-24T23:04:29.917Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/ryk-side-fx/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "SIDE FX\nユーザーマニュアル",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SIDE FX\nユーザーマニュアル</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/ryk-side-fx/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "1. 概要\n\nSIDE FXでは、複数のFX BLOCKSを組み合わせて独自のPRESETエフェクトを作り、創造的で複雑なユニークなエフェクトを実現できます。\n\n4つのカテゴリーからFX BLOCKSを選び、7つのALGORITHMSのいずれかを使って配置し、その結果を新しいPRESETとして保存します。\n\nあるいは、多彩な内蔵PRESETエフェクトのいずれかを読み込むこともできます。耳をつんざくような荒々しい歪みからさりげない存在感、脳がとろけるような時空を超えた異次元サウンドまで、さらにその先も楽しめます。\n\n内蔵のLFOs、Random Source、Envelope Followerでエフェクトに動きを与えたり、CV入力やMIDI CCsでモジュレーションをかけたりできます。\n\n個々のFX BLOCKSにはSEND BUSがあり、手動または外部モジュレーションで切り替えて、ダブスタイルのエコーバーストを作れます。\n\nすべてのFX BLOCKSはステレオ処理に対応しています。ALGORITHMSの6と7は、デュアルモノのエフェクトチェーンに対応しています。\n\n技術仕様\n\n寸法\n幅14 HP\n奥行き25 mm\n\n消費電流\n-12V 10mA\n+12 300mA",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<ol>\n<li>概要</li>\n</ol>\n<p>SIDE FXでは、複数のFX BLOCKSを組み合わせて独自のPRESETエフェクトを作り、創造的で複雑なユニークなエフェクトを実現できます。</p>\n<p>4つのカテゴリーからFX BLOCKSを選び、7つのALGORITHMSのいずれかを使って配置し、その結果を新しいPRESETとして保存します。</p>\n<p>あるいは、多彩な内蔵PRESETエフェクトのいずれかを読み込むこともできます。耳をつんざくような荒々しい歪みからさりげない存在感、脳がとろけるような時空を超えた異次元サウンドまで、さらにその先も楽しめます。</p>\n<p>内蔵のLFOs、Random Source、Envelope Followerでエフェクトに動きを与えたり、CV入力やMIDI CCsでモジュレーションをかけたりできます。</p>\n<p>個々のFX BLOCKSにはSEND BUSがあり、手動または外部モジュレーションで切り替えて、ダブスタイルのエコーバーストを作れます。</p>\n<p>すべてのFX BLOCKSはステレオ処理に対応しています。ALGORITHMSの6と7は、デュアルモノのエフェクトチェーンに対応しています。</p>\n<p>技術仕様</p>\n<p>寸法\n幅14 HP\n奥行き25 mm</p>\n<p>消費電流\n-12V 10mA\n+12 300mA</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/ryk-side-fx/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "PRESETボタン\n\nノブ x 4\n\nMIDI入力\n\nオーディオ入力\n\nオーディオ出力\n\nクロック入力\n\nモジュレーション入力 x 4\n\nパラメーターボタン x 4\n\n2. レイアウト",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>PRESETボタン</p>\n<p>ノブ x 4</p>\n<p>MIDI入力</p>\n<p>オーディオ入力</p>\n<p>オーディオ出力</p>\n<p>クロック入力</p>\n<p>モジュレーション入力 x 4</p>\n<p>パラメーターボタン x 4</p>\n<ol start=\"2\">\n<li>レイアウト</li>\n</ol>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/ryk-side-fx/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "2. クイックスタート\n\n1. シンセやドラムなどのオーディオソースを、オーディオ入力（IN1、IN2）に接続します。\n\n2. オーディオ出力（OUT1、OUT2）をミキサーやアンプなどに接続します。\n赤いPRESETボタンを押して、PRESETページを開きます。\n\n3. LOADノブを回して、PRESETのいずれかを選びます。ここでは「DIGIFUZZ ECHO」を選びます。\n\n4. ノブを押して読み込みます。\n\n5. エフェクトを編集するには、点灯しているPARAMETERボタンを押します。\n\n6. TEXTUREボタンを押してみましょう。このPRESETでは、ここにWAVESHAPERエフェクトがあります。AMNTノブを回して、BIT CRUSHの量によってディレイの繰り返し音がどう変化するかを聴いてみてください。\n\n7. DELAYのPARAMETERボタンを押し、DELAYノブ（L/R）を調整して、ディレイタイムを短くしたり長くしたりします。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<ol start=\"2\">\n<li>\n<p>クイックスタート</p>\n</li>\n<li>\n<p>シンセやドラムなどのオーディオソースを、オーディオ入力（IN1、IN2）に接続します。</p>\n</li>\n<li>\n<p>オーディオ出力（OUT1、OUT2）をミキサーやアンプなどに接続します。\n赤いPRESETボタンを押して、PRESETページを開きます。</p>\n</li>\n<li>\n<p>LOADノブを回して、PRESETのいずれかを選びます。ここでは「DIGIFUZZ ECHO」を選びます。</p>\n</li>\n<li>\n<p>ノブを押して読み込みます。</p>\n</li>\n<li>\n<p>エフェクトを編集するには、点灯しているPARAMETERボタンを押します。</p>\n</li>\n<li>\n<p>TEXTUREボタンを押してみましょう。このPRESETでは、ここにWAVESHAPERエフェクトがあります。AMNTノブを回して、BIT CRUSHの量によってディレイの繰り返し音がどう変化するかを聴いてみてください。</p>\n</li>\n<li>\n<p>DELAYのPARAMETERボタンを押し、DELAYノブ（L/R）を調整して、ディレイタイムを短くしたり長くしたりします。</p>\n</li>\n</ol>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/ryk-side-fx/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "8. PRESET内のFX BLOCKを変更するには、PRESETボタンを2回押して、PRESET EDITページを開きます。\n\n9. WAVESHAPERブロックのノブを回して、PITCH SHIFTを選択します。ノブを押して、この変更を確定します。\n\n10. PITCHボタンを押して、PITCH SHIFTのパラメーターを編集します。PITCHの値を調整して、ディレイの繰り返し音にどう影響するかを聴いてみてください。\n\n11. 作成した内容を残したい場合は、編集したPRESETを保存できます。\nPRESETボタンを2回押して、PRESETページを開きます。SAVEノブを回してファイル名を選び、ノブを押して保存します。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<ol start=\"8\">\n<li>\n<p>PRESET内のFX BLOCKを変更するには、PRESETボタンを2回押して、PRESET EDITページを開きます。</p>\n</li>\n<li>\n<p>WAVESHAPERブロックのノブを回して、PITCH SHIFTを選択します。ノブを押して、この変更を確定します。</p>\n</li>\n<li>\n<p>PITCHボタンを押して、PITCH SHIFTのパラメーターを編集します。PITCHの値を調整して、ディレイの繰り返し音にどう影響するかを聴いてみてください。</p>\n</li>\n<li>\n<p>作成した内容を残したい場合は、編集したPRESETを保存できます。\nPRESETボタンを2回押して、PRESETページを開きます。SAVEノブを回してファイル名を選び、ノブを押して保存します。</p>\n</li>\n</ol>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/ryk-side-fx/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "3. ARCHITECTURE\n\nPRESET\n\nINPUT\n\nOUTPUT\n\nMIX\n\nSEND MUTES\n\nFX BLOCKS\n\nCHOOSE:\n\n- PITCH SHIFT\n- DELAYS\n- GRANULATOR\n- REVERBS\n- WAVESHAPERS\n- ETC.\n\nMODULATORS\n\nALGORITHM",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<ol start=\"3\">\n<li>ARCHITECTURE</li>\n</ol>\n<p>PRESET</p>\n<p>INPUT</p>\n<p>OUTPUT</p>\n<p>MIX</p>\n<p>SEND MUTES</p>\n<p>FX BLOCKS</p>\n<p>CHOOSE:</p>\n<ul>\n<li>PITCH SHIFT</li>\n<li>DELAYS</li>\n<li>GRANULATOR</li>\n<li>REVERBS</li>\n<li>WAVESHAPERS</li>\n<li>ETC.</li>\n</ul>\n<p>MODULATORS</p>\n<p>ALGORITHM</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/ryk-side-fx/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "ALGORITHMSは、FX BLOCK間の信号の流れを設定します。\n\n1. 信号は各FX BLOCKを直列に通過し、最後のFX BLOCKから出力されます。\n\n2. 2つのFX BLOCKからなる直列チェインが2系統あります。出力は、各チェインの終端をミックスしたものです。\n\n3. 最初のFX BLOCKが、他の各FX BLOCKの入力に信号を送ります。出力は、後の3つのFX BLOCKをミックスしたものです。\n\n4. 最初の3つのFX BLOCKは並列で、それぞれがドライ入力信号を受け取ります。それらの出力をミックスした信号が、最後のFX BLOCKに入力されます。最終出力は、最後のFX BLOCKからの出力です。\n\n5. 4つのFX BLOCKすべてがドライ入力を並列で処理し、出力は4つのFX BLOCKすべてをミックスしたものです。\n\n6. Left入力信号は、前半の2つのFX BLOCKのチェインで処理されます。Right入力信号は、後半の2つのFX BLOCKのチェインで処理されます。最終的なステレオ出力は、両方のチェインをミックスしたものです。このアルゴリズムは、2つの独立したモノラル入力を処理し、共通のステレオ出力にまとめる場合に使えます。\n\n7. Left入力信号は、前半の2つのFX BLOCKのチェインで処理されます。Right入力信号は、後半の2つのFX BLOCKのチェインで処理されます。Left出力は1つ目のチェインのモノラル出力、Right出力は2つ目のチェインのモノラル出力です。このアルゴリズムは、2つの独立したモノラルFXチェインで、別々の2つの入力を処理する場合に使えます。\n\n3.1 ALGORITHMS\n\n1　2　3　4　5　6　7",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ALGORITHMSは、FX BLOCK間の信号の流れを設定します。</p>\n<ol>\n<li>\n<p>信号は各FX BLOCKを直列に通過し、最後のFX BLOCKから出力されます。</p>\n</li>\n<li>\n<p>2つのFX BLOCKからなる直列チェインが2系統あります。出力は、各チェインの終端をミックスしたものです。</p>\n</li>\n<li>\n<p>最初のFX BLOCKが、他の各FX BLOCKの入力に信号を送ります。出力は、後の3つのFX BLOCKをミックスしたものです。</p>\n</li>\n<li>\n<p>最初の3つのFX BLOCKは並列で、それぞれがドライ入力信号を受け取ります。それらの出力をミックスした信号が、最後のFX BLOCKに入力されます。最終出力は、最後のFX BLOCKからの出力です。</p>\n</li>\n<li>\n<p>4つのFX BLOCKすべてがドライ入力を並列で処理し、出力は4つのFX BLOCKすべてをミックスしたものです。</p>\n</li>\n<li>\n<p>Left入力信号は、前半の2つのFX BLOCKのチェインで処理されます。Right入力信号は、後半の2つのFX BLOCKのチェインで処理されます。最終的なステレオ出力は、両方のチェインをミックスしたものです。このアルゴリズムは、2つの独立したモノラル入力を処理し、共通のステレオ出力にまとめる場合に使えます。</p>\n</li>\n<li>\n<p>Left入力信号は、前半の2つのFX BLOCKのチェインで処理されます。Right入力信号は、後半の2つのFX BLOCKのチェインで処理されます。Left出力は1つ目のチェインのモノラル出力、Right出力は2つ目のチェインのモノラル出力です。このアルゴリズムは、2つの独立したモノラルFXチェインで、別々の2つの入力を処理する場合に使えます。</p>\n</li>\n</ol>\n<p>3.1 ALGORITHMS</p>\n<p>1　2　3　4　5　6　7</p>"
+    },
+    {
+      "pageNum": 8,
+      "image": "/ryk-side-fx/pages/page-008.png",
+      "title": "Page 8",
+      "sectionName": null,
+      "content": "4. PRESET BUTTON\n\n- タップ: PRESETページとPRESET EDITページを切り替えます\n- 1秒長押し: MODULATORSページを開きます\n- 4秒長押し: SETTINGSページを開きます\n\n4.1 PRESETページ\n\nLOAD – PRESETを選び、ノブを押して読み込みます。\n\nSAVE – PRESET名を選び、ノブを押して保存します。\n\nALGO – FXチェインのアルゴリズムを選択します。\n\nMIX – 全体のDry/Wetミックスを設定します。0 = ドライ、100% = ウェットです。\n\n4.2 PRESET EDITページ\n\nPRESETには4つのFX BLOCKがあります。\n\n各スロットは、それぞれ異なるカテゴリーのエフェクトを使用します。\n\nノブを回してエフェクトを選び、ノブを押して確定します。\n\nノブを押しながら回すと、FX BLOCKを別のFX BLOCKと入れ替えられます。\n\nエフェクトを外すには、--- (BLANK)を選びます。\n\n入れ替えや編集を行った後は、必ずノブを押して変更を確定してください。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<ol start=\"4\">\n<li>PRESET BUTTON</li>\n</ol>\n<ul>\n<li>タップ: PRESETページとPRESET EDITページを切り替えます</li>\n<li>1秒長押し: MODULATORSページを開きます</li>\n<li>4秒長押し: SETTINGSページを開きます</li>\n</ul>\n<p>4.1 PRESETページ</p>\n<p>LOAD – PRESETを選び、ノブを押して読み込みます。</p>\n<p>SAVE – PRESET名を選び、ノブを押して保存します。</p>\n<p>ALGO – FXチェインのアルゴリズムを選択します。</p>\n<p>MIX – 全体のDry/Wetミックスを設定します。0 = ドライ、100% = ウェットです。</p>\n<p>4.2 PRESET EDITページ</p>\n<p>PRESETには4つのFX BLOCKがあります。</p>\n<p>各スロットは、それぞれ異なるカテゴリーのエフェクトを使用します。</p>\n<p>ノブを回してエフェクトを選び、ノブを押して確定します。</p>\n<p>ノブを押しながら回すと、FX BLOCKを別のFX BLOCKと入れ替えられます。</p>\n<p>エフェクトを外すには、--- (BLANK)を選びます。</p>\n<p>入れ替えや編集を行った後は、必ずノブを押して変更を確定してください。</p>"
+    },
+    {
+      "pageNum": 9,
+      "image": "/ryk-side-fx/pages/page-009.png",
+      "title": "Page 9",
+      "sectionName": null,
+      "content": "4.3 MODULATORSページ\n\nPRESET Buttonを1秒間押すとMODULATORSページが開き、内部モジュレーションソースを調整できます。\n\n周波数の編集と波形の編集を切り替えるには、ノブを押します。操作対象の値は白色で表示されます。\n\nLFO1/2 – 波形を可変できるLFO\n\nRND – ランダムソース(周波数をゼロより下に回すと、クロック同期に基づくタイムを使用できます)\n\nENV – Envelope Follower(ノブで感度を調整します)\n\nPRESET Buttonを押すと、PRESETページに戻ります。\n\n4.4 SETTINGSページ\n\nPRESET Buttonを4秒間押すとSETTINGSページが開きます。もう一度押すと2つのページが切り替わります。1秒より長く押すと、PRESETページに戻ります。\n\nMIDI CH – SIDE FXが使用するMIDIチャンネルを選択します。\n\nCLOCK – Clock Inputの分割(サブディビジョン)を設定します。\n\nSEND XXXX - FXカテゴリーのSENDをトリガーするCV入力を選択します。\n\nこれらのCVトリガーに反応するのは、SEND MUTEモードのFX BLOCKのみです。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>4.3 MODULATORSページ</p>\n<p>PRESET Buttonを1秒間押すとMODULATORSページが開き、内部モジュレーションソースを調整できます。</p>\n<p>周波数の編集と波形の編集を切り替えるには、ノブを押します。操作対象の値は白色で表示されます。</p>\n<p>LFO1/2 – 波形を可変できるLFO</p>\n<p>RND – ランダムソース(周波数をゼロより下に回すと、クロック同期に基づくタイムを使用できます)</p>\n<p>ENV – Envelope Follower(ノブで感度を調整します)</p>\n<p>PRESET Buttonを押すと、PRESETページに戻ります。</p>\n<p>4.4 SETTINGSページ</p>\n<p>PRESET Buttonを4秒間押すとSETTINGSページが開きます。もう一度押すと2つのページが切り替わります。1秒より長く押すと、PRESETページに戻ります。</p>\n<p>MIDI CH – SIDE FXが使用するMIDIチャンネルを選択します。</p>\n<p>CLOCK – Clock Inputの分割(サブディビジョン)を設定します。</p>\n<p>SEND XXXX - FXカテゴリーのSENDをトリガーするCV入力を選択します。</p>\n<p>これらのCVトリガーに反応するのは、SEND MUTEモードのFX BLOCKのみです。</p>"
+    },
+    {
+      "pageNum": 10,
+      "image": "/ryk-side-fx/pages/page-010.png",
+      "title": "Page 10",
+      "sectionName": null,
+      "content": "5. PARAMETERS\n\n点灯しているPARAMETER Buttonを押すと、そのカテゴリーのFXパラメーターを編集できます。\n\n一部のFX BLOCKには、パラメーターページが複数あります。PARAMETER Buttonをもう一度押すと、ページが切り替わります。\n\nノブを回して、パラメーターの値を調整します。\n\nPITCH SHIFTやDELAYなど一部のFX BLOCKには、LeftチャンネルとRightチャンネルの設定があります。両方のノブを同時に押すと、これらをリンクできます。\n\nほとんどのパラメーターは、CV、内部モジュレーター、またはMIDI CCでモジュレーションできます。\n\nノブを1秒間押して、M1(CV input 1)などのモジュレーションソースを選択します。\n\nノブを短く押してソースを確定してから、モジュレーション量を調整します。モジュレーション量はバイポーラです。\n\nノブをもう一度押すと、パラメーターの編集に戻ります。\n\nモジュレーションソースを解除するには、ノブを1秒間押し、ソースをM?に合わせてから、もう一度ノブを押してパラメーター編集に戻ります。\n\nTIP: 大きなリバーブでは、Envelope Followerを使ってMIXの値を減算してみてください。信号が鳴っている間はサウンドがドライ側にダッキングされ、入力信号がよりクリアに聴こえる空間が生まれます。\n\nTIP: 内部モジュレーターはバイポーラです。値がプラス方向とマイナス方向の両方に変化できるよう、パラメーターの可変範囲に余裕を持たせてください。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<ol start=\"5\">\n<li>PARAMETERS</li>\n</ol>\n<p>点灯しているPARAMETER Buttonを押すと、そのカテゴリーのFXパラメーターを編集できます。</p>\n<p>一部のFX BLOCKには、パラメーターページが複数あります。PARAMETER Buttonをもう一度押すと、ページが切り替わります。</p>\n<p>ノブを回して、パラメーターの値を調整します。</p>\n<p>PITCH SHIFTやDELAYなど一部のFX BLOCKには、LeftチャンネルとRightチャンネルの設定があります。両方のノブを同時に押すと、これらをリンクできます。</p>\n<p>ほとんどのパラメーターは、CV、内部モジュレーター、またはMIDI CCでモジュレーションできます。</p>\n<p>ノブを1秒間押して、M1(CV input 1)などのモジュレーションソースを選択します。</p>\n<p>ノブを短く押してソースを確定してから、モジュレーション量を調整します。モジュレーション量はバイポーラです。</p>\n<p>ノブをもう一度押すと、パラメーターの編集に戻ります。</p>\n<p>モジュレーションソースを解除するには、ノブを1秒間押し、ソースをM?に合わせてから、もう一度ノブを押してパラメーター編集に戻ります。</p>\n<p>TIP: 大きなリバーブでは、Envelope Followerを使ってMIXの値を減算してみてください。信号が鳴っている間はサウンドがドライ側にダッキングされ、入力信号がよりクリアに聴こえる空間が生まれます。</p>\n<p>TIP: 内部モジュレーターはバイポーラです。値がプラス方向とマイナス方向の両方に変化できるよう、パラメーターの可変範囲に余裕を持たせてください。</p>"
+    },
+    {
+      "pageNum": 11,
+      "image": "/ryk-side-fx/pages/page-011.png",
+      "title": "Page 11",
+      "sectionName": null,
+      "content": "6. SEND MUTE\n\n個々のFX BLOCKへの入力信号は、スタジオミキサーのfxセンドボタンのように、ミュートしたりミュート解除したりできます。\n\nSEND MUTEを有効にするには、PRESET Buttonを押したまま、該当するPARAMETER Buttonを押します。\n\nSEND MUTEオプションを有効にすると、Modulators、外部CV、またはMIDI CCで切り替えられるようになります。これらの割り当てについてはSETTINGS Pagesを参照してください。\n\nSEND MUTESはfxカテゴリーに基づいています。\n\n例えば、TAPE DELAY FX BLOCKでSEND MUTEを有効にするには、PRESET ButtonとDELAY Buttonを押すだけです。\n\nFX BLOCKがSEND MUTEモードのときは、該当するPARAMETER Buttonが点滅します。ミュートを解除するには、上記のボタンの組み合わせをもう一度押すだけです。\n\nまた、CVでSENDを切り替えたい場合は、M1などのCV入力に信号を接続し、SETTINGS PageでM1が目的のfxカテゴリーに割り当てられていることを確認してください。\n\nTIP: 複数のSEND MUTESを同時に使用すると、1つの入力信号から異なるfxをトリガーできます。\n\nalgorithm 5を使用し、SETTINGS Pageで各fxカテゴリーにSEND MUTESを設定すると、ゲート信号を使って入力信号を4つのFX BLOCKSのいずれにも送り込めます。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<ol start=\"6\">\n<li>SEND MUTE</li>\n</ol>\n<p>個々のFX BLOCKへの入力信号は、スタジオミキサーのfxセンドボタンのように、ミュートしたりミュート解除したりできます。</p>\n<p>SEND MUTEを有効にするには、PRESET Buttonを押したまま、該当するPARAMETER Buttonを押します。</p>\n<p>SEND MUTEオプションを有効にすると、Modulators、外部CV、またはMIDI CCで切り替えられるようになります。これらの割り当てについてはSETTINGS Pagesを参照してください。</p>\n<p>SEND MUTESはfxカテゴリーに基づいています。</p>\n<p>例えば、TAPE DELAY FX BLOCKでSEND MUTEを有効にするには、PRESET ButtonとDELAY Buttonを押すだけです。</p>\n<p>FX BLOCKがSEND MUTEモードのときは、該当するPARAMETER Buttonが点滅します。ミュートを解除するには、上記のボタンの組み合わせをもう一度押すだけです。</p>\n<p>また、CVでSENDを切り替えたい場合は、M1などのCV入力に信号を接続し、SETTINGS PageでM1が目的のfxカテゴリーに割り当てられていることを確認してください。</p>\n<p>TIP: 複数のSEND MUTESを同時に使用すると、1つの入力信号から異なるfxをトリガーできます。</p>\n<p>algorithm 5を使用し、SETTINGS Pageで各fxカテゴリーにSEND MUTESを設定すると、ゲート信号を使って入力信号を4つのFX BLOCKSのいずれにも送り込めます。</p>"
+    },
+    {
+      "pageNum": 12,
+      "image": "/ryk-side-fx/pages/page-012.png",
+      "title": "Page 12",
+      "sectionName": null,
+      "content": "7. FX BLOCKS一覧\n\nPRESETSの作成には、以下のFX BLOCKSを使用できます。\n\n7.1 PITCHカテゴリー\n\nPITCH SHIFT – デュアル/ステレオのPitch Shift Delayです。\n\nピッチの値はセント単位で調整できます。PITCH Buttonを押しながら調整すると、値が半音単位に固定されます。LとRの両パラメーターをリンクするには、両方のKnobを同時に押します。\n\nPitch Shiftは、トランペットなどの音程のある楽器に2声のハーモニーを加えるのに便利です。さりげないコーラス/ダブルトラッキング効果には、Lを-0.10、Rを-0.05にしてみてください。\n\nステレオディレイラインを内蔵しており、ピッチが連なっていくディレイを作れます。ディレイ値をマイナスにすると、リバースディレイ効果になります。\n\nClock Syncを使うと、ディレイタイムを外部クロックに同期できます。\n\nTIP: Pitchパラメーターは1V/OCTのCVでモジュレーションできるため、キーボードなどからピッチシフトを演奏できます。\n\nGRANULATOR – 30秒のバッファーと、Freeze、Size、Rate、Spray、Pitchの各コントロールを備えたグラニュレーターエフェクトです。\n\n外部CVまたはRandom SourceでFreezeをトリガーすると、現在のオーディオを自動的に取り込んでフリーズします。\n\n雲のようなピッチシフトには、短いSize、高いRate、positionを0にしてみてください。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<ol start=\"7\">\n<li>FX BLOCKS一覧</li>\n</ol>\n<p>PRESETSの作成には、以下のFX BLOCKSを使用できます。</p>\n<p>7.1 PITCHカテゴリー</p>\n<p>PITCH SHIFT – デュアル/ステレオのPitch Shift Delayです。</p>\n<p>ピッチの値はセント単位で調整できます。PITCH Buttonを押しながら調整すると、値が半音単位に固定されます。LとRの両パラメーターをリンクするには、両方のKnobを同時に押します。</p>\n<p>Pitch Shiftは、トランペットなどの音程のある楽器に2声のハーモニーを加えるのに便利です。さりげないコーラス/ダブルトラッキング効果には、Lを-0.10、Rを-0.05にしてみてください。</p>\n<p>ステレオディレイラインを内蔵しており、ピッチが連なっていくディレイを作れます。ディレイ値をマイナスにすると、リバースディレイ効果になります。</p>\n<p>Clock Syncを使うと、ディレイタイムを外部クロックに同期できます。</p>\n<p>TIP: Pitchパラメーターは1V/OCTのCVでモジュレーションできるため、キーボードなどからピッチシフトを演奏できます。</p>\n<p>GRANULATOR – 30秒のバッファーと、Freeze、Size、Rate、Spray、Pitchの各コントロールを備えたグラニュレーターエフェクトです。</p>\n<p>外部CVまたはRandom SourceでFreezeをトリガーすると、現在のオーディオを自動的に取り込んでフリーズします。</p>\n<p>雲のようなピッチシフトには、短いSize、高いRate、positionを0にしてみてください。</p>"
+    },
+    {
+      "pageNum": 13,
+      "image": "/ryk-side-fx/pages/page-013.png",
+      "title": "Page 13",
+      "sectionName": null,
+      "content": "7.2 DELAYカテゴリー\n\nDUAL DELAY – デュアル/ステレオのDigital Delayです。\n\nディレイタイムは最大6秒までミリ秒単位で設定するか、Clock Syncを使って設定できます。両方のDELAY Knobを押すと、ディレイのコントロールがリンクします。\n\nFilterパラメーターは、ディレイ経路内のローパスフィルターのカットオフを設定し、より温かみのあるリピートを作ります。\n\nClock SlopはClock Syncにタイミングのずれを加え、機械的すぎない、より自然な響きのディレイにします。\n\nBAND DELAYS – それぞれにチューニング可能なバンドパスフィルターを備えた、6本の独立したディレイラインです。\n\nMaster Delayはディレイタイムを、Master Frequencyはフィルターの中心周波数をスケーリングします。\n\nInternal Feedbackは個々のディレイラインのフィードバックを調整します。これとは別の出力ディレイラインには、バンドパスフィルターのミックスが送られます。\n\nディレイタイムとフィルター周波数は個別に調整できます。長めのディレイタイムとチューニングしたフィルター周波数により、メロディックなパターンを作れます。Resonanceを0にすると、自由に構成できるマルチタップのフィルターディレイとして使用できます。\n\nTIP: Master Frequencyパラメーターは1V/OCTのCVでモジュレーションできるため、キーボードなどから音程のあるレゾナンスを演奏できます。\n\nGLITCH – 長さをミリ秒またはClock Syncで指定するグリッチリピートエフェクトです。\n\nProbabilityはグリッチリピートが発生する確率を設定し、Variationはランダム性を加えます。\n\nSpreadは片方のチャンネルのグリッチリピート時間をずらすことで、ステレオイメージを広げます。\n\nMOD COMBS – 個別のモジュレーションLFOを備えた6本の独立したディレイラインで、豊かなコーラス系エフェクトに最適です。\n\nMaster Delayはディレイタイムをスケーリングし、Master RateとDepthは",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>7.2 DELAYカテゴリー</p>\n<p>DUAL DELAY – デュアル/ステレオのDigital Delayです。</p>\n<p>ディレイタイムは最大6秒までミリ秒単位で設定するか、Clock Syncを使って設定できます。両方のDELAY Knobを押すと、ディレイのコントロールがリンクします。</p>\n<p>Filterパラメーターは、ディレイ経路内のローパスフィルターのカットオフを設定し、より温かみのあるリピートを作ります。</p>\n<p>Clock SlopはClock Syncにタイミングのずれを加え、機械的すぎない、より自然な響きのディレイにします。</p>\n<p>BAND DELAYS – それぞれにチューニング可能なバンドパスフィルターを備えた、6本の独立したディレイラインです。</p>\n<p>Master Delayはディレイタイムを、Master Frequencyはフィルターの中心周波数をスケーリングします。</p>\n<p>Internal Feedbackは個々のディレイラインのフィードバックを調整します。これとは別の出力ディレイラインには、バンドパスフィルターのミックスが送られます。</p>\n<p>ディレイタイムとフィルター周波数は個別に調整できます。長めのディレイタイムとチューニングしたフィルター周波数により、メロディックなパターンを作れます。Resonanceを0にすると、自由に構成できるマルチタップのフィルターディレイとして使用できます。</p>\n<p>TIP: Master Frequencyパラメーターは1V/OCTのCVでモジュレーションできるため、キーボードなどから音程のあるレゾナンスを演奏できます。</p>\n<p>GLITCH – 長さをミリ秒またはClock Syncで指定するグリッチリピートエフェクトです。</p>\n<p>Probabilityはグリッチリピートが発生する確率を設定し、Variationはランダム性を加えます。</p>\n<p>Spreadは片方のチャンネルのグリッチリピート時間をずらすことで、ステレオイメージを広げます。</p>\n<p>MOD COMBS – 個別のモジュレーションLFOを備えた6本の独立したディレイラインで、豊かなコーラス系エフェクトに最適です。</p>\n<p>Master Delayはディレイタイムをスケーリングし、Master RateとDepthは</p>"
+    },
+    {
+      "pageNum": 14,
+      "image": "/ryk-side-fx/pages/page-014.png",
+      "title": "Page 14",
+      "sectionName": null,
+      "content": "モジュレーションLFOをスケーリングします。\n\nTIP: クラシックなコーラス効果には、遅めのRate 1.0と小さめのDepth 0.05を試してみてください。\n\nTAP DELAYS – タップのゲインレベルとディレイタイムを調整できる、最大48タップのステレオディレイです。\n\nTimeは全タップを合わせた合計ディレイタイムを設定します。単位はミリ秒、Clock Sync選択時は拍です。\n\nDelay Shapeはタップの間隔を調整します。0ではすべてのタップが等間隔になり、0より大きい値では間隔が徐々に広がり、0より小さい値では徐々に狭くなります。-1未満の値ではランダムな間隔になります。\n\nLevel Shapeはタップのゲインを調整します。0ではすべてのタップが同じゲインになります。0より大きい値では徐々に小さくなり、0より小さい値ではゼロから徐々に大きくなります。\n\nDiffusionはタップのトランジェントを柔らかくします。フィードバックと組み合わせると、リバーブ風の効果を作れます。\n\nTIP: リバースリバーブ系の効果には、Level Shapeをマイナスの値にしてください。\n\nTAPE DELAY – デュアル/ステレオのTape Style Delayです。\n\nディレイタイムは最大6秒までミリ秒単位で設定するか、Clock Syncを使って設定できます。両方のtime knobを押すと、ディレイのコントロールがリンクします。\n\nCreaseは周波数特性とレベルに揺らぎを生じさせ、傷んだテープを再現します。\n\nWowFlutterは不安定なテープ速度を再現し、Brokenはテープ特有のノイズや乱れが発生する頻度を増やします。\n\n7.3 TEXTUREカテゴリー\n\nPHASER – モジュレーションLFOを備えた、マルチステージのステレオフェイザーです。\n\nRateとDepthはPhaserのモジュレーションを調整します。\n\nLeftとRightのPhaseの値は、個別に調整またはモジュレーションできます。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>モジュレーションLFOをスケーリングします。</p>\n<p>TIP: クラシックなコーラス効果には、遅めのRate 1.0と小さめのDepth 0.05を試してみてください。</p>\n<p>TAP DELAYS – タップのゲインレベルとディレイタイムを調整できる、最大48タップのステレオディレイです。</p>\n<p>Timeは全タップを合わせた合計ディレイタイムを設定します。単位はミリ秒、Clock Sync選択時は拍です。</p>\n<p>Delay Shapeはタップの間隔を調整します。0ではすべてのタップが等間隔になり、0より大きい値では間隔が徐々に広がり、0より小さい値では徐々に狭くなります。-1未満の値ではランダムな間隔になります。</p>\n<p>Level Shapeはタップのゲインを調整します。0ではすべてのタップが同じゲインになります。0より大きい値では徐々に小さくなり、0より小さい値ではゼロから徐々に大きくなります。</p>\n<p>Diffusionはタップのトランジェントを柔らかくします。フィードバックと組み合わせると、リバーブ風の効果を作れます。</p>\n<p>TIP: リバースリバーブ系の効果には、Level Shapeをマイナスの値にしてください。</p>\n<p>TAPE DELAY – デュアル/ステレオのTape Style Delayです。</p>\n<p>ディレイタイムは最大6秒までミリ秒単位で設定するか、Clock Syncを使って設定できます。両方のtime knobを押すと、ディレイのコントロールがリンクします。</p>\n<p>Creaseは周波数特性とレベルに揺らぎを生じさせ、傷んだテープを再現します。</p>\n<p>WowFlutterは不安定なテープ速度を再現し、Brokenはテープ特有のノイズや乱れが発生する頻度を増やします。</p>\n<p>7.3 TEXTUREカテゴリー</p>\n<p>PHASER – モジュレーションLFOを備えた、マルチステージのステレオフェイザーです。</p>\n<p>RateとDepthはPhaserのモジュレーションを調整します。</p>\n<p>LeftとRightのPhaseの値は、個別に調整またはモジュレーションできます。</p>"
+    },
+    {
+      "pageNum": 15,
+      "image": "/ryk-side-fx/pages/page-015.png",
+      "title": "Page 15",
+      "sectionName": null,
+      "content": "TIP: ひと味違う風変わりなモジュレーションには、Depthをゼロにして、Phase LとRのパラメーターをRandom Sourceでモジュレーションしてみてください。\n\nRESONATOR – オーバードライブコントロールを備えた4バンドのレゾネーターです。\n\nMaster Frequencyはフィルターの中心周波数を、Master Resonanceはフィルターのレゾナンスをスケーリングします。\n\nDriveは信号をサチュレーションさせ、サウンドに荒々しさを加えます。\n\nTIP: ギターアンプシミュレーション風の効果には、Resonanceをやや低め、Driveをやや高めにしてみてください。\n\nTIP: Master Frequencyパラメーターは1V/OCTのCVでモジュレーションできるため、キーボードなどから音程のあるレゾナンスを演奏できます。\n\nTAPE EFFECT – 古く不安定なテープ録音を再現する劣化エフェクトです。\n\nCreaseは傷んだテープを再現し、周波数特性とレベルに揺らぎを生じさせます。\n\nWowFlutterは不安定なテープ速度を再現し、Brokenはテープ特有のノイズや乱れが発生する頻度を増やします。\n\nSaturationは信号レベルを調整し、テープサチュレーション/ディストーションの量を増やしていきます。\n\nWAVE SHAPER – サウンドの音色を変化させる、さまざまなウェーブシェイピングエフェクトです。\n\nWave Fold、Saturation、Synthesis、Bitcrushの4つのウェーブシェイプ機能を使用できます。\n\nWave Foldはサイン波ベースの関数で信号を折り返します。キックドラムのような音程のある打楽器に便利です。\n\nSaturationは信号をソフトクリッピングまでドライブし、歪み効果を作ります。\n\nSynthesisは、exponential、sin、tri、trapezoidなどから選択した波形を使って入力を再合成します。\n\nBitcrushはビット深度の削減とサンプルレートの低減を組み合わせてデジタル的に劣化させます。ドラムループなどにクランチ感や8bit風の効果を加えるのに便利です。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>TIP: ひと味違う風変わりなモジュレーションには、Depthをゼロにして、Phase LとRのパラメーターをRandom Sourceでモジュレーションしてみてください。</p>\n<p>RESONATOR – オーバードライブコントロールを備えた4バンドのレゾネーターです。</p>\n<p>Master Frequencyはフィルターの中心周波数を、Master Resonanceはフィルターのレゾナンスをスケーリングします。</p>\n<p>Driveは信号をサチュレーションさせ、サウンドに荒々しさを加えます。</p>\n<p>TIP: ギターアンプシミュレーション風の効果には、Resonanceをやや低め、Driveをやや高めにしてみてください。</p>\n<p>TIP: Master Frequencyパラメーターは1V/OCTのCVでモジュレーションできるため、キーボードなどから音程のあるレゾナンスを演奏できます。</p>\n<p>TAPE EFFECT – 古く不安定なテープ録音を再現する劣化エフェクトです。</p>\n<p>Creaseは傷んだテープを再現し、周波数特性とレベルに揺らぎを生じさせます。</p>\n<p>WowFlutterは不安定なテープ速度を再現し、Brokenはテープ特有のノイズや乱れが発生する頻度を増やします。</p>\n<p>Saturationは信号レベルを調整し、テープサチュレーション/ディストーションの量を増やしていきます。</p>\n<p>WAVE SHAPER – サウンドの音色を変化させる、さまざまなウェーブシェイピングエフェクトです。</p>\n<p>Wave Fold、Saturation、Synthesis、Bitcrushの4つのウェーブシェイプ機能を使用できます。</p>\n<p>Wave Foldはサイン波ベースの関数で信号を折り返します。キックドラムのような音程のある打楽器に便利です。</p>\n<p>Saturationは信号をソフトクリッピングまでドライブし、歪み効果を作ります。</p>\n<p>Synthesisは、exponential、sin、tri、trapezoidなどから選択した波形を使って入力を再合成します。</p>\n<p>Bitcrushはビット深度の削減とサンプルレートの低減を組み合わせてデジタル的に劣化させます。ドラムループなどにクランチ感や8bit風の効果を加えるのに便利です。</p>"
+    },
+    {
+      "pageNum": 16,
+      "image": "/ryk-side-fx/pages/page-016.png",
+      "title": "Page 16",
+      "sectionName": null,
+      "content": "7.4 REVERB CATEGORY\n\nREVERB PLATE – 80年代のクラシックなプレートリバーブ・アルゴリズムです。ステレオ入力と可変サイズに対応し、大きく豊かなリバーブ・エフェクトに適しています。\n\nDecay：リバーブタイムを設定します。\n\nHigh Frequency Damping：リバーブの高域成分と温かみをコントロールします。\n\nLow Cut：リバーブ入力の低域をカットします。バスドラムなど、大きめのリバーブで生じる濁りを抑えるのに役立ちます。\n\nPre Delay：リバーブが立ち上がるまでの時間を設定します。より自然なホールのような空間を作るには、20～60 msを試してください。\n\nScale：リバーブ空間の見かけの大きさを変更します。60%未満では、次第に金属的な共鳴が強く非現実的な音になります。これはDecayを低くして小さな金属的空間を作る場合に役立ちます。\n\nREVERB FDN – 密度が高く大きなリバーブ・エフェクトを生み出す、モダンなFDNマトリックス・スタイルのリバーブです。\n\nDecay：リバーブタイムを設定します。\n\nHigh Frequency Damping：リバーブの高域成分と温かみをコントロールします。\n\nLow Cut：リバーブ入力の低域をカットして、濁りを抑えます。\n\nPre Delay：リバーブが立ち上がるまでの時間を設定します。より自然なホールのような空間を作るには、20～60 msを試してください。\n\nScale：リバーブ空間の見かけの大きさを変更します。60%未満では、次第に金属的な共鳴が強く非現実的な音になります。これはDecayを低くして小さな金属的空間を作る場合に役立ちます。\n\nALLPASS CHAIN – 実験的な空間系エフェクト向けの、多数のオールパスフィルターを直列につないだエフェクトです。\n\nTime LeftとTime Right：オールパスフィルター全体のディレイタイムをコントロールします。\n\nGain：フィードフォワードとフィードバックの量をコントロールします。低めの設定では、ディレイタイムに応じてチャープ音やシュワッとした効果が得られます。高めの設定では、拡散したリバーブに近くなります。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>7.4 REVERB CATEGORY</p>\n<p>REVERB PLATE – 80年代のクラシックなプレートリバーブ・アルゴリズムです。ステレオ入力と可変サイズに対応し、大きく豊かなリバーブ・エフェクトに適しています。</p>\n<p>Decay：リバーブタイムを設定します。</p>\n<p>High Frequency Damping：リバーブの高域成分と温かみをコントロールします。</p>\n<p>Low Cut：リバーブ入力の低域をカットします。バスドラムなど、大きめのリバーブで生じる濁りを抑えるのに役立ちます。</p>\n<p>Pre Delay：リバーブが立ち上がるまでの時間を設定します。より自然なホールのような空間を作るには、20～60 msを試してください。</p>\n<p>Scale：リバーブ空間の見かけの大きさを変更します。60%未満では、次第に金属的な共鳴が強く非現実的な音になります。これはDecayを低くして小さな金属的空間を作る場合に役立ちます。</p>\n<p>REVERB FDN – 密度が高く大きなリバーブ・エフェクトを生み出す、モダンなFDNマトリックス・スタイルのリバーブです。</p>\n<p>Decay：リバーブタイムを設定します。</p>\n<p>High Frequency Damping：リバーブの高域成分と温かみをコントロールします。</p>\n<p>Low Cut：リバーブ入力の低域をカットして、濁りを抑えます。</p>\n<p>Pre Delay：リバーブが立ち上がるまでの時間を設定します。より自然なホールのような空間を作るには、20～60 msを試してください。</p>\n<p>Scale：リバーブ空間の見かけの大きさを変更します。60%未満では、次第に金属的な共鳴が強く非現実的な音になります。これはDecayを低くして小さな金属的空間を作る場合に役立ちます。</p>\n<p>ALLPASS CHAIN – 実験的な空間系エフェクト向けの、多数のオールパスフィルターを直列につないだエフェクトです。</p>\n<p>Time LeftとTime Right：オールパスフィルター全体のディレイタイムをコントロールします。</p>\n<p>Gain：フィードフォワードとフィードバックの量をコントロールします。低めの設定では、ディレイタイムに応じてチャープ音やシュワッとした効果が得られます。高めの設定では、拡散したリバーブに近くなります。</p>"
+    },
+    {
+      "pageNum": 17,
+      "image": "/ryk-side-fx/pages/page-017.png",
+      "title": "Page 17",
+      "sectionName": null,
+      "content": "TIP：パーカッションのループに100% Wetでかけ、Gainの量とディレイタイムをいろいろ変えると、ユニークな加工ができます。\n\nREVERB MODAL – 大規模なレゾネーター群を使ってごく小さな空間をシミュレートする、実験的なモーダルリバーブです。\n\nDecay：リバーブタイムを設定します。\n\nHigh Frequency Damping：リバーブの高域成分と温かみをコントロールします。\n\nLow Cut：リバーブ入力の低域をカットして、濁りを抑えます。\n\nTIP：Decayを低く保ち、MIXを60%前後にすると、ドライな信号に小部屋のような存在感を加えられます。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>TIP：パーカッションのループに100% Wetでかけ、Gainの量とディレイタイムをいろいろ変えると、ユニークな加工ができます。</p>\n<p>REVERB MODAL – 大規模なレゾネーター群を使ってごく小さな空間をシミュレートする、実験的なモーダルリバーブです。</p>\n<p>Decay：リバーブタイムを設定します。</p>\n<p>High Frequency Damping：リバーブの高域成分と温かみをコントロールします。</p>\n<p>Low Cut：リバーブ入力の低域をカットして、濁りを抑えます。</p>\n<p>TIP：Decayを低く保ち、MIXを60%前後にすると、ドライな信号に小部屋のような存在感を加えられます。</p>"
+    },
+    {
+      "pageNum": 18,
+      "image": "/ryk-side-fx/pages/page-018.png",
+      "title": "Page 18",
+      "sectionName": null,
+      "content": "8. PRESETS\n\nSIDE FXには多数のPRESET FXが内蔵されています。ここでは、お気に入りをいくつか紹介します！\n\nBEHIND YOU - TAPE DELAYからPLATE REVERBへ送るだけの、とてもシンプルなエフェクトです。しかし、TAPE DELAYのフィードバックが92%という非常に高い値に設定されているため、かなりワイルドなサウンドになります。\n\nこのプリセットの巧妙な仕掛けは、ENVELOPE FOLLOWERを使ってFeedback量をネガティブ方向にモジュレートしている点です。エフェクトに音を入力すると、ENVELOPE FOLLOWERがエコーのフィードバックを抑え込みます。\n\n短いキーボードの音や散発的なノイズで試してみてください。フィードバックがとんでもないレベルまで膨らむのを待ってから次の音を鳴らすと、エコーのフィードバックがクリアされます。\n\nDOOM VERB - 重々しい破滅感に満ちた大きなリバーブで、何を弾いても破滅の響きに染まります！これは、TAPE ECHOのエフェクトブロックをPITCH SHIFTブロックに送ることで実現しています。PITCH SHIFTにはわずかなマイナス方向のピッチシフトがかけられ、さらに高いフィードバックの内蔵ディレイ効果も備わっています。ピッチシフトはそのディレイのフィードバック経路内で行われるため、ピッチが下へ下へと螺旋状に落ち続けます。\n\nその後、大きなFDN REVERBブロックに送ることで、破滅の響きを永遠のものにします。\n\n楽観的すぎるサウンドにぴったりです！\n\nGHOST TRAILS - 漂うリピートと、宙に浮かぶ過去の残響の雲が、このPRESETに重く垂れ込めます。リピートを生むのはTAP DELAYで、不均等な間隔の4つのタップが2秒間にわたって配置されています。これらはGRANULATORブロックにサンプリングされ、その",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<ol start=\"8\">\n<li>PRESETS</li>\n</ol>\n<p>SIDE FXには多数のPRESET FXが内蔵されています。ここでは、お気に入りをいくつか紹介します！</p>\n<p>BEHIND YOU - TAPE DELAYからPLATE REVERBへ送るだけの、とてもシンプルなエフェクトです。しかし、TAPE DELAYのフィードバックが92%という非常に高い値に設定されているため、かなりワイルドなサウンドになります。</p>\n<p>このプリセットの巧妙な仕掛けは、ENVELOPE FOLLOWERを使ってFeedback量をネガティブ方向にモジュレートしている点です。エフェクトに音を入力すると、ENVELOPE FOLLOWERがエコーのフィードバックを抑え込みます。</p>\n<p>短いキーボードの音や散発的なノイズで試してみてください。フィードバックがとんでもないレベルまで膨らむのを待ってから次の音を鳴らすと、エコーのフィードバックがクリアされます。</p>\n<p>DOOM VERB - 重々しい破滅感に満ちた大きなリバーブで、何を弾いても破滅の響きに染まります！これは、TAPE ECHOのエフェクトブロックをPITCH SHIFTブロックに送ることで実現しています。PITCH SHIFTにはわずかなマイナス方向のピッチシフトがかけられ、さらに高いフィードバックの内蔵ディレイ効果も備わっています。ピッチシフトはそのディレイのフィードバック経路内で行われるため、ピッチが下へ下へと螺旋状に落ち続けます。</p>\n<p>その後、大きなFDN REVERBブロックに送ることで、破滅の響きを永遠のものにします。</p>\n<p>楽観的すぎるサウンドにぴったりです！</p>\n<p>GHOST TRAILS - 漂うリピートと、宙に浮かぶ過去の残響の雲が、このPRESETに重く垂れ込めます。リピートを生むのはTAP DELAYで、不均等な間隔の4つのタップが2秒間にわたって配置されています。これらはGRANULATORブロックにサンプリングされ、その</p>"
+    },
+    {
+      "pageNum": 19,
+      "image": "/ryk-side-fx/pages/page-019.png",
+      "title": "Page 19",
+      "sectionName": null,
+      "content": "FreezeはネガティブのENVELOPE FOLLOWERでモジュレートされています。そのため、音が一定のレベルを下回るとFreezeがオンになります。また、RANDOM SOURCEがフリーズされた音の雲のMix Levelをモジュレートしています。GRANULATORは大きくて心地よいPLATE REVERBブロックに送られ、雰囲気を加えます。\n\n音の合間に隙間があるサウンドなら何にでも合い、その隙間からゴーストが姿を現します。\n\nHASSELL - このPRESETは、独自のサウンドのためにピッチシフターを多用した、偉大なる故トランペット奏者John Hassellへのトリビュートです。PITCH SHIFTブロックはピッチオフセットを-5と+7半音に設定し、ドライ信号とミックスすることで、4度と5度の平行ハーモニーを作ります。これをTAPE DELAYに送り、最後にPLATE REVERBでサウンドに夢のようなアンビエンスを加えます。\n\nゆったりとした、間のある音程のはっきりした音によく合います。\n\n8.1 LIST OF PRESETS\n\n- Anxious echo\n- Atari 2600\n- Bad Dream\n- Behind You\n- Berlin Drums\n- Big Reverb\n- Chorus\n- Chorus Big\n- Clk repeats\n- Clk repeats2\n- Close\n- Closer\n- Crystal meth\n- Crystals\n- Digifuzz Echo\n- Doom Verb\n- Floaters\n- Follow Echoes\n- Garage dirt\n- Ghost Trails\n- Glitch Space\n- Hall Large\n- Hassell\n- Inside Splash\n- Massive verb\n- Melancholica\n- Metal Funk\n- Minor intrigue\n- Nervous Rep\n- Oct_Space\n- Old Tape Echo\n- Phase Jerk\n- Phase Jump\n- Phase Soup\n- Phaser\n- Pitch Swirl\n- Plate Metal\n- Rep Slip\n- Reverse verb\n- Room Big\n- Room Tiny\n- Rymnd Scott\n- Spring Buzz\n- Spring Verb\n- Spring Verb1\n- Spring Verb2\n- Stereozer\n- Wet cave",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>FreezeはネガティブのENVELOPE FOLLOWERでモジュレートされています。そのため、音が一定のレベルを下回るとFreezeがオンになります。また、RANDOM SOURCEがフリーズされた音の雲のMix Levelをモジュレートしています。GRANULATORは大きくて心地よいPLATE REVERBブロックに送られ、雰囲気を加えます。</p>\n<p>音の合間に隙間があるサウンドなら何にでも合い、その隙間からゴーストが姿を現します。</p>\n<p>HASSELL - このPRESETは、独自のサウンドのためにピッチシフターを多用した、偉大なる故トランペット奏者John Hassellへのトリビュートです。PITCH SHIFTブロックはピッチオフセットを-5と+7半音に設定し、ドライ信号とミックスすることで、4度と5度の平行ハーモニーを作ります。これをTAPE DELAYに送り、最後にPLATE REVERBでサウンドに夢のようなアンビエンスを加えます。</p>\n<p>ゆったりとした、間のある音程のはっきりした音によく合います。</p>\n<p>8.1 LIST OF PRESETS</p>\n<ul>\n<li>Anxious echo</li>\n<li>Atari 2600</li>\n<li>Bad Dream</li>\n<li>Behind You</li>\n<li>Berlin Drums</li>\n<li>Big Reverb</li>\n<li>Chorus</li>\n<li>Chorus Big</li>\n<li>Clk repeats</li>\n<li>Clk repeats2</li>\n<li>Close</li>\n<li>Closer</li>\n<li>Crystal meth</li>\n<li>Crystals</li>\n<li>Digifuzz Echo</li>\n<li>Doom Verb</li>\n<li>Floaters</li>\n<li>Follow Echoes</li>\n<li>Garage dirt</li>\n<li>Ghost Trails</li>\n<li>Glitch Space</li>\n<li>Hall Large</li>\n<li>Hassell</li>\n<li>Inside Splash</li>\n<li>Massive verb</li>\n<li>Melancholica</li>\n<li>Metal Funk</li>\n<li>Minor intrigue</li>\n<li>Nervous Rep</li>\n<li>Oct_Space</li>\n<li>Old Tape Echo</li>\n<li>Phase Jerk</li>\n<li>Phase Jump</li>\n<li>Phase Soup</li>\n<li>Phaser</li>\n<li>Pitch Swirl</li>\n<li>Plate Metal</li>\n<li>Rep Slip</li>\n<li>Reverse verb</li>\n<li>Room Big</li>\n<li>Room Tiny</li>\n<li>Rymnd Scott</li>\n<li>Spring Buzz</li>\n<li>Spring Verb</li>\n<li>Spring Verb1</li>\n<li>Spring Verb2</li>\n<li>Stereozer</li>\n<li>Wet cave</li>\n</ul>"
+    },
+    {
+      "pageNum": 20,
+      "image": "/ryk-side-fx/pages/page-020.png",
+      "title": "Page 20",
+      "sectionName": null,
+      "content": "",
+      "hasContent": false,
+      "tags": [],
+      "contentHtml": ""
+    }
+  ]
+}
