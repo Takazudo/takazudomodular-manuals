@@ -1,0 +1,18 @@
+{
+  "title": "Looping Delay: Manual",
+  "brand": "4ms",
+  "productSlug": "4ms-looping-delay",
+  "updatedAt": "20261224",
+  "version": "1.0.0",
+  "totalPages": 20,
+  "contentPages": 20,
+  "lastUpdated": "2026-12-24T23:12:57.163Z",
+  "source": {
+    "filename": "LoopingDelay-manual-v1.0.pdf",
+    "processedAt": "2026-12-24T23:12:55.592Z",
+    "imageDPI": 300,
+    "imageFormat": "png"
+  },
+  "hasEnglish": true,
+  "searchIndexVersion": "12733ca84169b3faae2fe05efcfca29c6b768b9e"
+}

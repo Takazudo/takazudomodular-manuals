@@ -4,7 +4,7 @@
     "pageNum": 1,
     "title": "Page 1",
     "sectionName": null,
-    "body": "4ms Shuffling Clock Multiplier Eurorack Module ユーザーマニュアル v1.0.4 4ms Pedals http://www.4mspedals.com/scm.php 特長 8つの出力ジャックで、Multiply-by-1からMultiply-by-8まで対応 オプションのbreakout panelを使うと、最大Multiply-by-32まで対応 5系統のSlip／Shuffle／Skip付きclock出力（S3、S4、S5、S6、S8）。それぞれ入力clock周波数の倍数（順にx3、x4、x5、x6、x8）がベースです 3系統の一定clock出力（x1、x2、x8）。これらはSlip／Shuffle／Skipエフェクトの影響を受けません CV Rotateジャックで、全ジャックの倍率をシフト CV Slipにより、特定のビートの発音タイミングを時間的にずらします オプションのbreakout panel（別冊マニュアルを参照） CV Shuffleのジャックとノブで、CV",
+    "body": "4ms Shuffling Clock Multiplier Eurorackモジュール ユーザーマニュアル（2015年9月更新） PCB v1.2（2014年11月リリース） Firmware 1.0.4（2012年2月リリース） 4ms Pedals http://www.4mspedals.com/scm.php 主な機能 8つの出力jackで、1倍から8倍までのクロック逓倍 オプションのbreakout panel使用時は、最大32倍まで逓倍可能 Slip／Shuffle／Skipがかかる5系統のクロック出力（S3、S4、S5、S6、S8）。それぞれ入力クロック周波数の倍数（順にx3、x4、x5、x6、x8）が基準です Slip／Shuffle／Skipエフェクトの影響を受けない、3系統の安定したクロック出力（x1、x2、x8） すべてのjackの逓倍数をシフトするCV Rotate jack CV Slipにより、特定の拍のタイミングを前方の時間へずらします オプションのSCM Breakout panel（別冊マニュアルを参照） CV Shuffle",
     "url": "/4ms-scm/page/1"
   },
   {
@@ -12,7 +12,7 @@
     "pageNum": 2,
     "title": "Page 2",
     "sectionName": null,
-    "body": "Jumpers 背面には6つのJumperがあり、breakout boardを使用しない限り、通常はすべて装着しておきます。下側の3ピン（単独の1ピンと、2ピンの列）にはJumperを装着しません。6つのJumperは、追加機能（CV Shuffle、Skip、PWM、Fast、Faster）をデフォルトに設定します。Jumperを外すと、各設定が「フローティング」状態になり、ランダムに変化します。これらのピンに5Vを超える電圧、または0V未満の電圧を加えると、チップが恒久的に損傷するのでご注意ください。 Ground o o “7”: 0V=Normal, 5V=Faster Ground o o “8”: 0V=Normal, 5V=Fast 2.5V ref. o o “3”: 0-5V Pulse Width CV Ground o o “4”: 0-5V: Skip CV Ground o o “5”: 5V: Resync Trigger input Ground o o “6”: 0-5V: Shuffle CV (no pin) o +12/15V (mains",
+    "body": "操作 SCMは直前の2つのパルス間の時間を測定し、その値を使って出力jackのクロック信号の周波数を算出します。一定のクロックを入力すると、x1 jackからは同じ周波数の出力クロックが、x2 jackからは2倍の周波数のクロックが……そしてx8 jackからは8倍の周波数のクロックが出力されます。 SCMは直前の2つのパルス間の時間だけを記憶するため、2回「タップ」するだけで、そのテンポでずっと動作し続けます。SCMを別のクロックに同期させることが目的の場合、この「タップテンポ」方式にはどうしてもある程度のテンポのずれと人為的な誤差が生じます。そのため、テンポを同期させたいときは、可能であれば共通の入力クロックを使うことをおすすめします。SCMは、不規則な間隔で3.5Vの境界を横切る複雑な波形を含め、急速に変化するクロック信号にも対応できます。 x1、x2、x8の3つのjackは、常に入力クロックの倍数となる規則的なクロックパルスを出力します。これらのjackは、CV Slipやbreakout",
     "url": "/4ms-scm/page/2"
   },
   {
@@ -20,7 +20,7 @@
     "pageNum": 3,
     "title": "Page 3",
     "sectionName": null,
-    "body": "CV Slip Slipは、「n」拍ごとのビートを時間的にずらすエフェクトです。デフォルトでは「n」は2なので、1拍おき（2、4、6拍目…）が「遅れて」鳴ります（「n」の値はShuffleパラメーターで変更できます。このパラメーターはbreakout panelからのみコントロールできます）。 各ビートの遅れの量は、CV Slipで設定します。 CV Slipは0V～+5Vの範囲で動作します。0Vではずれがなく（0%）、5Vではずれが約90%になります。Slipが0Vのとき、「S」ジャックは通常の「x」ジャックと同じように動作します（つまり、ビートのSlip／Shuffleはありません）。Slipに小さなCVを加えると、1拍おきのビートが少し遅れて鳴ります。最大のCV（5V）を加えると、1拍おきのビートが次のビートの直前に鳴ります。 CV Slipに何も接続していない場合、ジャックは約2.5Vにノーマライズされます。これは50%のずれに相当し、1拍おきのビートが、本来の位置と次のビートの本来の位置とのほぼ中間で鳴ります。",
+    "body": "CV Shuffle、CV Skip、CV Pulse Width、4x Fast、Muteの使い方は、SCM Breakoutのマニュアルを参照してください Jumper 背面には6つのjumperがあり、breakout boardを使用する場合を除き、すべてのjumperを装着しておく必要があります。下側の4本のピンにはjumperを装着しません。これらはSCM Breakoutでのみ使用します。 Ground o o 0V=通常、5V=Faster Ground o o 0V=通常、5V=Fast 2V ref. o o 0-5V Pulse Width CV Ground o o 0-5V：Skip CV Ground o o 5V：Resync Trigger入力 Ground o o 0-5V：Shuffle CV （なし） o +12/15V（主電源） Slip CV o o Rotate CV Bus Clock（PCBバージョン1.2）",
     "url": "/4ms-scm/page/3"
   },
   {
@@ -28,7 +28,7 @@
     "pageNum": 4,
     "title": "Page 4",
     "sectionName": null,
-    "body": "initial pulse（最初のパルス） second pulse（2番目のパルス） （SCMが逓倍を開始します） third pulse（3番目のパルス） （最初の2つのパルスとタイミングが合っているため、テンポは変わりません） 4番目のパルスがない場合 直近2つの入力clockパルスの間隔が変わっていないため、SCMは同じテンポでclockを出力し続けます。 「5番目」のパルス 直近2つの入力clockパルスの間隔が2倍になったため、SCMはテンポを半分にします CLOCK IN x1 x2 x8 Slipなし（CV Slipジャックに0Vを入力）。Pulse Width 50%（デフォルト） 90% slip（CV Slipジャックに約5V）。Shuffleはデフォルト設定（1パルスおき）。Pulse Width 50%（デフォルト） S2 S3 S4 S5 S6 S7 S8 4ms Shuffling Clock Multiplier Slippageタイミング図",
+    "body": "4ms Shuffling Clock Multiplier Slippageのタイミング図 Slipなし（CV Slip jackに0Vを印加）。Pulse Width 50%（デフォルト） CLOCK IN、出力x1、x2、S3、S4、S5、S6、S7、S8、x8 最初のパルス 2番目のパルス（SCMが逓倍を開始） 3番目のパルス（最初の2つのパルスとタイミングが合っているため、テンポは変わりません） 4番目のパルスはありません！直近2つの入力クロックパルス間の時間が変わっていないため、SCMは同じテンポでクロックを出力し続けます。 「5番目」のパルス：直近2つの入力クロックパルス間の時間が2倍になったため、SCMはテンポを半分にします 90%のslip（CV Slip jackに約5V）。Shuffleはデフォルト設定（1パルスおき）。Pulse Width 50%（デフォルト） CLOCK IN、出力x1、x2、S2、S3、S4、S5、S6、S7、S8、x8",
     "url": "/4ms-scm/page/4"
   }
 ]

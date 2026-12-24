@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-24T23:13:13.612Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/4ms-lup/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "Listen Up\n（Listen FourおよびListen IO用のExpander）\n\n4ms Company\n\nUser Manual 1.0 – 2019年9月19日\n\nListen Upはパッシブ型のExpander moduleで、Listen IO、Listen Four、WAV Recorder moduleにステレオの1/4インチ（6.35mm）jackを追加します。ステレオjackは2ペアあり、各ペアは付属の3ピンケーブルでmoduleに接続します。両方のペアを同じmoduleに接続して1/4インチ（6.35mm）の入力または出力にすることも、2つのペアをそれぞれ別のmoduleに接続することもできます。このmoduleは電源を必要とせず、キットまたは完成品として入手できます。便宜上、上側のjackペアには「Left/Right In」、下側のペアには「Left/Right Out」と表示されていますが、どちらのペアも入力としても出力としても使用できます。\n\nListen Upの特長：\n\n- 2組のステレオペアとして配置された4つの1/4インチ（6.35mm）jack。\n\n- 各ステレオペアは、同じmoduleにも別々のmoduleにも接続できます。\n\n- 各ステレオペア（left/right）は双方向（入力または出力）です。\n\n- Left InおよびLeft Outのjackは、対応するRight jackに何もパッチしていない場合、TRSステレオになります。\n\n- 電源を使用しません。\n\n- 3ピンケーブルでホストmoduleに直接接続します。\n\n- 3ピンケーブル2本が付属します。\n\n- 4HP",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Listen Up\n（Listen FourおよびListen IO用のExpander）</p>\n<p>4ms Company</p>\n<p>User Manual 1.0 – 2019年9月19日</p>\n<p>Listen Upはパッシブ型のExpander moduleで、Listen IO、Listen Four、WAV Recorder moduleにステレオの1/4インチ（6.35mm）jackを追加します。ステレオjackは2ペアあり、各ペアは付属の3ピンケーブルでmoduleに接続します。両方のペアを同じmoduleに接続して1/4インチ（6.35mm）の入力または出力にすることも、2つのペアをそれぞれ別のmoduleに接続することもできます。このmoduleは電源を必要とせず、キットまたは完成品として入手できます。便宜上、上側のjackペアには「Left/Right In」、下側のペアには「Left/Right Out」と表示されていますが、どちらのペアも入力としても出力としても使用できます。</p>\n<p>Listen Upの特長：</p>\n<ul>\n<li>\n<p>2組のステレオペアとして配置された4つの1/4インチ（6.35mm）jack。</p>\n</li>\n<li>\n<p>各ステレオペアは、同じmoduleにも別々のmoduleにも接続できます。</p>\n</li>\n<li>\n<p>各ステレオペア（left/right）は双方向（入力または出力）です。</p>\n</li>\n<li>\n<p>Left InおよびLeft Outのjackは、対応するRight jackに何もパッチしていない場合、TRSステレオになります。</p>\n</li>\n<li>\n<p>電源を使用しません。</p>\n</li>\n<li>\n<p>3ピンケーブルでホストmoduleに直接接続します。</p>\n</li>\n<li>\n<p>3ピンケーブル2本が付属します。</p>\n</li>\n<li>\n<p>4HP</p>\n</li>\n</ul>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/4ms-lup/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Listen Upのセットアップ\n\n1. Eurorackシステムの電源を切ります。\n\n2. 付属の3ピンケーブルの1本を、Listen Up背面の3ピンコネクターのいずれかに接続します。\n\n3. ケーブルのもう一方の端を、メインmodule（Listen IO、Listen Four、またはWAV Recorder）背面の3ピンコネクターに接続します。ケーブルの両端で、同じ色の線が上側を向いていることを確認してください。\n\n4. Listen Upを（同じmoduleまたは別のmoduleの）もう1つの3ピンheaderにも接続する場合は、もう1本の付属3ピンケーブルを使い、前の2つの手順を繰り返します。\n\n5. 付属のネジを使い、Listen Upをケースのレールにしっかりと取り付けます。\n\n6. Eurorackシステムの電源を入れます。\n\nFAQ\n\n3ピンケーブルはどの向きで接続すればよいですか？\n\nどの色の線が上側でもかまいませんが、両端で揃えてください。写真の例では白い線が上側になっています。ケーブルの片側を逆にした場合（例：一方の端では白い線が上、もう一方の端では黒い線が上）でも、moduleは問題なく機能しますが、leftとrightのチャンネルが入れ替わります。\n\n私のListen IOまたはListen Four moduleにはheaderが2つ（またはそれ以上）ありますが、どれを使えばよいですか？\n\nListen IOとListen Fourには、INSおよびOUTSと表示されたheaderがあります。Listen Upを1/4インチの入力に使うか、出力に使うか（またはその両方か）に応じて、どちらか一方（または両方）を選んでください。\n\nLeft InとRight Inのjackを出力として使えますか？\n\nはい。Left OutとRight Outのjackを入力として使うこともできます。どちらのjackペアも双方向で、同一の仕様です。フェイスプレートの表示は一般的な使用例（ステレオ入力とステレオ出力）に合わせたものですが、どちらのペアもあらゆる信号に安全に使用できます。\n\nLeft In/Outのjackに「stereo」と表示されているのはなぜですか？\n\nListen UpでTRSステレオケーブルを使用する場合は、leftのjackに接続し、rightのjackには何も接続しないでください。right信号はTRSケーブルのringに、left信号はtipに現れます。\n\n2本のケーブル（left用とright用）を使ってステレオ信号を接続する場合は、Listen Upのleftとrightのjackにそれぞれ接続してください。jackはTS（モノラル）ケーブルとTRS（ステレオ）ケーブルに対応していますが、TRSステレオ機能はright jackがパッチされていない場合にのみ有効になります。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Listen Upのセットアップ</p>\n<ol>\n<li>\n<p>Eurorackシステムの電源を切ります。</p>\n</li>\n<li>\n<p>付属の3ピンケーブルの1本を、Listen Up背面の3ピンコネクターのいずれかに接続します。</p>\n</li>\n<li>\n<p>ケーブルのもう一方の端を、メインmodule（Listen IO、Listen Four、またはWAV Recorder）背面の3ピンコネクターに接続します。ケーブルの両端で、同じ色の線が上側を向いていることを確認してください。</p>\n</li>\n<li>\n<p>Listen Upを（同じmoduleまたは別のmoduleの）もう1つの3ピンheaderにも接続する場合は、もう1本の付属3ピンケーブルを使い、前の2つの手順を繰り返します。</p>\n</li>\n<li>\n<p>付属のネジを使い、Listen Upをケースのレールにしっかりと取り付けます。</p>\n</li>\n<li>\n<p>Eurorackシステムの電源を入れます。</p>\n</li>\n</ol>\n<p>FAQ</p>\n<p>3ピンケーブルはどの向きで接続すればよいですか？</p>\n<p>どの色の線が上側でもかまいませんが、両端で揃えてください。写真の例では白い線が上側になっています。ケーブルの片側を逆にした場合（例：一方の端では白い線が上、もう一方の端では黒い線が上）でも、moduleは問題なく機能しますが、leftとrightのチャンネルが入れ替わります。</p>\n<p>私のListen IOまたはListen Four moduleにはheaderが2つ（またはそれ以上）ありますが、どれを使えばよいですか？</p>\n<p>Listen IOとListen Fourには、INSおよびOUTSと表示されたheaderがあります。Listen Upを1/4インチの入力に使うか、出力に使うか（またはその両方か）に応じて、どちらか一方（または両方）を選んでください。</p>\n<p>Left InとRight Inのjackを出力として使えますか？</p>\n<p>はい。Left OutとRight Outのjackを入力として使うこともできます。どちらのjackペアも双方向で、同一の仕様です。フェイスプレートの表示は一般的な使用例（ステレオ入力とステレオ出力）に合わせたものですが、どちらのペアもあらゆる信号に安全に使用できます。</p>\n<p>Left In/Outのjackに「stereo」と表示されているのはなぜですか？</p>\n<p>Listen UpでTRSステレオケーブルを使用する場合は、leftのjackに接続し、rightのjackには何も接続しないでください。right信号はTRSケーブルのringに、left信号はtipに現れます。</p>\n<p>2本のケーブル（left用とright用）を使ってステレオ信号を接続する場合は、Listen Upのleftとrightのjackにそれぞれ接続してください。jackはTS（モノラル）ケーブルとTRS（ステレオ）ケーブルに対応していますが、TRSステレオ機能はright jackがパッチされていない場合にのみ有効になります。</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/4ms-lup/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "Listen IO v1.0を使用する\n\nListen IO moduleの背面を見て、お使いのバージョンを確認してください。バージョン1.0と1.0RC1は同じものです。バージョン1.1と1.2については次のセクションで説明します。\n\nListen IOバージョン1.0には、INSとOUTSの2つのheaderがあります。どちらのheaderも1/8インチ（3.5mm）のラインレベルjackに対応しています。Listen Upを接続すると、モジュラーシステムに1/4インチ（6.35mm）のラインレベル入出力を追加できます。通常は、Listen Upの上側のheaderをListen IOの上側のheaderに、Listen Upの下側のheaderをListen IOの下側のheaderに接続します（上の右側の写真を参照）。あるいは、一方のheaderのみを接続し、Listen Upのもう一方のheaderを別のmoduleに使うこともできます。\n\nListen UpをINS headerに接続すると、1/4インチ（6.35mm）jackはListen IO上半分のLine Inに接続されます。\n\nListen UpをOUTS headerに接続すると、1/4インチ（6.35mm）jackはListen IO下半分のLine Outに接続されます。\n\nListen IOのjackは、Listen Upの1/4インチ（6.35mm）jackといつでも同時に使用できます。信号は自動的にミックスおよび／または分岐されます。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Listen IO v1.0を使用する</p>\n<p>Listen IO moduleの背面を見て、お使いのバージョンを確認してください。バージョン1.0と1.0RC1は同じものです。バージョン1.1と1.2については次のセクションで説明します。</p>\n<p>Listen IOバージョン1.0には、INSとOUTSの2つのheaderがあります。どちらのheaderも1/8インチ（3.5mm）のラインレベルjackに対応しています。Listen Upを接続すると、モジュラーシステムに1/4インチ（6.35mm）のラインレベル入出力を追加できます。通常は、Listen Upの上側のheaderをListen IOの上側のheaderに、Listen Upの下側のheaderをListen IOの下側のheaderに接続します（上の右側の写真を参照）。あるいは、一方のheaderのみを接続し、Listen Upのもう一方のheaderを別のmoduleに使うこともできます。</p>\n<p>Listen UpをINS headerに接続すると、1/4インチ（6.35mm）jackはListen IO上半分のLine Inに接続されます。</p>\n<p>Listen UpをOUTS headerに接続すると、1/4インチ（6.35mm）jackはListen IO下半分のLine Outに接続されます。</p>\n<p>Listen IOのjackは、Listen Upの1/4インチ（6.35mm）jackといつでも同時に使用できます。信号は自動的にミックスおよび／または分岐されます。</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/4ms-lup/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "Listen IO v1.1以降を使用する\n\nListen IOバージョン1.1以降には4つのheaderがあります。上側にLINE INとMOD OUT、下側にMOD INとLINE OUTです。1台のListen Up moduleで、このうち2組を使用できます。（Listen Upが2台あれば、4つのheaderすべてを使用できます。）\n\nLINE IN headerは、Listen IO上半分のLine Inセクションに接続されています。ここにListen Upを接続すると、1/4インチ（6.35mm）のラインレベル入力が得られます。信号はListen IOによってモジュラーレベルに増幅され、Listen IOのMod Outの1/8インチ（3.5mm）jackから出力されます。\n\nMOD OUT headerは、Listen IO上半分のMod Outセクションに接続されています。ここにListen Upを接続すると、1/4インチ（6.35mm）のモジュラーレベル出力が得られます。これは、+/-12Vまたは+/-15Vの信号を入力する1/4インチjackを備えたモジュラーシンセサイザーに接続する場合に便利です。\n\nMOD IN headerは、Listen IO下半分のMod Inセクションに接続されています。ここにListen Upを接続すると、1/4インチ（6.35mm）のモジュラーレベル入力が得られます。これは、+/-12Vまたは+/-15Vの信号を出力する1/4インチjackを備えたモジュラーシンセサイザーから接続する場合に便利です。信号はListen IO moduleによって（下側のノブの位置に応じて）減衰され、Listen IOのLine Out jackから出力されます。\n\nLINE OUT headerは、Listen IO下半分のLine Outセクションに接続されています。ここにListen Upを接続すると、1/4インチ（6.35mm）のラインレベル出力が得られます。\n\nいずれの場合も、Listen Upのjackは、Listen IOのjackと同時に使用できます。信号は減衰されることなく、自動的にミックスおよび／または分岐されます。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Listen IO v1.1以降を使用する</p>\n<p>Listen IOバージョン1.1以降には4つのheaderがあります。上側にLINE INとMOD OUT、下側にMOD INとLINE OUTです。1台のListen Up moduleで、このうち2組を使用できます。（Listen Upが2台あれば、4つのheaderすべてを使用できます。）</p>\n<p>LINE IN headerは、Listen IO上半分のLine Inセクションに接続されています。ここにListen Upを接続すると、1/4インチ（6.35mm）のラインレベル入力が得られます。信号はListen IOによってモジュラーレベルに増幅され、Listen IOのMod Outの1/8インチ（3.5mm）jackから出力されます。</p>\n<p>MOD OUT headerは、Listen IO上半分のMod Outセクションに接続されています。ここにListen Upを接続すると、1/4インチ（6.35mm）のモジュラーレベル出力が得られます。これは、+/-12Vまたは+/-15Vの信号を入力する1/4インチjackを備えたモジュラーシンセサイザーに接続する場合に便利です。</p>\n<p>MOD IN headerは、Listen IO下半分のMod Inセクションに接続されています。ここにListen Upを接続すると、1/4インチ（6.35mm）のモジュラーレベル入力が得られます。これは、+/-12Vまたは+/-15Vの信号を出力する1/4インチjackを備えたモジュラーシンセサイザーから接続する場合に便利です。信号はListen IO moduleによって（下側のノブの位置に応じて）減衰され、Listen IOのLine Out jackから出力されます。</p>\n<p>LINE OUT headerは、Listen IO下半分のLine Outセクションに接続されています。ここにListen Upを接続すると、1/4インチ（6.35mm）のラインレベル出力が得られます。</p>\n<p>いずれの場合も、Listen Upのjackは、Listen IOのjackと同時に使用できます。信号は減衰されることなく、自動的にミックスおよび／または分岐されます。</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/4ms-lup/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "Listen Fourを使用する\n\nListen Fourには、INSとOUTSの2つのheaderがあります。\n\nListen UpをINS headerに接続すると、Listen Fourに5番目のチャンネルとして1/4インチ（6.35mm）の入力が追加されます。Listen Fourの他の4チャンネルは通常どおり使用できます。Listen Upから入力される信号には、Main Levelノブとヘッドフォンレベルノブ以外のレベル調整はありません。\n\nListen UpをOUTS headerに接続すると、Listen Fourに1/4インチ（6.35mm）のメイン出力が追加されます。出力の音量はListen FourのMain Levelノブで調整します。なお、Listen UpのLeft Out jackはTRSケーブルでステレオ信号を扱えますが、バランス信号は出力しません。バランス仕様の1/4インチ（6.35mm）ステレオ信号を使用するには、Listen Four Quarters moduleをおすすめします。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Listen Fourを使用する</p>\n<p>Listen Fourには、INSとOUTSの2つのheaderがあります。</p>\n<p>Listen UpをINS headerに接続すると、Listen Fourに5番目のチャンネルとして1/4インチ（6.35mm）の入力が追加されます。Listen Fourの他の4チャンネルは通常どおり使用できます。Listen Upから入力される信号には、Main Levelノブとヘッドフォンレベルノブ以外のレベル調整はありません。</p>\n<p>Listen UpをOUTS headerに接続すると、Listen Fourに1/4インチ（6.35mm）のメイン出力が追加されます。出力の音量はListen FourのMain Levelノブで調整します。なお、Listen UpのLeft Out jackはTRSケーブルでステレオ信号を扱えますが、バランス信号は出力しません。バランス仕様の1/4インチ（6.35mm）ステレオ信号を使用するには、Listen Four Quarters moduleをおすすめします。</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/4ms-lup/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "WAV Recorderを使用する\n\nWAV Recorderには3ピンheaderが1つあり、WAV Recorderの入力jackに接続されています。WAV Recorderのnormalization jumperは取り外す必要があります（WAV Recorder User Manualを参照してください）。Listen UpをWAV Recorderに接続すると、1/4インチ（6.35mm）ケーブルから直接録音できます。なお、1/4インチケーブルでラインレベル信号を使用する場合は、WAV RecorderのGainノブを最大に設定してください。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>WAV Recorderを使用する</p>\n<p>WAV Recorderには3ピンheaderが1つあり、WAV Recorderの入力jackに接続されています。WAV Recorderのnormalization jumperは取り外す必要があります（WAV Recorder User Manualを参照してください）。Listen UpをWAV Recorderに接続すると、1/4インチ（6.35mm）ケーブルから直接録音できます。なお、1/4インチケーブルでラインレベル信号を使用する場合は、WAV RecorderのGainノブを最大に設定してください。</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/4ms-lup/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "電気的・機械的仕様\n\n- 4HP Eurorackフォーマットのmodule。\n\n- 最大奥行き0.94インチ（23.8mm）。\n\n- パッシブmoduleのため、電源は不要です。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>電気的・機械的仕様</p>\n<ul>\n<li>\n<p>4HP Eurorackフォーマットのmodule。</p>\n</li>\n<li>\n<p>最大奥行き0.94インチ（23.8mm）。</p>\n</li>\n<li>\n<p>パッシブmoduleのため、電源は不要です。</p>\n</li>\n</ul>"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "Catalyst Controller 4ms Company ユーザーマニュアル 1.3 — 2024年7月1日 Scenes、Copy、Morph、Add、Bank、Fine、Play、Trig、Reset、CV Catalyst Controller 2 1 3 8 6 4 5 7 Quantize (Gate) Pathway Classic A B Random、Range、Clock Div、Delete、Rec、Shift Scene Mode、Slew、Slew Curve",
+    "url": "/4ms-catcon/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "目次 概要 4 クイック解説 5 Channels 5 Knobs 5 Crossfader 5 Scenes 5 Channels 6 PathwayとScene 7 Scenes 7 Pathway 7 Sceneの追加 8 Sceneの置き換え 9 Sceneの削除 9 Sceneのラッチ 10 Banks 11 Channelモード：CV、Gate、クオンタイズ 12 CVモード 12 Gateモード 13 オートメーション 14 CVクロスフェード 14 Slew 14 モーションの録音 15 外部クロックとの録音の同期 16 パラメーター 17",
+    "url": "/4ms-catcon/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "Morph 17 Range 17 Clock Divider 18 Random 19 Sceneボタンのモード 20 Momentaryモード 20 Blindモード 20 Latchモード（ファームウェアv1.3の新機能） 21 Classic Bank 21 その他の機能 23 コピー/ペースト 23 Sceneのクリア 24 カラーパレット（ファームウェアv1.3の新機能） 24 Catalyst Sequencerへの変更 25 ファームウェアアップデート 25 ファームウェアバージョン 27 技術仕様 28",
+    "url": "/4ms-catcon/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "概要 Catalyst Controllerは、8系統の高精度CV出力と、Scene間をモーフィングするためのレスポンスの良いクロスフェーダーを備えたマクロコントローラーです。 8系統の出力チャンネル。それぞれCVまたはGateに設定できます Sceneを最大64 SceneのPathwayに並べられます スムーズでレスポンスの良いクロスフェーダーが、Pathwayに沿ってSceneからSceneへモーフィングします Slew（ラグ）を設定して、Sceneが変化する速さを制限できます 出力ごとにMorphの時間を調整できます 外部CVでクロスフェードをコントロールできます CVとクロスフェーダーの動きを最大10秒間録音・再生できます CV出力は最大-5V～+10Vに設定することも、+/-5V、+5V、+3V、+1Vに制限することもできます CV出力はクオンタイズなし（1mV未満の分解能）にすることも、一般的なスケールにクオンタイズすることもできます チャンネルの値/Gateのランダム化 Sceneのコピー/ペースト Classic",
+    "url": "/4ms-catcon/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "クイック解説 Channels 8系統の出力チャンネルがあり、それぞれにCV出力ジャックがあります。 Knobs ノブは、アクティブなSceneにおける各ジャックの出力レベルをコントロールします。Fineを押しながら回すと、小さな幅で変更できます。 Crossfader クロスフェーダーは、「Pathway」（7ページ参照）に沿って、SceneからSceneへ出力をフェードします。 Scenes Sceneは、8チャンネルすべての出力レベルのスナップショットです。アクティブなSceneのSceneボタンが点灯し、その値が出力ジャックに現れます。2つのSceneボタンが点灯している場合は両方がアクティブで、出力はその2つのSceneのクロスフェードになります。クロスフェーダーを動かすか、CVを入力すると、このクロスフェードが変化します。Sceneボタンを押し続けると、そのSceneがアクティブになります。 Scenes、Shift、Clock Div、Random、Range、Copy、Morph、Delete、Add、Bank、Rec、Fine、Play、Trig、Reset、CV",
+    "url": "/4ms-catcon/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "Channels 8つのチャンネルにはそれぞれ、出力ジャックとノブがあります。デフォルトでは、すべてのチャンネルがCVを出力します（Channelモード、12ページ参照）。 CVを出力する場合、ノブを回すとジャックの出力レベルが調整されます。ノブは色と明るさが変化し、ジャックに出ているレベルを示します。青は正の電圧、赤は負の電圧、消灯は0ボルトです。電圧が0から離れるほど、ライトは明るくなります。ノブで設定したレベルは、アクティブなSceneに保存されます。2つのScene間をクロスフェードしている場合は、両方のSceneのレベルが変更されます。 ノブを1クリック回すごとに、レベルは半音、つまり約83mV変化します。Fineを押しながらノブを回すと、レベルは4セント、つまり約4mV変化します。FineとMorphを押しながら回すと、レベルは1クリックごとにオクターブ、つまり1.00V単位で変化します。",
+    "url": "/4ms-catcon/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "PathwayとScene Scenes Sceneは、各チャンネルの出力レベルのスナップショットです。Catalyst Controllerの出力をモジュラーパッチのさまざまな場所に接続している場合、Sceneは「プリセット」、つまりパッチ内の特定のサウンドと考えることができます。 点灯しているSceneボタンは、どのSceneがアクティブかを示します。複数のSceneボタンが点灯している場合、チャンネル出力はその2つのSceneのクロスフェードになり、ミックス内での各Sceneの割合は、それぞれの明るさで表されます。 通常、Sceneボタンを押すと、ボタンを押し続けている間、チャンネルはそのSceneを出力します。どのSceneボタンも押していないときは、現在のPathway上でクロスフェーダーが選択しているSceneまたはSceneのミックスが出力されます。 ボタンにはほかに、BlindモードとLatchモードという2つのモードもあります。これらを使うと、出力を変えずにSceneを表示・編集したり、ボタンを押し続けずにSceneを切り替えたりできます。20ページのSceneボタン",
+    "url": "/4ms-catcon/page/7"
+  },
+  {
+    "id": "8",
+    "pageNum": 8,
+    "title": "Page 8",
+    "sectionName": null,
+    "body": "Sceneの追加 Sceneは常にpathway上で等間隔に配置されます。Sceneを追加するには、スライダーを既存の2つのSceneの間の任意の位置に動かし、Addボタンを長押しします。2つのSceneのライトが点灯するはずです。クロスフェーダーがどちらのSceneにどれだけ近くても、新しいSceneはこの2つのSceneのちょうど中間に追加されます。Addを押したときにSceneのライトが1つしか点灯しない場合は、両方のライトが点灯するまで、クロスフェーダーを隣のSceneの方向へ少しずつ動かしてください。例えば、デフォルトのpathway（1 -> 8）の状態で、クロスフェーダーをpathwayの中央（またはScene 1と8の間の任意の位置）に動かし、Add + Scene 2を押すと、新しいpathwayは1->2->8になります。 Addボタンを長押しすると、いくつかのノブが緑色に変わります。緑色のノブの数は、現在pathwayに含まれているSceneの数を示します。Sceneを追加し続けて8つを超えると、ノブの色が変わります。Scene",
+    "url": "/4ms-catcon/page/8"
+  },
+  {
+    "id": "9",
+    "pageNum": 9,
+    "title": "Page 9",
+    "sectionName": null,
+    "body": "Sceneの置き換え あるSceneを別のSceneに置き換えたい場合は、クロスフェーダーをそのSceneの位置に動かし、Addを押したまま新しいSceneボタンをタップします。Addボタンを押している間、点灯するSceneボタンは1つだけでなければなりません。2つのライトが点灯している場合は、ライトが1つだけになるまで、クロスフェーダーをどちらか一方のSceneの位置に近づけてください。点灯しているSceneが、置き換えられるSceneです。 先ほどの例の続きで、クロスフェーダーを右端（Scene 8が配置されている位置）まで動かし、Add + Scene 5を押すと、Scene 8はScene 5に置き換えられます。pathwayは1->2->3->4->5になります。 Sceneを置き換えた後もAddボタンを押し続けると、置き換えたSceneの後にさらにSceneを追加できます。つまり、先ほどの例でScene 5をタップした後もAddを押し続け、Scene 1、続けてScene",
+    "url": "/4ms-catcon/page/9"
+  },
+  {
+    "id": "10",
+    "pageNum": 10,
+    "title": "Page 10",
+    "sectionName": null,
+    "body": "Sceneのラッチ 通常、Sceneボタンを押すと、ボタンを押し続けている間だけそのSceneにジャンプします。ファームウェアv1.3からは、Latch Modeという新しいモードが追加され、ボタンを離した後もSceneをアクティブなまま保持できます。詳細は20ページのScene Button Modesを参照してください。モードを変更せずにSceneをラッチする方法もあります。Replace Scene機能を使うと、Sceneボタンを離した後もSceneをアクティブなままにできます。前述のとおり、Replace SceneはスライダーがいずれかのSceneのちょうど上に位置している場合にのみ機能します。この方法を試す簡単なやり方は、まずスライダーを右端または左端まで動かし、次にAdd + Sceneを押して新しいSceneをラッチすることです。なお、CVを入力したり、録音したモーションを再生したりすると、ラッチしたSceneは上書きされます。",
+    "url": "/4ms-catcon/page/10"
+  },
+  {
+    "id": "11",
+    "pageNum": 11,
+    "title": "Page 11",
+    "sectionName": null,
+    "body": "Bank 通常のBankは8つあり、それぞれに8つのSceneがあります。また、Classic Bankと呼ばれる特別な9番目のBankもあります（21ページ参照）。現在どのBankにいるかは、Bankボタンを長押しして、白いSceneボタンのうちどれが点灯しているかを見ることで確認できます。Classic Bankの場合は、Playボタンが点灯します。 Bankを押したままSceneボタンまたはPlayボタンを押すと、別のBankが選択されます。 各Bankには独自のpathwayがあるため、Bankを切り替えると、そのBankのpathwayが読み込まれます。pathway内のSceneはすべて、そのpathwayのBankに属している必要があります。別のBankのSceneを使いたい場合は、現在のBankにコピー＆ペーストできます（23ページのCopy/Pasteを参照）。 Scenes Shift Clock Div Random Range Copy Morph Delete Add Bank Rec Fine Play Catalyst Controller",
+    "url": "/4ms-catcon/page/11"
+  },
+  {
+    "id": "12",
+    "pageNum": 12,
+    "title": "Page 12",
+    "sectionName": null,
+    "body": "Channel Mode：CV、Gate、クオンタイズ 8つのChannelはそれぞれ、CVまたはGateを出力するように設定できます。 CV Mode デフォルトでは、各ChannelはスケールへのクオンタイズなしでCVを出力します。ノブは、正の電圧では青、負の電圧では赤に点灯し、0ボルトでは消灯します。電圧がゼロから離れるほど、色は明るくなります。正の最大電圧は+10V、負の最大電圧は-5Vです。ノブを1クリック回すごとに、出力は半音（約83mV、1/12ボルト）変化します。Fineを押しながらノブを回すと、電圧は4セント（約4mV）ずつ変化します。FineとMorphを押しながら回すと、オクターブ単位（1クリックあたり1.00V）で電圧を調整できます。 CVクオンタイズ Bank/Quantizeを長押しすると、すべてのノブのライトが（デフォルトでは）薄いグレーに変わります。この色はクオンタイズなしを示します。 Bank/Quantizeボタンを押したままノブを回すと、そのChannelに別のスケールを選択できます。ノブの色は次のように変化します。 薄いグレー =",
+    "url": "/4ms-catcon/page/12"
+  },
+  {
+    "id": "13",
+    "pageNum": 13,
+    "title": "Page 13",
+    "sectionName": null,
+    "body": "ファームウェアv1.3からは、8つのカスタムスケールスロットがあります。空のカスタムスケールスロットは、ノブを回しても表示されません。カスタムスケールはSequencerモードからのみ作成できます（26ページ参照）。作成手順は、Catalyst SequencerマニュアルのCustom Scalesセクションで説明されています。 Gate Mode Bank/Quantizeを押しながら、ノブが緑色になるまで回すと、そのChannelをCVの代わりにGateを出力するように設定できます。 Gate ModeのChannelのノブを調整すると、パルス幅が変わります。ノブのライトが消灯している場合、そのSceneではGateは出力されません。ノブを上げていくと、Gateのパルス幅が長くなり、ライトは暗い緑から明るい緑へ、さらに明るい白みがかった青へと変化します。パルス幅は、最も暗い緑で2ms、最も明るい緑で500msです。明るい白みがかった青の設定では、そのSceneがアクティブな間、Gateは常にHighになります。",
+    "url": "/4ms-catcon/page/13"
+  },
+  {
+    "id": "14",
+    "pageNum": 14,
+    "title": "Page 14",
+    "sectionName": null,
+    "body": "Gateを持つSceneからクロスフェードが始まるたびに、Gateが発生します。 オートメーション CVクロスフェード CVジャックにCVを入力すると、クロスフェーダーを手で動かすのと同じ効果が得られます。CVジャックは0V～+5Vの電圧を受け付けます。0Vでpathwayの最初のScene、5Vで最後のSceneが選択され、その間の電圧ではpathwayに沿ってクロスフェードします。CVで設定されたpathway上の位置は、クロスフェーダーで設定された位置に加算されるため、両方を同時に使用できます。最終的な位置が最後のSceneを超える場合（例えば、4VのCVを入力し、クロスフェーダーが右に75%の位置にある場合）、pathwayが円環状であるかのように、位置は終わりから先頭へと回り込みます。 Slew Slewは、クロスフェーダーやCVの動きに「摩擦」や「遅れ」を加えます。デフォルトではSlewはかかっていないため、pathway上の位置はクロスフェーダーとCVに完全に追従します。Slewを加えると、クロスフェーダーやCVがすばやく変化しても、pathwayはゆっくりと変化します。",
+    "url": "/4ms-catcon/page/14"
+  },
+  {
+    "id": "15",
+    "pageNum": 15,
+    "title": "Page 15",
+    "sectionName": null,
+    "body": "Slewを調節できます。Slewを上げていくと、ノブがピンク色に変わり始めます。Slewが少量の場合、効果はほとんど分かりません。Slewを上げていくと、クロスフェーダーを一方の端からもう一方へ素早く動かしても、クロスフェーダーをゆっくり一定の速さで動かしたかのように、pathwayがゆっくりとクロスフェードするのが分かります。最大設定では、クロスフェーダーを一方の端からもう一方へ素早く移動した場合、pathwayを通過するのに約4分かかります。 Shift + Fineを押しながらノブを回すと、Slewをより細かい量で調節できます。 ファームウェアv1.3の新機能：Sceneボタンを押してシーンを切り替える際にも、Slewが適用されます。 高度な機能として、Slewのレスポンスカーブをリニアとエクスポネンシャルの間で変更できます（図を参照）。Shiftを押しながらChannel 5のノブを回すと、Slewのカーブを調節できます。ノブはリニアでは白、エクスポネンシャルでは黄色に点灯します。 モーションの録音",
+    "url": "/4ms-catcon/page/15"
+  },
+  {
+    "id": "16",
+    "pageNum": 16,
+    "title": "Page 16",
+    "sectionName": null,
+    "body": "（各Sceneボタンは約1.25秒を表します）。 完了したら、もう一度Playを押すか、Trigジャックに再びトリガーを入力します。録音内容はすぐに一度再生されます。 保存した録音は、Playボタンをタップすればいつでも再生できます。モジュールは、録音時と同じようにクロスフェーダーを動かしている（またはCVを入力している）かのように動作します。 誤って録音待機状態にした場合は、Shiftを押しながらもう一度Playをタップすると解除できます。 なお、pathway、バンク、Slewに関係なく、クロスフェーダーとCVの生の動きがそのまま録音されます。そのため、モーションを録音してから任意のpathwayやバンクで再生したり、再生中にSlewを調節して異なる効果を得たりすることもできます。 録音を外部クロックに同期する 外部トリガーを使ってモーションを録音・再生するのは、録音をクロックに同期させる優れた方法です。一定のクロックをTrigジャックに入力し、クロックディバイダー（18ページを参照）を使って録音の長さをビート数で設定できます。",
+    "url": "/4ms-catcon/page/16"
+  },
+  {
+    "id": "17",
+    "pageNum": 17,
+    "title": "Page 17",
+    "sectionName": null,
+    "body": "パラメーター Morph Morphは、チャンネルがpathwayに沿って移動するときのクロスフェードの仕方を制御します。Morphを最大にすると、すべてのチャンネルで滑らかに遷移します。Morphが最小またはゼロの場合、pathwayに沿ってシーンがクロスフェードされると、チャンネルの値は次の値へジャンプします。 Morphを調節するには、Morphボタンを押しながらチャンネルのノブを回します。デフォルトではMorphは100%で、ノブは赤く点灯します。ノブを下げてMorphを減らすと、ノブは白くなります。 Range ShiftとMorph/Rangeを押しながらチャンネルのノブを回すと、そのチャンネルで許可される電圧レンジが変わります。最初にShift + Morph/Rangeを押すと、ノブのライトの色が変わり、各チャンネルのレンジを示します。デフォルトでは、フルレンジ（-5V〜+10V）を示す濃い青色になります。ノブの最初の1クリックでは、変更を加えずに、対応するチャンネルの現在のレンジがグラフィカルに表示されます。ライトは明るいか暗いかのいずれかで、明るいライトは1つにつき",
+    "url": "/4ms-catcon/page/17"
+  },
+  {
+    "id": "18",
+    "pageNum": 18,
+    "title": "Page 18",
+    "sectionName": null,
+    "body": "中央より左側に表示されます。その他の色はすべて正の電圧を表し、常に中央の右側に表示されます。下の図を参照してください。 最初にShift + Morph/Rangeを押したときのノブの色は、正の値を示すライトの色と一致します。 Clock Divider Shiftを押しながらChannel 6（Clock Div.）のノブを回すと、Trigジャックのクロック分周数を設定できます。これは録音機能と連携します。15ページを参照してください。 Shiftを押しながらノブを回すと、ライトがクロックディバイダーの値を示します。ノブの最初の1クリックでは、値を変更せずに現在の値が表示されます。 Scene 1のみが点灯している場合は、青く点灯しているノブがクロックディバイダーの値（1〜8）を示します。Scene 1とScene 2が点灯している場合、ノブは9〜16のクロックディバイダー値を表します。Scene 1、2、3が点灯している場合、ノブが表すクロックディバイダー値は -5V〜+10V -5V〜+5V 0V〜+10V 0V〜+5V 0V〜+3V 0V〜+1V",
+    "url": "/4ms-catcon/page/18"
+  },
+  {
+    "id": "19",
+    "pageNum": 19,
+    "title": "Page 19",
+    "sectionName": null,
+    "body": "17〜24になります。このパターンは、すべてのSceneボタンが点灯し、ノブが57〜64のクロックディバイダー値を表すまで続きます。その後もノブを回し続けると、同じ過程が最初から繰り返されますが、ノブはピンク色になり、クロックディバイダー値は65から128までカウントアップします。次に、129〜192ではノブがグレーになり、最後に193〜256ではオレンジになります。 Random ShiftとSceneボタンを押しながらChannel 8のノブ（Random）を回すと、選択したシーンの全チャンネルにランダムな値が加えられます。各チャンネルの値は、ランダムな量だけ上下にシフトします。ノブを上げると、値が変化できる最大量が増えます。ノブは赤く点灯し、最大値に近づくにつれて明るくなります。ノブを1クリックするごとに、範囲が1半音ずつ広がります。 すべてのランダム値のセットは再シード（re-seed）できます。つまり、ランダム値そのものを変更できます。これには、FineとShiftを押しながらRandomを回します。すべてのシーンのすべてのランダム値が変更されます。",
+    "url": "/4ms-catcon/page/19"
+  },
+  {
+    "id": "20",
+    "pageNum": 20,
+    "title": "Page 20",
+    "sectionName": null,
+    "body": "Sceneボタンのモード Sceneボタンを押したときの動作を決めるモードは、Momentary Mode、Blind Mode、Latch Modeの3つです。ボタンモードを変更するには、Shiftボタンを押しながらChannel 1のノブを回します。ノブの色がScene Button Modeを示します。 赤：Blind Mode 緑：Momentary Mode（デフォルト） 青：Latch Mode Momentary Mode Sceneボタンを押すと、ボタンを押している間だけそのシーンがアクティブになります。エンコーダーのライトはシーンの値を表示し、出力ジャックが更新されます。Slewが有効な場合、出力ジャックは現在の値からシーンの値へフェードします。Sceneボタンを放すと、前のシーンへジャンプします（Slewが有効な場合はフェードします）。 Blind Mode 出力に影響を与えずにシーンの値を設定したい場合は、Blind",
+    "url": "/4ms-catcon/page/20"
+  },
+  {
+    "id": "21",
+    "pageNum": 21,
+    "title": "Page 21",
+    "sectionName": null,
+    "body": "これは、シーンを設定してそこへクロスフェードし、次に別のシーンを設定してそこへクロスフェードする、というワークフローに便利です。このワークフローは、後述するClassic Bankと相性が良いです。 Latch Mode（ファームウェアv1.3の新機能） Latch Modeでは、Sceneボタンを押すとそのシーンがアクティブになり、ボタンを放した後もアクティブのまま保持されます。このモードでは、クロスフェーダーとCVジャックは機能せず、Pathwayという概念もありません。Slewが有効な場合、出力は現在の値から選択したシーンへフェードします（14ページを参照）。 Classic Bank Catalyst Controllerには8つの通常バンク（11ページを参照）に加えて、Classic Bankと呼ばれる特別な性質を持つ9番目のバンクがあります。このバンクは、pathway上に常にちょうど2つのシーンがあるという点で、Emblematic SystemsのクラシックなCatalyst モジュールに近い動作をします。 Classic",
+    "url": "/4ms-catcon/page/21"
+  },
+  {
+    "id": "22",
+    "pageNum": 22,
+    "title": "Page 22",
+    "sectionName": null,
+    "body": "クロスフェーダーが左側のとき）と Scene B（クロスフェーダーが右側のときにアクセス）です。Scene A を置き換えるには、Morph ボタンを押しながら Scene ボタンをタップします。Scene B を置き換えるには、Add ボタンを押しながら Scene ボタンをタップします。 通常のバンクとは異なり、Classic Bank は2つの Scene（A と B）のみで構成されるため、そのパスウェイに Scene を追加、削除、挿入することはできません。 Classic Bank は、パッチ内のあるプリセット「サウンド」から別のサウンドへ移行したいというワークフローに適しています。最初の Scene を Scene A に、2番目の Scene を Scene B に入れ、クロスフェーダーを左端にした状態で開始します。移行の準備ができたら、右へクロスフェードします。次に別のサウンドへ移行したくなったら、Scene A を次の Scene に置き換えて、左へクロスフェードします。このように、移行のたびにクロスフェード先の新しい Scene",
+    "url": "/4ms-catcon/page/22"
+  },
+  {
+    "id": "23",
+    "pageNum": 23,
+    "title": "Page 23",
+    "sectionName": null,
+    "body": "その他の機能 コピー／ペースト Scene のデータをコピーして、別の Scene にペーストできます。Scene データには、8つのチャンネル値と、その Scene の Random 量が含まれます。Scene が Random 機能を使用している場合は、ランダム化前の値と、Shift + Scene + Random で設定した Random レンジ値のみがコピーされることに注意してください（19ページを参照）。ペーストすると、新しい Scene のランダム値は異なるものになります。 Scene のコピーとペーストは、Copy ボタンと Scene ボタンを決まった順序で押して行います。ページをコピーするには、まず Scene ボタンを押さえ、次に（Scene を押したまま）Copy をタップします。Scene ボタンが点滅して、コピーを確認できます。 別の Scene に上書きペーストするには、まず Copy ボタンを押さえ、次に上書きしたい Scene の Scene ボタンをタップします。Scene",
+    "url": "/4ms-catcon/page/23"
+  },
+  {
+    "id": "24",
+    "pageNum": 24,
+    "title": "Page 24",
+    "sectionName": null,
+    "body": "保存 すべてのデータ（バンク、Scene、モード、設定）を保存するには、まず Bank を押さえ、次に Morph を約1秒間長押しします。ライトが点滅したら、ボタンを離してかまいません。次回の電源投入時に、すべてが読み込まれます。 Scene のクリア Scene のすべてのチャンネル値をクリアするには、Shift と Play を3秒間押し続けます。すべての Scene ライトが点滅したら、ボタンを離します。Scene ボタンをタップすると、そのデータがクリアされます。この操作では、その Scene に設定した Random 量もクリアされます。 カラーパレット（ファームウェア v1.3 の新機能） デフォルトでは、負の電圧は赤、正の電圧は青で表示され、どちらの色も明るさが電圧の大きさを示します。Bank/Quantize をライトが変化するまで4秒間押し続けると、カラーパレットを全体設定として変更できます。チャンネル1のエンコーダーがグレーで点滅します。これを回すと、4種類のパレットから1つを選択できます。他の7つのエンコーダーには、そのパレットの色の例が表示されます。",
+    "url": "/4ms-catcon/page/24"
+  },
+  {
+    "id": "25",
+    "pageNum": 25,
+    "title": "Page 25",
+    "sectionName": null,
+    "body": "Catalyst Sequencer への切り替え Catalyst Controller と Catalyst Sequencer は、フェイスプレートが異なる同一のモジュールです。フェイスプレート自体は両面仕様で、片面に Sequencer のアートワーク、もう片面に Controller のアートワークがあります。Play + Copy + Morph（左側の3つのボタン）を押さえると、Catalyst Controller を Catalyst Sequencer に切り替えられます。ライトが高速で点滅し、controller モードになります。 元に戻すには、右側の3つのボタン Shift + Add + Bank を押さえます。 ユニットを常に Sequencer として起動させたい場合は、左側の3つのボタンを押さえながら電源を入れます。同様に、右側の3つのボタンを押さえると、Controller として起動する状態に戻せます。 ファームウェアアップデート ファームウェアをアップデートするには、電源を切ってから、Copy と Shift を押さえながら再び電源を入れます。",
+    "url": "/4ms-catcon/page/25"
+  },
+  {
+    "id": "26",
+    "pageNum": 26,
+    "title": "Page 26",
+    "sectionName": null,
+    "body": "完了すると、チェイスアニメーション（各ボタンのライトが順番に1つずつ点灯）が表示されます。このアニメーションが表示されない場合は、アップデートに失敗しています。 それ以外の場合は、電源を入れ直すと新しいファームウェアを使用できます。",
+    "url": "/4ms-catcon/page/26"
+  },
+  {
+    "id": "27",
+    "pageNum": 27,
+    "title": "Page 27",
+    "sectionName": null,
+    "body": "ファームウェアバージョン 起動時には、ノブのライトがカラーパターンを表示し、Page ボタンのライトがファームウェアバージョンを示します。 ファームウェアバージョン 1.0：1番目の Page ボタンが一瞬点灯し、アニメーションの途中で消灯します。 ファームウェアバージョン 1.1：ノブのアニメーション中、1番目の Page ボタンがずっと点灯します。 ファームウェアバージョン 1.2：1番目の Page ボタンが一瞬点灯し、続いて2番目の Page ボタンが点灯します。 ファームウェアバージョン 1.3：1番目の Page ボタンが一瞬点灯し、続いて3番目の Page ボタンが点灯します。",
+    "url": "/4ms-catcon/page/27"
+  },
+  {
+    "id": "28",
+    "pageNum": 28,
+    "title": "Page 28",
+    "sectionName": null,
+    "body": "技術仕様 出力 レンジ：< -4.950V ～ > +9.950V 精度： キャリブレーション後：全レンジで +/-0.5mV 未キャリブレーション：全レンジで +/-12mV 分解能： Fine を使わずノブを使用：ノブ1クリックあたり 83.3mV ノブと Fine ボタンを使用：ノブ1クリックあたり 3.3mV 補間時（Morph、Glide、Slew）：0.46mV 温度ドリフト：2ppm/°C 出力更新レート：4kHz 入力 CV ジャック： レンジ：0V ～ +5V 精度：1.2mV（4096ポイント） Slider：精度：4096ポイント Reset ジャック：未使用 Clock In/Trig ジャック：しきい値 = 0.7V 電源 +12V：最大 60mA -12V：最大 25mA +5V は未使用",
+    "url": "/4ms-catcon/page/28"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "title": "Sampler: Manual",
+  "brand": "4ms",
+  "productSlug": "4ms-sampler",
+  "updatedAt": "20261224",
+  "version": "1.0.0",
+  "totalPages": 20,
+  "contentPages": 20,
+  "lastUpdated": "2026-12-24T23:12:54.167Z",
+  "source": {
+    "filename": "Sampler-manual-v2.0.pdf",
+    "processedAt": "2026-12-24T23:12:52.477Z",
+    "imageDPI": 300,
+    "imageFormat": "png"
+  },
+  "hasEnglish": true,
+  "searchIndexVersion": "a39f4ac7fd8c51c8e5e50ce443d780242c722183"
+}

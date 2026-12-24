@@ -1,0 +1,18 @@
+{
+  "title": "Quad Clock Distributor: Manual",
+  "brand": "4ms",
+  "productSlug": "quad-clock-distributor",
+  "updatedAt": "20261224",
+  "version": "1.0.0",
+  "totalPages": 8,
+  "contentPages": 8,
+  "lastUpdated": "2026-12-24T23:16:57.757Z",
+  "source": {
+    "filename": "QCD-manual-v2.pdf",
+    "processedAt": "2026-12-24T23:16:57.230Z",
+    "imageDPI": 300,
+    "imageFormat": "png"
+  },
+  "hasEnglish": true,
+  "searchIndexVersion": "c3d2704739ec9ce8697a2fb7c979abd7e77cf893"
+}
