@@ -1,0 +1,18 @@
+{
+  "title": "VCA Matrix: Manual",
+  "brand": "4ms",
+  "productSlug": "vca-matrix",
+  "updatedAt": "20261224",
+  "version": "1.0.0",
+  "totalPages": 8,
+  "contentPages": 8,
+  "lastUpdated": "2026-12-24T23:17:44.236Z",
+  "source": {
+    "filename": "VCAM-manual_2.0.pdf",
+    "processedAt": "2026-12-24T23:17:42.970Z",
+    "imageDPI": 300,
+    "imageFormat": "png"
+  },
+  "hasEnglish": true,
+  "searchIndexVersion": "6a614311b10f8708b49fa5337bd6c3f96dac4573"
+}

@@ -1,0 +1,18 @@
+{
+  "title": "EnvVCA: Manual",
+  "brand": "4ms",
+  "productSlug": "envvca",
+  "updatedAt": "20261224",
+  "version": "1.0.0",
+  "totalPages": 12,
+  "contentPages": 12,
+  "lastUpdated": "2026-12-24T23:17:31.591Z",
+  "source": {
+    "filename": "EnvVCA-manual-v1.0.pdf",
+    "processedAt": "2026-12-24T23:17:30.109Z",
+    "imageDPI": 300,
+    "imageFormat": "png"
+  },
+  "hasEnglish": true,
+  "searchIndexVersion": "305e3313ae817b147411fa1ffc9157c3d95ef5d1"
+}
