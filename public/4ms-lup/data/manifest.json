@@ -1,0 +1,18 @@
+{
+  "title": "Listen Up: Manual",
+  "brand": "4ms",
+  "productSlug": "listen-up",
+  "updatedAt": "20261224",
+  "version": "1.0.0",
+  "totalPages": 7,
+  "contentPages": 7,
+  "lastUpdated": "2026-12-24T23:13:15.047Z",
+  "source": {
+    "filename": "Listen_Up_User_Manual_v1.0.pdf",
+    "processedAt": "2026-12-24T23:13:13.612Z",
+    "imageDPI": 300,
+    "imageFormat": "png"
+  },
+  "hasEnglish": true,
+  "searchIndexVersion": "abfb7fd029b73bd99bb2681dc2b806bec919b106"
+}
