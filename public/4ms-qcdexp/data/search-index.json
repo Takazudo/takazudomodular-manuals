@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "QCD Expander 4ms Company Eurorackモジュール ユーザーマニュアル 4ms CompanyのQCD Expanderは、Quad Clock Distributor（QCD）の拡張モジュールです。QCD Expanderの動作にはQCDが必要で、多くの機能が追加されます。このExpanderを使うとQCDがプログラム的なノンリニアシーケンサーになり、セルフパッチで変化し続けるリズムや、swing/shuffleパターンを簡単に作り出せます。 4つの各チャンネルには次の機能があります: マルチモード出力ジャックINV OUTは、QCD本体の出力のテンポを反映します 各INV OUTジャックのMode Switch: Delayed Trigger Mode Inverted Gate Mode Shuffle Mode（遅延トリガー + 元のトリガー） PW/DelayノブはINV OUTジャックのトリガーディレイ時間（Inverted Gate Modeではパルス幅）をコントロールします QCD本体のOUTジャックのPulse",
+    "url": "/4ms-qcdexp/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "基本機能: 16芯リボンケーブル（付属）でQCDモジュールに接続します QCDに接続すると、QCDの各チャンネルに次の機能が追加されます: マルチモードクロック出力（INV OUT）は、QCDのOUTジャックと同じテンポです INV OUTジャックのモードを選択するスイッチ: - Delayed Triggerモード（左） - Inverted Gateモード（中央） - Shuffleモード = 遅延トリガー + 元のトリガー（右） トリガーディレイ量と、QCD本体出力のパルス幅をコントロールするノブ 別のチャンネルや外部CVを使ってトリガーディレイとパルス幅をコントロールするCVジャック Gate PW/Trig Delay CVジャック用のAttenuverterノブ（ジャックの信号がPW/Delayに作用する量をコントロールします） Div/Mult CVジャック（QCD本体モジュール側）用のAttenuverterノブ LEDの輝度はフロントパネルから調整できます コントロールとジャック: INV OUTジャック（各チャンネル）",
+    "url": "/4ms-qcdexp/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "QCDへの接続 まず、QCDの「EXPANDER」ヘッダーからジャンパーをすべて取り外します。取り外したジャンパーは、QCDに付属の袋に入れて、QCDの箱やマニュアルと一緒に保管してください。指で外せない場合は、小型のラジオペンチを使うとよいでしょう。 次に、付属の16芯リボンケーブルでQCDとQCD Expanderを接続します。一方の端をQCDの「EXPANDER」ヘッダーに、もう一方の端をQCD Expanderの「TO QCD」ヘッダーに差し込みます。両方のモジュールで赤いストライプが下を向いていることを確認してください。 両方のモジュールを電源レールに接続して、電源を入れます。QCDでテンポをタップすると、QCD Expanderのライトがテンポに合わせて点滅し、QCDのDiv/Multポットを回すと点滅の速さが変わるはずです。また、ExpanderのGate PWノブを調整すると、QCD本体のライトも反応するはずです。 注意: QCDとQCD",
+    "url": "/4ms-qcdexp/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "このパッチでは、黒チャンネルを使って赤チャンネルを速くしたり遅くしたりします。黒のDiv/Multは、赤チャンネルが速い状態から遅い状態へ、そして元に戻る切り替わりの速さを決めます。黒のPWは、速い時間と遅い時間の長さの割合を決めます。赤のDiv/Multは遅いときの速度を、CV Attenuverterは速いときの速度を決めます。 パッチを組むと、bongoが速くなったり遅くなったりし、bongoのテンポが変わるたびにkickが鳴るはずです。 まず、テンポをタップします。Tap Outをパッチして「snare」またはメトロノームをトリガーします。 赤のDiv/Multを「=」からx3の間の任意の位置に設定します。赤のINV OUTをパッチして「bongo」の音をトリガーします。 黒のDiv/Multを/5から/2の間の任意の位置に設定します。黒のINV OUTをパッチして「kick」の音をトリガーします。 黒のOUTを赤のDiv/Mult CVにパッチします。 最初は黒のMode Switchを左にします。後で右も試してください。特に黒のGate",
+    "url": "/4ms-qcdexp/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "パッチ例 #2: Juke Rhythm このパッチでは、伝統的なJukeまたはTrapのビートパターンを作ります。このビートには多くのバリエーションがありますが、これは応用の利く出発点です。 テンポをタップするか、マスタークロックを赤のCLK INに入力します。 Kick: 赤のDiv/Multを/3にします。赤のメインOUTで「kick」や低い「conga」をトリガーします。 黒のDiv/Multを/8にします。 黒のOUTを赤のResetにパッチします。Jukeのkickは、/8が/3をリセットすることで生まれます。 Hats: 青のDiv/Multを/2か「=」にします。青のQCD OUTで「hi-hat」をトリガーします。 赤のMode Switchを中央（Inverted Gateモード）にします。 赤のINV OUTを青のDiv/Mult CVにパッチします。hatのテンポがkickに合わせて切り替わるはずです。 青のDiv/Mult CVアッテネーターを慎重に調整して、よいhatパターンを探します。中央からほんの少し右を試してみてください。 赤のGate",
+    "url": "/4ms-qcdexp/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "Mode Switch 各チャンネルには、Div/Mult CVアッテネーターの上にMode Switchがあります。 Mode SwitchはINV OUTジャックにのみ作用します。QCD本体の出力には影響しません。Mode SwitchはPulse Width/Trig Delayの設定と連動します。 スイッチには左、中央、右の3つのポジションがあります。 左: Delayed Triggerモード 中央: Inverted Gateモード 右: Shuffle Mode（遅延トリガー + 元のトリガー） Mode Switch: 左 Delayed Trigger Mode Gate PW/Trig Delayはディレイ時間（割合）を設定します INV OUTジャックは、ビート周期に対する割合（分数）だけ遅れた5msのトリガーを出力します。ディレイ時間はGate PW/Trig DelayノブとCVで設定します。たとえば、ノブが50%でCVがない場合、遅延トリガーは周期の50%が経過した後（裏拍）に発生します。25%では、ビート周期の25%の時点でトリガーが発生します。",
+    "url": "/4ms-qcdexp/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "Gate Pulse Width/Trig Delay Gate PW/Trig Delayパラメーターはシンプルですが、その影響は複雑です。 まず、QCD本体出力のパルス幅をコントロールします。0%では、QCD本体のOUTは5ms幅（トリガー）になります。50%ではパルス幅が50%、つまり矩形波になります。100%ではパルス幅が100%をわずかに下回り、5msのダウントリガーが入ります。 Gate PW/Trig DelayパラメーターがINV OUTに作用する仕組みは、もう少し複雑です。Delayed Trigger Modeでは、本体OUTの立ち上がりエッジからINV OUTのトリガーまでの時間をコントロールします。Inverted Gate Modeでは、パルス幅が逆方向に作用を受けます（下図中央を参照）。Shuffle ModeはDelayed Trigger Modeと同じですが、追加される遅延のないトリガーは影響を受けません。 PWを0%から80%までスイープ 上のトレース（青）はQCD本体の出力です。 下のトレース（赤）はDelayed Trigger",
+    "url": "/4ms-qcdexp/page/7"
+  },
+  {
+    "id": "8",
+    "pageNum": 8,
+    "title": "Page 8",
+    "sectionName": null,
+    "body": "「人間らしさ」と動きを作る（続き） 下のパッチでは、ノブの設定（Gate PW、Div/Mult、赤と黒のチャンネルのDiv/Mult CVアッテネーター）を変えると、異なる「ランダムな」パターンが得られます。2つのゲート出力を組み合わせて、4音のランダムなメロディーを作ってみてください。 フィルを作る 上のチャンネルをDiv/Mult CVにパッチして、小節の終わりで下のチャンネルを速くします。 上のチャンネルをPW CVにパッチして、下のチャンネルのshuffleを変化させます。 QCDでは簡単に組めるパッチです。遅いチャンネル（たとえば/8）のINV OUTを、速いチャンネル（たとえばx4）のDiv/Mult CVジャックに接続するだけです。遅い方のチャンネルのMode Switchは中央（Inverted Gateモード）にします。速い方のチャンネルのDiv/Mult CVアッテネーターを中央より少し右に回して、フィルの速さを設定します。遅い方のチャンネルのGate PWを調整して、フィルの長さ（拍数）を設定します。 フィルを作るもう1つの方法は、Div/Mult",
+    "url": "/4ms-qcdexp/page/8"
+  }
+]

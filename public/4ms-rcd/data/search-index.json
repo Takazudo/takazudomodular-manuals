@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "Rotating Clock Divider Eurorackモジュール ユーザーマニュアル PCB version 1.2（2014年11月リリース） Firmware version 1.1（2012年4月リリース） 4ms Pedals 特長 Divide-by-1からDivide-by-64まで、8つの出力ジャックで分周 CV Rotateジャックで全ジャックの分周数をシフト CV Resetで全ジャックをリセット／再同期 ジャンパーまたはオプションのブレイクアウトパネルで設定: auto-resetの選択 \"Spread\"モードの選択 最大分周数の選択（8/16/32/64） Gate出力またはTrigger出力 カウントアップまたはカウントダウンモード UARTヘッダー 将来のデバイス（MIDI、マスタークロックコントローラーなど）への拡張用に予約 Arduino互換 ISPヘッダー AVR ISP MKIIなどのインサーキットプログラマーを接続して、コードを書き換えられます 最大入力周波数 3kHz LED調光用トリムポットで、LEDの明るさを好みに設定できます Bus",
+    "url": "/4ms-rcd/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "Breakoutヘッダー／ジャンパー PCB裏面のブレイクアウトヘッダーには、ジャンパーシャントを6個装着できる箇所があり、機能の有効／無効を切り替えてRCDの動作を変更します。RCD Breakoutモジュールを接続することもでき、設定の変更が手軽で便利になります。 RCD Breakoutをお持ちでない場合は、特定のジャンパーを装着し、他を外すことで、RCDを特定のモードで動作するように設定できます。 注意: ブレイクアウトヘッダーの下側4ピンは、工場で切り落とされているか、省かれています。 Counting Up/Down: | Up/Down | Mode | |---|---| | on | ダウンカウント | | off | アップカウント | Trigger/Gate: | Trig/Gate | Mode | |---|---| | on | Gate | | off | Trigger | Auto-Reset: Max-Divide-byの範囲ごとのAuto-resetの値 | Auto-Reset Jumper | 8 | 16 | 32 | 64 |",
+    "url": "/4ms-rcd/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "Up-beat／Down-beatカウント: Up-beatカウントでは、入力ジャックで「N」個のパルスがカウントされた後に各ジャックが出力します（Nは分周数）。そのためResetパルスの後、最初のクロックパルスで出力するのは/1ジャックだけです。次のクロックパルスでは/1と/2のジャックが、その次のパルスでは/1と/3のジャックが出力し、以下同様に続きます。 Down-countingでは、各ジャックはカウントが1のときに出力します。そのためResetパルスの後はすべてのジャックが出力し、その後「N」までカウントして、1に戻ったところで再び出力します。すべてのジャックがダウンビート（最初のクロックパルス）で出力することから、これは「down-beat counting」と呼ばれます。 クロック出力（up-beatカウント）: クロック出力（down-beatカウント）: Spreadモード: Spreadモードでは、出力が最大分周範囲の全体に均等に「広がり」ます。前のページの「Jumper 3, 4, and",
+    "url": "/4ms-rcd/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "Auto Reset: Jumper 6はAuto-resetのポイントを選択します。これにより、一定数のクロックパルスの後に分周カウンターがリセットされます。リセット値で割り切れる分周数は影響を受けないことに注意してください。たとえばauto-resetが16の場合、2、4、8、16などの分周出力は変わりません。 また、CV ResetはAuto-resetとは独立していることにも注意してください。たとえば、ジャンパー3、4、5を装着した状態で、Jack 7+RをCV Resetにパッチできます。この場合、7クロックごとのリセットに加えて、16クロックごとのリセットもかかります。 Auto-resetとMax divideの値の組み合わせは非常に多いため、すべてを示すことはできません！ 例: Auto-reset 16（Jumper 6装着）、Max Divide-by 8（Jumper 3と4を装着） Bus Clock（PCB version 1.2）",
+    "url": "/4ms-rcd/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "操作 Clock Inputジャックにクロック信号を加えます。5V以上の立ち上がりエッジにより、内部の分周カウンターが加算されます。各ジャックは専用のカウンターを持ち、1から分周数までカウントした後、1にリセットされます。up-beatカウントでは、各ジャックはカウンターがそのジャックに割り当てられた分周数に達するとトリガーパルスを出力します。down-beatカウントでは、各ジャックはカウンターが1のときに出力します。通常、出力はトリガーやゲートで駆動できるモジュール（ドラムモジュール、ADSRエンベロープ／トランジェントジェネレーター、ステップシーケンサーのクロック入力など）にパッチしますが、RCDはオーディオ周波数帯域でも動作するため、大まかに段階的にピッチを下げることもできます。 CV Rotation CV RotateジャックにCV信号を加えると、クロックの分周が出力ジャック間をローテーションします（表2を参照）。たとえば1.0Vをわずかに超える電圧を加えると、Jack 1+R/RedはDivide-by-1からDivide-by-2になり、Jack",
+    "url": "/4ms-rcd/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "表3: Spread off、最大分周数16 Spread off: CV Rotateジャックの電圧 | Jacks | < 0.35 | 0.35-0.67 | 0.67 - 0.99 | 0.99-1.3V | 1.3V-1.6V | 1.6V-1.9V | 1.9V-2.2V | 2.2V-2.5V | 2.5V-2.8V | 2.8V-3.1V | 3.1V-3.4V | 3.4V-3.7V | 3.7V-4.0V | 4.0V-4.3V | 4.3V-4.7V | >4.7V | |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---| | /1 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | | /2 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | | /3 | 11 | 12 | 13 | 14",
+    "url": "/4ms-rcd/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "TRIGGERモード、UP-BEATカウント CLOCK INPUT: パルス1〜16 div by 1: すべてのクロックパルス1〜16で出力 div by 2: パルス2、4、6、8、10、12、14、16で出力 div by 3: パルス3、6、9、12、15で出力 div by 4: パルス4、8、12、16で出力 div by 5: パルス5、10、15で出力 div by 6: パルス6、12で出力 div by 7: パルス7、14で出力 div by 8: パルス8、16で出力 GATEモード、DOWN-BEATカウント （矢印）はクロック入力の立ち下がりエッジを示します（それ以外はすべて立ち上がりエッジです） CLOCK INPUT: パルス1〜16 div by 1: ゲートはすべてのクロックパルスに追従 div by 2: 1でHigh、2でLow、3でHigh …（50%ゲート、各2クロックパルス） div by 3: 1でHigh、2の立ち下がりエッジでLow、4でHigh、5の立ち下がりエッジでLow、7でHigh … div by 4:",
+    "url": "/4ms-rcd/page/7"
+  },
+  {
+    "id": "8",
+    "pageNum": 8,
+    "title": "Page 8",
+    "sectionName": null,
+    "body": "4ms Rotating Clock Divider CV Rotateの仕組み この比喩的な図では、Rotateジャックに電圧を加えると、ジャックの外側の円が、分周クロック信号の内側の円の周りを回転します。正確なローテーションに必要な電圧の技術的な表は、ユーザーマニュアルを参照してください。 このページは、すべてのジャンパーが工場出荷時の位置にあることを前提としています。つまり、ジャンパー3と4だけが装着（\"in\"）された状態です CV Rotate小 / CV Rotate大 0V: ÷1+R = div by 1、÷2+R = div by 2、… ÷8+R = div by 8 CV Rotateに1Vを印加:（ジャックが時計回りに1単位シフト） 1+R: div by 2、2+R: div by 3、… 7+R: div by 8、8+R: div by 1 CV Rotateに2Vを印加:（ジャックが時計回りに2単位シフト） 1+R: div by 2、2+R: div by 3、… 7+R: div by 8、8+R: div by 1 CV",
+    "url": "/4ms-rcd/page/8"
+  }
+]
