@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "INTRODUCING ADDAC128 FRETS ユーザーズガイド REV01（2026年8月） Instruments for Sonic Expression. Est.2009 From Portugal with Love!",
+    "url": "/addac128-frets/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "WELCOME 3HP、パッシブモジュール このモジュールは、フレーム上の任意の位置にフレットを作ります。狙った音程の位置に合わせるには、チューナーを使って配置する必要があります。複数のモジュールを置けば、より多くの音を出せます。 各モジュールの高さは、前面の2本のネジで調整します。弦がビビらないようにするには、各フレットを1つ前のフレットよりわずかに低くする必要があります。最初に並び順と高さを決めたら、次に使うときも同じ順番を守ってください。プラスチックがわずかに変形し、最初のセットアップの形から元に戻らない場合があるためです。そのための識別用ラベルシールが付属しています。",
+    "url": "/addac128-frets/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "ADDAC128 ユーザーズガイド（取り付け写真のページ）",
+    "url": "/addac128-frets/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください: addac@addacsystem.com ADDAC128 ユーザーズガイド Revision.01 2026年8月",
+    "url": "/addac128-frets/page/4"
+  }
+]

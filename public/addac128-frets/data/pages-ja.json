@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-24T23:30:20.324Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac128-frets/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "INTRODUCING\n\nADDAC128 FRETS\n\nユーザーズガイド REV01（2026年8月）\n\nInstruments for Sonic Expression. Est.2009\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>INTRODUCING</p>\n<p>ADDAC128 FRETS</p>\n<p>ユーザーズガイド REV01（2026年8月）</p>\n<p>Instruments for Sonic Expression. Est.2009</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac128-frets/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "WELCOME\n\n3HP、パッシブモジュール\n\nこのモジュールは、フレーム上の任意の位置にフレットを作ります。狙った音程の位置に合わせるには、チューナーを使って配置する必要があります。複数のモジュールを置けば、より多くの音を出せます。\n\n各モジュールの高さは、前面の2本のネジで調整します。弦がビビらないようにするには、各フレットを1つ前のフレットよりわずかに低くする必要があります。最初に並び順と高さを決めたら、次に使うときも同じ順番を守ってください。プラスチックがわずかに変形し、最初のセットアップの形から元に戻らない場合があるためです。そのための識別用ラベルシールが付属しています。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>WELCOME</p>\n<p>3HP、パッシブモジュール</p>\n<p>このモジュールは、フレーム上の任意の位置にフレットを作ります。狙った音程の位置に合わせるには、チューナーを使って配置する必要があります。複数のモジュールを置けば、より多くの音を出せます。</p>\n<p>各モジュールの高さは、前面の2本のネジで調整します。弦がビビらないようにするには、各フレットを1つ前のフレットよりわずかに低くする必要があります。最初に並び順と高さを決めたら、次に使うときも同じ順番を守ってください。プラスチックがわずかに変形し、最初のセットアップの形から元に戻らない場合があるためです。そのための識別用ラベルシールが付属しています。</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac128-frets/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "ADDAC128 ユーザーズガイド（取り付け写真のページ）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC128 ユーザーズガイド（取り付け写真のページ）</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac128-frets/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください: addac@addacsystem.com\n\nADDAC128 ユーザーズガイド Revision.01 2026年8月",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください: <a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC128 ユーザーズガイド Revision.01 2026年8月</p>"
+    }
+  ]
+}

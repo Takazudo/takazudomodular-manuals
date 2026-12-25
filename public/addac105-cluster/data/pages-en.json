@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-24T23:30:27.485Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac105-cluster/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "-- 1 of 1 --",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>-- 1 of 1 --</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac105-cluster/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "OVERALL FEATURES\n\nFollowing our ADDAC103 T-Networks this new module is inspired by it’s simplicity. This is a 4 voice Square Oscillator with VCA, FM switch and a slew decay for the incoming Trigger input. All voices are then mixed and processed through a Multimode Filter.\n\nEach voice has it’s own VCA input where any input is accepted (Trigger, Gate, CV) The [DECAY] controls the slew decay applied to the incoming signal, if [DECAY] is fully anti-clockwise then it also works as a Mute.\n\nThe [FM ON] switches activate/deactivate the FM input coming from the previous voice: Voice 1 FM comes from voice 4, voice 2 FM comes from voice 1, and so on, so you can FM all of them in a FM loop.\n\nAll 4 voices are summed and sent through a filter with controls over [CUTOFF] with an Attenuverter for the CV input and [RESONANCE]. Three filter outputs are provided [LOWPASS], [BANDPASS] and [HIGHPASS]\n\nThe [EXTERNAL IN] input can be routed through a jumper on the back of the module allowing the incoming signal to go to:\n\n1. the filter input for processing an external audio source.\n\n2. all of the 4 voices Frequency control allowing for some experimental CV control over pitch of all 4 voices at the same time (due to the specificities of the circuit and to keep the module at a low price these inputs are not callibrated to 1v/octave).\n\nTech Specs:\n\n- 8HP\n- 4.5 cm deep\n- 40mA +12V\n- 40mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OVERALL FEATURES</p>\n<p>Following our ADDAC103 T-Networks this new module is inspired by it’s simplicity. This is a 4 voice Square Oscillator with VCA, FM switch and a slew decay for the incoming Trigger input. All voices are then mixed and processed through a Multimode Filter.</p>\n<p>Each voice has it’s own VCA input where any input is accepted (Trigger, Gate, CV) The [DECAY] controls the slew decay applied to the incoming signal, if [DECAY] is fully anti-clockwise then it also works as a Mute.</p>\n<p>The [FM ON] switches activate/deactivate the FM input coming from the previous voice: Voice 1 FM comes from voice 4, voice 2 FM comes from voice 1, and so on, so you can FM all of them in a FM loop.</p>\n<p>All 4 voices are summed and sent through a filter with controls over [CUTOFF] with an Attenuverter for the CV input and [RESONANCE]. Three filter outputs are provided [LOWPASS], [BANDPASS] and [HIGHPASS]</p>\n<p>The [EXTERNAL IN] input can be routed through a jumper on the back of the module allowing the incoming signal to go to:</p>\n<ol>\n<li>\n<p>the filter input for processing an external audio source.</p>\n</li>\n<li>\n<p>all of the 4 voices Frequency control allowing for some experimental CV control over pitch of all 4 voices at the same time (due to the specificities of the circuit and to keep the module at a low price these inputs are not callibrated to 1v/octave).</p>\n</li>\n</ol>\n<p>Tech Specs:</p>\n<ul>\n<li>8HP</li>\n<li>4.5 cm deep</li>\n<li>40mA +12V</li>\n<li>40mA -12V</li>\n</ul>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac105-cluster/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION\n\n- Frequency: Tune the Pitch for each voice\n- Sets the slew Decay for each voice\n- FM on/off switch\n- Independent trigger inputs\n- Sets Filter Cutoff Frequency\n- Sets Filter Resonance\n- Cutoff CV Attenuverter: Sets polarity and gain of incoming CV input\n- Filter Cutoff CV Input\n- This input can be routed to send: 1. Audio signal into Filter 2. CV signal to Frequency control\n- Lowpass Filter Output\n- Bandpass Filter Output\n- Highpass Filter Output",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION</p>\n<ul>\n<li>Frequency: Tune the Pitch for each voice</li>\n<li>Sets the slew Decay for each voice</li>\n<li>FM on/off switch</li>\n<li>Independent trigger inputs</li>\n<li>Sets Filter Cutoff Frequency</li>\n<li>Sets Filter Resonance</li>\n<li>Cutoff CV Attenuverter: Sets polarity and gain of incoming CV input</li>\n<li>Filter Cutoff CV Input</li>\n<li>This input can be routed to send: 1. Audio signal into Filter 2. CV signal to Frequency control</li>\n<li>Lowpass Filter Output</li>\n<li>Bandpass Filter Output</li>\n<li>Highpass Filter Output</li>\n</ul>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac105-cluster/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ADDAC105 4 VOICE CLUSTER SIGNAL FLOW DIAGRAM\n\nVOICE 1 / VOICE 2 / VOICE 3 / VOICE 4\n\n- TRIGGER 1 / SLEW GENERATOR / DECAY / VCA\n- FREQUENCY / SQUARE OSCILLATOR / VCA\n- FM ON (FROM VOICE 4)\n- FM 1 OUT (TO VOICE 2)\n\nSUMMING MIXER / FILTER / CUTOFF / RESONANCE / CV INPUT / CUTOFF ATTENUVERTER / LP OUTPUT / BP OUTPUT / HP OUTPUT\n\nEXTERNAL INPUT / ROUTING JUMPER / FREQUENCY CV / AUDIO TO FILTER",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC105 4 VOICE CLUSTER SIGNAL FLOW DIAGRAM</p>\n<p>VOICE 1 / VOICE 2 / VOICE 3 / VOICE 4</p>\n<ul>\n<li>TRIGGER 1 / SLEW GENERATOR / DECAY / VCA</li>\n<li>FREQUENCY / SQUARE OSCILLATOR / VCA</li>\n<li>FM ON (FROM VOICE 4)</li>\n<li>FM 1 OUT (TO VOICE 2)</li>\n</ul>\n<p>SUMMING MIXER / FILTER / CUTOFF / RESONANCE / CV INPUT / CUTOFF ATTENUVERTER / LP OUTPUT / BP OUTPUT / HP OUTPUT</p>\n<p>EXTERNAL INPUT / ROUTING JUMPER / FREQUENCY CV / AUDIO TO FILTER</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac105-cluster/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at: addac@addacsystem.com\n\nADDAC105 USER’S GUIDE Revision.01 October.2019",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at: <a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC105 USER’S GUIDE Revision.01 October.2019</p>"
+    }
+  ]
+}
