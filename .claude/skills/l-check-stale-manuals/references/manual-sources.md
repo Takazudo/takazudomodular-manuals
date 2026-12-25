@@ -6,7 +6,7 @@ Where each committed manual's currently-published revision lives, per brand — 
 
 ## Table of contents
 
-- [ADDAC System (63)](#addac-system-63)
+- [ADDAC System (78)](#addac-system-78)
 - [Weston Precision Audio (10)](#weston-precision-audio-10)
 - [OXI Instruments (7)](#oxi-instruments-7)
 - [AI Synthesis (6)](#ai-synthesis-6)
@@ -14,7 +14,7 @@ Where each committed manual's currently-published revision lives, per brand — 
 - [Recovery Effects And Devices (3)](#recovery-effects-and-devices-3)
 - [Single-manual brands (4)](#single-manual-brands-4)
 
-## ADDAC System (63)
+## ADDAC System (78)
 
 - **Site**: www.addacsystem.com — custom site (NOT Wix). User manuals are static links under `https://www.addacsystem.com/contents/productdownload/<FILENAME>.pdf`; DIY/assembly guides under `https://media.addacsystem.com/diy_guides/<MODULE>_DIYkit.pdf`.
 - **Versioning — two parallel schemes**: analogue modules print `Revision.NN` on the cover with a letter-generation filename suffix (`A_0`, `A_1`, `B_0`); microcontroller modules (ADDAC112, ADDAC207, ADDAC511) are **firmware-tied** — the product page lists one guide per firmware release (`FW1.6` … `FW2.0`) and keeps ALL older editions online. "Current" must be read from the newest product-page link text, never inferred from a filename.
@@ -86,6 +86,21 @@ Where each committed manual's currently-published revision lives, per brand — 
 | addac814-matrix | .../addac800-series/addac814 | contents/productdownload/ADDAC814_MatrixMixer_REV02_3366.pdf — REV02; downloaded 2026-12-25 (DIY kit guide on the page is not ours) |
 | addac815-mixology | .../addac800-series/addac815 | contents/productdownload/ADDAC816_Mixology.pdf — ADDAC's file name says 816 but it is the ADDAC815 Mixology guide (January 2026); downloaded 2026-12-25 |
 | addac816-perc-vca | .../addac800-series/addac816 | contents/productdownload/ADDAC816_PercussionVCA.pdf — downloaded 2026-12-25 |
+| addac102-fmradio | .../addac100-series/addac102 | contents/productdownload/ADDAC102_USERS_GUIDE_VS2_7182.pdf — product page read 2026-12-24 |
+| addac103-tnet | .../addac100-series/addac103 | contents/productdownload/ADDAC103_SignalFlow_A_0.pdf — product page read 2026-12-24 |
+| addac105-cluster | .../addac100-series/addac105 | contents/productdownload/ADDAC105_4VoiceCluster_A_0.pdf — product page read 2026-12-24 |
+| addac120b-bass | .../addac120-series/addac120b | contents/productdownload/ADDAC120B_BassHeadstock&Bridge.pdf — product page read 2026-12-24 |
+| addac120pr-palmrest | .../addac120-series/addac120pr | contents/productdownload/ADDAC120PR_PalmRest_REV02.pdf — product page read 2026-12-24 |
+| addac128-frets | .../addac120-series/addac128 | contents/productdownload/ADDAC128_Frets.pdf — product page read 2026-12-24 |
+| addac128m-mfrets | .../addac120-series/addac128m | contents/productdownload/ADDAC128M_MicrotonalFrets.pdf — product page read 2026-12-24 |
+| addac601-filterbank | .../addac600-series/addac601 | contents/productdownload/ADDAC601_USERS_GUIDE.pdf — product page read 2026-12-24 |
+| addac603-tribp | .../addac600-series/addac603 | contents/productdownload/ADDAC603_SignalFlow_A_0web_1268.pdf — product page read 2026-12-24 |
+| addac605-tilt | .../addac600-series/addac605 | contents/productdownload/ADDAC605_VCTILT.pdf — product page read 2026-12-24 |
+| addac607-xover | .../addac600-series/addac607 | contents/productdownload/ADDAC607_Xover_A_0_2176.pdf — product page read 2026-12-24 |
+| addac611-tube | .../addac600-series/addac611 | contents/productdownload/ADDAC611_SignalFlow.pdf — product page read 2026-12-24 |
+| addac710-balouts | .../addac700-series/addac710 | contents/productdownload/ADDAC710_BalancedOuts_A_0.pdf — product page read 2026-12-24 |
+| addac711-balins | .../addac700-series/addac711 | contents/productdownload/ADDAC711_BalancedIns_A_0.pdf — product page read 2026-12-24 |
+| addac911-patchbay | www.addacsystem.com/en/products/19-utility-racks/addac911 | contents/productdownload/ADDAC911_UtilityPatchBay_0.pdf (link text says ADDAC911_UtilityPatchBay.pdf) — product page read 2026-12-24 |
 
 ### Standalone clamp source notes (2026-11-19)
 
