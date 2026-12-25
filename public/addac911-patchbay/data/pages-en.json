@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:42:43.068Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac911-patchbay/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC911 UTILITY PATCH BAY\n\nOctober.2013\n\nAn Eurorack dedicated Utility Patch Bay\n\nIn our quest to bring more tools to the hands of Modular Synthesizer users, we've created a new solution that we believe many of you will find of much convenience.\n\nA dedicated 19\" Utility Patch Bay to free users of typical jack size issues (how do i go from here to there? where did i put my adapters?). With this solution we hope to bring a simple yet effective unification among 1/8\" and 1/4\" jacks in a standard 19\" inch 1U rack format.\n\nPlug all your other gear with the convenience of no adapters and in a patch bay fashion for convenience and long-term reliability. Use the white printed areas to write down what is plugged where and forget about re-routing cables over and over again.\n\nPlug your studio through it, be it other synths, guitar pedals, soundcard, mixer, you name it, use the back inputs to hide all the necessary cabling and conveniently access them from the front panel either with 1/4\" or 1/8\" jacks.\n\nSplit a stereo signal from a 1/4\" cable into two 1/8\" or combine two mono signals from two 1/8\" into one 1/4\" stereo cable.\n\nUse it as a simple adapter, going from 1/4\" to 1/8\" or vice-versa.\n\nConfigurations\n\nStereo 1/4\" to two Mono 1/8\" Adapter or Vice-Versa\n(Panel detail: channel 12 / 13 STEREO, with LEFT and RIGHT 3.5mm jacks above one 1/4\" stereo jack)\n\n1/4\" to 1/8\" Adapter or Vice-Versa\n(Panel detail: channel 14, one 3.5mm jack above one 1/4\" jack)",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC911 UTILITY PATCH BAY</p>\n<p>October.2013</p>\n<p>An Eurorack dedicated Utility Patch Bay</p>\n<p>In our quest to bring more tools to the hands of Modular Synthesizer users, we've created a new solution that we believe many of you will find of much convenience.</p>\n<p>A dedicated 19\" Utility Patch Bay to free users of typical jack size issues (how do i go from here to there? where did i put my adapters?). With this solution we hope to bring a simple yet effective unification among 1/8\" and 1/4\" jacks in a standard 19\" inch 1U rack format.</p>\n<p>Plug all your other gear with the convenience of no adapters and in a patch bay fashion for convenience and long-term reliability. Use the white printed areas to write down what is plugged where and forget about re-routing cables over and over again.</p>\n<p>Plug your studio through it, be it other synths, guitar pedals, soundcard, mixer, you name it, use the back inputs to hide all the necessary cabling and conveniently access them from the front panel either with 1/4\" or 1/8\" jacks.</p>\n<p>Split a stereo signal from a 1/4\" cable into two 1/8\" or combine two mono signals from two 1/8\" into one 1/4\" stereo cable.</p>\n<p>Use it as a simple adapter, going from 1/4\" to 1/8\" or vice-versa.</p>\n<p>Configurations</p>\n<p>Stereo 1/4\" to two Mono 1/8\" Adapter or Vice-Versa\n(Panel detail: channel 12 / 13 STEREO, with LEFT and RIGHT 3.5mm jacks above one 1/4\" stereo jack)</p>\n<p>1/4\" to 1/8\" Adapter or Vice-Versa\n(Panel detail: channel 14, one 3.5mm jack above one 1/4\" jack)</p>"
+    }
+  ]
+}
