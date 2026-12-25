@@ -1,0 +1,161 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:24:58.607Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac-mixology-pedal/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "INTRODUCING\n\nADDAC MIXOLOGY PEDAL\n\nUSER’S GUIDE . REV1\n\nOctober.2025",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>INTRODUCING</p>\n<p>ADDAC MIXOLOGY PEDAL</p>\n<p>USER’S GUIDE . REV1</p>\n<p>October.2025</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac-mixology-pedal/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to:\n\nOctober.2025　Revision.01\n\nMIXES　EXPRESSION　CONTROLS　9V\n\nIN　INSTRUMENT　INPUT　OUT\n\nFX2 CHAIN　FX1 CHAIN",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to:</p>\n<p>October.2025　Revision.01</p>\n<p>MIXES　EXPRESSION　CONTROLS　9V</p>\n<p>IN　INSTRUMENT　INPUT　OUT</p>\n<p>FX2 CHAIN　FX1 CHAIN</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac-mixology-pedal/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "WELCOME\n\nThis pedal is a dual effect chain router and feedbacker, it opens a whole\nspectrum of mixing configurations. From series to parallel, A>B or B>A without\nneeding to repatch the effects chain.\n\nThis is the basic module signal path.\n\nThe input signal gain is controlled by the [INPUT GAIN] knob or using an\nexternal Expression Pedal.\n\nThe input signal is then sent into FX1, FX2 and DRY.\n\nThe Return signal of both FX can be balanced using the [FX1 | FX2] control\nknob or by using an external Expression Pedal.\n\nThe Return Mix and Dry signals can be balanced using the [WET | DRY]\ncontrol knob or by using an external Expression\nPedal.\n\nThis final signal is then sent to the Output\n\nINPUT　INPUT GAIN\n\nFX1 SEND　FX2 SEND\n\nFX1 RETURN　FX2 RETURN\n\nFX1 / FX2 CROSSFADE\n\nWET / DRY CROSSFADE\n\nOUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>WELCOME</p>\n<p>This pedal is a dual effect chain router and feedbacker, it opens a whole\nspectrum of mixing configurations. From series to parallel, A>B or B>A without\nneeding to repatch the effects chain.</p>\n<p>This is the basic module signal path.</p>\n<p>The input signal gain is controlled by the [INPUT GAIN] knob or using an\nexternal Expression Pedal.</p>\n<p>The input signal is then sent into FX1, FX2 and DRY.</p>\n<p>The Return signal of both FX can be balanced using the [FX1 | FX2] control\nknob or by using an external Expression Pedal.</p>\n<p>The Return Mix and Dry signals can be balanced using the [WET | DRY]\ncontrol knob or by using an external Expression\nPedal.</p>\n<p>This final signal is then sent to the Output</p>\n<p>INPUT　INPUT GAIN</p>\n<p>FX1 SEND　FX2 SEND</p>\n<p>FX1 RETURN　FX2 RETURN</p>\n<p>FX1 / FX2 CROSSFADE</p>\n<p>WET / DRY CROSSFADE</p>\n<p>OUTPUT</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac-mixology-pedal/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION\n\nThe signal path is actually slighly more\ncomplex than shown in the previous\npage.\n\nEach FX channel allows to route its\ninput to either the Dry Input signal or\nthe opposite FX return signal. This\nallows for parallel or series configura-\ntion as well as FX order inversion e.g.\nFX1 into FX2 or FX2 into FX1.\n\nFinally there’s two feedback loops i.e.\nthe return of each FX chain can be\nfeedbacked into it’s own or to the\nopposite FX send, allowing for individual\nfeedback or series feedback loops e.g.\nFX1 into FX2 and FX2 feedbacked into\nFX1.\n\nThere are two crossover mixes prior to the output:\n\n[FX1 | FX2] crossfades between FX1 and FX2\n\n[WET | DRY] crossfades between the FX1|FX2 input and\nthe Dry signal\n\nINPUT 1　INPUT 2　INPUTS SUM　INPUT GAIN\n\nEXPRESSION PEDAL\n\nFX1 SEND　FX2 SEND\n\nFX1 RETURN　FX2 RETURN\n\nFX1 / FX2 CROSSFADE\n\nWET/ DRY CROSSFADE\n\nOUTPUT\n\nROUTE DRY/FX1 TO FX2 SEND\n\nROUTE FX2/DRY TO FX1 SEND\n\nFX2 FEEDBACK　FX1 FEEDBACK",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION</p>\n<p>The signal path is actually slighly more\ncomplex than shown in the previous\npage.</p>\n<p>Each FX channel allows to route its\ninput to either the Dry Input signal or\nthe opposite FX return signal. This\nallows for parallel or series configura-\ntion as well as FX order inversion e.g.\nFX1 into FX2 or FX2 into FX1.</p>\n<p>Finally there’s two feedback loops i.e.\nthe return of each FX chain can be\nfeedbacked into it’s own or to the\nopposite FX send, allowing for individual\nfeedback or series feedback loops e.g.\nFX1 into FX2 and FX2 feedbacked into\nFX1.</p>\n<p>There are two crossover mixes prior to the output:</p>\n<p>[FX1 | FX2] crossfades between FX1 and FX2</p>\n<p>[WET | DRY] crossfades between the FX1|FX2 input and\nthe Dry signal</p>\n<p>INPUT 1　INPUT 2　INPUTS SUM　INPUT GAIN</p>\n<p>EXPRESSION PEDAL</p>\n<p>FX1 SEND　FX2 SEND</p>\n<p>FX1 RETURN　FX2 RETURN</p>\n<p>FX1 / FX2 CROSSFADE</p>\n<p>WET/ DRY CROSSFADE</p>\n<p>OUTPUT</p>\n<p>ROUTE DRY/FX1 TO FX2 SEND</p>\n<p>ROUTE FX2/DRY TO FX1 SEND</p>\n<p>FX2 FEEDBACK　FX1 FEEDBACK</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac-mixology-pedal/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "PROCESSING CONFIGURATIONS\n\nUltimatelly the end result is a complex combination of the FX1 and FX2 chains configuration together\nwith the [FX1 FX2 MIX] and [WET DRY MIX] knobs.\n\nINPUT SERIES PROCESSING\n\nHere’s an example of how the FX Send switches can be\nused to configure a SERIES chain where the INPUT goes\nthrough FX1 Chain and is then routed into the FX2 Chain\n(as defined by the [FX2 SEND] switch when set to FX1)\n\nINPUT PARALLEL PROCESSING\n\nHere’s the simplest example of how the FX Send switch-\nes can be used to configure a Parallel chain where the\nINPUT goes through both FX1 and FX2 Chains.\n\nPARALLEL & SERIES (FEEDBACK) PROCESSING\n\nHere’s an example of how using the FX Send switches\ncan be used to configure an Input Parallel processing\nchain where the Input goes through both FX1 and FX2\nChains while, at the same time, the FX1 Feedback is used\nto sum the FX1 Chain into FX2 Chain.\n\nThis results in a Parallel processing of the Input signal\nthrough both FX Chains.\n\nHowever FX2 Chain is processing 2 signals:\n\n1. the Input signal (as defined by the [FX2 SEND] switch\nwhen set to DRY)\n\n2. the FX1 Chain output as defined by the [FEEDBACK\nROUTING] switch when set to FX2 and the [FX1 FEED-\nBACK] knob which sets the volume sent to the FX2 Chain\n\nThe second diagram shows the exact same configuration\nbut with FX1 and FX2 order reversed.\n\nINPUT　INPUT>FX1　INPUT>FX2　INPUT>FX1>FX2\n\nINPUT>FX1>FEEDBACK>FX2\n\nINPUT>FX2>FEEDBACK>FX1",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>PROCESSING CONFIGURATIONS</p>\n<p>Ultimatelly the end result is a complex combination of the FX1 and FX2 chains configuration together\nwith the [FX1 FX2 MIX] and [WET DRY MIX] knobs.</p>\n<p>INPUT SERIES PROCESSING</p>\n<p>Here’s an example of how the FX Send switches can be\nused to configure a SERIES chain where the INPUT goes\nthrough FX1 Chain and is then routed into the FX2 Chain\n(as defined by the [FX2 SEND] switch when set to FX1)</p>\n<p>INPUT PARALLEL PROCESSING</p>\n<p>Here’s the simplest example of how the FX Send switch-\nes can be used to configure a Parallel chain where the\nINPUT goes through both FX1 and FX2 Chains.</p>\n<p>PARALLEL &#x26; SERIES (FEEDBACK) PROCESSING</p>\n<p>Here’s an example of how using the FX Send switches\ncan be used to configure an Input Parallel processing\nchain where the Input goes through both FX1 and FX2\nChains while, at the same time, the FX1 Feedback is used\nto sum the FX1 Chain into FX2 Chain.</p>\n<p>This results in a Parallel processing of the Input signal\nthrough both FX Chains.</p>\n<p>However FX2 Chain is processing 2 signals:</p>\n<ol>\n<li>\n<p>the Input signal (as defined by the [FX2 SEND] switch\nwhen set to DRY)</p>\n</li>\n<li>\n<p>the FX1 Chain output as defined by the [FEEDBACK\nROUTING] switch when set to FX2 and the [FX1 FEED-\nBACK] knob which sets the volume sent to the FX2 Chain</p>\n</li>\n</ol>\n<p>The second diagram shows the exact same configuration\nbut with FX1 and FX2 order reversed.</p>\n<p>INPUT　INPUT>FX1　INPUT>FX2　INPUT>FX1>FX2</p>\n<p>INPUT>FX1>FEEDBACK>FX2</p>\n<p>INPUT>FX2>FEEDBACK>FX1</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac-mixology-pedal/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "MIXOLOGY BASIC CHART\n\nHere’s a chart of multiple mixing options using only the [WET|DRY] and [FX MIX] controls.\n\nINPUT: 0%\nFX1: 100%\nFX2: 0%\n\nINPUT: 0%\nFX1: 50%\nFX2: 50%\n\nINPUT: 20%\nFX1: 40%\nFX2: 40%\n\nINPUT: 50%\nFX1: 25%\nFX2: 25%\n\nINPUT: 75%\nFX1: 18.75%\nFX2: 6.25%\n\nINPUT: 100%\nFX1: 0%\nFX2: 0%\n\nINPUT: 0%\nFX1: 0%\nFX2: 100%",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>MIXOLOGY BASIC CHART</p>\n<p>Here’s a chart of multiple mixing options using only the [WET|DRY] and [FX MIX] controls.</p>\n<p>INPUT: 0%\nFX1: 100%\nFX2: 0%</p>\n<p>INPUT: 0%\nFX1: 50%\nFX2: 50%</p>\n<p>INPUT: 20%\nFX1: 40%\nFX2: 40%</p>\n<p>INPUT: 50%\nFX1: 25%\nFX2: 25%</p>\n<p>INPUT: 75%\nFX1: 18.75%\nFX2: 6.25%</p>\n<p>INPUT: 100%\nFX1: 0%\nFX2: 0%</p>\n<p>INPUT: 0%\nFX1: 0%\nFX2: 100%</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac-mixology-pedal/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "SETUP CONFIGURATIONS\n\nHere’s a few examples of diferent setup configurations\n\nFX2 CHAIN　FX1 CHAIN\n\nFX2 AS LINE INPUT　FX1 AS LINE INPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SETUP CONFIGURATIONS</p>\n<p>Here’s a few examples of diferent setup configurations</p>\n<p>FX2 CHAIN　FX1 CHAIN</p>\n<p>FX2 AS LINE INPUT　FX1 AS LINE INPUT</p>"
+    },
+    {
+      "pageNum": 8,
+      "image": "/addac-mixology-pedal/pages/page-008.png",
+      "title": "Page 8",
+      "sectionName": null,
+      "content": "FEEDBACK LOOPS\n\nThere are 2 feedback loops, one for each FX Channel, they route the return of the\nFX chain back into its send, forcing whatever effects connected to feedback.\n\nThe intensity of the feedback is controlled by the FEEDBACK knob or Expression\nPedal input.\n\nEvery effect will react diferently to this forced feedback, when used at low\nvolumes it can create very interesting effects in a controlled manner.\n\nAt higher volumes it will overpower any device and eventually distort and self\noscilate.\n\nThese Feedback chains can be used independently or routed to the opposite FX\nchannel using the [FEEDBACK ROUTING] switch.\n\nWhen the [FEEDBACK ROUTING] switch is set to itself the user can generate a\nfeed within each FX chain.\n\nWhen the [FEEDBACK ROUTING] switch is set to the opposite FX channel it will\nnot feedback but instead route and mix the FX A into FX B\n\nIf both FX Feedbacks are routed to the opposite one it will make both FX feedback\nin a big loop FX1>FX2>FX1, this setting is mostly unused unless unruly chaos is\ndesired.\n\nFX1 > FX2　FX2 > FX1　FX1 >< FX2\n\nFX1 | FX2\n\nFX1 CHAIN　FX2 CHAIN",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>FEEDBACK LOOPS</p>\n<p>There are 2 feedback loops, one for each FX Channel, they route the return of the\nFX chain back into its send, forcing whatever effects connected to feedback.</p>\n<p>The intensity of the feedback is controlled by the FEEDBACK knob or Expression\nPedal input.</p>\n<p>Every effect will react diferently to this forced feedback, when used at low\nvolumes it can create very interesting effects in a controlled manner.</p>\n<p>At higher volumes it will overpower any device and eventually distort and self\noscilate.</p>\n<p>These Feedback chains can be used independently or routed to the opposite FX\nchannel using the [FEEDBACK ROUTING] switch.</p>\n<p>When the [FEEDBACK ROUTING] switch is set to itself the user can generate a\nfeed within each FX chain.</p>\n<p>When the [FEEDBACK ROUTING] switch is set to the opposite FX channel it will\nnot feedback but instead route and mix the FX A into FX B</p>\n<p>If both FX Feedbacks are routed to the opposite one it will make both FX feedback\nin a big loop FX1>FX2>FX1, this setting is mostly unused unless unruly chaos is\ndesired.</p>\n<p>FX1 > FX2　FX2 > FX1　FX1 >&#x3C; FX2</p>\n<p>FX1 | FX2</p>\n<p>FX1 CHAIN　FX2 CHAIN</p>"
+    },
+    {
+      "pageNum": 9,
+      "image": "/addac-mixology-pedal/pages/page-009.png",
+      "title": "Page 9",
+      "sectionName": null,
+      "content": "EXPRESSION PEDAL RANGES\n\nThe Expression Pedals work in 2 different ways\n\nControlling the [WET | DRY] and [FX MIX]\n\nWhen using these two inputs the Expression pedal simply replaces the knob, the\nknob position will then have no effect.\n\nControlling [IN GAIN], [FX1 FEEDBACK] and [FX2 FEEDBACK]\n\nOn these inputs the control knob sets the expression pedal maximum range\nallowing to define how much influence the expression pedal will have.\n\nExpression pedal range\n\nHEEL　TOE\n\nMIN　MAX",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>EXPRESSION PEDAL RANGES</p>\n<p>The Expression Pedals work in 2 different ways</p>\n<p>Controlling the [WET | DRY] and [FX MIX]</p>\n<p>When using these two inputs the Expression pedal simply replaces the knob, the\nknob position will then have no effect.</p>\n<p>Controlling [IN GAIN], [FX1 FEEDBACK] and [FX2 FEEDBACK]</p>\n<p>On these inputs the control knob sets the expression pedal maximum range\nallowing to define how much influence the expression pedal will have.</p>\n<p>Expression pedal range</p>\n<p>HEEL　TOE</p>\n<p>MIN　MAX</p>"
+    },
+    {
+      "pageNum": 10,
+      "image": "/addac-mixology-pedal/pages/page-010.png",
+      "title": "Page 10",
+      "sectionName": null,
+      "content": "CROSSFADES\n\n[WET | DRY] and [FX1 | FX2] knob behaviour\n\nWe use linear 10k potentiometers for crossfading between the two sources, the\nsignal response is shown in the graphic below. At 12 o’clock both signals are\nattenuated by aprox. -6db.\n\nHEADROOM\n\n±12v Bipolar Signal Path\n\nAlthough the DC input is +9v, internally we added a ±12v bipolar power supply\nallowing more headroom throughout the signal path.\n\n0\n-5\n-10\n-30\n-20\n-inf.\ndB",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CROSSFADES</p>\n<p>[WET | DRY] and [FX1 | FX2] knob behaviour</p>\n<p>We use linear 10k potentiometers for crossfading between the two sources, the\nsignal response is shown in the graphic below. At 12 o’clock both signals are\nattenuated by aprox. -6db.</p>\n<p>HEADROOM</p>\n<p>±12v Bipolar Signal Path</p>\n<p>Although the DC input is +9v, internally we added a ±12v bipolar power supply\nallowing more headroom throughout the signal path.</p>\n<p>0\n-5\n-10\n-30\n-20\n-inf.\ndB</p>"
+    },
+    {
+      "pageNum": 11,
+      "image": "/addac-mixology-pedal/pages/page-011.png",
+      "title": "Page 11",
+      "sectionName": null,
+      "content": "MIXOLOGY EXAMPLES\n\nINPUT: 100%\nFX1: 0%\nFX2: 0%\n\nINPUT: 50%\nFX1: 50%\nFX2: 0%",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>MIXOLOGY EXAMPLES</p>\n<p>INPUT: 100%\nFX1: 0%\nFX2: 0%</p>\n<p>INPUT: 50%\nFX1: 50%\nFX2: 0%</p>"
+    },
+    {
+      "pageNum": 12,
+      "image": "/addac-mixology-pedal/pages/page-012.png",
+      "title": "Page 12",
+      "sectionName": null,
+      "content": "MIXOLOGY EXAMPLES\n\nINPUT: 50%\nFX1: 25%\nFX2: 25%\n\nINPUT: 0%\nFX1: 50%\nFX2: 50%",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>MIXOLOGY EXAMPLES</p>\n<p>INPUT: 50%\nFX1: 25%\nFX2: 25%</p>\n<p>INPUT: 0%\nFX1: 50%\nFX2: 50%</p>"
+    },
+    {
+      "pageNum": 13,
+      "image": "/addac-mixology-pedal/pages/page-013.png",
+      "title": "Page 13",
+      "sectionName": null,
+      "content": "MIXOLOGY EXAMPLES\n\nINPUT: 0%\nFX1: 100%\nFX2: 0%\n\nINPUT: 0%\nFX1: 0%\nFX2: 100%",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>MIXOLOGY EXAMPLES</p>\n<p>INPUT: 0%\nFX1: 100%\nFX2: 0%</p>\n<p>INPUT: 0%\nFX1: 0%\nFX2: 100%</p>"
+    },
+    {
+      "pageNum": 14,
+      "image": "/addac-mixology-pedal/pages/page-014.png",
+      "title": "Page 14",
+      "sectionName": null,
+      "content": "MIXOLOGY PEDAL SIGNAL FLOW DIAGRAM\n\nEFFECTS SIGNAL FLOW DIAGRAM\n\nMONO INPUT　INPUT GAIN　EXPRESSION PEDAL\n\nFX CHAIN 1\n\nROUTE INPUT OR FX2 TO FX1 SEND\n\nROUTE FX1 SEND FROM INPUT\n\nFX1 SEND　TO EXTERNAL EFFECTS\n\nFX1 RETURN　FROM EXTERNAL EFFECTS\n\nFX1 FEEDBACK\n\nROUTE FEEDBACK TO FX1 OR FX2\n\nFX CHAIN 2\n\nROUTE INPUT OR FX2 TO FX2 SEND\n\nFROM INPUT　FROM FX2　TO FX2 SEND\n\nFX2 SEND　TO EXTERNAL EFFECTS\n\nFX2 RETURN　FROM EXTERNAL EFFECTS\n\nFX2 FEEDBACK\n\nTO FX MIX\n\nFX1 / FX2 CROSSFADE\n\nDRY / WET CROSSFADE\n\nOUTPUT VOLUME　OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>MIXOLOGY PEDAL SIGNAL FLOW DIAGRAM</p>\n<p>EFFECTS SIGNAL FLOW DIAGRAM</p>\n<p>MONO INPUT　INPUT GAIN　EXPRESSION PEDAL</p>\n<p>FX CHAIN 1</p>\n<p>ROUTE INPUT OR FX2 TO FX1 SEND</p>\n<p>ROUTE FX1 SEND FROM INPUT</p>\n<p>FX1 SEND　TO EXTERNAL EFFECTS</p>\n<p>FX1 RETURN　FROM EXTERNAL EFFECTS</p>\n<p>FX1 FEEDBACK</p>\n<p>ROUTE FEEDBACK TO FX1 OR FX2</p>\n<p>FX CHAIN 2</p>\n<p>ROUTE INPUT OR FX2 TO FX2 SEND</p>\n<p>FROM INPUT　FROM FX2　TO FX2 SEND</p>\n<p>FX2 SEND　TO EXTERNAL EFFECTS</p>\n<p>FX2 RETURN　FROM EXTERNAL EFFECTS</p>\n<p>FX2 FEEDBACK</p>\n<p>TO FX MIX</p>\n<p>FX1 / FX2 CROSSFADE</p>\n<p>DRY / WET CROSSFADE</p>\n<p>OUTPUT VOLUME　OUTPUT</p>"
+    },
+    {
+      "pageNum": 15,
+      "image": "/addac-mixology-pedal/pages/page-015.png",
+      "title": "Page 15",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com\n\nOctober.2025　Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>October.2025　Revision.01</p>"
+    }
+  ]
+}

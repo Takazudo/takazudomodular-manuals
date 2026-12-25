@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "2026年4月 ユーザーズガイド . REV01 ADDAC005 STANDALONE CV TO EXPRESSION のご紹介",
+    "url": "/addac005-cv2exp/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ADDAC005 STANDALONE CV TO EXPRESSION ユーザーズガイド 2026年4月 Revision.01 ようこそ 概要 信号フロー図 TRSジャックの互換性 ADDAC005 CV to Expressionを使うと、CV信号と、エクスプレッションペダル用のTRS入力を備えたエフェクトペダルを、シンプルかつ簡単に接続できます。 エフェクトペダルにエクスプレッションペダルを接続する代わりに、CVソースとコントロールしたいエフェクトペダルの間にこのデバイスを挟んで使用できます。 エフェクトペダルで利用できるパラメーターを、CVソースから直接コントロールするのに最適な方法です。 ADDAC005は、Eurorack用の3.5mmジャックと、より大型のフォーマットのシンセサイザー用の1/4インチジャックという2つの入力を備えています。 そのほかに、アッテネーターと1/4インチジャック出力があります。 3.5mmジャックは1/4インチジャックより優先されるため、両方のジャックを接続した場合は3.5mmのみが使用されます。",
+    "url": "/addac005-cv2exp/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "ご意見、ご感想、不具合については、こちらまでご連絡ください: addac@addacsystem.com ADDAC005 ユーザーズガイド 2026年4月 Revision.01",
+    "url": "/addac005-cv2exp/page/3"
+  }
+]

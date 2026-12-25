@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:24:44.057Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac300-starvation/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "February.2025\n\nUSER’S GUIDE . REV01\n\nADDAC300 REV.02\nPOWER STARVATION\n\nINTRODUCING\n\nEst.2009",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>February.2025</p>\n<p>USER’S GUIDE . REV01</p>\n<p>ADDAC300 REV.02\nPOWER STARVATION</p>\n<p>INTRODUCING</p>\n<p>Est.2009</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac300-starvation/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC300 POWER STARVATION REV.02 USER’S GUIDE\nFebruary.2025 Revision.01\n\nWELCOME\n\nThis is revision 02 of our Power Starvation module.\nIt provides an “ideal” way to power starve other modules, starving modules means the modules will receive less voltage than the standard ±12V supply.\n\nPower starvation is the first hack that any \"DIY'er\" learns. It's also one of the hacks that can generate some of the most interesting sonic effects in circuit bending.\n\nPlug any module below ±200mA through it and independently tune it's supply power.\n\nThis will have most interesting effects in analog modules: filters, delays, mixers... They can either go silent or start screaming at your ears, going berserk with the lack of current to behaving normally, making them cough, choke, go spastic... Something like a safely induced heart attack...\n\nWhile revision 01 was a simple circuit with pot working as a voltage divider, this upgraded version uses a DC to DC converter that receives its input from the +12V power rail and outputs a bipolar 15V supply.\n\nThis DC-DC converter also offers short circuit and overcurrent protection.\n\nThe ±15V lines are then sent through variable analog voltage regulators that can output a range of 2.5V to 13.5V.\n\nIn other words, the module features a ±200mA PSU with variable voltage outputs.\n\nSAFETY DISCLAIMER:\n\nWHILE USING ADDAC300 SHOULD BE SAFE FOR ANY MODULE THERE MAY BE SPECIFIC MODULES WHERE ITS USE MAY NOT BE ADVISED\n\n!! USE AT YOUR OWN RISK !!\n\nADDAC SYSTEM WON’T BE RESPONSIBLE FOR ANY ISSUE THAT MAY ARISE WHILE USING ADDAC300 POWER STARVATION.\n\nIF IN DOUBT CONTACT US PRIOR TO ANY CONNECTION.\n\nTech Specs:\n\n6HP\n\n4.5cm deep\n\nUP TO 600mA +12V\n(Depending on the module connected)\n\n0mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC300 POWER STARVATION REV.02 USER’S GUIDE\nFebruary.2025 Revision.01</p>\n<p>WELCOME</p>\n<p>This is revision 02 of our Power Starvation module.\nIt provides an “ideal” way to power starve other modules, starving modules means the modules will receive less voltage than the standard ±12V supply.</p>\n<p>Power starvation is the first hack that any \"DIY'er\" learns. It's also one of the hacks that can generate some of the most interesting sonic effects in circuit bending.</p>\n<p>Plug any module below ±200mA through it and independently tune it's supply power.</p>\n<p>This will have most interesting effects in analog modules: filters, delays, mixers... They can either go silent or start screaming at your ears, going berserk with the lack of current to behaving normally, making them cough, choke, go spastic... Something like a safely induced heart attack...</p>\n<p>While revision 01 was a simple circuit with pot working as a voltage divider, this upgraded version uses a DC to DC converter that receives its input from the +12V power rail and outputs a bipolar 15V supply.</p>\n<p>This DC-DC converter also offers short circuit and overcurrent protection.</p>\n<p>The ±15V lines are then sent through variable analog voltage regulators that can output a range of 2.5V to 13.5V.</p>\n<p>In other words, the module features a ±200mA PSU with variable voltage outputs.</p>\n<p>SAFETY DISCLAIMER:</p>\n<p>WHILE USING ADDAC300 SHOULD BE SAFE FOR ANY MODULE THERE MAY BE SPECIFIC MODULES WHERE ITS USE MAY NOT BE ADVISED</p>\n<p>!! USE AT YOUR OWN RISK !!</p>\n<p>ADDAC SYSTEM WON’T BE RESPONSIBLE FOR ANY ISSUE THAT MAY ARISE WHILE USING ADDAC300 POWER STARVATION.</p>\n<p>IF IN DOUBT CONTACT US PRIOR TO ANY CONNECTION.</p>\n<p>Tech Specs:</p>\n<p>6HP</p>\n<p>4.5cm deep</p>\n<p>UP TO 600mA +12V\n(Depending on the module connected)</p>\n<p>0mA -12V</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac300-starvation/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "[POSITIVE RAIL] Sets the positive voltage output, from the minimum to the maximum voltage set.\n\n[ON / OFF] On engages power starving, Off bypasses to the busboard power.\n\n[SET MIN] Sets minimum output\n\n[POSITIVE LED] Shows signal presence, the led dims slightly when power is starved.\n\n[NEGATIVE LED] Shows signal presence, the led dims slightly when power is starved.\n\n[SET MIN] Sets minimum output\n\n[ON / OFF] On engages power starving, Off bypasses to the busboard.\n\n[NEGATIVE RAIL] Sets the negative voltage output, from the minimum to the maximum voltage set.\n\nCONTROLS DESCRIPTION\n\nRIBBON CONNECTIONS\n\nADDAC300 User’s Guide\n\n[POWER RAILS] Ribbon cable connects to the Busboard\n\n[STARVING MODULE] Ribbon cable connects to the module to be starved\n\nThere are two main sections, the top to control the Positive Rail (+) and the bottom to control the Negative Rail (-)\n\nThe ADDAC300’s 2x5 IDC connector is connected to the busboard via a standard ribbon cable.\n\nThe module to be starved is then connected to the 2x8 IDC connector, this module will then use ADDAC300’s built in psu to power the module allowing to starve its voltage rails.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>[POSITIVE RAIL] Sets the positive voltage output, from the minimum to the maximum voltage set.</p>\n<p>[ON / OFF] On engages power starving, Off bypasses to the busboard power.</p>\n<p>[SET MIN] Sets minimum output</p>\n<p>[POSITIVE LED] Shows signal presence, the led dims slightly when power is starved.</p>\n<p>[NEGATIVE LED] Shows signal presence, the led dims slightly when power is starved.</p>\n<p>[SET MIN] Sets minimum output</p>\n<p>[ON / OFF] On engages power starving, Off bypasses to the busboard.</p>\n<p>[NEGATIVE RAIL] Sets the negative voltage output, from the minimum to the maximum voltage set.</p>\n<p>CONTROLS DESCRIPTION</p>\n<p>RIBBON CONNECTIONS</p>\n<p>ADDAC300 User’s Guide</p>\n<p>[POWER RAILS] Ribbon cable connects to the Busboard</p>\n<p>[STARVING MODULE] Ribbon cable connects to the module to be starved</p>\n<p>There are two main sections, the top to control the Positive Rail (+) and the bottom to control the Negative Rail (-)</p>\n<p>The ADDAC300’s 2x5 IDC connector is connected to the busboard via a standard ribbon cable.</p>\n<p>The module to be starved is then connected to the 2x8 IDC connector, this module will then use ADDAC300’s built in psu to power the module allowing to starve its voltage rails.</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac300-starvation/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "VOLTAGE RANGE\n\nADDAC300 User’s Guide\n\nAs a standard in Eurorack we refer to the +12V as the Positive Rail and -12V as the Negative Rail.\n\nBy default we calibrate the module output from +4.5v to +12v on the Positive rail and -4.5v to -12v on the Negative rail. This range is enough to clip any signal as well as turn off any digital module\n\nUser’s don’t really need to calibrate this factory pre-set range but in case the user wants to then there are two sets of trimmers that define this voltage range. The Minimum voltage is set by the [SET MIN] trimmers on the frontpanel, however when adjusting this trimmer the maximum voltage will also change.\n\nTo adjust the Maximum voltage there are 2 other trimmers on the top and side of the module marked [+MAX] and [-MAX]\n\nTo calibrate the signal the user will require a voltmeter to probe the 2x8 IDC Connector outputs while calibrating the trimmers.\n\nAs both trimmers influence each other keep checking the output voltage with the control knob varying from CCW to CW.\n\n[+MAX] Trimmer\n\n[-MAX] Trimmer\n\n-12V\n+12V\nGND\n\n2x8 IDC CONNECTOR",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>VOLTAGE RANGE</p>\n<p>ADDAC300 User’s Guide</p>\n<p>As a standard in Eurorack we refer to the +12V as the Positive Rail and -12V as the Negative Rail.</p>\n<p>By default we calibrate the module output from +4.5v to +12v on the Positive rail and -4.5v to -12v on the Negative rail. This range is enough to clip any signal as well as turn off any digital module</p>\n<p>User’s don’t really need to calibrate this factory pre-set range but in case the user wants to then there are two sets of trimmers that define this voltage range. The Minimum voltage is set by the [SET MIN] trimmers on the frontpanel, however when adjusting this trimmer the maximum voltage will also change.</p>\n<p>To adjust the Maximum voltage there are 2 other trimmers on the top and side of the module marked [+MAX] and [-MAX]</p>\n<p>To calibrate the signal the user will require a voltmeter to probe the 2x8 IDC Connector outputs while calibrating the trimmers.</p>\n<p>As both trimmers influence each other keep checking the output voltage with the control knob varying from CCW to CW.</p>\n<p>[+MAX] Trimmer</p>\n<p>[-MAX] Trimmer</p>\n<p>-12V\n+12V\nGND</p>\n<p>2x8 IDC CONNECTOR</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac300-starvation/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "ADDAC300 User’s Guide\n\nOVERALL SIGNAL FLOW DIAGRAM\n\nBUSBOARD\nGND\n-12V\n+12V\n\nADDAC300 POWER CONNECTOR\n\nADDAC300 POWER STARVATION\n\nGND\n-12V\n+12V\n\nSTEP UP REGULATOR\n+12V to ±15V\n\nGND\n-15V\n+15V\n\nANALOG REGULATORS\n±15V to ±12V\n\nGND\n-12V\n+12V\n\n2x8 IDC POWER CONNECTOR\n\nCONNECT MODULE TO BE STARVED\n\nON / OFF\n\nON / OFF\n\n-12V STARVE\n\nSET MAXIMUM\n(BACK TRIMMER)\n\nSET MINIMUM\n(FRONTPANEL TRIMMER)\n\n+12V STARVE\n\nSET MINIMUM\n(FRONTPANEL TRIMMER)\n\nSET MAXIMUM\n(BACK TRIMMER)",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC300 User’s Guide</p>\n<p>OVERALL SIGNAL FLOW DIAGRAM</p>\n<p>BUSBOARD\nGND\n-12V\n+12V</p>\n<p>ADDAC300 POWER CONNECTOR</p>\n<p>ADDAC300 POWER STARVATION</p>\n<p>GND\n-12V\n+12V</p>\n<p>STEP UP REGULATOR\n+12V to ±15V</p>\n<p>GND\n-15V\n+15V</p>\n<p>ANALOG REGULATORS\n±15V to ±12V</p>\n<p>GND\n-12V\n+12V</p>\n<p>2x8 IDC POWER CONNECTOR</p>\n<p>CONNECT MODULE TO BE STARVED</p>\n<p>ON / OFF</p>\n<p>ON / OFF</p>\n<p>-12V STARVE</p>\n<p>SET MAXIMUM\n(BACK TRIMMER)</p>\n<p>SET MINIMUM\n(FRONTPANEL TRIMMER)</p>\n<p>+12V STARVE</p>\n<p>SET MINIMUM\n(FRONTPANEL TRIMMER)</p>\n<p>SET MAXIMUM\n(BACK TRIMMER)</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac300-starvation/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\n\naddac@addacsystem.com\n\nADDAC300 USER’S GUIDE\nFebruary.2025 Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:</p>\n<p><a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC300 USER’S GUIDE\nFebruary.2025 Revision.01</p>"
+    }
+  ]
+}

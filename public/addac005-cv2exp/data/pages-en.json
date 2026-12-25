@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:24:56.539Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac005-cv2exp/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "April.2026\n\nUSER’S GUIDE . REV01\n\nADDAC005\nSTANDALONE\nCV TO\nEXPRESSION\n\nINTRODUCING",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>April.2026</p>\n<p>USER’S GUIDE . REV01</p>\n<p>ADDAC005\nSTANDALONE\nCV TO\nEXPRESSION</p>\n<p>INTRODUCING</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac005-cv2exp/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC005 STANDALONE CV TO EXPRESSION\nUSER’S GUIDE\n\nApril.2026 Revision.01\n\nWelcome to:\n\nDESCRIPTION\n\nSIGNAL FLOW DIAGRAM\n\nTRS JACK COMPATIBILITY\n\nADDAC005 CV to Expression allows a simple and straight forward connection between CV signals and effect pedals that feature expression pedal TRS inputs.\n\nInstead of using an expression pedal into the effects pedal the user can use this device in between a CV source and the Effects pedal to be controlled.\n\nThis is a great way to control the available parameters on the effects pedals straight from a CV source.\n\nADDAC005 features 2 inputs, a 3.5mm jack for Eurorack and a 1/4’‘ jack for larger format synthesizers.\n\nAn attenuator and a 1/4’ jack output.\n\nThe 3.5mm jack has priority over the 1/4‘’ jack, if both jacks are connected only the 3.5mm will be used.\n\nWhen no jack is connected the attenuator knob will work as a control knob.\n\nThis is a passive device, the power needed for operation is taken from the pedal via the TRS power pin, this allows for perfect matching of the pedal’s operating voltage which can range from 3.3v to 9v.\n\nTO PEDAL\n\nEXPRESSION\nINPUT\n\nEFFECT\nPEDAL\n\nEXPRESSION\nINPUT (TRS)\n\nCV INPUTS CV\nATTENUATOR\n\nTIP = SIGNAL\nSLEEVE = GROUND\nRING = POWER\n\nINPUTS\n\nTRS OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC005 STANDALONE CV TO EXPRESSION\nUSER’S GUIDE</p>\n<p>April.2026 Revision.01</p>\n<p>Welcome to:</p>\n<p>DESCRIPTION</p>\n<p>SIGNAL FLOW DIAGRAM</p>\n<p>TRS JACK COMPATIBILITY</p>\n<p>ADDAC005 CV to Expression allows a simple and straight forward connection between CV signals and effect pedals that feature expression pedal TRS inputs.</p>\n<p>Instead of using an expression pedal into the effects pedal the user can use this device in between a CV source and the Effects pedal to be controlled.</p>\n<p>This is a great way to control the available parameters on the effects pedals straight from a CV source.</p>\n<p>ADDAC005 features 2 inputs, a 3.5mm jack for Eurorack and a 1/4’‘ jack for larger format synthesizers.</p>\n<p>An attenuator and a 1/4’ jack output.</p>\n<p>The 3.5mm jack has priority over the 1/4‘’ jack, if both jacks are connected only the 3.5mm will be used.</p>\n<p>When no jack is connected the attenuator knob will work as a control knob.</p>\n<p>This is a passive device, the power needed for operation is taken from the pedal via the TRS power pin, this allows for perfect matching of the pedal’s operating voltage which can range from 3.3v to 9v.</p>\n<p>TO PEDAL</p>\n<p>EXPRESSION\nINPUT</p>\n<p>EFFECT\nPEDAL</p>\n<p>EXPRESSION\nINPUT (TRS)</p>\n<p>CV INPUTS CV\nATTENUATOR</p>\n<p>TIP = SIGNAL\nSLEEVE = GROUND\nRING = POWER</p>\n<p>INPUTS</p>\n<p>TRS OUTPUT</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac005-cv2exp/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com\n\nADDAC005 USER’S GUIDE\nApril.2026 Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC005 USER’S GUIDE\nApril.2026 Revision.01</p>"
+    }
+  ]
+}

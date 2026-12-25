@@ -1,0 +1,34 @@
+[
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ADDAC308 LIGHT TO CV ユーザーズガイド December.2020 Revision.01 ようこそ 説明 ADDAC300のExpressive Controlsシリーズに加わる新たなモジュールです。 このモジュールは、外部の光センサーに当たる光を2つのバイポーラCVストリームに変換します。 Output：光が多いほどCV出力が高くなります Inverted Output：光が多いほどCV出力が低くなります 外部センサーはジャックソケットに収められているため、任意の標準的なジャックケーブルで使用でき、Eurorackフレームの外のどこにでも設置できます。 CV出力の信号を調整するためのコントロールがいくつかあります。 Sensitivity： 光に対する光センサーの感度を調整します。感度が高いほど、暗い環境でもよく反応します。 Response： 3段階の固定設定（medium/fast/slow）で、センサーから来る生の信号にかけるスルーを設定します。 Gain： 両方の出力のゲインを設定します。 Offset： メインのOutputのオフセットを調整します。",
+    "url": "/addac308-light2cv/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "コントロールの説明 ADDAC308 ユーザーズガイド 出力CVのゲイン センサー入力 光感度の設定 反時計回り：感度が低くなります 時計回り：感度が高くなります CVオフセット 反転CVオフセット 光応答のスルー Medium / Fast / Slow CV出力 反転CV出力 バイポーラモニターLED バイポーラモニターLED",
+    "url": "/addac308-light2cv/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "ADDAC308 ユーザーズガイド ADDAC308 LIGHT TO CV 信号フロー図 MEDIUM FAST SLOW 外部光センサー センサー入力 CV出力 SENSITIVITYノブ SENSITIVITY RESPONSE SLEW 反転CV出力 OFFSETノブ OFFSET INVERTED OFFSET OFFSETノブ GAINノブ GAIN",
+    "url": "/addac308-light2cv/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "ご意見、ご感想、不具合については、以下までご連絡ください。 addac@addacsystem.com ADDAC308 ユーザーズガイド December.2020 Revision.01",
+    "url": "/addac308-light2cv/page/5"
+  }
+]

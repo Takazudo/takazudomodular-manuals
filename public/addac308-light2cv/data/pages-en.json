@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:24:46.185Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac308-light2cv/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "",
+      "hasContent": false,
+      "tags": [],
+      "contentHtml": ""
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac308-light2cv/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC308 LIGHT TO CV USER’S GUIDE\nDecember.2020 Revision.01\n\nWelcome to:\n\nDESCRIPTION\n\nAnother addition to our ADDAC300’s Expressive Controls series\n\nThis module converts the incoming light hitting an external light sensor into 2 Bipolar CV Streams:\n\nOutput: More light > Higher CV output\n\nInverted Output: More light > Lower CV output\n\nThe external sensor is enclosed in a jack socket in order to be used with any standard jack cable and be able to place it in any place outside the eurorack frame.\n\nThere are several controls to adjust the CV Output’s signals:\n\nSensitivity:\nAdjusts the Light Sensor sensitivity to Light The Higher the sensitivity the better it responds to low light situations\n\nResponse:\n3 fixed settings (medium/fast/slow) to set the slew applied to the raw signal coming from the sensor.\n\nGain:\nSets the gain for both outputs\n\nOffset:\nAdjusts the Offset for the main Output.\n\nInverted Offset:\nAdjusts the Offset for the Inverted Output.\n\nSpecs:\n\n4hp\n\n±50mA\n\n4.5cm deep",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC308 LIGHT TO CV USER’S GUIDE\nDecember.2020 Revision.01</p>\n<p>Welcome to:</p>\n<p>DESCRIPTION</p>\n<p>Another addition to our ADDAC300’s Expressive Controls series</p>\n<p>This module converts the incoming light hitting an external light sensor into 2 Bipolar CV Streams:</p>\n<p>Output: More light > Higher CV output</p>\n<p>Inverted Output: More light > Lower CV output</p>\n<p>The external sensor is enclosed in a jack socket in order to be used with any standard jack cable and be able to place it in any place outside the eurorack frame.</p>\n<p>There are several controls to adjust the CV Output’s signals:</p>\n<p>Sensitivity:\nAdjusts the Light Sensor sensitivity to Light The Higher the sensitivity the better it responds to low light situations</p>\n<p>Response:\n3 fixed settings (medium/fast/slow) to set the slew applied to the raw signal coming from the sensor.</p>\n<p>Gain:\nSets the gain for both outputs</p>\n<p>Offset:\nAdjusts the Offset for the main Output.</p>\n<p>Inverted Offset:\nAdjusts the Offset for the Inverted Output.</p>\n<p>Specs:</p>\n<p>4hp</p>\n<p>±50mA</p>\n<p>4.5cm deep</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac308-light2cv/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION\n\nADDAC308 User’s Guide\n\nOutput CV Gain\n\nSensor Input\n\nLight Sensitivity Setting\nCouter Clockwise : Less Sensitivity\nClockwise : More Sensitivity\n\nCV Offset\n\nInverter CV Offset\n\nLIGHT RESPONSE SLEW\nMedium / Fast / Slow\n\nCV Output\n\nInverted CV Output\n\nBipolar Monitor LEDs\n\nBipolar Monitor LEDs",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION</p>\n<p>ADDAC308 User’s Guide</p>\n<p>Output CV Gain</p>\n<p>Sensor Input</p>\n<p>Light Sensitivity Setting\nCouter Clockwise : Less Sensitivity\nClockwise : More Sensitivity</p>\n<p>CV Offset</p>\n<p>Inverter CV Offset</p>\n<p>LIGHT RESPONSE SLEW\nMedium / Fast / Slow</p>\n<p>CV Output</p>\n<p>Inverted CV Output</p>\n<p>Bipolar Monitor LEDs</p>\n<p>Bipolar Monitor LEDs</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac308-light2cv/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ADDAC308 User’s Guide\n\nADDAC308\n\nLIGHT TO CV SIGNAL FLOW DIAGRAM\n\nMEDIUM\nFAST\nSLOW\n\nEXTERNAL LIGHT SENSOR\n\nSENSOR INPUT\n\nCV OUTPUT\n\nSENSITIVITY KNOB\n\nSENSITIVITY\n\nRESPONSE SLEW\n\nINVERTED CV OUTPUT\n\nOFFSET KNOB\n\nOFFSET\n\nINVERTED OFFSET\n\nOFFSET KNOB\n\nGAIN KNOB\n\nGAIN",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC308 User’s Guide</p>\n<p>ADDAC308</p>\n<p>LIGHT TO CV SIGNAL FLOW DIAGRAM</p>\n<p>MEDIUM\nFAST\nSLOW</p>\n<p>EXTERNAL LIGHT SENSOR</p>\n<p>SENSOR INPUT</p>\n<p>CV OUTPUT</p>\n<p>SENSITIVITY KNOB</p>\n<p>SENSITIVITY</p>\n<p>RESPONSE SLEW</p>\n<p>INVERTED CV OUTPUT</p>\n<p>OFFSET KNOB</p>\n<p>OFFSET</p>\n<p>INVERTED OFFSET</p>\n<p>OFFSET KNOB</p>\n<p>GAIN KNOB</p>\n<p>GAIN</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac308-light2cv/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\n\naddac@addacsystem.com\n\nADDAC308 USER’S GUIDE\nDecember.2020 Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:</p>\n<p><a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC308 USER’S GUIDE\nDecember.2020 Revision.01</p>"
+    }
+  ]
+}

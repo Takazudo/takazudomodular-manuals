@@ -1,0 +1,161 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:24:58.607Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac-mixology-pedal/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC MIXOLOGY PEDALのご紹介\n\nユーザーガイド REV1\n\n2025年10月",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC MIXOLOGY PEDALのご紹介</p>\n<p>ユーザーガイド REV1</p>\n<p>2025年10月</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac-mixology-pedal/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ようこそ\n\nOctober.2025　Revision.01\n\nMIXES　EXPRESSION　CONTROLS　9V\n\nIN　INSTRUMENT　INPUT　OUT\n\nFX2 CHAIN　FX1 CHAIN",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ようこそ</p>\n<p>October.2025　Revision.01</p>\n<p>MIXES　EXPRESSION　CONTROLS　9V</p>\n<p>IN　INSTRUMENT　INPUT　OUT</p>\n<p>FX2 CHAIN　FX1 CHAIN</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac-mixology-pedal/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "ようこそ\n\nこのペダルは、2系統のエフェクトチェインを扱うルーター兼フィードバッカーで、幅広いミキシング構成を可能にします。エフェクトチェインを配線し直すことなく、直列から並列まで、A>BでもB>Aでも切り替えられます。\n\n以下は、モジュールの基本的な信号経路です。\n\n入力信号のゲインは、[INPUT GAIN] knob、または外部のExpression Pedalでコントロールします。\n\n続いて入力信号は、FX1、FX2、DRYへ送られます。\n\n両FXのReturn信号は、[FX1 | FX2] コントロールknob、または外部のExpression Pedalでバランスを調整できます。\n\nReturn MixとDry信号は、[WET | DRY] コントロールknob、または外部のExpression Pedalでバランスを調整できます。\n\nこうして得られた最終的な信号がOutputへ送られます。\n\nINPUT　INPUT GAIN\n\nFX1 SEND　FX2 SEND\n\nFX1 RETURN　FX2 RETURN\n\nFX1 / FX2 CROSSFADE\n\nWET / DRY CROSSFADE\n\nOUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ようこそ</p>\n<p>このペダルは、2系統のエフェクトチェインを扱うルーター兼フィードバッカーで、幅広いミキシング構成を可能にします。エフェクトチェインを配線し直すことなく、直列から並列まで、A>BでもB>Aでも切り替えられます。</p>\n<p>以下は、モジュールの基本的な信号経路です。</p>\n<p>入力信号のゲインは、[INPUT GAIN] knob、または外部のExpression Pedalでコントロールします。</p>\n<p>続いて入力信号は、FX1、FX2、DRYへ送られます。</p>\n<p>両FXのReturn信号は、[FX1 | FX2] コントロールknob、または外部のExpression Pedalでバランスを調整できます。</p>\n<p>Return MixとDry信号は、[WET | DRY] コントロールknob、または外部のExpression Pedalでバランスを調整できます。</p>\n<p>こうして得られた最終的な信号がOutputへ送られます。</p>\n<p>INPUT　INPUT GAIN</p>\n<p>FX1 SEND　FX2 SEND</p>\n<p>FX1 RETURN　FX2 RETURN</p>\n<p>FX1 / FX2 CROSSFADE</p>\n<p>WET / DRY CROSSFADE</p>\n<p>OUTPUT</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac-mixology-pedal/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "コントロールの説明\n\n実際の信号経路は、前のページで示したものよりも少し複雑です。\n\n各FXチャンネルは、その入力をDry Input信号、または反対側のFXのReturn信号のどちらにするかを切り替えられます。これにより、並列または直列の構成に加え、FX1からFX2へ、あるいはFX2からFX1へといったFXの順序の入れ替えも可能です。\n\nさらに、2系統のフィードバックループがあります。各FXチェインのReturnを、自身のSendまたは反対側のFXのSendへフィードバックできます。これにより、個別のフィードバックや、たとえばFX1をFX2へ送り、FX2をFX1へフィードバックするといった直列のフィードバックループを作れます。\n\n出力の手前には、2つのクロスオーバーミックスがあります。\n\n- [FX1 | FX2] はFX1とFX2の間をクロスフェードします\n\n- [WET | DRY] はFX1|FX2の入力とDry信号の間をクロスフェードします\n\nINPUT 1　INPUT 2　INPUTS SUM　INPUT GAIN\n\nEXPRESSION PEDAL\n\nFX1 SEND　FX2 SEND\n\nFX1 RETURN　FX2 RETURN\n\nFX1 / FX2 CROSSFADE\n\nWET/ DRY CROSSFADE\n\nOUTPUT\n\nROUTE DRY/FX1 TO FX2 SEND\n\nROUTE FX2/DRY TO FX1 SEND\n\nFX2 FEEDBACK　FX1 FEEDBACK",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>コントロールの説明</p>\n<p>実際の信号経路は、前のページで示したものよりも少し複雑です。</p>\n<p>各FXチャンネルは、その入力をDry Input信号、または反対側のFXのReturn信号のどちらにするかを切り替えられます。これにより、並列または直列の構成に加え、FX1からFX2へ、あるいはFX2からFX1へといったFXの順序の入れ替えも可能です。</p>\n<p>さらに、2系統のフィードバックループがあります。各FXチェインのReturnを、自身のSendまたは反対側のFXのSendへフィードバックできます。これにより、個別のフィードバックや、たとえばFX1をFX2へ送り、FX2をFX1へフィードバックするといった直列のフィードバックループを作れます。</p>\n<p>出力の手前には、2つのクロスオーバーミックスがあります。</p>\n<ul>\n<li>\n<p>[FX1 | FX2] はFX1とFX2の間をクロスフェードします</p>\n</li>\n<li>\n<p>[WET | DRY] はFX1|FX2の入力とDry信号の間をクロスフェードします</p>\n</li>\n</ul>\n<p>INPUT 1　INPUT 2　INPUTS SUM　INPUT GAIN</p>\n<p>EXPRESSION PEDAL</p>\n<p>FX1 SEND　FX2 SEND</p>\n<p>FX1 RETURN　FX2 RETURN</p>\n<p>FX1 / FX2 CROSSFADE</p>\n<p>WET/ DRY CROSSFADE</p>\n<p>OUTPUT</p>\n<p>ROUTE DRY/FX1 TO FX2 SEND</p>\n<p>ROUTE FX2/DRY TO FX1 SEND</p>\n<p>FX2 FEEDBACK　FX1 FEEDBACK</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac-mixology-pedal/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "プロセッシング構成\n\n最終的な結果は、FX1チェインとFX2チェインの構成に、[FX1 FX2 MIX] knobと[WET DRY MIX] knobを組み合わせた複雑なものになります。\n\n入力の直列プロセッシング\n\nFX Sendスイッチを使ってSERIESチェインを構成する例です。INPUTはFX1チェインを通った後、FX2チェインへ送られます（[FX2 SEND] スイッチをFX1に設定した場合）。\n\n入力の並列プロセッシング\n\nFX SendスイッチでParallelチェインを構成する、最もシンプルな例です。INPUTはFX1とFX2の両方のチェインを通ります。\n\n並列と直列（フィードバック）のプロセッシング\n\nFX Sendスイッチを使ってInput並列プロセッシングのチェインを構成する例です。InputはFX1とFX2の両方のチェインを通り、同時にFX1 Feedbackを使ってFX1チェインをFX2チェインに加算します。\n\nその結果、Input信号は両方のFXチェインで並列に処理されます。\n\nただし、FX2チェインは次の2つの信号を処理します。\n\n1. Input信号（[FX2 SEND] スイッチをDRYに設定して指定）\n\n2. FX1チェインの出力（[FEEDBACK ROUTING] スイッチをFX2に設定して指定し、[FX1 FEEDBACK] knobでFX2チェインへ送る音量を設定）\n\n2つ目の図は、まったく同じ構成でFX1とFX2の順序を入れ替えたものです。\n\nINPUT　INPUT>FX1　INPUT>FX2　INPUT>FX1>FX2\n\nINPUT>FX1>FEEDBACK>FX2\n\nINPUT>FX2>FEEDBACK>FX1",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>プロセッシング構成</p>\n<p>最終的な結果は、FX1チェインとFX2チェインの構成に、[FX1 FX2 MIX] knobと[WET DRY MIX] knobを組み合わせた複雑なものになります。</p>\n<p>入力の直列プロセッシング</p>\n<p>FX Sendスイッチを使ってSERIESチェインを構成する例です。INPUTはFX1チェインを通った後、FX2チェインへ送られます（[FX2 SEND] スイッチをFX1に設定した場合）。</p>\n<p>入力の並列プロセッシング</p>\n<p>FX SendスイッチでParallelチェインを構成する、最もシンプルな例です。INPUTはFX1とFX2の両方のチェインを通ります。</p>\n<p>並列と直列（フィードバック）のプロセッシング</p>\n<p>FX Sendスイッチを使ってInput並列プロセッシングのチェインを構成する例です。InputはFX1とFX2の両方のチェインを通り、同時にFX1 Feedbackを使ってFX1チェインをFX2チェインに加算します。</p>\n<p>その結果、Input信号は両方のFXチェインで並列に処理されます。</p>\n<p>ただし、FX2チェインは次の2つの信号を処理します。</p>\n<ol>\n<li>\n<p>Input信号（[FX2 SEND] スイッチをDRYに設定して指定）</p>\n</li>\n<li>\n<p>FX1チェインの出力（[FEEDBACK ROUTING] スイッチをFX2に設定して指定し、[FX1 FEEDBACK] knobでFX2チェインへ送る音量を設定）</p>\n</li>\n</ol>\n<p>2つ目の図は、まったく同じ構成でFX1とFX2の順序を入れ替えたものです。</p>\n<p>INPUT　INPUT>FX1　INPUT>FX2　INPUT>FX1>FX2</p>\n<p>INPUT>FX1>FEEDBACK>FX2</p>\n<p>INPUT>FX2>FEEDBACK>FX1</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac-mixology-pedal/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "ミキシング基本チャート\n\n[WET|DRY] と [FX MIX] のコントロールだけで実現できる、さまざまなミキシングの選択肢をまとめたチャートです。\n\nINPUT: 0%\nFX1: 100%\nFX2: 0%\n\nINPUT: 0%\nFX1: 50%\nFX2: 50%\n\nINPUT: 20%\nFX1: 40%\nFX2: 40%\n\nINPUT: 50%\nFX1: 25%\nFX2: 25%\n\nINPUT: 75%\nFX1: 18.75%\nFX2: 6.25%\n\nINPUT: 100%\nFX1: 0%\nFX2: 0%\n\nINPUT: 0%\nFX1: 0%\nFX2: 100%",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ミキシング基本チャート</p>\n<p>[WET|DRY] と [FX MIX] のコントロールだけで実現できる、さまざまなミキシングの選択肢をまとめたチャートです。</p>\n<p>INPUT: 0%\nFX1: 100%\nFX2: 0%</p>\n<p>INPUT: 0%\nFX1: 50%\nFX2: 50%</p>\n<p>INPUT: 20%\nFX1: 40%\nFX2: 40%</p>\n<p>INPUT: 50%\nFX1: 25%\nFX2: 25%</p>\n<p>INPUT: 75%\nFX1: 18.75%\nFX2: 6.25%</p>\n<p>INPUT: 100%\nFX1: 0%\nFX2: 0%</p>\n<p>INPUT: 0%\nFX1: 0%\nFX2: 100%</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac-mixology-pedal/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "セットアップ構成\n\nさまざまなセットアップ構成の例をいくつか紹介します。\n\nFX2 CHAIN　FX1 CHAIN\n\nFX2をLINE INPUTとして使用　FX1をLINE INPUTとして使用",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>セットアップ構成</p>\n<p>さまざまなセットアップ構成の例をいくつか紹介します。</p>\n<p>FX2 CHAIN　FX1 CHAIN</p>\n<p>FX2をLINE INPUTとして使用　FX1をLINE INPUTとして使用</p>"
+    },
+    {
+      "pageNum": 8,
+      "image": "/addac-mixology-pedal/pages/page-008.png",
+      "title": "Page 8",
+      "sectionName": null,
+      "content": "フィードバックループ\n\nFXチャンネルごとに1つずつ、計2系統のフィードバックループがあります。FXチェインのReturnをそのSendへ戻し、接続されたエフェクトに強制的にフィードバックをかけます。\n\nフィードバックの強さは、FEEDBACK knobまたはExpression Pedal入力でコントロールします。\n\nこの強制フィードバックに対する反応はエフェクトごとに異なります。小さい音量で使えば、コントロールされた形でとても面白いエフェクトを作り出せます。\n\n音量を上げると、どんな機器も圧倒し、やがて歪んで自己発振します。\n\nこれらのFeedbackチェインは、独立して使うことも、[FEEDBACK ROUTING] スイッチで反対側のFXチャンネルへルーティングすることもできます。\n\n[FEEDBACK ROUTING] スイッチを自身に設定すると、各FXチェイン内でフィードバックを発生させられます。\n\n[FEEDBACK ROUTING] スイッチを反対側のFXチャンネルに設定すると、フィードバックにはならず、代わりにFX AをFX Bへルーティングしてミックスします。\n\n両方のFX Feedbackを互いに反対側へルーティングすると、両FXがFX1>FX2>FX1という大きなループでフィードバックします。手に負えないカオスを求める場合を除き、この設定はほとんど使いません。\n\nFX1 > FX2　FX2 > FX1　FX1 >< FX2\n\nFX1 | FX2\n\nFX1 CHAIN　FX2 CHAIN",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>フィードバックループ</p>\n<p>FXチャンネルごとに1つずつ、計2系統のフィードバックループがあります。FXチェインのReturnをそのSendへ戻し、接続されたエフェクトに強制的にフィードバックをかけます。</p>\n<p>フィードバックの強さは、FEEDBACK knobまたはExpression Pedal入力でコントロールします。</p>\n<p>この強制フィードバックに対する反応はエフェクトごとに異なります。小さい音量で使えば、コントロールされた形でとても面白いエフェクトを作り出せます。</p>\n<p>音量を上げると、どんな機器も圧倒し、やがて歪んで自己発振します。</p>\n<p>これらのFeedbackチェインは、独立して使うことも、[FEEDBACK ROUTING] スイッチで反対側のFXチャンネルへルーティングすることもできます。</p>\n<p>[FEEDBACK ROUTING] スイッチを自身に設定すると、各FXチェイン内でフィードバックを発生させられます。</p>\n<p>[FEEDBACK ROUTING] スイッチを反対側のFXチャンネルに設定すると、フィードバックにはならず、代わりにFX AをFX Bへルーティングしてミックスします。</p>\n<p>両方のFX Feedbackを互いに反対側へルーティングすると、両FXがFX1>FX2>FX1という大きなループでフィードバックします。手に負えないカオスを求める場合を除き、この設定はほとんど使いません。</p>\n<p>FX1 > FX2　FX2 > FX1　FX1 >&#x3C; FX2</p>\n<p>FX1 | FX2</p>\n<p>FX1 CHAIN　FX2 CHAIN</p>"
+    },
+    {
+      "pageNum": 9,
+      "image": "/addac-mixology-pedal/pages/page-009.png",
+      "title": "Page 9",
+      "sectionName": null,
+      "content": "Expression Pedalの可変範囲\n\nExpression Pedalの動作は2通りあります。\n\n[WET | DRY] と [FX MIX] をコントロールする場合\n\nこの2つの入力を使う場合、Expression Pedalはknobをそのまま置き換えます。そのため、knobの位置は影響しません。\n\n[IN GAIN]、[FX1 FEEDBACK]、[FX2 FEEDBACK] をコントロールする場合\n\nこれらの入力では、コントロールknobがExpression Pedalの最大範囲を設定し、Expression Pedalがどの程度影響を与えるかを決められます。\n\nExpression Pedalの可変範囲\n\nHEEL　TOE\n\nMIN　MAX",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Expression Pedalの可変範囲</p>\n<p>Expression Pedalの動作は2通りあります。</p>\n<p>[WET | DRY] と [FX MIX] をコントロールする場合</p>\n<p>この2つの入力を使う場合、Expression Pedalはknobをそのまま置き換えます。そのため、knobの位置は影響しません。</p>\n<p>[IN GAIN]、[FX1 FEEDBACK]、[FX2 FEEDBACK] をコントロールする場合</p>\n<p>これらの入力では、コントロールknobがExpression Pedalの最大範囲を設定し、Expression Pedalがどの程度影響を与えるかを決められます。</p>\n<p>Expression Pedalの可変範囲</p>\n<p>HEEL　TOE</p>\n<p>MIN　MAX</p>"
+    },
+    {
+      "pageNum": 10,
+      "image": "/addac-mixology-pedal/pages/page-010.png",
+      "title": "Page 10",
+      "sectionName": null,
+      "content": "クロスフェード\n\n[WET | DRY] と [FX1 | FX2] knobの挙動\n\n2つのソース間のクロスフェードには、リニア特性の10kポテンショメーターを使用しています。信号のレスポンスは下のグラフのとおりです。12時の位置では、両方の信号が約-6db減衰します。\n\nヘッドルーム\n\n±12v バイポーラ信号経路\n\nDC入力は+9vですが、内部に±12vのバイポーラ電源を追加し、信号経路全体でより大きなヘッドルームを確保しています。\n\ndB: 0、-5、-10、-20、-30、-inf.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>クロスフェード</p>\n<p>[WET | DRY] と [FX1 | FX2] knobの挙動</p>\n<p>2つのソース間のクロスフェードには、リニア特性の10kポテンショメーターを使用しています。信号のレスポンスは下のグラフのとおりです。12時の位置では、両方の信号が約-6db減衰します。</p>\n<p>ヘッドルーム</p>\n<p>±12v バイポーラ信号経路</p>\n<p>DC入力は+9vですが、内部に±12vのバイポーラ電源を追加し、信号経路全体でより大きなヘッドルームを確保しています。</p>\n<p>dB: 0、-5、-10、-20、-30、-inf.</p>"
+    },
+    {
+      "pageNum": 11,
+      "image": "/addac-mixology-pedal/pages/page-011.png",
+      "title": "Page 11",
+      "sectionName": null,
+      "content": "ミキシングの例\n\nINPUT: 100%\nFX1: 0%\nFX2: 0%\n\nINPUT: 50%\nFX1: 50%\nFX2: 0%",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ミキシングの例</p>\n<p>INPUT: 100%\nFX1: 0%\nFX2: 0%</p>\n<p>INPUT: 50%\nFX1: 50%\nFX2: 0%</p>"
+    },
+    {
+      "pageNum": 12,
+      "image": "/addac-mixology-pedal/pages/page-012.png",
+      "title": "Page 12",
+      "sectionName": null,
+      "content": "ミキシングの例\n\nINPUT: 50%\nFX1: 25%\nFX2: 25%\n\nINPUT: 0%\nFX1: 50%\nFX2: 50%",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ミキシングの例</p>\n<p>INPUT: 50%\nFX1: 25%\nFX2: 25%</p>\n<p>INPUT: 0%\nFX1: 50%\nFX2: 50%</p>"
+    },
+    {
+      "pageNum": 13,
+      "image": "/addac-mixology-pedal/pages/page-013.png",
+      "title": "Page 13",
+      "sectionName": null,
+      "content": "ミキシングの例\n\nINPUT: 0%\nFX1: 100%\nFX2: 0%\n\nINPUT: 0%\nFX1: 0%\nFX2: 100%",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ミキシングの例</p>\n<p>INPUT: 0%\nFX1: 100%\nFX2: 0%</p>\n<p>INPUT: 0%\nFX1: 0%\nFX2: 100%</p>"
+    },
+    {
+      "pageNum": 14,
+      "image": "/addac-mixology-pedal/pages/page-014.png",
+      "title": "Page 14",
+      "sectionName": null,
+      "content": "MIXOLOGY PEDAL 信号フロー図\n\nエフェクト信号フロー図\n\nMONO INPUT　INPUT GAIN　EXPRESSION PEDAL\n\nFX CHAIN 1\n\nROUTE INPUT OR FX2 TO FX1 SEND\n\nROUTE FX1 SEND FROM INPUT\n\nFX1 SEND　外部エフェクトへ\n\nFX1 RETURN　外部エフェクトから\n\nFX1 FEEDBACK\n\nROUTE FEEDBACK TO FX1 OR FX2\n\nFX CHAIN 2\n\nROUTE INPUT OR FX2 TO FX2 SEND\n\nFROM INPUT　FROM FX2　TO FX2 SEND\n\nFX2 SEND　外部エフェクトへ\n\nFX2 RETURN　外部エフェクトから\n\nFX2 FEEDBACK\n\nTO FX MIX\n\nFX1 / FX2 CROSSFADE\n\nDRY / WET CROSSFADE\n\nOUTPUT VOLUME　OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>MIXOLOGY PEDAL 信号フロー図</p>\n<p>エフェクト信号フロー図</p>\n<p>MONO INPUT　INPUT GAIN　EXPRESSION PEDAL</p>\n<p>FX CHAIN 1</p>\n<p>ROUTE INPUT OR FX2 TO FX1 SEND</p>\n<p>ROUTE FX1 SEND FROM INPUT</p>\n<p>FX1 SEND　外部エフェクトへ</p>\n<p>FX1 RETURN　外部エフェクトから</p>\n<p>FX1 FEEDBACK</p>\n<p>ROUTE FEEDBACK TO FX1 OR FX2</p>\n<p>FX CHAIN 2</p>\n<p>ROUTE INPUT OR FX2 TO FX2 SEND</p>\n<p>FROM INPUT　FROM FX2　TO FX2 SEND</p>\n<p>FX2 SEND　外部エフェクトへ</p>\n<p>FX2 RETURN　外部エフェクトから</p>\n<p>FX2 FEEDBACK</p>\n<p>TO FX MIX</p>\n<p>FX1 / FX2 CROSSFADE</p>\n<p>DRY / WET CROSSFADE</p>\n<p>OUTPUT VOLUME　OUTPUT</p>"
+    },
+    {
+      "pageNum": 15,
+      "image": "/addac-mixology-pedal/pages/page-015.png",
+      "title": "Page 15",
+      "sectionName": null,
+      "content": "ご意見、コメント、不具合のご報告は、以下までご連絡ください。\naddac@addacsystem.com\n\nOctober.2025　Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、コメント、不具合のご報告は、以下までご連絡ください。\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>October.2025　Revision.01</p>"
+    }
+  ]
+}

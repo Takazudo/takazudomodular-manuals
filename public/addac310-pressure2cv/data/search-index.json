@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "June.2024 ユーザーガイド . REV01 ADDAC310 PRESSURE TO CV のご紹介",
+    "url": "/addac310-pressure2cv/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ようこそ このモジュールは、当社の表現系コントローラーのラインを拡張する製品です。ウインド／ブレスコントローラーの系譜を受け継いでいますが、大きな違いが1つあります。パイプには空気の逃げ道がなく、ユーザーが口でコントロールする圧力がチューブ内に生まれます。熟練した木管楽器や金管楽器の奏者には、この動作原理は型破りに聞こえるかもしれません。しかしこの方式なら、息継ぎをしたり循環呼吸の技法を習得したりすることなく、より長く圧力をコントロールできます。鼻で呼吸をしながら口の中の圧力をコントロールするのは、比較的簡単です。 モジュールには標準的なメロディカ用パイプが付属しています。このパイプはエアフィルター（結露がたまる受け皿となり、センサーを隔離します）に接続し、最後にモジュールのフロントパネルに接続します。 センサーが捉えた信号は、2つの独立したセクションに送られます。どちらのセクションも、下のシグナルフロー図に示すとおり、まったく同じ機能を備えています。",
+    "url": "/addac310-pressure2cv/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "各コントロールの説明 [CV OUTPUT LEDS] 各チャンネルに2つあるLEDで、バイポーラのCV Outputをモニターします。 [HOLD PUSH BUTTON] ラッチ式のボタンで、ホールド機能をオン／オフします。 [ATTACK] & [DECAY] センサーの生の値をスルーするAttackとDecayを設定します。 [GAIN] チャンネルのCVゲインを設定します。 [OFFSET] チャンネルのCVオフセットを設定します。 [RESPONSE] センサーキャリブレーションのレスポンスカーブを設定します。 [GATE THRESHOLD] ゲート出力のスレッショルドを設定します。 [PIPE INPUT] 外部パイプを接続するセンサー入力です。 [GATE STATE LED] Gate Outputの状態をモニターします。 [HOLD GATE INPUT] Hold機能用のゲート入力です。 [GATE OUTPUT] [INVERTED CV OUTPUT] [CV OUTPUT] PIPE",
+    "url": "/addac310-pressure2cv/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "ATTACK & DECAY [ATTACK] と [DECAY] のコントロールは、入力されるセンサーの生の値をスルーします。 GAIN & OFFSET [GAIN] と [OFFSET] のコントロールにより、出力電圧を必要な範囲に正確にマッピングできます。 GATE TRESHOLD & GATE OUTPUT 出力電圧が [THRESHOLD] ノブの設定値を超えている間、Gate出力がONになります。 各コントロールの説明 ATTACK & DECAY: SENSOR RAW POST ATTACK DEACY +5v 0v -5v GAIN & OFFSET: CV OUTPUT INVERTED CV OUTPUT +5v 0v -5v +5v 0v -5v Threshold GATE OUT: CV OUTPUT GATE OUTPUT +5v 0v",
+    "url": "/addac310-pressure2cv/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "HOLD FUNCTION（ホールド機能） この機能を使うと、ホールドがかかっている間（ボタンのLEDが点灯）、現在の電圧値を保持できます。状態はプッシュボタンまたはトリガー入力で、ラッチ式に切り替えられます（押すか、ゲートがオンになると状態が変わります）。 GATE OUTPUT HOLD MODES [HOLD] 機能がオンの間の [GATE OUTPUT] の動作には、2つのモードがあります。 モードを切り替えるには、[HOLD] ボタンを1秒間押し続けます。ボタンを離すと、ボタンのLEDがMode Aの場合は1回、Mode Bの場合は2回点滅します。 Mode A（デフォルト）: [GATE OUTPUT] は仮想出力に追従します Mode B: [GATE OUTPUT] は [CV OUTPUT] に追従します GATE OUTPUT FOLLOW MODES Gateが何に追従するかによって、[GATE OUTPUT] の動作には2つのモードがあります。 モードを切り替えるには、変更したいチャンネルのボタンを素早く2回押します。ボタンのLEDがMode",
+    "url": "/addac310-pressure2cv/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "フィードバック、ご意見、不具合などは、以下までご連絡ください。 addac@addacsystem.com ADDAC310 ユーザーガイド June.2024 Revision.01",
+    "url": "/addac310-pressure2cv/page/6"
+  }
+]
