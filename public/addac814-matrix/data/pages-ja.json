@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:41.357Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac814-matrix/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING（ご紹介）\nADDAC814\n6x6 STEREO MATRIX MIXER\n\nUSER’S GUIDE（ユーザーズガイド）. REV02\n2026年3月\n\nFrom Portugal with Love!（ポルトガルより愛を込めて）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING（ご紹介）\nADDAC814\n6x6 STEREO MATRIX MIXER</p>\n<p>USER’S GUIDE（ユーザーズガイド）. REV02\n2026年3月</p>\n<p>From Portugal with Love!（ポルトガルより愛を込めて）</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac814-matrix/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to:\nADDAC814\n6x6 STEREO MATRIX MIXER ユーザーズガイド\nRevision.02 2026年3月\n\n技術仕様:\n25HP + 8HP\n（合計33HP）\n奥行き4.5cm\n140mA +12V\n140mA -12V\n\nWELCOME（はじめに）\n\nADDACが手がけるマトリクスミキサーをご紹介できることを嬉しく思います。より大きな構成へ簡単に拡張できる6x6ステレオマトリクスです。\n\nマトリクスミキサーは慣れるまで少し時間がかかるかもしれませんが、非常に直感的です。各ノブはマトリクスの各交点の音量をコントロールし、対応する入力を目的の出力へルーティングします。\n\nマトリクスミキサーの柔軟性は一般的なミキサーをはるかに上回ります。任意の入力を任意の単一または複数の出力へルーティングできるため、パラレル処理とシリーズ処理を組み合わせた非常に複雑なチェインを構築でき、しかも追加のパッチングなしで簡単に組み替えられます。\n\nすべての入力のLeftチャンネルはRight入力にノーマルされています。\n\nパネルの左端と下端にある空白エリアには、各チャンネルに接続している入力ソースと出力先を書き込むことができます。\n\n視覚的にすばやく把握できるよう、ノブは色分けされています:\n黒: A、C、E出力\n濃い赤: B、D、F出力\nクリーム色: フィードバックの可能性がある対角線（1A、2B、3C、4D、5E、6F）\n\nDCカップリング回路のため、オーディオ信号とCV信号のどちらのミックスにも使用できます。\n\n両モジュールの裏面にあるジャンパーで、各チャンネルを個別にLineレベルまたはSynthレベルに設定できます。これにより、外部ソース、サウンドプロセッサー、ギターペダルとの統合が容易になります。\n\nINTERNAL CONNECTIONS（内部接続）\n\nコントロールモジュールと入力モジュールは、36芯の大きなリボンケーブルで接続されています。Busboardに接続する必要があるのはコントロールモジュールだけです。\n\n追加のIDCソケットは、12x12や18x18のようなより大きな構成を接続するために使用します。\n6x12、12x6、18x6など、その他の構成も可能です。\n\n12x12まではすべてのリボンケーブルが付属します。それより大きなマトリクスにはカスタムケーブルが必要になりますので、大規模な構成をご検討の場合は直接お問い合わせください。\n\n25HP / 8HP\n\nA: POWER RAILS RIBBON CABLE（電源リボンケーブル、赤いストライプを下に）\n\nB: INS/OUTS RIBBON CABLE（入出力リボンケーブル、2x17コネクター）\n\nSYNTH / LINE LEVEL JUMPERS（Synth / Lineレベル・ジャンパー）:\nジャンパーで各チャンネルの出力レベルを設定します。\nジャンパーなし = Synthレベル\nジャンパーあり = Lineレベル\n\nOUTPUTS JUMPERS（出力ジャンパー）\n\nINPUTS JUMPERS（入力ジャンパー）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to:\nADDAC814\n6x6 STEREO MATRIX MIXER ユーザーズガイド\nRevision.02 2026年3月</p>\n<p>技術仕様:\n25HP + 8HP\n（合計33HP）\n奥行き4.5cm\n140mA +12V\n140mA -12V</p>\n<p>WELCOME（はじめに）</p>\n<p>ADDACが手がけるマトリクスミキサーをご紹介できることを嬉しく思います。より大きな構成へ簡単に拡張できる6x6ステレオマトリクスです。</p>\n<p>マトリクスミキサーは慣れるまで少し時間がかかるかもしれませんが、非常に直感的です。各ノブはマトリクスの各交点の音量をコントロールし、対応する入力を目的の出力へルーティングします。</p>\n<p>マトリクスミキサーの柔軟性は一般的なミキサーをはるかに上回ります。任意の入力を任意の単一または複数の出力へルーティングできるため、パラレル処理とシリーズ処理を組み合わせた非常に複雑なチェインを構築でき、しかも追加のパッチングなしで簡単に組み替えられます。</p>\n<p>すべての入力のLeftチャンネルはRight入力にノーマルされています。</p>\n<p>パネルの左端と下端にある空白エリアには、各チャンネルに接続している入力ソースと出力先を書き込むことができます。</p>\n<p>視覚的にすばやく把握できるよう、ノブは色分けされています:\n黒: A、C、E出力\n濃い赤: B、D、F出力\nクリーム色: フィードバックの可能性がある対角線（1A、2B、3C、4D、5E、6F）</p>\n<p>DCカップリング回路のため、オーディオ信号とCV信号のどちらのミックスにも使用できます。</p>\n<p>両モジュールの裏面にあるジャンパーで、各チャンネルを個別にLineレベルまたはSynthレベルに設定できます。これにより、外部ソース、サウンドプロセッサー、ギターペダルとの統合が容易になります。</p>\n<p>INTERNAL CONNECTIONS（内部接続）</p>\n<p>コントロールモジュールと入力モジュールは、36芯の大きなリボンケーブルで接続されています。Busboardに接続する必要があるのはコントロールモジュールだけです。</p>\n<p>追加のIDCソケットは、12x12や18x18のようなより大きな構成を接続するために使用します。\n6x12、12x6、18x6など、その他の構成も可能です。</p>\n<p>12x12まではすべてのリボンケーブルが付属します。それより大きなマトリクスにはカスタムケーブルが必要になりますので、大規模な構成をご検討の場合は直接お問い合わせください。</p>\n<p>25HP / 8HP</p>\n<p>A: POWER RAILS RIBBON CABLE（電源リボンケーブル、赤いストライプを下に）</p>\n<p>B: INS/OUTS RIBBON CABLE（入出力リボンケーブル、2x17コネクター）</p>\n<p>SYNTH / LINE LEVEL JUMPERS（Synth / Lineレベル・ジャンパー）:\nジャンパーで各チャンネルの出力レベルを設定します。\nジャンパーなし = Synthレベル\nジャンパーあり = Lineレベル</p>\n<p>OUTPUTS JUMPERS（出力ジャンパー）</p>\n<p>INPUTS JUMPERS（入力ジャンパー）</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac814-matrix/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "FEEDBACK（フィードバック）\n\nFeedback diagonal（フィードバック対角線）\n\nマトリクスミキサーのこの対角線は、入力Xを同じXの出力へルーティングします。それらの入出力に何が接続されているかによっては、フィードバックを生じる可能性があります。\n例えば、VCOを入力1に接続し、出力Aをミキサーの出力として使う場合、入力1から出力Aへのレベルを上げても、単に出力へ送るVCOのボリュームコントロールとして働くだけです。\n次に、In 2/Out BにFilterを追加し、Filterモジュールの出力を入力2に、マトリクスの出力BをFilterの入力にパッチングしたとします。\nすると、1BノブでVCOをFilterに通し、2Aノブでフィルターの出力をマスター出力へ送ることができます。\n\nこのセットアップでは、2Bノブのレベルを上げるたびに、Filterモジュールの出力をその入力へルーティングすることになり、Filterモジュール内でフィードバックが発生します（フィルターのレゾナンスを上げるのと似た効果です）。これは機能として活用できますが、過激な結果につながる可能性があるため注意も必要です。\nこうした特殊なケースを目立たせるため、これらのノブには異なる色を採用しました。\n\n図中のラベル: VCO、FILTER、OUTPUT、MASTER OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>FEEDBACK（フィードバック）</p>\n<p>Feedback diagonal（フィードバック対角線）</p>\n<p>マトリクスミキサーのこの対角線は、入力Xを同じXの出力へルーティングします。それらの入出力に何が接続されているかによっては、フィードバックを生じる可能性があります。\n例えば、VCOを入力1に接続し、出力Aをミキサーの出力として使う場合、入力1から出力Aへのレベルを上げても、単に出力へ送るVCOのボリュームコントロールとして働くだけです。\n次に、In 2/Out BにFilterを追加し、Filterモジュールの出力を入力2に、マトリクスの出力BをFilterの入力にパッチングしたとします。\nすると、1BノブでVCOをFilterに通し、2Aノブでフィルターの出力をマスター出力へ送ることができます。</p>\n<p>このセットアップでは、2Bノブのレベルを上げるたびに、Filterモジュールの出力をその入力へルーティングすることになり、Filterモジュール内でフィードバックが発生します（フィルターのレゾナンスを上げるのと似た効果です）。これは機能として活用できますが、過激な結果につながる可能性があるため注意も必要です。\nこうした特殊なケースを目立たせるため、これらのノブには異なる色を採用しました。</p>\n<p>図中のラベル: VCO、FILTER、OUTPUT、MASTER OUTPUT</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac814-matrix/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "SIGNAL FLOW DIAGRAM（シグナルフロー図）\n\nINPUT 1〜6 LEFT / INPUT 1〜6 RIGHT（LeftはRightにノーマル）\n\nINPUT 1〜6 LEVEL > TO OUTPUT A〜F（各入力から出力A〜Fへのレベル）\n\nOUTPUT A〜F STEREO MIX（出力A〜Fのステレオミックス）\n\nOUTPUT A〜F LEFT / OUTPUT A〜F RIGHT（各出力のLeft／Rightジャック）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SIGNAL FLOW DIAGRAM（シグナルフロー図）</p>\n<p>INPUT 1〜6 LEFT / INPUT 1〜6 RIGHT（LeftはRightにノーマル）</p>\n<p>INPUT 1〜6 LEVEL > TO OUTPUT A〜F（各入力から出力A〜Fへのレベル）</p>\n<p>OUTPUT A〜F STEREO MIX（出力A〜Fのステレオミックス）</p>\n<p>OUTPUT A〜F LEFT / OUTPUT A〜F RIGHT（各出力のLeft／Rightジャック）</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac814-matrix/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "ROUTING EXAMPLE（ルーティング例）\n\nこの例は、パラレル処理とシリーズ処理を組み合わせた複雑なチェインの可能性に加え、Delay > Reverbチェインでのフィードバック動作を示しています。\n\n入力（行）: ADDAC112 Granular、DELAY、REVERB、DISTORTION、COMPRESSOR、INSTRUMENT Input\n\n出力（列）: ADDAC112 Granular、DELAY、REVERB、DISTORTION、COMPRESSOR、MAIN OUTPUT\n\nRouting Diagram（ルーティング図）\n\nINSTRUMENT Input、ADDAC112 Granular、DELAY、REVERB、DISTORTION、COMPRESSOR、MAIN OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ROUTING EXAMPLE（ルーティング例）</p>\n<p>この例は、パラレル処理とシリーズ処理を組み合わせた複雑なチェインの可能性に加え、Delay > Reverbチェインでのフィードバック動作を示しています。</p>\n<p>入力（行）: ADDAC112 Granular、DELAY、REVERB、DISTORTION、COMPRESSOR、INSTRUMENT Input</p>\n<p>出力（列）: ADDAC112 Granular、DELAY、REVERB、DISTORTION、COMPRESSOR、MAIN OUTPUT</p>\n<p>Routing Diagram（ルーティング図）</p>\n<p>INSTRUMENT Input、ADDAC112 Granular、DELAY、REVERB、DISTORTION、COMPRESSOR、MAIN OUTPUT</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac814-matrix/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "LINE / SYNTH LEVEL JUMPERS（Line / Synthレベル・ジャンパー）\n\nJumper locations and labelling（ジャンパーの位置と表記）\n\n814のジャックモジュールとコントロールモジュールの裏面にある、Line/Synthレベル・ジャンパーの位置と表記を示します。\n\nCH1〜CH6 L / CH1〜CH6 R\n\nINS & OUTS（入出力モジュール）\n\nMAIN CONTROLS（メインコントロールモジュール）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>LINE / SYNTH LEVEL JUMPERS（Line / Synthレベル・ジャンパー）</p>\n<p>Jumper locations and labelling（ジャンパーの位置と表記）</p>\n<p>814のジャックモジュールとコントロールモジュールの裏面にある、Line/Synthレベル・ジャンパーの位置と表記を示します。</p>\n<p>CH1〜CH6 L / CH1〜CH6 R</p>\n<p>INS &#x26; OUTS（入出力モジュール）</p>\n<p>MAIN CONTROLS（メインコントロールモジュール）</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac814-matrix/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "OTHER CONFIGURATIONS（その他の構成）\n\nEXPANDING THE MATRIX（マトリクスの拡張）\n\nExpansionモジュールを使用すると、より大きなマトリクスへ拡張できます。以下に各モジュールの違いとその接続を示します。\n目的の構成に応じて、次ページ以降で説明するように異なるモジュールが必要になります。\n\nADDAC814はペア（ADDAC814A + ADDAC814B）で販売されています。\nADDAC814AとADDAC814Cは、拡張用として個別に購入できます。\n\nADDAC814:\nADDAC814A INS & OUTS（入出力）\nADDAC814B MAIN CONTROLS（メインコントロール）\n\nADDAC814C EXPANSION CONTROLS（拡張コントロール）\n\nA: POWER RAILS RIBBON CABLE（電源リボンケーブル）\n\nB: INS/OUTS RIBBON CABLE（入出力リボンケーブル、2x17コネクター）\n\nC: EXPANSION RIBBON CABLE（拡張リボンケーブル、2x8コネクター）\n\nD: EXPANSION RIBBON CABLE（拡張リボンケーブル、2x8コネクター）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OTHER CONFIGURATIONS（その他の構成）</p>\n<p>EXPANDING THE MATRIX（マトリクスの拡張）</p>\n<p>Expansionモジュールを使用すると、より大きなマトリクスへ拡張できます。以下に各モジュールの違いとその接続を示します。\n目的の構成に応じて、次ページ以降で説明するように異なるモジュールが必要になります。</p>\n<p>ADDAC814はペア（ADDAC814A + ADDAC814B）で販売されています。\nADDAC814AとADDAC814Cは、拡張用として個別に購入できます。</p>\n<p>ADDAC814:\nADDAC814A INS &#x26; OUTS（入出力）\nADDAC814B MAIN CONTROLS（メインコントロール）</p>\n<p>ADDAC814C EXPANSION CONTROLS（拡張コントロール）</p>\n<p>A: POWER RAILS RIBBON CABLE（電源リボンケーブル）</p>\n<p>B: INS/OUTS RIBBON CABLE（入出力リボンケーブル、2x17コネクター）</p>\n<p>C: EXPANSION RIBBON CABLE（拡張リボンケーブル、2x8コネクター）</p>\n<p>D: EXPANSION RIBBON CABLE（拡張リボンケーブル、2x8コネクター）</p>"
+    },
+    {
+      "pageNum": 8,
+      "image": "/addac814-matrix/pages/page-008.png",
+      "title": "Page 8",
+      "sectionName": null,
+      "content": "OTHER CONFIGURATIONS（その他の構成）\n\n12x6 Configuration（12x6構成）\n\nADDAC814 1台とExpander Set（ADDAC814A + ADDAC814C）を組み合わせると、マトリクスを12x6構成に拡張できます。\nこの構成ではケースの2列を使用し、それぞれ33HPのスペースを占有します。\n12x6構成では、2枚目のジャックパネルの出力は使用しません。\n\nADDAC814: INPUTS 1〜6、OUTPUTS 1〜6\n\nADDAC814 EXPANDER SET（ADDAC814A + ADDAC814C）: INPUTS 7〜12、出力は未使用\n\nJUMPERS: OUTPUTS 1〜6（SYNTH/LINE）\n\nJUMPERS: INPUTS 1〜6（SYNTH/LINE）\n\nJUMPERS: INPUTS 7〜12（SYNTH/LINE）\n\nA: POWER RAILS RIBBON CABLE（電源リボンケーブル）\n\nB: INS/OUTS RIBBON CABLE（入出力リボンケーブル、2x17コネクター）\n\nD: Vertical CONNECTION RIBBON CABLE（垂直接続リボンケーブル、2x8コネクター）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OTHER CONFIGURATIONS（その他の構成）</p>\n<p>12x6 Configuration（12x6構成）</p>\n<p>ADDAC814 1台とExpander Set（ADDAC814A + ADDAC814C）を組み合わせると、マトリクスを12x6構成に拡張できます。\nこの構成ではケースの2列を使用し、それぞれ33HPのスペースを占有します。\n12x6構成では、2枚目のジャックパネルの出力は使用しません。</p>\n<p>ADDAC814: INPUTS 1〜6、OUTPUTS 1〜6</p>\n<p>ADDAC814 EXPANDER SET（ADDAC814A + ADDAC814C）: INPUTS 7〜12、出力は未使用</p>\n<p>JUMPERS: OUTPUTS 1〜6（SYNTH/LINE）</p>\n<p>JUMPERS: INPUTS 1〜6（SYNTH/LINE）</p>\n<p>JUMPERS: INPUTS 7〜12（SYNTH/LINE）</p>\n<p>A: POWER RAILS RIBBON CABLE（電源リボンケーブル）</p>\n<p>B: INS/OUTS RIBBON CABLE（入出力リボンケーブル、2x17コネクター）</p>\n<p>D: Vertical CONNECTION RIBBON CABLE（垂直接続リボンケーブル、2x8コネクター）</p>"
+    },
+    {
+      "pageNum": 9,
+      "image": "/addac814-matrix/pages/page-009.png",
+      "title": "Page 9",
+      "sectionName": null,
+      "content": "OTHER CONFIGURATIONS（その他の構成）\n\n6x12 Configuration（6x12構成）\n\nADDAC814を2台使用すると、マトリクスを6x12構成に拡張できます。\n全体で66HPを占有します。\nこの構成では、2枚目のジャックパネルの入力は使用しません。\n\nADDAC814: INPUTS 1〜6、OUTPUTS 1〜6\n\nADDAC814（クリーム色のノブなし）: 入力は未使用、OUTPUTS 7〜12\n\nADDAC814A / ADDAC814B / ADDAC814B / ADDAC814A\n\nJUMPERS: OUTPUTS 7〜12（SYNTH/LINE）\n\nJUMPERS: OUTPUTS 1〜6（SYNTH/LINE）\n\nJUMPERS: INPUTS 1〜6（SYNTH/LINE）\n\nA: POWER RAILS RIBBON CABLE（電源リボンケーブル）\n\nB: INS/OUTS RIBBON CABLE（入出力リボンケーブル、2x17コネクター）\n\nC: Horizontal CONNECTION RIBBON CABLE（水平接続リボンケーブル、2x8コネクター）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OTHER CONFIGURATIONS（その他の構成）</p>\n<p>6x12 Configuration（6x12構成）</p>\n<p>ADDAC814を2台使用すると、マトリクスを6x12構成に拡張できます。\n全体で66HPを占有します。\nこの構成では、2枚目のジャックパネルの入力は使用しません。</p>\n<p>ADDAC814: INPUTS 1〜6、OUTPUTS 1〜6</p>\n<p>ADDAC814（クリーム色のノブなし）: 入力は未使用、OUTPUTS 7〜12</p>\n<p>ADDAC814A / ADDAC814B / ADDAC814B / ADDAC814A</p>\n<p>JUMPERS: OUTPUTS 7〜12（SYNTH/LINE）</p>\n<p>JUMPERS: OUTPUTS 1〜6（SYNTH/LINE）</p>\n<p>JUMPERS: INPUTS 1〜6（SYNTH/LINE）</p>\n<p>A: POWER RAILS RIBBON CABLE（電源リボンケーブル）</p>\n<p>B: INS/OUTS RIBBON CABLE（入出力リボンケーブル、2x17コネクター）</p>\n<p>C: Horizontal CONNECTION RIBBON CABLE（水平接続リボンケーブル、2x8コネクター）</p>"
+    },
+    {
+      "pageNum": 10,
+      "image": "/addac814-matrix/pages/page-010.png",
+      "title": "Page 10",
+      "sectionName": null,
+      "content": "OTHER CONFIGURATIONS（その他の構成）\n\n12x12 Configuration（12x12構成）\n\nADDAC814を2セットとADDAC814Cを1ペア組み合わせると、マトリクスを12x12構成に拡張できます。\nこの構成ではケースの2列を使用し、それぞれ58HPのスペースを占有します。\n\n上段: ADDAC814C、ADDAC814B、ADDAC814A\n下段: ADDAC814B、ADDAC814C、ADDAC814A\n\nJUMPERS: INPUTS 1〜6（SYNTH/LINE）\n\nJUMPERS: INPUTS 7〜12（SYNTH/LINE）\n\nJUMPERS: OUTPUTS 1〜6（SYNTH/LINE）\n\nJUMPERS: OUTPUTS 7〜12（SYNTH/LINE）\n\nA: POWER RAILS RIBBON CABLE（電源リボンケーブル）\n\nB: INS/OUTS RIBBON CABLE（入出力リボンケーブル、2x17コネクター）\n\nC: Horizontal CONNECTION RIBBON CABLE（水平接続リボンケーブル、2x8コネクター）\n\nD: Vertical CONNECTION RIBBON CABLE（垂直接続リボンケーブル、2x8コネクター）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OTHER CONFIGURATIONS（その他の構成）</p>\n<p>12x12 Configuration（12x12構成）</p>\n<p>ADDAC814を2セットとADDAC814Cを1ペア組み合わせると、マトリクスを12x12構成に拡張できます。\nこの構成ではケースの2列を使用し、それぞれ58HPのスペースを占有します。</p>\n<p>上段: ADDAC814C、ADDAC814B、ADDAC814A\n下段: ADDAC814B、ADDAC814C、ADDAC814A</p>\n<p>JUMPERS: INPUTS 1〜6（SYNTH/LINE）</p>\n<p>JUMPERS: INPUTS 7〜12（SYNTH/LINE）</p>\n<p>JUMPERS: OUTPUTS 1〜6（SYNTH/LINE）</p>\n<p>JUMPERS: OUTPUTS 7〜12（SYNTH/LINE）</p>\n<p>A: POWER RAILS RIBBON CABLE（電源リボンケーブル）</p>\n<p>B: INS/OUTS RIBBON CABLE（入出力リボンケーブル、2x17コネクター）</p>\n<p>C: Horizontal CONNECTION RIBBON CABLE（水平接続リボンケーブル、2x8コネクター）</p>\n<p>D: Vertical CONNECTION RIBBON CABLE（垂直接続リボンケーブル、2x8コネクター）</p>"
+    },
+    {
+      "pageNum": 11,
+      "image": "/addac814-matrix/pages/page-011.png",
+      "title": "Page 11",
+      "sectionName": null,
+      "content": "OTHER CONFIGURATIONS（その他の構成）\n\n18x18 Configuration（18x18構成）\n\nADDAC814を3セットとADDAC814Cを6台組み合わせると、マトリクスを18x18構成に拡張できます。\n3列それぞれで全体として83HPを占有します。\nカスタムのリボンケーブルが必要になりますので、この規模の構成をご検討の場合は直接お問い合わせください。\n\nJUMPERS: INPUTS 1〜6（SYNTH/LINE）\n\nJUMPERS: INPUTS 7〜12（SYNTH/LINE）\n\nJUMPERS: INPUTS 13〜18（SYNTH/LINE）\n\nJUMPERS: OUTPUTS 1〜6（SYNTH/LINE）\n\nJUMPERS: OUTPUTS 7〜12（SYNTH/LINE）\n\nJUMPERS: OUTPUTS 13〜18（SYNTH/LINE）\n\nA: POWER RAILS RIBBON CABLE（電源リボンケーブル）\n\nB: INS/OUTS RIBBON CABLE（入出力リボンケーブル、2x17コネクター）\n\nC: Horizontal CONNECTION RIBBON CABLE（水平接続リボンケーブル、2x8コネクター）\n\nD: Vertical CONNECTION RIBBON CABLE（垂直接続リボンケーブル、2x8コネクター）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OTHER CONFIGURATIONS（その他の構成）</p>\n<p>18x18 Configuration（18x18構成）</p>\n<p>ADDAC814を3セットとADDAC814Cを6台組み合わせると、マトリクスを18x18構成に拡張できます。\n3列それぞれで全体として83HPを占有します。\nカスタムのリボンケーブルが必要になりますので、この規模の構成をご検討の場合は直接お問い合わせください。</p>\n<p>JUMPERS: INPUTS 1〜6（SYNTH/LINE）</p>\n<p>JUMPERS: INPUTS 7〜12（SYNTH/LINE）</p>\n<p>JUMPERS: INPUTS 13〜18（SYNTH/LINE）</p>\n<p>JUMPERS: OUTPUTS 1〜6（SYNTH/LINE）</p>\n<p>JUMPERS: OUTPUTS 7〜12（SYNTH/LINE）</p>\n<p>JUMPERS: OUTPUTS 13〜18（SYNTH/LINE）</p>\n<p>A: POWER RAILS RIBBON CABLE（電源リボンケーブル）</p>\n<p>B: INS/OUTS RIBBON CABLE（入出力リボンケーブル、2x17コネクター）</p>\n<p>C: Horizontal CONNECTION RIBBON CABLE（水平接続リボンケーブル、2x8コネクター）</p>\n<p>D: Vertical CONNECTION RIBBON CABLE（垂直接続リボンケーブル、2x8コネクター）</p>"
+    },
+    {
+      "pageNum": 12,
+      "image": "/addac814-matrix/pages/page-012.png",
+      "title": "Page 12",
+      "sectionName": null,
+      "content": "OTHER CONFIGURATIONS（その他の構成）\n\n18x24 Configuration（18x24構成）\n\nADDAC814を4セットとADDAC814Cを8台組み合わせると、マトリクスを18x24構成に拡張できます。\n全体で上の2列にそれぞれ108HP、下の列に116HPを占有します。\nカスタムのリボンケーブルが必要になりますので、この規模の構成をご検討の場合は直接お問い合わせください。\n\nJUMPERS: INPUTS 1〜6（SYNTH/LINE）\n\nJUMPERS: INPUTS 7〜12（SYNTH/LINE）\n\nJUMPERS: INPUTS 13〜18（SYNTH/LINE）\n\nJUMPERS: OUTPUTS 1〜6（SYNTH/LINE）\n\nJUMPERS: OUTPUTS 7〜12（SYNTH/LINE）\n\nJUMPERS: OUTPUTS 13〜18（SYNTH/LINE）\n\nA: POWER RAILS RIBBON CABLE（電源リボンケーブル）\n\nB: INS/OUTS RIBBON CABLE（入出力リボンケーブル、2x17コネクター）\n\nC: Horizontal CONNECTION RIBBON CABLE（水平接続リボンケーブル、2x8コネクター）\n\nD: Vertical CONNECTION RIBBON CABLE（垂直接続リボンケーブル、2x8コネクター）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OTHER CONFIGURATIONS（その他の構成）</p>\n<p>18x24 Configuration（18x24構成）</p>\n<p>ADDAC814を4セットとADDAC814Cを8台組み合わせると、マトリクスを18x24構成に拡張できます。\n全体で上の2列にそれぞれ108HP、下の列に116HPを占有します。\nカスタムのリボンケーブルが必要になりますので、この規模の構成をご検討の場合は直接お問い合わせください。</p>\n<p>JUMPERS: INPUTS 1〜6（SYNTH/LINE）</p>\n<p>JUMPERS: INPUTS 7〜12（SYNTH/LINE）</p>\n<p>JUMPERS: INPUTS 13〜18（SYNTH/LINE）</p>\n<p>JUMPERS: OUTPUTS 1〜6（SYNTH/LINE）</p>\n<p>JUMPERS: OUTPUTS 7〜12（SYNTH/LINE）</p>\n<p>JUMPERS: OUTPUTS 13〜18（SYNTH/LINE）</p>\n<p>A: POWER RAILS RIBBON CABLE（電源リボンケーブル）</p>\n<p>B: INS/OUTS RIBBON CABLE（入出力リボンケーブル、2x17コネクター）</p>\n<p>C: Horizontal CONNECTION RIBBON CABLE（水平接続リボンケーブル、2x8コネクター）</p>\n<p>D: Vertical CONNECTION RIBBON CABLE（垂直接続リボンケーブル、2x8コネクター）</p>"
+    },
+    {
+      "pageNum": 13,
+      "image": "/addac814-matrix/pages/page-013.png",
+      "title": "Page 13",
+      "sectionName": null,
+      "content": "ご意見、ご感想、問題などがございましたら、以下までご連絡ください:\naddac@addacsystem.com\n\nADDAC814 ユーザーズガイド\nRevision.02 2026年3月",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、問題などがございましたら、以下までご連絡ください:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC814 ユーザーズガイド\nRevision.02 2026年3月</p>"
+    }
+  ]
+}

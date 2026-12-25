@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC805 VC SIGNAL ROUTER USER'S GUIDE . REV01 October.2019 （パネル表記：VC SIGNAL ROUTER ADDAC805 . VS2）",
+    "url": "/addac805-router/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ようこそ：ADDAC805 VC SIGNAL ROUTER ユーザーズガイド Revision.01 October.2019 OVERALL DESCRIPTION（概要） 当社のADDAC701 VCOの波形ミキシングセクションから着想を得た新しいVC Signal Routerは、従来のX-Fade/Pannerをステレオ構成へとアップデートし、さらに4象限ミキシングも可能にしています。 2基の専用X-faderと、3基目のX-Faderとしても使えるステレオVCAを備えています。すべてのコントロールに専用のCV入力とAttenuverterがあり、精密なコントロールが可能です。 4象限ミキシングは、ステレオMasterを左右チャンネル間のX-faderとして使うことで実現します。これにより4つのオーディオソースを接続し、3基のx-faderを使ってそれらの任意の間をスイープ／クロスフェードできます。任意の4つのソース（VCOの4つの波形、4つのLFO、4つのエンベロープなど）を接続し、スイープしてモーフィングさせたり、すべてをミックスしたりできます。",
+    "url": "/addac805-router/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "CONTROLS DESCRIPTION（各部の説明） LEFT Section（左セクション） LEFT Section Monitor Leds：LEFTセクションのモニターLED LEFT Section X-Fade Initial Control：LEFTセクションのX-Fade初期値コントロール LEFT Section X-Fade CV Attenuverter：LEFTセクションのX-Fade CVアッテヌバーター LEFT Section Routing: Direct to OUTPUT / to MASTER VCA：LEFTセクションのルーティング（OUTPUTへ直接／MASTER VCAへ） LEFT Section CV Input：LEFTセクションのCV入力 LEFT Section Inputs 1&2：LEFTセクションの入力1と2 LEFT Section Output：LEFTセクションの出力 RIGHT Section（右セクション） RIGHT Section Monitor Leds：RIGHTセクションのモニターLED RIGHT",
+    "url": "/addac805-router/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "ADDAC805 VC SIGNAL ROUTER SIGNAL FLOW DIAGRAM（信号の流れの図） この図では、赤い線がCONTROLS PATH（コントロール経路）、黒い線がAUDIO PATH（オーディオ経路）を示します。 LEFT INPUTS X-FADE：AUDIO INPUT 1とAUDIO INPUT 2をクロスフェードします（1 ↔ 2）。X-FADE INITIAL KNOBと、CV INPUT → ATTENUVERTER KNOBでコントロールします。 RIGHT INPUTS X-FADE：AUDIO INPUT 3とAUDIO INPUT 4をクロスフェードします（3 ↔ 4）。X-FADE INITIAL KNOBと、CV INPUT → ATTENUVERTER KNOBでコントロールします。 AUDIO INPUT 1/2はAUDIO INPUT 3/4へ、LEFT側のCV INPUTはRIGHT側のCV INPUTへノーマル接続されています（Normalled）。 各X-FADEの出力はPRE /",
+    "url": "/addac805-router/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "ご意見、ご感想、不具合などについては、以下までお問い合わせください： addac@addacsystem.com ADDAC805 USER'S GUIDE Revision.01 October.2019",
+    "url": "/addac805-router/page/5"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC System Instruments for Sonic Expression Est.2009 INTRODUCING ADDAC816 PERCUSSION VCA USER'S GUIDE . REV01 August.2025 From Portugal with Love!",
+    "url": "/addac816-perc-vca/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ようこそ：ADDAC816 PERCUSSION VCA ユーザーズガイド Revision.01 August.2025 DESCRIPTION（概要） その魂の奥底にはエクスポネンシャルレスポンスを持つ標準的なVCAがあり、そのままVCAとして使用できます。そしてその心臓部では、鋭いアタックと可変ディケイを持つADエンベロープが脈打っており、VCAのコントロール入力に内部接続されています。口を開けば耳元でささやくこともできますが、この穏やかな物腰にだまされてはいけません。極限までドライブすれば牙をむき、荒々しく噛みついて、あなたの蝸牛を全力で噛み砕きます。 ADエンベロープは固定の短いAttackを持ち、Gate信号でVCAをコントロールする際に起こりがちな「クリック」を避けるのに十分な長さになっています。一方、エンベロープのDecayはノブでコントロールできるほか、CV入力とアッテニューバーターを使ってボルテージコントロールすることもできます。 ほとんどの打楽器はこのADエンベロープと同様に鋭いアタックと可変のディケイを持つため、Percussion",
+    "url": "/addac816-perc-vca/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "FRONTPANEL（フロントパネル） エンベロープには[ENV. GAIN]ノブ付きの入力があり、最大で入力信号を50倍に増幅できます。これは非常に重要なコントロールです（詳しくは次のページで説明します）。 [ENV. IN]はTrigger、Gate、CVのどの信号でも受け付けます。 どの入力が接続されても、その信号は非常に短いAttackと、[ENV. DECAY]ノブでコントロール可能なDecayを持つスルー回路に送られます。 Decayは、CV入力とAttenuverterノブを使ってコントロールすることもできます。 Decayのレンジは[TIME]スイッチで設定できます。 DecayスイッチをOFFにすると、短いアタックのみが残り、ディケイは適用されません。 生成されたエンベロープ信号はVCAのコントロールに使われます。 エンベロープは[CV OUT]と、上部のLEDモニターにも送られます。 [VCA IN]入力は、ADエンベロープをバイパスしてVCAに直接入る入力です。この場合、[ENV. GAIN]はオフセットとして機能します。 [SIGNAL IN]と[SIGNAL",
+    "url": "/addac816-perc-vca/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "ENVELOPE GAIN（エンベロープゲイン） 通常、Attack/Decayエンベロープの最大電圧は+5vで、入力Gateが+5vでもそれ以上でも、ADは+5vでクリップします。本機ではこのクリッピング方式を採用せず、入力電圧によってADの最大電圧が決まるようにしています。つまり、+5vのGateが入力されればADの最大電圧は+5vになり、+10vのGateが送られればADの最大電圧は+10vになります。 これは、入力電圧が高いほど、ディケイの下降速度は同じでも、0vに戻るまでの範囲が長くなるため、低い電圧のときよりもディケイが長くなることも意味します。 前述のとおり、[INPUT GAIN]ノブは入力を最大2倍まで増幅できるため、標準的な+5vのGateやエンベロープを使って、結果として得られるADを+10vまで上げることができます。 AD信号はVCAを開く役割を担っています。 +5vまではVCAはユニティゲインまで開き、この値を超えるとVCAは増幅を始め、最終的にはサチュレートして歪みます。 VCA RESPONSE & LIMITER（VCAレスポンスとリミッター）",
+    "url": "/addac816-perc-vca/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "DECAY TIME（ディケイタイム） Decayタイムは[TIME]スイッチで設定します。 ShortとLongの2つのレンジがあり、OffにするとDecayが無効になります。 Shortレンジは10〜1000ミリ秒です。 Longレンジは1〜10秒です。 これら2つのレンジは、モジュール側面のトリマーで工場出荷時にキャリブレーションされています。ユーザーは工場出荷時の設定を変更して、Decayレンジを短くしたり長くしたりすることができます。 以下は、CV入力またはGate入力を使用した際のDecayの動作を示すグラフです。 グラフ： CV INPUT → ENVELOPE GATE INPUT → ENVELOPE SHORT：DECAY（約100〜2500ミリ秒） DECAY OFF LONG：DECAY（約0.6〜14秒） VCA INPUT（VCA入力） VCA入力はエンベロープをバイパスし、減衰なしでVCAのボリュームコントロールに直接入ります。この場合、[ENV. GAIN]はVCA入力に対するオフセットとして機能します。",
+    "url": "/addac816-perc-vca/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "SIGNAL FLOW DIAGRAM（シグナルフロー図） SIGNAL IN → VCA → SIGNAL OUTPUT VCA IN → VCA ENVELOPE INPUT → ENV. GAIN (0 to x50) → VCA DECAY SLEW → VCA / LED MONITOR / ENVELOPE OUTPUT VCA DECAY SLEWへのコントロール： DECAY INITIAL（ディケイ初期値ノブ） DECAY CV IN → DECAY ATTENUVERTER（+ / -） SHORT / OFF / LONG（スイッチ）",
+    "url": "/addac816-perc-vca/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "ご意見、ご感想、問題などがございましたら、こちらまでご連絡ください： addac@addacsystem.com ADDAC816 ユーザーズガイド Revision.01 August.2025",
+    "url": "/addac816-perc-vca/page/7"
+  }
+]

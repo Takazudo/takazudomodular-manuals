@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:25.122Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac805-signalflow/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC805 VC SIGNAL ROUTER SIGNAL FLOW DIAGRAM\n\nRevision.01 July.2019\n\nPOSSIBILITIES:\n\n- 4 channel x-fade mono “mixer” or 2 independet mono x-faders\n- 2 channel x-fade stereo “mixer” (stereo dry/wet controller with master vca)\n- 2 channel stereo cross balance with master vca\n\nCONTROLS PATH\n\nAUDIO PATH\n\nLEFT INPUTS X-FADE (1 / 2): AUDIO INPUT 1, AUDIO INPUT 2, X-FADE INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB\n\nRIGHT INPUTS X-FADE (3 / 4): AUDIO INPUT 3, AUDIO INPUT 4, X-FADE INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB\n\n(Normalled)\n\nPRE / POST\n\nDIRECT INPUT L, DIRECT INPUT R (Normalled), DIRECT STEREO ROUTING (PRE / POST)\n\nMASTER: STEREO VCA / X-FADE. X-FADE / VOLUME INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB, X-FADE / STEREO VCA\n\nMIX → LEFT OUTPUT\n\nMIX → RIGHT OUTPUT\n\nMIX → MONO SUM",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC805 VC SIGNAL ROUTER SIGNAL FLOW DIAGRAM</p>\n<p>Revision.01 July.2019</p>\n<p>POSSIBILITIES:</p>\n<ul>\n<li>4 channel x-fade mono “mixer” or 2 independet mono x-faders</li>\n<li>2 channel x-fade stereo “mixer” (stereo dry/wet controller with master vca)</li>\n<li>2 channel stereo cross balance with master vca</li>\n</ul>\n<p>CONTROLS PATH</p>\n<p>AUDIO PATH</p>\n<p>LEFT INPUTS X-FADE (1 / 2): AUDIO INPUT 1, AUDIO INPUT 2, X-FADE INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB</p>\n<p>RIGHT INPUTS X-FADE (3 / 4): AUDIO INPUT 3, AUDIO INPUT 4, X-FADE INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB</p>\n<p>(Normalled)</p>\n<p>PRE / POST</p>\n<p>DIRECT INPUT L, DIRECT INPUT R (Normalled), DIRECT STEREO ROUTING (PRE / POST)</p>\n<p>MASTER: STEREO VCA / X-FADE. X-FADE / VOLUME INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB, X-FADE / STEREO VCA</p>\n<p>MIX → LEFT OUTPUT</p>\n<p>MIX → RIGHT OUTPUT</p>\n<p>MIX → MONO SUM</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac805-signalflow/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC805 VC SIGNAL ROUTER SIGNAL FLOW DIAGRAM\n\nRevision.01 July.2019\n\nCONTROLS PATH\n\nAUDIO PATH\n\n4 QUADRANT MIXER EXAMPLE\n\nLEFT INPUTS X-FADE (1 / 2): AUDIO INPUT 1, AUDIO INPUT 2, X-FADE INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB\n\nRIGHT INPUTS X-FADE (3 / 4): AUDIO INPUT 3, AUDIO INPUT 4, X-FADE INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB\n\nMASTER X-FADE (1/2 / 3/4): X-FADE / VOLUME INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB, X-FADE / STEREO VCA\n\nMONO MIX → MONO SUM",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC805 VC SIGNAL ROUTER SIGNAL FLOW DIAGRAM</p>\n<p>Revision.01 July.2019</p>\n<p>CONTROLS PATH</p>\n<p>AUDIO PATH</p>\n<p>4 QUADRANT MIXER EXAMPLE</p>\n<p>LEFT INPUTS X-FADE (1 / 2): AUDIO INPUT 1, AUDIO INPUT 2, X-FADE INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB</p>\n<p>RIGHT INPUTS X-FADE (3 / 4): AUDIO INPUT 3, AUDIO INPUT 4, X-FADE INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB</p>\n<p>MASTER X-FADE (1/2 / 3/4): X-FADE / VOLUME INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB, X-FADE / STEREO VCA</p>\n<p>MONO MIX → MONO SUM</p>"
+    }
+  ]
+}

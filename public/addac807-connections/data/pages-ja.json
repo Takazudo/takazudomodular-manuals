@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:30.486Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac807-connections/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC807 CV STEREO SUMMING MIXER　ー　SYSTEM CONNECTIONS（システム接続）\n\n!!! WARNING !!!　ー　!!! すべてのコネクターで赤いストライプを下側にしてください !!!\n\nボックスヘッダーの切り欠きにも注意してください。誤って電源レールに挿してしまうことを防ぐため、エクスパンション用のコネクターは向きが逆になっています。\n\n接続図の各ラベル：\n\n- 807A+ EXPANSION：ADDAC807A+（個別出力エクスパンション）とADDAC807Aのエクスパンションコネクターを接続します。\n- POWER RAILS：各基板の電源レール（+12V / -12V、RED STRIPE側）\n- CONSOLE TO INPUTS - A / CONSOLE TO INPUTS - B：ADDAC807A（VC STEREO SUMMING MIXER MAIN CONSOLE）からADDAC807B（INPUTS CONSOLE）のINPUTS - A / INPUTS - Bへ接続します。\n- CONSOLE TO 807C EXPANSION：ADDAC807Aから1台目のADDAC807C（VC STEREO SUMMING MIXER EXPANSION）へ接続します。\n- EITHER ONE OF THE TWO CONNECTORS：2つのコネクターのどちらを使っても構いません。\n- 807C TO ANOTHER 807C：807Cから別の807Cへ接続します。\n- 807C+ EXPANSION：各ADDAC807Cに807C+エクスパンションを接続します。\n- TO YET ANOTHER 807C EXPANSION：さらに別の807Cエクスパンションへ接続します。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC807 CV STEREO SUMMING MIXER　ー　SYSTEM CONNECTIONS（システム接続）</p>\n<p>!!! WARNING !!!　ー　!!! すべてのコネクターで赤いストライプを下側にしてください !!!</p>\n<p>ボックスヘッダーの切り欠きにも注意してください。誤って電源レールに挿してしまうことを防ぐため、エクスパンション用のコネクターは向きが逆になっています。</p>\n<p>接続図の各ラベル：</p>\n<ul>\n<li>807A+ EXPANSION：ADDAC807A+（個別出力エクスパンション）とADDAC807Aのエクスパンションコネクターを接続します。</li>\n<li>POWER RAILS：各基板の電源レール（+12V / -12V、RED STRIPE側）</li>\n<li>CONSOLE TO INPUTS - A / CONSOLE TO INPUTS - B：ADDAC807A（VC STEREO SUMMING MIXER MAIN CONSOLE）からADDAC807B（INPUTS CONSOLE）のINPUTS - A / INPUTS - Bへ接続します。</li>\n<li>CONSOLE TO 807C EXPANSION：ADDAC807Aから1台目のADDAC807C（VC STEREO SUMMING MIXER EXPANSION）へ接続します。</li>\n<li>EITHER ONE OF THE TWO CONNECTORS：2つのコネクターのどちらを使っても構いません。</li>\n<li>807C TO ANOTHER 807C：807Cから別の807Cへ接続します。</li>\n<li>807C+ EXPANSION：各ADDAC807Cに807C+エクスパンションを接続します。</li>\n<li>TO YET ANOTHER 807C EXPANSION：さらに別の807Cエクスパンションへ接続します。</li>\n</ul>"
+    }
+  ]
+}

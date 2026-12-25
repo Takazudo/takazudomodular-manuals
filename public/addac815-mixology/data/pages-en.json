@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:44.163Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac815-mixology/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC815 MIXOLOGY\nUSER'S GUIDE . REV1\nJanuary.2026\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC815 MIXOLOGY\nUSER'S GUIDE . REV1\nJanuary.2026</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac815-mixology/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to: ADDAC815 MIXOLOGY USER'S GUIDE\n\nRevision.01 January.2026\n\nWELCOME\n\nThis module is a dual effect chain router and feedbacker, one can look at it like a 3x3 matrix mixer, pre patched in a way that allows multiple configurations to be achieved while keeping it very compact in a 10Hp module.\n\nThis is the basic module signal path, at the start of the module there are two input signals that are mixed to mono and attenuated by the [INPUT GAIN] knob.\n\nThe input signal is then sent into FX1, FX2 and DRY.\n\nThe Return signal of both FX can be balanced using the [FX1 | FX2] control knob which also features a CV input with an attenuverter.\n\nThe Return Mix and Dry signals can be balanced using the [WET | DRY] control knob which also features a CV input with an attenuverter.\n\nThis final signal is then sent to the Output.\n\nINPUT 1 / INPUT 2 → INPUTS MONO SUM → INPUT GAIN → FX1 SEND / FX2 SEND, FX1 RETURN / FX2 RETURN → FX1 / FX2 CROSSFADE → WET / DRY CROSSFADE → OUTPUT\n\nTech Specs:\n\n- 10HP\n- 4.5cm deep\n- 70mA +12V\n- 40mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to: ADDAC815 MIXOLOGY USER'S GUIDE</p>\n<p>Revision.01 January.2026</p>\n<p>WELCOME</p>\n<p>This module is a dual effect chain router and feedbacker, one can look at it like a 3x3 matrix mixer, pre patched in a way that allows multiple configurations to be achieved while keeping it very compact in a 10Hp module.</p>\n<p>This is the basic module signal path, at the start of the module there are two input signals that are mixed to mono and attenuated by the [INPUT GAIN] knob.</p>\n<p>The input signal is then sent into FX1, FX2 and DRY.</p>\n<p>The Return signal of both FX can be balanced using the [FX1 | FX2] control knob which also features a CV input with an attenuverter.</p>\n<p>The Return Mix and Dry signals can be balanced using the [WET | DRY] control knob which also features a CV input with an attenuverter.</p>\n<p>This final signal is then sent to the Output.</p>\n<p>INPUT 1 / INPUT 2 → INPUTS MONO SUM → INPUT GAIN → FX1 SEND / FX2 SEND, FX1 RETURN / FX2 RETURN → FX1 / FX2 CROSSFADE → WET / DRY CROSSFADE → OUTPUT</p>\n<p>Tech Specs:</p>\n<ul>\n<li>10HP</li>\n<li>4.5cm deep</li>\n<li>70mA +12V</li>\n<li>40mA -12V</li>\n</ul>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac815-mixology/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION\n\nThe signal path is actually slighly more complex than shown in the previous page, each FX channel allows to route its input to either the Dry Input signal or the opposite FX return signal. This allows for parallel or series configuration as well as FX order inversion e.g. FX1 into FX2 or FX2 into FX1.\n\nFinally there’s two feedback loops i.e. the return of each FX chain can be feedbacked into it’s own send or to the opposite FX send, allowing for individual feedback or series feedback loops e.g. FX1 into FX2 and FX2 feedbacked into FX1.\n\nThere are two crossover mixes prior to the output:\n[FX1 | FX2] crossfades between FX1 and FX2\n[WET | DRY] crossfades between the FX1|FX2 input and the Dry signal\nBoth of these controls have a CV Input and Attenuverters\nMonitor leds show the state of both crossovers action\n\nINPUT 1 / INPUT 2 → INPUTS MONO SUM → INPUT GAIN, ROUTE FX2/DRY TO FX1 SEND, ROUTE DRY/FX1 TO FX2 SEND, FX1 SEND / FX1 RETURN, FX2 SEND / FX2 RETURN, ROUTE FEEDBACK TO FX1 / FX2, FX1 FEEDBACK, FX2 FEEDBACK, CV INPUT & ATTENUVERTER → FX1 / FX2 CROSSFADE, CV INPUT & ATTENUVERTER → WET / DRY CROSSFADE → OUTPUT\n\nMIXOLOGY DOSEAGES\n\nHere’s an example of how both crossfaders influence the output signal.\n\nWET | DRY (FX MIX / INPUT), FX MIX (FX2 / FX1)\n\n- INPUT: 0% FX1: 0% FX2: 100%\n- INPUT: 0% FX1: 100% FX2: 0%\n- INPUT: 0% FX1: 50% FX2: 50%\n- INPUT: 20% FX1: 40% FX2: 40%\n- INPUT: 50% FX1: 25% FX2: 25%\n- INPUT: 75% FX1: 18.75% FX2: 6.25%\n- INPUT: 100% FX1: 0% FX2: 0%",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION</p>\n<p>The signal path is actually slighly more complex than shown in the previous page, each FX channel allows to route its input to either the Dry Input signal or the opposite FX return signal. This allows for parallel or series configuration as well as FX order inversion e.g. FX1 into FX2 or FX2 into FX1.</p>\n<p>Finally there’s two feedback loops i.e. the return of each FX chain can be feedbacked into it’s own send or to the opposite FX send, allowing for individual feedback or series feedback loops e.g. FX1 into FX2 and FX2 feedbacked into FX1.</p>\n<p>There are two crossover mixes prior to the output:\n[FX1 | FX2] crossfades between FX1 and FX2\n[WET | DRY] crossfades between the FX1|FX2 input and the Dry signal\nBoth of these controls have a CV Input and Attenuverters\nMonitor leds show the state of both crossovers action</p>\n<p>INPUT 1 / INPUT 2 → INPUTS MONO SUM → INPUT GAIN, ROUTE FX2/DRY TO FX1 SEND, ROUTE DRY/FX1 TO FX2 SEND, FX1 SEND / FX1 RETURN, FX2 SEND / FX2 RETURN, ROUTE FEEDBACK TO FX1 / FX2, FX1 FEEDBACK, FX2 FEEDBACK, CV INPUT &#x26; ATTENUVERTER → FX1 / FX2 CROSSFADE, CV INPUT &#x26; ATTENUVERTER → WET / DRY CROSSFADE → OUTPUT</p>\n<p>MIXOLOGY DOSEAGES</p>\n<p>Here’s an example of how both crossfaders influence the output signal.</p>\n<p>WET | DRY (FX MIX / INPUT), FX MIX (FX2 / FX1)</p>\n<ul>\n<li>INPUT: 0% FX1: 0% FX2: 100%</li>\n<li>INPUT: 0% FX1: 100% FX2: 0%</li>\n<li>INPUT: 0% FX1: 50% FX2: 50%</li>\n<li>INPUT: 20% FX1: 40% FX2: 40%</li>\n<li>INPUT: 50% FX1: 25% FX2: 25%</li>\n<li>INPUT: 75% FX1: 18.75% FX2: 6.25%</li>\n<li>INPUT: 100% FX1: 0% FX2: 0%</li>\n</ul>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac815-mixology/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "PROCESSING CONFIGURATIONS\n\nINPUT PARALLEL PROCESSING\n\nHere’s the simplest example of how the FX Send switches can be used to configure a Parallel chain where the INPUT goes through both FX1 and FX2 Chains.\n\nINPUT>FX2, INPUT>FX1, INPUT\n\nINPUT SERIES PROCESSING\n\nHere’s an example of how the FX Send switches can be used to configure a SERIES chain where the INPUT goes through FX1 Chain and is then routed into the FX2 Chain (as defined by the [FX2 SEND] switch when set to FX1)\n\nINPUT>FX1>FX2, INPUT>FX1, INPUT\n\nPARALLEL & SERIES (FEEDBACK) PROCESSING\n\nHere’s an example of how using the FX Send switches can be used to configure an Input Parallel processing chain where the Input goes through both FX1 and FX2 Chains while, at the same time, the FX1 Feedback is used to sum the FX1 Chain into FX2 Chain.\n\nThis results in a Parallel processing of the Input signal through both FX Chains.\nHowever FX2 Chain is processing 2 signals:\n\n1. the Input signal (as defined by the [FX2 SEND] switch when set to DRY)\n\n2. the FX1 Chain output as defined by the [FEEDBACK ROUTING] switch when set to FX2 and the [FX1 FEEDBACK] knob which sets the volume sent to the FX2 Chain\n\nThe second diagram shows the exact same configuration but with FX1 and FX2 order reversed.\n\nINPUT>FX2 + INPUT>FX1>FEEDBACK>FX2, INPUT>FX1, INPUT / INPUT>FX2, INPUT>FX1 + INPUT>FX2>FEEDBACK>FX1, INPUT\n\nUltimatelly the end result is a complex combination of the FX1 and FX2 chains configuration together with the [FX1 FX2 MIX] and [WET DRY MIX] knobs.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>PROCESSING CONFIGURATIONS</p>\n<p>INPUT PARALLEL PROCESSING</p>\n<p>Here’s the simplest example of how the FX Send switches can be used to configure a Parallel chain where the INPUT goes through both FX1 and FX2 Chains.</p>\n<p>INPUT>FX2, INPUT>FX1, INPUT</p>\n<p>INPUT SERIES PROCESSING</p>\n<p>Here’s an example of how the FX Send switches can be used to configure a SERIES chain where the INPUT goes through FX1 Chain and is then routed into the FX2 Chain (as defined by the [FX2 SEND] switch when set to FX1)</p>\n<p>INPUT>FX1>FX2, INPUT>FX1, INPUT</p>\n<p>PARALLEL &#x26; SERIES (FEEDBACK) PROCESSING</p>\n<p>Here’s an example of how using the FX Send switches can be used to configure an Input Parallel processing chain where the Input goes through both FX1 and FX2 Chains while, at the same time, the FX1 Feedback is used to sum the FX1 Chain into FX2 Chain.</p>\n<p>This results in a Parallel processing of the Input signal through both FX Chains.\nHowever FX2 Chain is processing 2 signals:</p>\n<ol>\n<li>\n<p>the Input signal (as defined by the [FX2 SEND] switch when set to DRY)</p>\n</li>\n<li>\n<p>the FX1 Chain output as defined by the [FEEDBACK ROUTING] switch when set to FX2 and the [FX1 FEEDBACK] knob which sets the volume sent to the FX2 Chain</p>\n</li>\n</ol>\n<p>The second diagram shows the exact same configuration but with FX1 and FX2 order reversed.</p>\n<p>INPUT>FX2 + INPUT>FX1>FEEDBACK>FX2, INPUT>FX1, INPUT / INPUT>FX2, INPUT>FX1 + INPUT>FX2>FEEDBACK>FX1, INPUT</p>\n<p>Ultimatelly the end result is a complex combination of the FX1 and FX2 chains configuration together with the [FX1 FX2 MIX] and [WET DRY MIX] knobs.</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac815-mixology/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION\n\n- FX MIX Monitor Leds\n- FX MIX X-Fade Initial Control\n- FX MIX CV Attenuverter\n- FX1 FEEDBACK Gain\n- FX1 FEEDBACK Routing\n- FX1 Send Source\n- FX MIX CV Input\n\n- WET/DRY MIX Monitor Leds\n- WET/DRY MIX X-Fade Initial Control\n- WET/DRY MIX CV Attenuverter\n- FX2 FEEDBACK Gain\n- FX2 FEEDBACK Routing\n- FX2 Send Source\n- WET/DRY MIX CV Input\n\n- EXTERNAL EFFECTS CHAIN 1\n- EXTERNAL EFFECTS CHAIN 2\n- INPUT 1 & 2\n- INPUT GAIN\n- OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION</p>\n<ul>\n<li>\n<p>FX MIX Monitor Leds</p>\n</li>\n<li>\n<p>FX MIX X-Fade Initial Control</p>\n</li>\n<li>\n<p>FX MIX CV Attenuverter</p>\n</li>\n<li>\n<p>FX1 FEEDBACK Gain</p>\n</li>\n<li>\n<p>FX1 FEEDBACK Routing</p>\n</li>\n<li>\n<p>FX1 Send Source</p>\n</li>\n<li>\n<p>FX MIX CV Input</p>\n</li>\n<li>\n<p>WET/DRY MIX Monitor Leds</p>\n</li>\n<li>\n<p>WET/DRY MIX X-Fade Initial Control</p>\n</li>\n<li>\n<p>WET/DRY MIX CV Attenuverter</p>\n</li>\n<li>\n<p>FX2 FEEDBACK Gain</p>\n</li>\n<li>\n<p>FX2 FEEDBACK Routing</p>\n</li>\n<li>\n<p>FX2 Send Source</p>\n</li>\n<li>\n<p>WET/DRY MIX CV Input</p>\n</li>\n<li>\n<p>EXTERNAL EFFECTS CHAIN 1</p>\n</li>\n<li>\n<p>EXTERNAL EFFECTS CHAIN 2</p>\n</li>\n<li>\n<p>INPUT 1 &#x26; 2</p>\n</li>\n<li>\n<p>INPUT GAIN</p>\n</li>\n<li>\n<p>OUTPUT</p>\n</li>\n</ul>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac815-mixology/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "ADDAC815 MIXOLOGY SIGNAL FLOW DIAGRAM\n\nINPUT 1, INPUT 2 → INPUT GAIN → ROUTE INPUT OR FX2 TO FX1 SEND, ROUTE INPUT OR FX2 TO FX2 SEND, DRY / WET CROSSFADE\n\nFX1 SEND → EXTERNAL EFFECTS CHAIN 1 → FX1 RETURN → FX1 / FX2 CROSSFADE; FX1 FEEDBACK → ROUTE FEEDBACK TO FX1 OR FX2\n\nFX2 SEND → EXTERNAL EFFECTS CHAIN 2 → FX2 RETURN → FX1 / FX2 CROSSFADE; FX2 FEEDBACK → ROUTE FEEDBACK TO FX1 OR FX2\n\nCV INPUT → ATTENUVERTER → FX1 / FX2 CROSSFADE → DRY / WET CROSSFADE\n\nCV INPUT → ATTENUVERTER → DRY / WET CROSSFADE → OUTPUT\n\nEFFECTS CHAIN SIGNAL FLOW DIAGRAM\n\nFROM INPUT / FROM FX2 → ROUTE FX1 SEND → FX1 SEND → EXTERNAL EFFECTS CHAIN 1 → FX1 RETURN → TO FX MIX\n\nFX1 RETURN → FX1 FEEDBACK → ROUTE FEEDBACK TO FX1 OR FX2 → FX1 SEND / TO FX2 SEND",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC815 MIXOLOGY SIGNAL FLOW DIAGRAM</p>\n<p>INPUT 1, INPUT 2 → INPUT GAIN → ROUTE INPUT OR FX2 TO FX1 SEND, ROUTE INPUT OR FX2 TO FX2 SEND, DRY / WET CROSSFADE</p>\n<p>FX1 SEND → EXTERNAL EFFECTS CHAIN 1 → FX1 RETURN → FX1 / FX2 CROSSFADE; FX1 FEEDBACK → ROUTE FEEDBACK TO FX1 OR FX2</p>\n<p>FX2 SEND → EXTERNAL EFFECTS CHAIN 2 → FX2 RETURN → FX1 / FX2 CROSSFADE; FX2 FEEDBACK → ROUTE FEEDBACK TO FX1 OR FX2</p>\n<p>CV INPUT → ATTENUVERTER → FX1 / FX2 CROSSFADE → DRY / WET CROSSFADE</p>\n<p>CV INPUT → ATTENUVERTER → DRY / WET CROSSFADE → OUTPUT</p>\n<p>EFFECTS CHAIN SIGNAL FLOW DIAGRAM</p>\n<p>FROM INPUT / FROM FX2 → ROUTE FX1 SEND → FX1 SEND → EXTERNAL EFFECTS CHAIN 1 → FX1 RETURN → TO FX MIX</p>\n<p>FX1 RETURN → FX1 FEEDBACK → ROUTE FEEDBACK TO FX1 OR FX2 → FX1 SEND / TO FX2 SEND</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac815-mixology/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com\n\nADDAC815 USER'S GUIDE\nRevision.01 January.2026",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC815 USER'S GUIDE\nRevision.01 January.2026</p>"
+    }
+  ]
+}
