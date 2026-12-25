@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:30:26.950Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac605-tilt/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC605 VC SPECTRAL TILT USER’S GUIDE",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC605 VC SPECTRAL TILT USER’S GUIDE</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac605-tilt/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC605 VC SPECTRAL TILT USER’S GUIDE\n\nAugust.2020 Revision.01\n\nOVERALL FEATURES\n\nThe TILT EQ concept was first introduced in the 1970's by Quad Ltd, featured on the company’s model 34 preamplifier. The tilt control tilts the frequency spectrum of the audio signal by simultaneously boosting the treble and cutting the bass frequencies, or vice versa, making it a simple to use but powerful EQ.\n\nAs stated by Quad Ltd, it was designed to produce a very gradual change in balance across the musical spectrum without changing the overall subjective level. This gradual fall from Bass to Treble, or vice versa, means there’s no sudden change and hence no ‘coloration’ added to the sound, the sound will remain entirelly natural but with a slight added bottom or high end.\n\nIn practice, it rotates most of the audio-range frequency response around a 1Khz axis, so as to change the overall balance of the sound from warm to cool without affecting either the apparent volume or the \"color\" of the sound.\n\nHere we introduce this idea into the modular world in a stereo configuration. CV input with attenuverter was added for the Tilt control as well as a Spectral Motion switch that allows stereo spectral matching or inverted spectrum use of the Tilt control:\n\nLeft=Right matches both channels direction, i.e. when left channel is tilted to the low end the right channel will also be tilted to the low end\n\nLeft ≠ Right inverts the Right channel spectrum, i.e. when left channel is tilted to the low end the right channel will be inverselly tilted to the high end, or vice-versa. This possibility is extremmelly interesting when applied as a stereo effect, in other words a spectral EQ panner.\n\nFREQUENCY (Hz), dBs, 20 100 1000 10K 20K",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC605 VC SPECTRAL TILT USER’S GUIDE</p>\n<p>August.2020 Revision.01</p>\n<p>OVERALL FEATURES</p>\n<p>The TILT EQ concept was first introduced in the 1970's by Quad Ltd, featured on the company’s model 34 preamplifier. The tilt control tilts the frequency spectrum of the audio signal by simultaneously boosting the treble and cutting the bass frequencies, or vice versa, making it a simple to use but powerful EQ.</p>\n<p>As stated by Quad Ltd, it was designed to produce a very gradual change in balance across the musical spectrum without changing the overall subjective level. This gradual fall from Bass to Treble, or vice versa, means there’s no sudden change and hence no ‘coloration’ added to the sound, the sound will remain entirelly natural but with a slight added bottom or high end.</p>\n<p>In practice, it rotates most of the audio-range frequency response around a 1Khz axis, so as to change the overall balance of the sound from warm to cool without affecting either the apparent volume or the \"color\" of the sound.</p>\n<p>Here we introduce this idea into the modular world in a stereo configuration. CV input with attenuverter was added for the Tilt control as well as a Spectral Motion switch that allows stereo spectral matching or inverted spectrum use of the Tilt control:</p>\n<p>Left=Right matches both channels direction, i.e. when left channel is tilted to the low end the right channel will also be tilted to the low end</p>\n<p>Left ≠ Right inverts the Right channel spectrum, i.e. when left channel is tilted to the low end the right channel will be inverselly tilted to the high end, or vice-versa. This possibility is extremmelly interesting when applied as a stereo effect, in other words a spectral EQ panner.</p>\n<p>FREQUENCY (Hz), dBs, 20 100 1000 10K 20K</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac605-tilt/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION\n\n- Spectral Motion Direction\n- TILT Control\n- TILT ATTENUVERTER & CV Input\n- LEFT & RIGHT Inputs (Left normalled to Right)\n- LEFT & RIGHT Outputs",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION</p>\n<ul>\n<li>Spectral Motion Direction</li>\n<li>TILT Control</li>\n<li>TILT ATTENUVERTER &#x26; CV Input</li>\n<li>LEFT &#x26; RIGHT Inputs (Left normalled to Right)</li>\n<li>LEFT &#x26; RIGHT Outputs</li>\n</ul>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac605-tilt/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ADDAC605\n\nVC SPECTRAL TILT SIGNAL FLOW DIAGRAM\n\n- SPECTRAL TILT KNOB\n- CV INPUT ATTENUVERTER\n- INVERTER, SPECTRAL MOTION\n- LEFT INPUT, SPECTRAL TILT, LEFT OUTPUT\n- LEFT INPUT, SPECTRAL TILT, LEFT OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC605</p>\n<p>VC SPECTRAL TILT SIGNAL FLOW DIAGRAM</p>\n<ul>\n<li>SPECTRAL TILT KNOB</li>\n<li>CV INPUT ATTENUVERTER</li>\n<li>INVERTER, SPECTRAL MOTION</li>\n<li>LEFT INPUT, SPECTRAL TILT, LEFT OUTPUT</li>\n<li>LEFT INPUT, SPECTRAL TILT, LEFT OUTPUT</li>\n</ul>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac605-tilt/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\n\naddac@addacsystem.com\n\nADDAC605 USER’S GUIDE\n\nAugust.2020 Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:</p>\n<p><a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC605 USER’S GUIDE</p>\n<p>August.2020 Revision.01</p>"
+    }
+  ]
+}

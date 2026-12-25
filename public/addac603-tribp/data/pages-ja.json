@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:30:24.461Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac603-tribp/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC603 VC TRIPLE BANDPASS FILTER シグナルフロー図\n\nRevision.01 2020年1月\n\nFILTER 1（FILTER 2、FILTER 3も同じ構成）\n\n- AUDIO INPUT 1 / AUDIO INPUT 2（ノーマル接続）/ AUDIO INPUT 3（ノーマル接続）: オーディオ入力。何も挿さない入力には前の入力の信号が送られます\n- GAIN SWITCH: 入力ゲインの倍率（GAIN FACTOR）をx3 / x100で切り替え\n- LEVEL KNOB: 入力レベル\n- FREQUENCY KNOB: 周波数（CV入力とアッテヌバーター付き）\n- BANDWIDTH KNOB: 帯域幅（CV入力とアッテヌバーター付き）\n- FEEDBACK KNOB: フィードバック\n- BANDPASS FILTER 1: バンドパス・フィルター\n- VCA（LEVEL CONTROL）: LEVEL KNOB、CV入力とアッテヌバーター付き\n- PHASE SWITCH（PHASE INVERTER）: 位相反転\n- FILTER 1 OUTPUT / FILTER 2 OUTPUT / FILTER 3 OUTPUT: 各フィルターの出力\n\nミックス部\n\n- FILTERS SUM: 3つのフィルターの合算 → VCA（LEVEL KNOB、CV入力とアッテヌバーター付き）→ MIX OUTPUT\n- DRY 1: 入力1の原音 → VCA（LEVEL KNOB、CV入力とアッテヌバーター付き）\n- DRY + MIX SUM → MIX + DRY OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC603 VC TRIPLE BANDPASS FILTER シグナルフロー図</p>\n<p>Revision.01 2020年1月</p>\n<p>FILTER 1（FILTER 2、FILTER 3も同じ構成）</p>\n<ul>\n<li>AUDIO INPUT 1 / AUDIO INPUT 2（ノーマル接続）/ AUDIO INPUT 3（ノーマル接続）: オーディオ入力。何も挿さない入力には前の入力の信号が送られます</li>\n<li>GAIN SWITCH: 入力ゲインの倍率（GAIN FACTOR）をx3 / x100で切り替え</li>\n<li>LEVEL KNOB: 入力レベル</li>\n<li>FREQUENCY KNOB: 周波数（CV入力とアッテヌバーター付き）</li>\n<li>BANDWIDTH KNOB: 帯域幅（CV入力とアッテヌバーター付き）</li>\n<li>FEEDBACK KNOB: フィードバック</li>\n<li>BANDPASS FILTER 1: バンドパス・フィルター</li>\n<li>VCA（LEVEL CONTROL）: LEVEL KNOB、CV入力とアッテヌバーター付き</li>\n<li>PHASE SWITCH（PHASE INVERTER）: 位相反転</li>\n<li>FILTER 1 OUTPUT / FILTER 2 OUTPUT / FILTER 3 OUTPUT: 各フィルターの出力</li>\n</ul>\n<p>ミックス部</p>\n<ul>\n<li>FILTERS SUM: 3つのフィルターの合算 → VCA（LEVEL KNOB、CV入力とアッテヌバーター付き）→ MIX OUTPUT</li>\n<li>DRY 1: 入力1の原音 → VCA（LEVEL KNOB、CV入力とアッテヌバーター付き）</li>\n<li>DRY + MIX SUM → MIX + DRY OUTPUT</li>\n</ul>"
+    }
+  ]
+}

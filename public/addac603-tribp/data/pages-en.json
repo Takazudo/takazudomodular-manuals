@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:30:24.461Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac603-tribp/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC603\n\nVC TRIPLE BANDPASS FILTER SIGNAL FLOW DIAGRAM\n\nJanuary.2020 Revision.01\n\nFILTER 1\n\n- AUDIO INPUT 1 / AUDIO INPUT 2 (Normalled) / AUDIO INPUT 3 (Normalled)\n- GAIN SWITCH: GAIN FACTOR x3 / x100\n- LEVEL KNOB\n- FREQUENCY KNOB, CV INPUT ATTENUVERTER\n- BANDWIDTH KNOB, CV INPUT ATTENUVERTER\n- FEEDBACK KNOB\n- BANDPASS FILTER 1\n- VCA (LEVEL CONTROL): LEVEL KNOB, CV INPUT ATTENUVERTER\n- PHASE SWITCH (PHASE INVERTER)\n- FILTER 1 OUTPUT / FILTER 2 OUTPUT / FILTER 3 OUTPUT\n\nFILTERS SUM, VCA: LEVEL KNOB, CV INPUT ATTENUVERTER, MIX OUTPUT\n\nDRY 1, VCA: LEVEL KNOB, CV INPUT ATTENUVERTER\n\nDRY + MIX SUM, MIX + DRY OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC603</p>\n<p>VC TRIPLE BANDPASS FILTER SIGNAL FLOW DIAGRAM</p>\n<p>January.2020 Revision.01</p>\n<p>FILTER 1</p>\n<ul>\n<li>AUDIO INPUT 1 / AUDIO INPUT 2 (Normalled) / AUDIO INPUT 3 (Normalled)</li>\n<li>GAIN SWITCH: GAIN FACTOR x3 / x100</li>\n<li>LEVEL KNOB</li>\n<li>FREQUENCY KNOB, CV INPUT ATTENUVERTER</li>\n<li>BANDWIDTH KNOB, CV INPUT ATTENUVERTER</li>\n<li>FEEDBACK KNOB</li>\n<li>BANDPASS FILTER 1</li>\n<li>VCA (LEVEL CONTROL): LEVEL KNOB, CV INPUT ATTENUVERTER</li>\n<li>PHASE SWITCH (PHASE INVERTER)</li>\n<li>FILTER 1 OUTPUT / FILTER 2 OUTPUT / FILTER 3 OUTPUT</li>\n</ul>\n<p>FILTERS SUM, VCA: LEVEL KNOB, CV INPUT ATTENUVERTER, MIX OUTPUT</p>\n<p>DRY 1, VCA: LEVEL KNOB, CV INPUT ATTENUVERTER</p>\n<p>DRY + MIX SUM, MIX + DRY OUTPUT</p>"
+    }
+  ]
+}

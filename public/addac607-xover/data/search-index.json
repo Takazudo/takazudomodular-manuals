@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC607 CROSSOVERのご紹介 ユーザーズガイド REV01 2025年3月 From Portugal with Love! Instruments for Sonic Expression Est.2009",
+    "url": "/addac607-xover/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ADDAC607 CROSSOVER ユーザーズガイドへようこそ Revision.01 2025年3月 WELCOME 一般的なオーディオ・クロスオーバーは、オーディオ信号をいくつかの周波数帯に分け、それぞれを接続先のスピーカーユニットに合った信号にするものです。通常、低域は大きなウーファーへ、中域は小さなウーファーへ、高域はツイーターへ送られます。 ADDAC607は、4ポール・24dBのSallen-Key型アクティブ・フィルターと、各バンドの音量コントロールを備えた、モノラルの3バンド・クロスオーバーです。ADDAC607はモノラルで動作します（ステレオ信号には2台を使えます）が、オーディオ入力が2つあるので、ステレオをモノラルに簡単にまとめられます。[MONO SUM OUT]からはこの合算信号が出力されます。この出力はゲインの前（pre-gain）の信号で、バッファー付きのスルー出力としても使えます。 信号を複数の帯域に分けられることで、さまざまな便利な処理ができます。例えば次のような使い方です。",
+    "url": "/addac607-xover/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "SIGNAL FLOW DIAGRAM（シグナルフロー図） INPUT A / INPUT B → INPUTS SUM（入力の合算）→ MONO SUM OUTPUT LOW RANGE FREQUENCY SWITCH: 370Hz / 620Hz / 1kHz → LOW RANGE LP FILTER、MID RANGE HP FILTER HIGH RANGE FREQUENCY SWITCH: 2kHz / 4kHz / 8kHz → MID RANGE LP FILTER、HIGH RANGE HP FILTER 各バンドのGAIN → LOW RANGE OUTPUT / MID RANGE OUTPUT / HIGH RANGE OUTPUT （図中ではGAINの表記がHIGH RANGE GAIN、MID RANGE GAIN、HIGH RANGE GAINとなっていますが、低域・中域・高域の各バンドにGAINが1つずつあります）",
+    "url": "/addac607-xover/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください。 addac@addacsystem.com ADDAC607 ユーザーズガイド Revision.01 2025年3月",
+    "url": "/addac607-xover/page/4"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC711 BALANCED INPUTSのご紹介 ユーザーズガイド REV01 2022年8月 From Portugal with Love! Instruments for Sonic Expression Est.2009",
+    "url": "/addac711-balins/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ADDAC711 BALANCED INPUTS ユーザーズガイドへようこそ Revision.01 2022年8月 DESCRIPTION（説明） ADDAC711は2チャンネルのアイソレーション付きDIボックスです。モジュラーに入ってくる音を不要なノイズの干渉から守り、入力から得られる音が外部機器が実際に作っている音そのままになるようにするためのモジュールです。モジュラー・システムと外部機器の間をガルバニック絶縁（電気的に絶縁）し、インピーダンスの不整合やグラウンドループによるハムを防ぎます。 ADDAC711の回路は、20Hz〜20kHzの帯域で動作する1:1のユニティ型の低価格オーディオ・トランスを中心に設計されています。このインピーダンス整合用のトランスにより、完全にバランスの取れた2つの出力（XLRコネクター）を備えています。 モジュールには独立した2チャンネルがあり、それぞれ次のものを備えています。 オーディオ出力 信号オーバーロードの警告LED LIFT/FLOAT/GNDトグルスイッチ ゲイン・コントロール XLR入力",
+    "url": "/addac711-balins/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "DESCRIPTION（説明） オーディオ・トランスの重要性 トランスによるバランス入力のアイソレーションには、グラウンドループの問題に対処するほかの安価な方法と比べて、多くの利点があります。この方法では、とてもシンプルでクリーンな回路で、ハムのないスムーズな信号伝達ができます。トランスは、信号のバランス化と、高インピーダンスから低インピーダンス（またはその逆）への変換を同時に行い、さらに磁気的なブリッジを通る信号から、迷い込んだDC電圧や無線周波数の干渉を取り除きます。トランスでは、絶縁された電線を磁性体のコアに巻いた2つ（以上）のコイル（巻線）によって、入力と出力が物理的につながっていません。入力側の巻線（一次側）にAC信号が流れると、出力側の巻線（二次側）にそれと正確に対応したAC信号が現れます。このように、信号は2つの巻線の間を誘導結合で伝わるため、このモジュールは入力と出力の間で非常に正確な電気的アイソレーションを実現します。両方のコイルの巻数が同じなので、一次側から二次側へ信号が伝わるときにゲインの損失はありません。さらに、2つの巻線は互いに絶縁されているため、トランスはこ",
+    "url": "/addac711-balins/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください。 addac@addacsystem.com ADDAC711 ユーザーズガイド Revision.01 2022年8月",
+    "url": "/addac711-balins/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "CONTROLS DESCRIPTION（各部の説明） Channel 1 Output / Channel 2 Output: チャンネル1／2の出力 Channel 1 Clipping Led / Channel 2 Clipping Led: チャンネル1／2のクリップLED Channel 1 Grounding / Channel 2 Grounding: チャンネル1／2のグラウンド設定（LIFT/FLOAT/GND） Channel 1 Gain / Channel 2 Gain: チャンネル1／2のゲイン Channel 1 Input / Channel 2 Input: チャンネル1／2の入力（XLR）",
+    "url": "/addac711-balins/page/5"
+  }
+]
