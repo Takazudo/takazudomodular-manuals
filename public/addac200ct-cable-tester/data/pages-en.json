@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:59:18.626Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac200ct-cable-tester/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC200CT CABLE TESTER\n\nUSER’S GUIDE . REV01\nMarch.2024\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC200CT CABLE TESTER</p>\n<p>USER’S GUIDE . REV01\nMarch.2024</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac200ct-cable-tester/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to:\nADDAC200CT CABLE TESTER USER’S GUIDE\nRevision.01 March.2024\n\nDESCRIPTION\n\nIntroducing ADDAC’s Cable Tester, a desktop utility that provides a reliable means to test the integrity of both mono jacks and ribbon cables, ensuring that every connection is secure and electrically sound.\n\nIndividual Wire Testing - Featuring the ability to test each wire within the ribbon cables independently with dedicated LEDs for every wire, providing a clear visual indication of the status of each connection, wires are also tested against their neighbouring wires to detect shorts.\n\nThis is a desktop device, we provide a long power cable so that it can still be plugged into your rack.\nAs a safety precaution only power this board when you need to test a cable.\nLeaving it ON at all times can lead to unintended problematic misuses which, in a worst case scenario, can shorten your Eurorack PSU,\n\n! WARNING !\nDO NOT POWER MODULES FROM THE TEST SOCKETS!!\n\nBUSBOARD MONITOR\nThe busboard monitor leds allows the user to check the state of the busboard power lines as well as the special CV/Gate functions.\nIf the busboard has no +5v supply the led will be off likewise for the CV/Gate functions if not in use.\nBUSBOARD / CV / GATE / +5v / +12V / -12V\n\nRIBBON CABLE COMPATIBILITY\n\nCompatible with all ADDAC System ribbon cables (power, expansions and interconnectivity: 112, 213, 807).\nAlso compatible with any standard Eurorack power ribbon cable (2x5 to 2x8 or 2x8 to 2x8).\n\n! WARNING !\nNOT ALL MANUFACTURERS FOLLOW THESE STANDARDS!\nALLWAYS NOTICE THE ORIENTATION OF THE HEADERS\nIF YOUR CABLE DO NOT FOLLOW THE STANDARD THEN MOST PROBABLY IS NOT COMPATIBLE.\n\nBOTTOM VIEW WITH INDENTS / TOP VIEW\n2x8 to 2x5\n2x8 to 2x8\n\nTech Specs:\nDesktop\n30mA +12V\n30mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to:\nADDAC200CT CABLE TESTER USER’S GUIDE\nRevision.01 March.2024</p>\n<p>DESCRIPTION</p>\n<p>Introducing ADDAC’s Cable Tester, a desktop utility that provides a reliable means to test the integrity of both mono jacks and ribbon cables, ensuring that every connection is secure and electrically sound.</p>\n<p>Individual Wire Testing - Featuring the ability to test each wire within the ribbon cables independently with dedicated LEDs for every wire, providing a clear visual indication of the status of each connection, wires are also tested against their neighbouring wires to detect shorts.</p>\n<p>This is a desktop device, we provide a long power cable so that it can still be plugged into your rack.\nAs a safety precaution only power this board when you need to test a cable.\nLeaving it ON at all times can lead to unintended problematic misuses which, in a worst case scenario, can shorten your Eurorack PSU,</p>\n<p>! WARNING !\nDO NOT POWER MODULES FROM THE TEST SOCKETS!!</p>\n<p>BUSBOARD MONITOR\nThe busboard monitor leds allows the user to check the state of the busboard power lines as well as the special CV/Gate functions.\nIf the busboard has no +5v supply the led will be off likewise for the CV/Gate functions if not in use.\nBUSBOARD / CV / GATE / +5v / +12V / -12V</p>\n<p>RIBBON CABLE COMPATIBILITY</p>\n<p>Compatible with all ADDAC System ribbon cables (power, expansions and interconnectivity: 112, 213, 807).\nAlso compatible with any standard Eurorack power ribbon cable (2x5 to 2x8 or 2x8 to 2x8).</p>\n<p>! WARNING !\nNOT ALL MANUFACTURERS FOLLOW THESE STANDARDS!\nALLWAYS NOTICE THE ORIENTATION OF THE HEADERS\nIF YOUR CABLE DO NOT FOLLOW THE STANDARD THEN MOST PROBABLY IS NOT COMPATIBLE.</p>\n<p>BOTTOM VIEW WITH INDENTS / TOP VIEW\n2x8 to 2x5\n2x8 to 2x8</p>\n<p>Tech Specs:\nDesktop\n30mA +12V\n30mA -12V</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac200ct-cable-tester/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "ADDAC200CT User’s Guide\n\nTEST PROCEDURE\n\nOnce power is supplied the ±12V Monitor LEDs will turn ON.\nAfter checking if the cable to be tested is compatible, make sure to keep the Red Stripe Down and Insert one end of the ribbon cable into the [A SIDE], then insert the other end into the [B SIDE] side.\nNext check the leds, if all leds are ON then the cable is OK.\n\nTO ENSURE A PROPER TEST IS MADE:\nALLWAYS NOTICE THE ORIENTATION OF THE HEADERS\nDO NOT TWIST CABLES\nALWAYS USE RED STRIPE DOWN\n\nDURING TESTING IT IS POSSIBLE THAT A CABLE IS DAMAGED IN SUCH A WAY THAT ONE OR MORE WIRES ARE SHORTED, IN THIS CASE, DEPENDING ON THE WIRES IN QUESTION, SEVERAL OR ALL LEDS WILL BE OFF, IF THIS HAPPENS MAKE SURE NOT TO EVER USE THAT CABLE WITH YOUR MODULES.\n\nTHE MODULE IS PROTECTED AGAINST SHORTINGS CAUSED BY ANY FAULTY CABLES!\n\nRemember that every [A SIDE] pin is tested against every [B SIDE] pin, if the cable is a power cable than even if not all leds are ON it can happen that the cable still works due to the redundancy used, as there are 2 wires for +12V, 2 wires for -12V and 6 wires for GND, if one +12V wire (ex. led 10 is off) the cable will still work as wire 9 will still provide the +12V to the module.\nThis principle does not apply when testing an interconnection cable, like used on our ADDAC112, ADDAC213 or ADDAC807, in this case if one wire is interrupted there’s one input/output that will not work.\n\nA SIDE → CABLE BEING TESTED → B SIDE → RESULT\nLED ON = TEST PASSED\n\nADDAC200CT CABLE TESTER ADDAC SYSTEM AG.2024 / POWER RAILS (+12V, -12V RED STRIPE) / BUSBOARD MONITOR (BUSBOARD, CV, GATE, +5v, +12V, -12V) / A SIDE, B SIDE: 2x13, 2x8, 2x5, PIN1, RED STRIPE DOWN / DIAGNOSIS: TIP, SLEEVE, LEDs 1–26 (JACK, CV, GATE, +5V, +12V, GND, -12V) / TOP VIEW",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC200CT User’s Guide</p>\n<p>TEST PROCEDURE</p>\n<p>Once power is supplied the ±12V Monitor LEDs will turn ON.\nAfter checking if the cable to be tested is compatible, make sure to keep the Red Stripe Down and Insert one end of the ribbon cable into the [A SIDE], then insert the other end into the [B SIDE] side.\nNext check the leds, if all leds are ON then the cable is OK.</p>\n<p>TO ENSURE A PROPER TEST IS MADE:\nALLWAYS NOTICE THE ORIENTATION OF THE HEADERS\nDO NOT TWIST CABLES\nALWAYS USE RED STRIPE DOWN</p>\n<p>DURING TESTING IT IS POSSIBLE THAT A CABLE IS DAMAGED IN SUCH A WAY THAT ONE OR MORE WIRES ARE SHORTED, IN THIS CASE, DEPENDING ON THE WIRES IN QUESTION, SEVERAL OR ALL LEDS WILL BE OFF, IF THIS HAPPENS MAKE SURE NOT TO EVER USE THAT CABLE WITH YOUR MODULES.</p>\n<p>THE MODULE IS PROTECTED AGAINST SHORTINGS CAUSED BY ANY FAULTY CABLES!</p>\n<p>Remember that every [A SIDE] pin is tested against every [B SIDE] pin, if the cable is a power cable than even if not all leds are ON it can happen that the cable still works due to the redundancy used, as there are 2 wires for +12V, 2 wires for -12V and 6 wires for GND, if one +12V wire (ex. led 10 is off) the cable will still work as wire 9 will still provide the +12V to the module.\nThis principle does not apply when testing an interconnection cable, like used on our ADDAC112, ADDAC213 or ADDAC807, in this case if one wire is interrupted there’s one input/output that will not work.</p>\n<p>A SIDE → CABLE BEING TESTED → B SIDE → RESULT\nLED ON = TEST PASSED</p>\n<p>ADDAC200CT CABLE TESTER ADDAC SYSTEM AG.2024 / POWER RAILS (+12V, -12V RED STRIPE) / BUSBOARD MONITOR (BUSBOARD, CV, GATE, +5v, +12V, -12V) / A SIDE, B SIDE: 2x13, 2x8, 2x5, PIN1, RED STRIPE DOWN / DIAGNOSIS: TIP, SLEEVE, LEDs 1–26 (JACK, CV, GATE, +5V, +12V, GND, -12V) / TOP VIEW</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac200ct-cable-tester/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com\n\nADDAC200CT USER’S GUIDE\nRevision.01 March.2024",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC200CT USER’S GUIDE\nRevision.01 March.2024</p>"
+    }
+  ]
+}
