@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:59:26.893Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac221-cv-to-cc/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "10x9 CHANNEL CV TO CC MIDI SYSTEM ADDAC221\n\nADDAC System\n\nADDAC221 CV TO CC MIDI SYSTEM\nMIDI CONFIGURATION APPLICATION\nRevision.01 July.2017",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>10x9 CHANNEL CV TO CC MIDI SYSTEM ADDAC221</p>\n<p>ADDAC System</p>\n<p>ADDAC221 CV TO CC MIDI SYSTEM\nMIDI CONFIGURATION APPLICATION\nRevision.01 July.2017</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac221-cv-to-cc/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC System\n\nADDAC221 MIDI CONFIGURATION\nJuly.2017\n\nApplication Interface\n\nADDAC221 MIDI CONFIGURATION REV.002, CONNECTION: INACTIVE, MIDI INPUT, MIDI OUTPUT, PRESETS 1–9, Button / Ch / CC table (01–10), save to disk, load from file, request preset, upload preset, request all presets, upload all presets\n\n(1) Connection monitor, displays connnection status: Active / Inactive\n\n(2) MIDI Input Source, select module MIDI In Port\n\n(3) Midi Output Source, select module MIDI Out Port\n\n(4) Presets selection, choose the preset to configure.\n\n(5) Module Input Channels\n\n(6) MIDI Channel configuration\n\n(7) MIDI Control Change (CC) number\n\n(8) Save All Presets file to disk.\n\n(9) Load All Presets file from disk.\n\n(10) Request current preset from module.\n\n(11) Upload current preset configuration to module.\n\n(12) Request all presets from module\n\n(13) Upload all presets to module",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System</p>\n<p>ADDAC221 MIDI CONFIGURATION\nJuly.2017</p>\n<p>Application Interface</p>\n<p>ADDAC221 MIDI CONFIGURATION REV.002, CONNECTION: INACTIVE, MIDI INPUT, MIDI OUTPUT, PRESETS 1–9, Button / Ch / CC table (01–10), save to disk, load from file, request preset, upload preset, request all presets, upload all presets</p>\n<p>(1) Connection monitor, displays connnection status: Active / Inactive</p>\n<p>(2) MIDI Input Source, select module MIDI In Port</p>\n<p>(3) Midi Output Source, select module MIDI Out Port</p>\n<p>(4) Presets selection, choose the preset to configure.</p>\n<p>(5) Module Input Channels</p>\n<p>(6) MIDI Channel configuration</p>\n<p>(7) MIDI Control Change (CC) number</p>\n<p>(8) Save All Presets file to disk.</p>\n<p>(9) Load All Presets file from disk.</p>\n<p>(10) Request current preset from module.</p>\n<p>(11) Upload current preset configuration to module.</p>\n<p>(12) Request all presets from module</p>\n<p>(13) Upload all presets to module</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac221-cv-to-cc/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "ADDAC221 MIDI CONFIGURATION\n\nInstructions\nPlug and power your module from your Eurorack frame and plug the usb cable from the front of the module to your computer.\nOpen the App and choose the module’s MIDI in and out ports (2) & (3). If the right ports were choosen correctly, the connection status area (1) will show: CONNECTION: ACTIVE\n\nOnce the connection status turns to Active the application will retrieve all presets from the module’s memory and display it on the central table.\n\nUsing the module for the first time\nFirst select the Preset (4) you wish to work on, then edit the table choosing the MIDI channel (6) and CC number (7) for each of the 10 CV inputs (5).\nAfter this you can immediatelly upload the preset to the module by clicking the “Upload Preset” (11) button.\nOnce the button is pressed the configuration will be stored in the module’s memory and will be kept after power off.\n\nUpdate a single Preset\nIf you want to make some changes to a preset currently stored in the module, just open the software, select the MIDI in and out ports, select the preset to edit and make any desired change. Once you’re happy simply press the “Upload preset” (11) button.\nOnce the button is pressed the configuration will be stored in the module’s memory and will be kept after power off.\n\nUpdate several Presets\nIf you want to make small changes to several presets in your current configuration just open the software, select the MIDI in and out ports, make any desired change to any preset and once you’re happy just press the “Upload all presets” (13) button.\nOnce the button is pressed the all presets will be stored in the module’s memory and will be kept after power off.\n\nSaving and loading a file\nAt any time you can store your presets configuration and save them all together into a file by pressing the “Save to disk” (8) button. This file will be possible to load back into the software at a later time by pressing the “Load from file” (9) button.\n\nWarning:\nPressing “upload preset” (11) or “upload all presets” (13) buttons will permanentely erase the module’s current preset(s) configuration. This operation is irreversible.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC221 MIDI CONFIGURATION</p>\n<p>Instructions\nPlug and power your module from your Eurorack frame and plug the usb cable from the front of the module to your computer.\nOpen the App and choose the module’s MIDI in and out ports (2) &#x26; (3). If the right ports were choosen correctly, the connection status area (1) will show: CONNECTION: ACTIVE</p>\n<p>Once the connection status turns to Active the application will retrieve all presets from the module’s memory and display it on the central table.</p>\n<p>Using the module for the first time\nFirst select the Preset (4) you wish to work on, then edit the table choosing the MIDI channel (6) and CC number (7) for each of the 10 CV inputs (5).\nAfter this you can immediatelly upload the preset to the module by clicking the “Upload Preset” (11) button.\nOnce the button is pressed the configuration will be stored in the module’s memory and will be kept after power off.</p>\n<p>Update a single Preset\nIf you want to make some changes to a preset currently stored in the module, just open the software, select the MIDI in and out ports, select the preset to edit and make any desired change. Once you’re happy simply press the “Upload preset” (11) button.\nOnce the button is pressed the configuration will be stored in the module’s memory and will be kept after power off.</p>\n<p>Update several Presets\nIf you want to make small changes to several presets in your current configuration just open the software, select the MIDI in and out ports, make any desired change to any preset and once you’re happy just press the “Upload all presets” (13) button.\nOnce the button is pressed the all presets will be stored in the module’s memory and will be kept after power off.</p>\n<p>Saving and loading a file\nAt any time you can store your presets configuration and save them all together into a file by pressing the “Save to disk” (8) button. This file will be possible to load back into the software at a later time by pressing the “Load from file” (9) button.</p>\n<p>Warning:\nPressing “upload preset” (11) or “upload all presets” (13) buttons will permanentely erase the module’s current preset(s) configuration. This operation is irreversible.</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac221-cv-to-cc/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com\n\nThanks to: André Perrotta\n\nADDAC221 MIDI CONFIGURATION APPLICATION\nRevision.01 July.2017",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>Thanks to: André Perrotta</p>\n<p>ADDAC221 MIDI CONFIGURATION APPLICATION\nRevision.01 July.2017</p>"
+    }
+  ]
+}

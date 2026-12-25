@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:59:21.516Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac200rm-rails-monitor/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC200RM RAILS MONITOR\n\nUSER'S GUIDE . REV01\nJune.2024\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC200RM RAILS MONITOR</p>\n<p>USER'S GUIDE . REV01\nJune.2024</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac200rm-rails-monitor/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to:\nADDAC200RM RAILS MONITOR USER'S GUIDE\nRevision.01 June.2024\n\nDESCRIPTION\n\nADDAC200RMは、システムの電圧をシンプルかつわかりやすくモニターする手段を提供します。0.1%精度のアナログ電圧メーターが、+12Vと-12Vの両レールの状態を表示します。\n\nEURORACK ±12V POWER RAILS\n私たちは皆EurorackのPSU電圧を+12V、-12Vと呼んでいますが、実際にそのとおりであることはほとんどありません。ほとんどのシステムはこの理想的な基準値に近い電圧で動作していますが、理想電圧からの低下がシステムのパフォーマンスに影響を与えるほど大きくなる状況もあります。\n\nPSU CURRENT RATINGS\nPSUを限界に近い状態で動作させると、常にPSUに大きなストレスがかかります。PSUの最大定格の約75%程度までにとどめて使用するのが良い習慣で、これによりPSUの寿命が大幅に延びます。\n\nPSU VOLTAGE DROPS\nPSUは電流が増加するにつれてわずかな電圧低下を示し、限界近くまで負荷をかけるとその低下は急激に大きくなります。熱もこの低下に影響します。熱は引き出される電流に関係しており、より多くの電流が引き出されるほどPSUに熱がこもります。そして熱の状態は、PSUが供給できる最大電流量を低下させます。\n電流消費による低下はある程度安定していて即座に現れます（フレームの電源を入れると、数秒で電流消費は安定します）が、熱による低下は現れるまでに時間がかかります。熱は時間とともに蓄積して安定しますが、それは安定するための「余裕（headroom）」がある場合に限られます。放熱が効果的でない場合、低下はバランスポイントに達するまで続き、そのポイントは12Vの基準より数ボルトも低くなることがあります。この時点でPSUは大きなストレスを受けており、発生した熱によって恒久的なダメージが残りやすくなります。\n熱は周囲温度が約50℃になると影響し始め、70℃では最大電流定格が50%低下します。最大2Aの定格のPSUが70℃で動作している場合、最大1Aしか供給できなくなります。\nPSUにとってこれは複雑なバランスの問題です。電流は熱に影響し、熱は利用可能な最大電流量に影響し、それらすべてが電圧低下に影響します。\nだからこそ、PSUの負荷を適切なレベルに保つことが非常に重要なのです。\n\n（パネル図ラベル：Positive Rail +12V / Over Voltage > +12.6V / Acceptable Voltage > +12.1V、> +12V、> +11.9V、> +11.8V / Low Voltage > +11.6V / Problematic Voltage > +11.3V / Problematic Voltage < −11.3V / Low Voltage < −11.6V / Acceptable Voltage < −11.8V、< −11.9V、< −12V、< −12.1V / Over Voltage < −12.6V / Negative Rail −12V）\n\nTech Specs:\n4HP\n3,5 cm deep\n60mA +12V\n60mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to:\nADDAC200RM RAILS MONITOR USER'S GUIDE\nRevision.01 June.2024</p>\n<p>DESCRIPTION</p>\n<p>ADDAC200RMは、システムの電圧をシンプルかつわかりやすくモニターする手段を提供します。0.1%精度のアナログ電圧メーターが、+12Vと-12Vの両レールの状態を表示します。</p>\n<p>EURORACK ±12V POWER RAILS\n私たちは皆EurorackのPSU電圧を+12V、-12Vと呼んでいますが、実際にそのとおりであることはほとんどありません。ほとんどのシステムはこの理想的な基準値に近い電圧で動作していますが、理想電圧からの低下がシステムのパフォーマンスに影響を与えるほど大きくなる状況もあります。</p>\n<p>PSU CURRENT RATINGS\nPSUを限界に近い状態で動作させると、常にPSUに大きなストレスがかかります。PSUの最大定格の約75%程度までにとどめて使用するのが良い習慣で、これによりPSUの寿命が大幅に延びます。</p>\n<p>PSU VOLTAGE DROPS\nPSUは電流が増加するにつれてわずかな電圧低下を示し、限界近くまで負荷をかけるとその低下は急激に大きくなります。熱もこの低下に影響します。熱は引き出される電流に関係しており、より多くの電流が引き出されるほどPSUに熱がこもります。そして熱の状態は、PSUが供給できる最大電流量を低下させます。\n電流消費による低下はある程度安定していて即座に現れます（フレームの電源を入れると、数秒で電流消費は安定します）が、熱による低下は現れるまでに時間がかかります。熱は時間とともに蓄積して安定しますが、それは安定するための「余裕（headroom）」がある場合に限られます。放熱が効果的でない場合、低下はバランスポイントに達するまで続き、そのポイントは12Vの基準より数ボルトも低くなることがあります。この時点でPSUは大きなストレスを受けており、発生した熱によって恒久的なダメージが残りやすくなります。\n熱は周囲温度が約50℃になると影響し始め、70℃では最大電流定格が50%低下します。最大2Aの定格のPSUが70℃で動作している場合、最大1Aしか供給できなくなります。\nPSUにとってこれは複雑なバランスの問題です。電流は熱に影響し、熱は利用可能な最大電流量に影響し、それらすべてが電圧低下に影響します。\nだからこそ、PSUの負荷を適切なレベルに保つことが非常に重要なのです。</p>\n<p>（パネル図ラベル：Positive Rail +12V / Over Voltage > +12.6V / Acceptable Voltage > +12.1V、> +12V、> +11.9V、> +11.8V / Low Voltage > +11.6V / Problematic Voltage > +11.3V / Problematic Voltage &#x3C; −11.3V / Low Voltage &#x3C; −11.6V / Acceptable Voltage &#x3C; −11.8V、&#x3C; −11.9V、&#x3C; −12V、&#x3C; −12.1V / Over Voltage &#x3C; −12.6V / Negative Rail −12V）</p>\n<p>Tech Specs:\n4HP\n3,5 cm deep\n60mA +12V\n60mA -12V</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac200rm-rails-monitor/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "ADDAC200RM User's Guide\n\nDESCRIPTION\n\nPSU PROTECTIONS\n一部のPSUは過電圧、過電流、過熱保護機能を備えており、動作条件がいずれかの保護しきい値に達すると電源がOFFになります。\nこの時点で、PSUはHiccupモードに入るのが一般的です。これは、PSUが電源ONになって現在の状態をチェックし、状態が変わっていなければすぐにOFFになるというもので、一定の周期で電源のON/OFFを繰り返す断続的などっちつかずの状態になります。\n条件が保護しきい値を下回るほど変化すれば、PSUは自動的に復帰して電源ONの状態を保ちます。\n\nPSU STRESS\nさまざまな状況が、PSUにダメージを与えうるストレスの原因になります。\nリボン電源ケーブルを何度も逆向きに挿したり、逆向きのまま長時間接続したままにしたりすると、PSUが部分的にダメージを受けることがあります。\nまた別の状況として、以前に受けた部分的なダメージのために仕様より多くの電流を消費しているモジュールがある場合、その分はシステムの消費電流を計算する際に考慮されません。\nストレスはPSUに恒久的なダメージを与える可能性がありますが、ダメージが部分的なものにとどまり、目立った異常動作はないものの、メーカーが記載する仕様をもはや満たしていないPSUが残ることもあります。バスボード上のLEDモニターは点灯していても、実際には元の仕様に対して不明な割合で性能が低下している状態です。このような状況は、問題の原因を評価する適切なツールがないと、デバッグがかなり難しくなります。\n\nPSU IMPACT ON MODULES\nモジュールによってPSUの変化の影響を受けやすいものとそうでないものがあります。内部レギュレーターを備えたモジュールはPSU電圧の影響を受けにくく、内部に+5v、±9v、±10vのレギュレーターを使用するモジュールは、ほとんどの場合のようにPSU電圧を直接使用するモジュールよりも高い耐性を持ちます。\nまた、逆電圧保護を使用しているモジュールには、保護回路に起因する0.3v〜0.8vの電圧低下がもともと存在します。\n多くのデジタルモジュールは低い電圧にも耐えられますが、基準電圧への依存度が高く、奇妙な挙動を示すモジュールもあります。\n\n本モジュールは、これらすべての状況を未然に防ぐのに役立ちます。問題を解決するものではありませんが、日々のシステムのモニタリングと、PSUを健全な状態に保つことに役立ちます。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC200RM User's Guide</p>\n<p>DESCRIPTION</p>\n<p>PSU PROTECTIONS\n一部のPSUは過電圧、過電流、過熱保護機能を備えており、動作条件がいずれかの保護しきい値に達すると電源がOFFになります。\nこの時点で、PSUはHiccupモードに入るのが一般的です。これは、PSUが電源ONになって現在の状態をチェックし、状態が変わっていなければすぐにOFFになるというもので、一定の周期で電源のON/OFFを繰り返す断続的などっちつかずの状態になります。\n条件が保護しきい値を下回るほど変化すれば、PSUは自動的に復帰して電源ONの状態を保ちます。</p>\n<p>PSU STRESS\nさまざまな状況が、PSUにダメージを与えうるストレスの原因になります。\nリボン電源ケーブルを何度も逆向きに挿したり、逆向きのまま長時間接続したままにしたりすると、PSUが部分的にダメージを受けることがあります。\nまた別の状況として、以前に受けた部分的なダメージのために仕様より多くの電流を消費しているモジュールがある場合、その分はシステムの消費電流を計算する際に考慮されません。\nストレスはPSUに恒久的なダメージを与える可能性がありますが、ダメージが部分的なものにとどまり、目立った異常動作はないものの、メーカーが記載する仕様をもはや満たしていないPSUが残ることもあります。バスボード上のLEDモニターは点灯していても、実際には元の仕様に対して不明な割合で性能が低下している状態です。このような状況は、問題の原因を評価する適切なツールがないと、デバッグがかなり難しくなります。</p>\n<p>PSU IMPACT ON MODULES\nモジュールによってPSUの変化の影響を受けやすいものとそうでないものがあります。内部レギュレーターを備えたモジュールはPSU電圧の影響を受けにくく、内部に+5v、±9v、±10vのレギュレーターを使用するモジュールは、ほとんどの場合のようにPSU電圧を直接使用するモジュールよりも高い耐性を持ちます。\nまた、逆電圧保護を使用しているモジュールには、保護回路に起因する0.3v〜0.8vの電圧低下がもともと存在します。\n多くのデジタルモジュールは低い電圧にも耐えられますが、基準電圧への依存度が高く、奇妙な挙動を示すモジュールもあります。</p>\n<p>本モジュールは、これらすべての状況を未然に防ぐのに役立ちます。問題を解決するものではありませんが、日々のシステムのモニタリングと、PSUを健全な状態に保つことに役立ちます。</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac200rm-rails-monitor/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "フィードバック、ご意見、問題がございましたら、以下までご連絡ください：\naddac@addacsystem.com\n\nADDAC200RM USER'S GUIDE\nRevision.01 June.2024",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>フィードバック、ご意見、問題がございましたら、以下までご連絡ください：\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC200RM USER'S GUIDE\nRevision.01 June.2024</p>"
+    }
+  ]
+}

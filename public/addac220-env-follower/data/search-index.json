@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC System Instruments for Sonic Expression Est.2009 INTRODUCING ADDAC220 DUAL ENVELOPE FOLLOWER+ USER'S GUIDE . REV01 April.2025 From Portugal with Love!",
+    "url": "/addac220-env-follower/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "Welcome to: ADDAC220 DUAL ENVELOPE FOLLOWER+ USER'S GUIDE Revision.01 April.2025 WELCOME これは当社の新しいステレオEnvelope Followerで、より優れたダイナミックレンジ解析を行うアナログ／デジタルのハイブリッド設計です。 入力されたオーディオ信号のゲインは[GAIN]コントロールで設定できます。信号はその後全波整流され、固定の短いアタックとディケイを持つアナログEnvelope Followerを通過します。 このアナログ信号は次にMCU（マイクロコントローラーユニット）の12bit ADC（アナログ・デジタル・コンバーター）に送られ、ここから先は信号がデジタル処理されます。ADCがクリッピングを検出すると、[CLIP] LEDが点灯します。 デジタル化された信号は次にSavitsky-Golayフィルターを通過し、ノイズを低減して入力信号を滑らかにします。 次に、[ATTACK]と[DECAY]コントロールで信号にスルーがかけられます。",
+    "url": "/addac220-env-follower/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "ADDAC220 User's Guide SIGNAL FLOW DIAGRAM （ブロック図） ANALOG：AUDIO INPUT → INPUT GAIN → FULL RECTIFICATION → ENVELOPE FOLLOWER DIGITAL：12BIT ADC（ANALOG TO DIGITAL CONVERTER）→ CLIPPING LED MONITOR → SAVITSKY-GOLAY FILTER（FOR SIGNAL NOISE REDUCTION）→ ATTACK / DECAY → DYNAMIC RANGE DETECTION & MAPPING → CURVE RESPONSE → ENVELOPE GAIN（x2 ATTENUVERTER）→ PWM CONTROLLED LED OUTPUT MONITOR → ENVELOPE OFFSET → GATE THRESHOLD → GATE LED / GATE OUTPUT → 16BIT DAC（DIGITAL TO ANALOG CONVERTER） ANALOG：CV OUTPUT",
+    "url": "/addac220-env-follower/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "ADDAC220 User's Guide DC COUPLED INPUTS 両方の信号入力はDCカップリングされているため、CV信号もモジュールに入力でき、ノーマライズ、スルー（attack / decay）、出力カーブ（log / exp）のコントロールが可能です。 また、本モジュールをオーディオフィルターとして使用することもでき、非常に破壊的なオーディオエフェクトが得られます。 左入力は右入力にノーマライズされています。 AVERAGE OUTPUTS AVERAGE OUTPUTS 2つのAverage Output（通常と反転）はアナログ領域で処理されます。左右両方のDAC出力が合算され、2で割られます。 この信号が通常出力に送られ、さらにこの出力が反転されて反転出力に送られます。 （図：LEFT CV OUTPUT / RIGHT CV OUTPUT → LEFT + RIGHT SUM → ATTENUATION 2:1 (/2) → AVERAGE OUTPUT → INVERTER → INVERTED AVERAGE",
+    "url": "/addac220-env-follower/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "ADDAC220 User's Guide DYNAMIC RANGE DETECTION 入力されたアナログエンベロープは、連続ループでバッファーにサンプリングされます。 不要なノイズのトランジェントを取り除き、バッファー信号を滑らかにするために、Savitsky-Golayフィルターを適用します。このフィルターは、その設計上、信号の方向ベクトルを歪ませません。 このフィルター処理されたバッファーは継続的に評価され、最大および最小の電圧レベルを探すことで現在のダイナミックレンジを検出します。 検出されたダイナミックレンジは、次に新しいレンジにマッピング、つまり「引き伸ばされ」ます。これにより、標準的なEnvelope Followerにつきものの DC Offsetが取り除かれ、60dbの範囲内のあらゆる音量で、常により広いダイナミックレンジが保たれます。 マッピングモードは2つ用意されています。モードを切り替えるには、[STEREO/DUAL MONO]スイッチを1秒以内に往復させます。 Left>Right>Left で左チャンネルのModeが切り替わります。",
+    "url": "/addac220-env-follower/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "ADDAC220 User's Guide NORMALIZING CV SIGNALS オーディオ領域におけるノーマライズとは、入力信号のダイナミクスを変えずに一定のゲインをかけて、信号を目標レベル（ノルム、通常は0db）まで引き上げる処理のことです。 これにより、オーディオの振幅レンジを最大限に活用できます。 Normalizedモードでは、あらゆるCVソースをノーマライズでき、入力レンジにかかわらず、出力は0v〜5v、または[OFFSET]と[ENV. GAIN]コントロールで設定した任意のレンジになります。 このノーマライズはリアルタイムで行われ、常に自動更新されます。新しい最小点または最大点が検出されると、現在のポイントと新たに検出されたポイントの間を補間するため、ダイナミックレンジの値を更新する際に急激な変化は起こりません。 CVソースのレンジが時間とともに大きく変化し、ノーマライズが必要な場合、この機能により、出力が常に望みの「スイートスポット」のレンジに収まるようになります。 （グラフ：NORMALIZED MODE ×2。凡例：ADC ENVELOPE",
+    "url": "/addac220-env-follower/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "ADDAC220 User's Guide GATE OUTPUT OFF MODE OFF Modeでは、[THRESHOLD]コントロールは一般的なスレッショルドとまったく同じように動作し、その値を出力値と比較して、出力値がスレッショルド値を上回っている間Gate Onを出力します。 （図：ENV. GAIN / OFFSET / THRESHOLD、+10v / 0v / -10v） DYNAMIC & NORMALIZED MODES これらのモードでは、[THRESHOLD]コントロールは選択されたMODEと[ENV. GAIN]アッテヌバーターの影響を受けます。 スレッショルドは検出されたダイナミックレンジに対してのみ、パーセンテージとして作用し、[OFFSET]コントロールはスレッショルドに影響しません。 [THRESHOLD]コントロールは、12時の位置でダイナミックレンジの最小値を設定し、時計回りいっぱいでダイナミックレンジの最大値を設定します。 （図：DYNAMIC RANGE DETECTION、Maximum detected / DYNAMIC RANGE",
+    "url": "/addac220-env-follower/page/7"
+  },
+  {
+    "id": "8",
+    "pageNum": 8,
+    "title": "Page 8",
+    "sectionName": null,
+    "body": "ADDAC220 User's Guide OVERALL SIGNAL FLOW DIAGRAM （ブロック図：すべての入力とコントロールがADDAC220 ENGINEに入り、ENGINEから各出力とLEDへ送られます） 入力： LEFT INPUT（INPUT GAIN、CV INPUT）→ LEFT FULL WAVE RECTIFIER AND ENVELOPE FOLLOWER RIGHT INPUT（INPUT GAIN、CV INPUT）→ RIGHT FULL WAVE RECTIFIER AND ENVELOPE FOLLOWER （LEFT INPUTのCV INPUTはRIGHT INPUTのCV INPUTにノーマライズ） STEREO / DUAL MONO（MODE SELECTOR） LEFT CHANNEL：ATTACK、DECAY、ENV. GAIN、ENV. OFFSET、GATE THRESHOLD、RESPONSE CURVE、CV INPUT RIGHT CHANNEL：ATTACK、DECAY、ENV. GAIN、ENV.",
+    "url": "/addac220-env-follower/page/8"
+  },
+  {
+    "id": "9",
+    "pageNum": 9,
+    "title": "Page 9",
+    "sectionName": null,
+    "body": "フィードバック、ご意見、問題がございましたら、以下までご連絡ください： addac@addacsystem.com ADDAC220 USER'S GUIDE Revision.01 April.2025",
+    "url": "/addac220-env-follower/page/9"
+  }
+]
