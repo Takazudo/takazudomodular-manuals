@@ -6,7 +6,7 @@ Where each committed manual's currently-published revision lives, per brand — 
 
 ## Table of contents
 
-- [ADDAC System (33)](#addac-system-33)
+- [ADDAC System (52)](#addac-system-52)
 - [Weston Precision Audio (10)](#weston-precision-audio-10)
 - [OXI Instruments (7)](#oxi-instruments-7)
 - [AI Synthesis (6)](#ai-synthesis-6)
@@ -14,7 +14,7 @@ Where each committed manual's currently-published revision lives, per brand — 
 - [Recovery Effects And Devices (3)](#recovery-effects-and-devices-3)
 - [Single-manual brands (4)](#single-manual-brands-4)
 
-## ADDAC System (33)
+## ADDAC System (52)
 
 - **Site**: www.addacsystem.com — custom site (NOT Wix). User manuals are static links under `https://www.addacsystem.com/contents/productdownload/<FILENAME>.pdf`; DIY/assembly guides under `https://media.addacsystem.com/diy_guides/<MODULE>_DIYkit.pdf`.
 - **Versioning — two parallel schemes**: analogue modules print `Revision.NN` on the cover with a letter-generation filename suffix (`A_0`, `A_1`, `B_0`); microcontroller modules (ADDAC112, ADDAC207, ADDAC511) are **firmware-tied** — the product page lists one guide per firmware release (`FW1.6` … `FW2.0`) and keeps ALL older editions online. "Current" must be read from the newest product-page link text, never inferred from a filename.
@@ -65,6 +65,16 @@ Where each committed manual's currently-published revision lives, per brand — 
 | addac712-vintpre | .../addac700-series/addac712 | contents/productdownload/ADDAC712_VintagePre_A_1.pdf |
 | addac713-stereomix | .../addac700-series/addac713 | contents/productdownload/ADDAC713_StereoDiscreteMixer_A_2.pdf |
 | addac714-vintclip | .../addac700-series/addac714 | contents/productdownload/ADDAC714_VintageClipper_A_0.pdf |
+| addac402-heuristic | .../addac400-series/addac402 | contents/productdownload/ADDAC402_UsersGuide_A_0_web_6500.pdf — Revision.01; 18 pages; fetched 2026-12-25 |
+| addac402-midi | .../addac400-series/addac402 (402B page links an older `ADDAC402_MIDIguide_0.pdf`) | contents/productdownload/ADDAC402_MIDIguide_1.pdf — Revision.01, January 2017; 9 pages; the 402 page's link is the newer `_1` |
+| addac403-clock | .../addac400-series/addac403 | contents/productdownload/ADDAC403_ClockSources_REV02.pdf — Revision.02, April 2021; 13 pages |
+| addac405-relabi | .../addac400-series/addac405 | contents/productdownload/ADDAC405_RelabiGenerator_A_2.pdf — Revision.01, October 2020; 7 pages |
+| addac406-bender | .../addac400-series/addac406 | contents/productdownload/ADDAC406_ClockBender_1507.pdf — Revision.01; 12 pages (`_1507` is an upload alias) |
+| addac501-random | .../addac500-series/addac501 | contents/productdownload/ADDAC501_SignalFlow_A_0.pdf — 1-page signal flow; the module has no user's guide |
+| addac501b-setup | .../addac500-series/addac501b (501 page links `ADDAC501B_SetupGuide_0[1].pdf`) | contents/productdownload/ADDAC501B_SetupGuide.pdf — 1 page, image only (no text layer) |
+| addac506-stochastic | .../addac500-series/addac506 (506B shares it) | contents/productdownload/ADDAC506_SignalFlow.pdf — Revision.01, July 2018; 2 pages |
+| addac507-bezier | .../addac500-series/addac507 | contents/productdownload/ADDAC507_BezierWaves_A_2.pdf — 9 pages |
+| addac508-swell | .../addac500-series/addac508 | contents/productdownload/ADDAC508_SwellPhysics_A_1-compressed.pdf — 10 pages |
 
 ### Standalone clamp source notes (2026-11-19)
 

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T01:09:16.463Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac501-random/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC501\nCOMPLEX RANDOM SIGNAL FLOW DIAGRAM\n\n- VOLTAGE MODE NORMAL / BROWNIAN\n- VOLTAGE MODE FREE MODE / QUANTIZED\n- VOLTAGE MAXIMUM\n- CV INPUT → VOLTAGE MAX ATTENUATOR\n- VOLTAGE MINIMUM\n- CV INPUT → VOLTAGE MIN ATTENUATOR\n\n- CLOCK MODE INTERNAL / EXTERNAL\n- TIME MODE NORMAL / BROWNIAN\n- TIME MAXIMUM\n- CV INPUT → TIME MAX ATTENUATOR\n- TIME MINIMUM\n- CV INPUT → TIME MIN ATTENUATOR\n\n- RANDOM GENERATOR 1 → OUTPUT 1\n- RANDOM GENERATOR 2 → OUTPUT 2\n- RANDOM GENERATOR 3 → OUTPUT 3\n- RANDOM GENERATOR 4 → OUTPUT 4",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC501\nCOMPLEX RANDOM SIGNAL FLOW DIAGRAM</p>\n<ul>\n<li>\n<p>VOLTAGE MODE NORMAL / BROWNIAN</p>\n</li>\n<li>\n<p>VOLTAGE MODE FREE MODE / QUANTIZED</p>\n</li>\n<li>\n<p>VOLTAGE MAXIMUM</p>\n</li>\n<li>\n<p>CV INPUT → VOLTAGE MAX ATTENUATOR</p>\n</li>\n<li>\n<p>VOLTAGE MINIMUM</p>\n</li>\n<li>\n<p>CV INPUT → VOLTAGE MIN ATTENUATOR</p>\n</li>\n<li>\n<p>CLOCK MODE INTERNAL / EXTERNAL</p>\n</li>\n<li>\n<p>TIME MODE NORMAL / BROWNIAN</p>\n</li>\n<li>\n<p>TIME MAXIMUM</p>\n</li>\n<li>\n<p>CV INPUT → TIME MAX ATTENUATOR</p>\n</li>\n<li>\n<p>TIME MINIMUM</p>\n</li>\n<li>\n<p>CV INPUT → TIME MIN ATTENUATOR</p>\n</li>\n<li>\n<p>RANDOM GENERATOR 1 → OUTPUT 1</p>\n</li>\n<li>\n<p>RANDOM GENERATOR 2 → OUTPUT 2</p>\n</li>\n<li>\n<p>RANDOM GENERATOR 3 → OUTPUT 3</p>\n</li>\n<li>\n<p>RANDOM GENERATOR 4 → OUTPUT 4</p>\n</li>\n</ul>"
+    }
+  ]
+}

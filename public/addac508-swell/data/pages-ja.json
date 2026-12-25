@@ -1,0 +1,111 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T01:09:19.735Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac508-swell/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC508\nSWELL PHYSICS\nUSER'S GUIDE . REV01\nJanuary.2024\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC508\nSWELL PHYSICS\nUSER'S GUIDE . REV01\nJanuary.2024</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac508-swell/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ようこそ：\nADDAC508\nSWELL PHYSICS USER'S GUIDE\n\nWELCOME\n\nADDC503 Marble Physics に続く、新たな物理システムのシミュレーションです。今回は、海の真ん中の小さなエリアを想像してください。このエリアに、等間隔に並んだ 4 つのブイを海底に係留します。この仕組みでは、ブイ同士の間隔をコントロールできます。さらに、自然の力を操って思いのままに海水をかき乱せると想像してください。すると水面の動きに合わせて、ブイが上下に動きます。\n最後に、ブイがそれぞれの絶対的な高さをワイヤレスでモジュールの出力に直接送信し、それが電圧信号にマッピングされると想像してください。\n\n（図：ブイ 1、2、3、4）\n\n2D の波の生成の原動力として、Gerstner Wave を使用しています。流体力学において Gerstner Wave は「無限の深さを持つ非圧縮性流体の表面における、永続的な形状の進行波」と説明されています。Gerstner Wave はあらゆる種類の水面をシミュレートするためにコンピューターグラフィックスでよく使われており、水面が登場するアニメーション映画やコンピューターゲームをご覧になったことがあれば、その水面はおそらく Gerstner Wave によって生成されています。\n\nTech Specs：\n10HP\n奥行き 4.5cm\n70mA +12V\n40mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ようこそ：\nADDAC508\nSWELL PHYSICS USER'S GUIDE</p>\n<p>WELCOME</p>\n<p>ADDC503 Marble Physics に続く、新たな物理システムのシミュレーションです。今回は、海の真ん中の小さなエリアを想像してください。このエリアに、等間隔に並んだ 4 つのブイを海底に係留します。この仕組みでは、ブイ同士の間隔をコントロールできます。さらに、自然の力を操って思いのままに海水をかき乱せると想像してください。すると水面の動きに合わせて、ブイが上下に動きます。\n最後に、ブイがそれぞれの絶対的な高さをワイヤレスでモジュールの出力に直接送信し、それが電圧信号にマッピングされると想像してください。</p>\n<p>（図：ブイ 1、2、3、4）</p>\n<p>2D の波の生成の原動力として、Gerstner Wave を使用しています。流体力学において Gerstner Wave は「無限の深さを持つ非圧縮性流体の表面における、永続的な形状の進行波」と説明されています。Gerstner Wave はあらゆる種類の水面をシミュレートするためにコンピューターグラフィックスでよく使われており、水面が登場するアニメーション映画やコンピューターゲームをご覧になったことがあれば、その水面はおそらく Gerstner Wave によって生成されています。</p>\n<p>Tech Specs：\n10HP\n奥行き 4.5cm\n70mA +12V\n40mA -12V</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac508-swell/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "MODULE DESCRIPTION\n\nまず上から順に、[SWELL Size] は海のうねりの仮想的な高さ、より正確には最も高い波頭と最も低い波底の間の最大振幅をコントロールします。\n\n（図：Small Swell Size / Big Swell Size）\n\n[AGITATION] は風と二次的なうねりをコントロールする独特なマクロで、より複雑な干渉波を生み出します。\n\n（図：Low Agitation / High Agitation）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>MODULE DESCRIPTION</p>\n<p>まず上から順に、[SWELL Size] は海のうねりの仮想的な高さ、より正確には最も高い波頭と最も低い波底の間の最大振幅をコントロールします。</p>\n<p>（図：Small Swell Size / Big Swell Size）</p>\n<p>[AGITATION] は風と二次的なうねりをコントロールする独特なマクロで、より複雑な干渉波を生み出します。</p>\n<p>（図：Low Agitation / High Agitation）</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac508-swell/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "MODULE DESCRIPTION\n\n[SPREAD] ブイ間の距離を設定します。Spread が小さいほど各出力の関連性が高く互いに近い値になり、Spread が大きいほど各出力の関連性は低くなります。\n\n（図：Small Spread / Big Spread）\n\n[SIMULATION SPEED] シミュレーションの計算速度をコントロールします。LFO の Frequency コントロールと同じようなものです。\n\n[OFFSET] と [OUTPUT GAIN] により、4 つの CV 出力すべてを ±5V または 0〜+10V の間の任意の電圧範囲に設定できます。\nこの 2 つの機能に対して CV 入力は 1 つしかありません。[CV IN] スイッチで、入力を好みの機能にルーティングできます。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>MODULE DESCRIPTION</p>\n<p>[SPREAD] ブイ間の距離を設定します。Spread が小さいほど各出力の関連性が高く互いに近い値になり、Spread が大きいほど各出力の関連性は低くなります。</p>\n<p>（図：Small Spread / Big Spread）</p>\n<p>[SIMULATION SPEED] シミュレーションの計算速度をコントロールします。LFO の Frequency コントロールと同じようなものです。</p>\n<p>[OFFSET] と [OUTPUT GAIN] により、4 つの CV 出力すべてを ±5V または 0〜+10V の間の任意の電圧範囲に設定できます。\nこの 2 つの機能に対して CV 入力は 1 つしかありません。[CV IN] スイッチで、入力を好みの機能にルーティングできます。</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac508-swell/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "MODULE DESCRIPTION\n\n[BIPOLAR / POSITIVE] スイッチで、すべての出力の電圧範囲を ±5V または 0〜+10V のいずれかに設定します。\n\n[A / B MODE] 動作モードを設定します：\nA - Scrolling Mode\nB - Evolving Mode\nClipping Mode の設定にも使用します（Page 8）。\n\n[GATE 1<2] 出力 1 が出力 2 より小さい間、+5V の Gate On を出力します。\n\n[GATE 3>4] 出力 3 が出力 4 より大きい間、+5V の Gate On を出力します。\n\n[OUTPUTS 1 to 4] 16 bit の CV 出力です。\n\n[AVERAGE OUTPUT] 4 つの CV 出力すべての平均です。\n\n[TOP LEDS] 赤の LED はすべての出力のバイポーラー状態を、黄色の LED は 2 つのゲートの状態を表示します。\n\n（図：1 2 3 4、GATE 1<2、GATE 3>4）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>MODULE DESCRIPTION</p>\n<p>[BIPOLAR / POSITIVE] スイッチで、すべての出力の電圧範囲を ±5V または 0〜+10V のいずれかに設定します。</p>\n<p>[A / B MODE] 動作モードを設定します：\nA - Scrolling Mode\nB - Evolving Mode\nClipping Mode の設定にも使用します（Page 8）。</p>\n<p>[GATE 1&#x3C;2] 出力 1 が出力 2 より小さい間、+5V の Gate On を出力します。</p>\n<p>[GATE 3>4] 出力 3 が出力 4 より大きい間、+5V の Gate On を出力します。</p>\n<p>[OUTPUTS 1 to 4] 16 bit の CV 出力です。</p>\n<p>[AVERAGE OUTPUT] 4 つの CV 出力すべての平均です。</p>\n<p>[TOP LEDS] 赤の LED はすべての出力のバイポーラー状態を、黄色の LED は 2 つのゲートの状態を表示します。</p>\n<p>（図：1 2 3 4、GATE 1&#x3C;2、GATE 3>4）</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac508-swell/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "A B MODES\n\nMODE A - SCROLLING\nScrolling は Gerstner Wave を計算する特殊な方法です。各ステップで、最も左のポイントにおける 1 つの波の位置だけを計算し、それまでに生成されたすべてのポイントを前方へ押し出します。\nこれにより、すべてのブイがまったく同じ軌跡をたどります。このモードでは [SPREAD] がディレイとして機能します。\n\n以下は、Mode A におけるすべてのブイの時間変化のプロットです。\n\n（図：+5V / -5V）\n\n以下は、読みやすくするためにチャンネルをオフセットした同じプロットです。\n\nMODE B - EVOLVING\nEvolving は Gerstner Wave の通常の計算方法です。すべてのステップで、波のすべてのポイントが設定と近くのポイントに応じて計算されます。近くのポイント同士も互いに影響し合う\n共生的な関係にあり、その結果、すべてのブイは異なる軌跡をたどり、設定に応じて多かれ少なかれ互いに関連した動きになります。\n\n以下は、Mode B におけるすべてのブイの時間変化のプロットです。\n\n（図：+5V / -5V）\n\n以下は、読みやすくするためにチャンネルをオフセットした同じプロットです。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>A B MODES</p>\n<p>MODE A - SCROLLING\nScrolling は Gerstner Wave を計算する特殊な方法です。各ステップで、最も左のポイントにおける 1 つの波の位置だけを計算し、それまでに生成されたすべてのポイントを前方へ押し出します。\nこれにより、すべてのブイがまったく同じ軌跡をたどります。このモードでは [SPREAD] がディレイとして機能します。</p>\n<p>以下は、Mode A におけるすべてのブイの時間変化のプロットです。</p>\n<p>（図：+5V / -5V）</p>\n<p>以下は、読みやすくするためにチャンネルをオフセットした同じプロットです。</p>\n<p>MODE B - EVOLVING\nEvolving は Gerstner Wave の通常の計算方法です。すべてのステップで、波のすべてのポイントが設定と近くのポイントに応じて計算されます。近くのポイント同士も互いに影響し合う\n共生的な関係にあり、その結果、すべてのブイは異なる軌跡をたどり、設定に応じて多かれ少なかれ互いに関連した動きになります。</p>\n<p>以下は、Mode B におけるすべてのブイの時間変化のプロットです。</p>\n<p>（図：+5V / -5V）</p>\n<p>以下は、読みやすくするためにチャンネルをオフセットした同じプロットです。</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac508-swell/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "OUTPUTS - WATER SURFACE\n\n出力は常に水面の状態を反映します。用意されたコントロールにより、この水面を池のような静けさから、荒れ狂う外洋の嵐のような複雑さまで設定できます。\n\n[SWELL SIZE] を反時計回りいっぱいにして完全に静止した状態では、Bipolar モードか Positive モードかによって、すべての出力が 0 または +5v のいずれかになります。[SWELL SIZE] と [AGITATION] のコントロールを上げていくにつれて、水面はより複雑になります。\n\n以下は、複雑さの順に並べた Mode B のプロットです。\n\n（図：+5V / -5V）\n\n以下は、複雑さの順に並べた水面のスチルです。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OUTPUTS - WATER SURFACE</p>\n<p>出力は常に水面の状態を反映します。用意されたコントロールにより、この水面を池のような静けさから、荒れ狂う外洋の嵐のような複雑さまで設定できます。</p>\n<p>[SWELL SIZE] を反時計回りいっぱいにして完全に静止した状態では、Bipolar モードか Positive モードかによって、すべての出力が 0 または +5v のいずれかになります。[SWELL SIZE] と [AGITATION] のコントロールを上げていくにつれて、水面はより複雑になります。</p>\n<p>以下は、複雑さの順に並べた Mode B のプロットです。</p>\n<p>（図：+5V / -5V）</p>\n<p>以下は、複雑さの順に並べた水面のスチルです。</p>"
+    },
+    {
+      "pageNum": 8,
+      "image": "/addac508-swell/pages/page-008.png",
+      "title": "Page 8",
+      "sectionName": null,
+      "content": "CLIPPING MODES\n\nSwell Size を 12 時より上に設定すると、波形をクリップさせることができます。\nクリッピングモードを変更するには、MODE A/B スイッチを 1/2 秒より速く往復させます。\n現在のモードは表示されませんが、出力に反映されます。\n\n使用できるクリッピングモードは 3 種類です：\n\n1. Fold（デフォルト）\n一般的なウェーブフォルダーと同様に、最大/最小範囲を上回る/下回ると方向を反転させて波を折り返します。\n\n2. Thru\nThru は、波を最小/最大範囲を突き抜けさせ、反対側の端へ移動させます。\n\n3. Limit\n波を最小/最大範囲に単純に制限します。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CLIPPING MODES</p>\n<p>Swell Size を 12 時より上に設定すると、波形をクリップさせることができます。\nクリッピングモードを変更するには、MODE A/B スイッチを 1/2 秒より速く往復させます。\n現在のモードは表示されませんが、出力に反映されます。</p>\n<p>使用できるクリッピングモードは 3 種類です：</p>\n<ol>\n<li>\n<p>Fold（デフォルト）\n一般的なウェーブフォルダーと同様に、最大/最小範囲を上回る/下回ると方向を反転させて波を折り返します。</p>\n</li>\n<li>\n<p>Thru\nThru は、波を最小/最大範囲を突き抜けさせ、反対側の端へ移動させます。</p>\n</li>\n<li>\n<p>Limit\n波を最小/最大範囲に単純に制限します。</p>\n</li>\n</ol>"
+    },
+    {
+      "pageNum": 9,
+      "image": "/addac508-swell/pages/page-009.png",
+      "title": "Page 9",
+      "sectionName": null,
+      "content": "SIGNAL FLOW DIAGRAM\n\nSIZE CV IN → SIZE ATTENUVERTER、SWELL SIZE INITIAL → MCU\n\nAGITATION CV IN → AGITATION ATTENUVERTER、AGITATION INITIAL → MCU\n\nSPREAD CV IN → SPREAD ATTENUVERTER、SPREAD INITIAL → MCU\n\nSPEED CV IN → SPEED ATTENUVERTER、SIMULATION SPEED INITIAL → MCU\n\nOFFSET / GAIN CV IN → OFFSET / GAIN SWITCH、OFFSET INITIAL、OUTPUT GAIN INITIAL → MCU\n\nPOSITIVE / BIPOLAR SWITCH、MODE A / B SWITCH → MCU\n\nMCU → LOGIC: 3 > 4 → GATE OUTPUT\n\nMCU → LOGIC: 1 < 2 → GATE OUTPUT\n\nMCU → OFFSET CONTROL → GAIN CONTROL → CV OUTPUT 1、CV OUTPUT 2、CV OUTPUT 3、CV OUTPUT 4\n\nCV OUTPUT 1〜4 → AVERAGE MIX → AVERAGE OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SIGNAL FLOW DIAGRAM</p>\n<p>SIZE CV IN → SIZE ATTENUVERTER、SWELL SIZE INITIAL → MCU</p>\n<p>AGITATION CV IN → AGITATION ATTENUVERTER、AGITATION INITIAL → MCU</p>\n<p>SPREAD CV IN → SPREAD ATTENUVERTER、SPREAD INITIAL → MCU</p>\n<p>SPEED CV IN → SPEED ATTENUVERTER、SIMULATION SPEED INITIAL → MCU</p>\n<p>OFFSET / GAIN CV IN → OFFSET / GAIN SWITCH、OFFSET INITIAL、OUTPUT GAIN INITIAL → MCU</p>\n<p>POSITIVE / BIPOLAR SWITCH、MODE A / B SWITCH → MCU</p>\n<p>MCU → LOGIC: 3 > 4 → GATE OUTPUT</p>\n<p>MCU → LOGIC: 1 &#x3C; 2 → GATE OUTPUT</p>\n<p>MCU → OFFSET CONTROL → GAIN CONTROL → CV OUTPUT 1、CV OUTPUT 2、CV OUTPUT 3、CV OUTPUT 4</p>\n<p>CV OUTPUT 1〜4 → AVERAGE MIX → AVERAGE OUTPUT</p>"
+    },
+    {
+      "pageNum": 10,
+      "image": "/addac508-swell/pages/page-010.png",
+      "title": "Page 10",
+      "sectionName": null,
+      "content": "フィードバック、コメント、問題点については、以下までご連絡ください：\naddac@addacsystem.com",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>フィードバック、コメント、問題点については、以下までご連絡ください：\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>"
+    }
+  ]
+}

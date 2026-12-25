@@ -61,56 +61,66 @@ import m39 from '@/public/addac309-cv2exp/data/manifest.json';
 import m40 from '@/public/addac310-pressure2cv/data/manifest.json';
 import m41 from '@/public/addac311-ultrafloor/data/manifest.json';
 import m42 from '@/public/addac320-servo/data/manifest.json';
-import m43 from '@/public/addac511-svgen/data/manifest.json';
-import m44 from '@/public/addac604-filter/data/manifest.json';
-import m45 from '@/public/addac701-calibration/data/manifest.json';
-import m46 from '@/public/addac701-diy/data/manifest.json';
-import m47 from '@/public/addac712-vintpre/data/manifest.json';
-import m48 from '@/public/addac713-stereomix/data/manifest.json';
-import m49 from '@/public/addac714-vintclip/data/manifest.json';
-import m50 from '@/public/ai008-matrix-mixer/data/manifest.json';
-import m51 from '@/public/ai017-low-pass-gate/data/manifest.json';
-import m52 from '@/public/ai018-stereo-matrix-mixer/data/manifest.json';
-import m53 from '@/public/ai022-harmonic-mixer/data/manifest.json';
-import m54 from '@/public/ai026-line-io-interface/data/manifest.json';
-import m55 from '@/public/ai106-west-coast-mixer/data/manifest.json';
-import m56 from '@/public/mordax-data/data/manifest.json';
-import m57 from '@/public/oxi-coral/data/manifest.json';
-import m58 from '@/public/oxi-e16-manual/data/manifest.json';
-import m59 from '@/public/oxi-e16-quick-start/data/manifest.json';
-import m60 from '@/public/oxi-meta/data/manifest.json';
-import m61 from '@/public/oxi-one-mk1/data/manifest.json';
-import m62 from '@/public/oxi-one-mk1-quick-guide/data/manifest.json';
-import m63 from '@/public/oxi-one-mk2/data/manifest.json';
-import m64 from '@/public/recovery-cutting-room-floor-v3/data/manifest.json';
-import m65 from '@/public/recovery-motion-pictures/data/manifest.json';
-import m66 from '@/public/recovery-mystic/data/manifest.json';
-import m67 from '@/public/ryk-algo/data/manifest.json';
-import m68 from '@/public/ryk-algo-diy/data/manifest.json';
-import m69 from '@/public/ryk-envy/data/manifest.json';
-import m70 from '@/public/ryk-envy-diy/data/manifest.json';
-import m71 from '@/public/ryk-m185/data/manifest.json';
-import m72 from '@/public/ryk-m185-diy-bom-main/data/manifest.json';
-import m73 from '@/public/ryk-m185-diy-bom-panel/data/manifest.json';
-import m74 from '@/public/ryk-m185-diy-build-main/data/manifest.json';
-import m75 from '@/public/ryk-m185-diy-build-panel/data/manifest.json';
-import m76 from '@/public/ryk-night-rider/data/manifest.json';
-import m77 from '@/public/ryk-night-rider-diy/data/manifest.json';
-import m78 from '@/public/ryk-time-slice/data/manifest.json';
-import m79 from '@/public/ryk-vector-wave/data/manifest.json';
-import m80 from '@/public/ryk-vector-wave-diy/data/manifest.json';
-import m81 from '@/public/shik-n32b-slim/data/manifest.json';
-import m82 from '@/public/weston-2v2/data/manifest.json';
-import m83 from '@/public/weston-h1/data/manifest.json';
-import m84 from '@/public/weston-hv1/data/manifest.json';
-import m85 from '@/public/weston-m3s/data/manifest.json';
-import m86 from '@/public/weston-pa0/data/manifest.json';
-import m87 from '@/public/weston-se1/data/manifest.json';
-import m88 from '@/public/weston-sf1/data/manifest.json';
-import m89 from '@/public/weston-sv1/data/manifest.json';
-import m90 from '@/public/weston-trivium/data/manifest.json';
-import m91 from '@/public/weston-tz0/data/manifest.json';
-import m92 from '@/public/wingie2/data/manifest.json';
+import m43 from '@/public/addac402-heuristic/data/manifest.json';
+import m44 from '@/public/addac402-midi/data/manifest.json';
+import m45 from '@/public/addac403-clock/data/manifest.json';
+import m46 from '@/public/addac405-relabi/data/manifest.json';
+import m47 from '@/public/addac406-bender/data/manifest.json';
+import m48 from '@/public/addac501-random/data/manifest.json';
+import m49 from '@/public/addac501b-setup/data/manifest.json';
+import m50 from '@/public/addac506-stochastic/data/manifest.json';
+import m51 from '@/public/addac507-bezier/data/manifest.json';
+import m52 from '@/public/addac508-swell/data/manifest.json';
+import m53 from '@/public/addac511-svgen/data/manifest.json';
+import m54 from '@/public/addac604-filter/data/manifest.json';
+import m55 from '@/public/addac701-calibration/data/manifest.json';
+import m56 from '@/public/addac701-diy/data/manifest.json';
+import m57 from '@/public/addac712-vintpre/data/manifest.json';
+import m58 from '@/public/addac713-stereomix/data/manifest.json';
+import m59 from '@/public/addac714-vintclip/data/manifest.json';
+import m60 from '@/public/ai008-matrix-mixer/data/manifest.json';
+import m61 from '@/public/ai017-low-pass-gate/data/manifest.json';
+import m62 from '@/public/ai018-stereo-matrix-mixer/data/manifest.json';
+import m63 from '@/public/ai022-harmonic-mixer/data/manifest.json';
+import m64 from '@/public/ai026-line-io-interface/data/manifest.json';
+import m65 from '@/public/ai106-west-coast-mixer/data/manifest.json';
+import m66 from '@/public/mordax-data/data/manifest.json';
+import m67 from '@/public/oxi-coral/data/manifest.json';
+import m68 from '@/public/oxi-e16-manual/data/manifest.json';
+import m69 from '@/public/oxi-e16-quick-start/data/manifest.json';
+import m70 from '@/public/oxi-meta/data/manifest.json';
+import m71 from '@/public/oxi-one-mk1/data/manifest.json';
+import m72 from '@/public/oxi-one-mk1-quick-guide/data/manifest.json';
+import m73 from '@/public/oxi-one-mk2/data/manifest.json';
+import m74 from '@/public/recovery-cutting-room-floor-v3/data/manifest.json';
+import m75 from '@/public/recovery-motion-pictures/data/manifest.json';
+import m76 from '@/public/recovery-mystic/data/manifest.json';
+import m77 from '@/public/ryk-algo/data/manifest.json';
+import m78 from '@/public/ryk-algo-diy/data/manifest.json';
+import m79 from '@/public/ryk-envy/data/manifest.json';
+import m80 from '@/public/ryk-envy-diy/data/manifest.json';
+import m81 from '@/public/ryk-m185/data/manifest.json';
+import m82 from '@/public/ryk-m185-diy-bom-main/data/manifest.json';
+import m83 from '@/public/ryk-m185-diy-bom-panel/data/manifest.json';
+import m84 from '@/public/ryk-m185-diy-build-main/data/manifest.json';
+import m85 from '@/public/ryk-m185-diy-build-panel/data/manifest.json';
+import m86 from '@/public/ryk-night-rider/data/manifest.json';
+import m87 from '@/public/ryk-night-rider-diy/data/manifest.json';
+import m88 from '@/public/ryk-time-slice/data/manifest.json';
+import m89 from '@/public/ryk-vector-wave/data/manifest.json';
+import m90 from '@/public/ryk-vector-wave-diy/data/manifest.json';
+import m91 from '@/public/shik-n32b-slim/data/manifest.json';
+import m92 from '@/public/weston-2v2/data/manifest.json';
+import m93 from '@/public/weston-h1/data/manifest.json';
+import m94 from '@/public/weston-hv1/data/manifest.json';
+import m95 from '@/public/weston-m3s/data/manifest.json';
+import m96 from '@/public/weston-pa0/data/manifest.json';
+import m97 from '@/public/weston-se1/data/manifest.json';
+import m98 from '@/public/weston-sf1/data/manifest.json';
+import m99 from '@/public/weston-sv1/data/manifest.json';
+import m100 from '@/public/weston-trivium/data/manifest.json';
+import m101 from '@/public/weston-tz0/data/manifest.json';
+import m102 from '@/public/wingie2/data/manifest.json';
 
 // ── pages-ja.json (~4MB total) ─────────────────────────────────────────────
 import p0 from '@/public/4ms-leqa/data/pages-ja.json';
@@ -156,56 +166,66 @@ import p39 from '@/public/addac309-cv2exp/data/pages-ja.json';
 import p40 from '@/public/addac310-pressure2cv/data/pages-ja.json';
 import p41 from '@/public/addac311-ultrafloor/data/pages-ja.json';
 import p42 from '@/public/addac320-servo/data/pages-ja.json';
-import p43 from '@/public/addac511-svgen/data/pages-ja.json';
-import p44 from '@/public/addac604-filter/data/pages-ja.json';
-import p45 from '@/public/addac701-calibration/data/pages-ja.json';
-import p46 from '@/public/addac701-diy/data/pages-ja.json';
-import p47 from '@/public/addac712-vintpre/data/pages-ja.json';
-import p48 from '@/public/addac713-stereomix/data/pages-ja.json';
-import p49 from '@/public/addac714-vintclip/data/pages-ja.json';
-import p50 from '@/public/ai008-matrix-mixer/data/pages-ja.json';
-import p51 from '@/public/ai017-low-pass-gate/data/pages-ja.json';
-import p52 from '@/public/ai018-stereo-matrix-mixer/data/pages-ja.json';
-import p53 from '@/public/ai022-harmonic-mixer/data/pages-ja.json';
-import p54 from '@/public/ai026-line-io-interface/data/pages-ja.json';
-import p55 from '@/public/ai106-west-coast-mixer/data/pages-ja.json';
-import p56 from '@/public/mordax-data/data/pages-ja.json';
-import p57 from '@/public/oxi-coral/data/pages-ja.json';
-import p58 from '@/public/oxi-e16-manual/data/pages-ja.json';
-import p59 from '@/public/oxi-e16-quick-start/data/pages-ja.json';
-import p60 from '@/public/oxi-meta/data/pages-ja.json';
-import p61 from '@/public/oxi-one-mk1/data/pages-ja.json';
-import p62 from '@/public/oxi-one-mk1-quick-guide/data/pages-ja.json';
-import p63 from '@/public/oxi-one-mk2/data/pages-ja.json';
-import p64 from '@/public/recovery-cutting-room-floor-v3/data/pages-ja.json';
-import p65 from '@/public/recovery-motion-pictures/data/pages-ja.json';
-import p66 from '@/public/recovery-mystic/data/pages-ja.json';
-import p67 from '@/public/ryk-algo/data/pages-ja.json';
-import p68 from '@/public/ryk-algo-diy/data/pages-ja.json';
-import p69 from '@/public/ryk-envy/data/pages-ja.json';
-import p70 from '@/public/ryk-envy-diy/data/pages-ja.json';
-import p71 from '@/public/ryk-m185/data/pages-ja.json';
-import p72 from '@/public/ryk-m185-diy-bom-main/data/pages-ja.json';
-import p73 from '@/public/ryk-m185-diy-bom-panel/data/pages-ja.json';
-import p74 from '@/public/ryk-m185-diy-build-main/data/pages-ja.json';
-import p75 from '@/public/ryk-m185-diy-build-panel/data/pages-ja.json';
-import p76 from '@/public/ryk-night-rider/data/pages-ja.json';
-import p77 from '@/public/ryk-night-rider-diy/data/pages-ja.json';
-import p78 from '@/public/ryk-time-slice/data/pages-ja.json';
-import p79 from '@/public/ryk-vector-wave/data/pages-ja.json';
-import p80 from '@/public/ryk-vector-wave-diy/data/pages-ja.json';
-import p81 from '@/public/shik-n32b-slim/data/pages-ja.json';
-import p82 from '@/public/weston-2v2/data/pages-ja.json';
-import p83 from '@/public/weston-h1/data/pages-ja.json';
-import p84 from '@/public/weston-hv1/data/pages-ja.json';
-import p85 from '@/public/weston-m3s/data/pages-ja.json';
-import p86 from '@/public/weston-pa0/data/pages-ja.json';
-import p87 from '@/public/weston-se1/data/pages-ja.json';
-import p88 from '@/public/weston-sf1/data/pages-ja.json';
-import p89 from '@/public/weston-sv1/data/pages-ja.json';
-import p90 from '@/public/weston-trivium/data/pages-ja.json';
-import p91 from '@/public/weston-tz0/data/pages-ja.json';
-import p92 from '@/public/wingie2/data/pages-ja.json';
+import p43 from '@/public/addac402-heuristic/data/pages-ja.json';
+import p44 from '@/public/addac402-midi/data/pages-ja.json';
+import p45 from '@/public/addac403-clock/data/pages-ja.json';
+import p46 from '@/public/addac405-relabi/data/pages-ja.json';
+import p47 from '@/public/addac406-bender/data/pages-ja.json';
+import p48 from '@/public/addac501-random/data/pages-ja.json';
+import p49 from '@/public/addac501b-setup/data/pages-ja.json';
+import p50 from '@/public/addac506-stochastic/data/pages-ja.json';
+import p51 from '@/public/addac507-bezier/data/pages-ja.json';
+import p52 from '@/public/addac508-swell/data/pages-ja.json';
+import p53 from '@/public/addac511-svgen/data/pages-ja.json';
+import p54 from '@/public/addac604-filter/data/pages-ja.json';
+import p55 from '@/public/addac701-calibration/data/pages-ja.json';
+import p56 from '@/public/addac701-diy/data/pages-ja.json';
+import p57 from '@/public/addac712-vintpre/data/pages-ja.json';
+import p58 from '@/public/addac713-stereomix/data/pages-ja.json';
+import p59 from '@/public/addac714-vintclip/data/pages-ja.json';
+import p60 from '@/public/ai008-matrix-mixer/data/pages-ja.json';
+import p61 from '@/public/ai017-low-pass-gate/data/pages-ja.json';
+import p62 from '@/public/ai018-stereo-matrix-mixer/data/pages-ja.json';
+import p63 from '@/public/ai022-harmonic-mixer/data/pages-ja.json';
+import p64 from '@/public/ai026-line-io-interface/data/pages-ja.json';
+import p65 from '@/public/ai106-west-coast-mixer/data/pages-ja.json';
+import p66 from '@/public/mordax-data/data/pages-ja.json';
+import p67 from '@/public/oxi-coral/data/pages-ja.json';
+import p68 from '@/public/oxi-e16-manual/data/pages-ja.json';
+import p69 from '@/public/oxi-e16-quick-start/data/pages-ja.json';
+import p70 from '@/public/oxi-meta/data/pages-ja.json';
+import p71 from '@/public/oxi-one-mk1/data/pages-ja.json';
+import p72 from '@/public/oxi-one-mk1-quick-guide/data/pages-ja.json';
+import p73 from '@/public/oxi-one-mk2/data/pages-ja.json';
+import p74 from '@/public/recovery-cutting-room-floor-v3/data/pages-ja.json';
+import p75 from '@/public/recovery-motion-pictures/data/pages-ja.json';
+import p76 from '@/public/recovery-mystic/data/pages-ja.json';
+import p77 from '@/public/ryk-algo/data/pages-ja.json';
+import p78 from '@/public/ryk-algo-diy/data/pages-ja.json';
+import p79 from '@/public/ryk-envy/data/pages-ja.json';
+import p80 from '@/public/ryk-envy-diy/data/pages-ja.json';
+import p81 from '@/public/ryk-m185/data/pages-ja.json';
+import p82 from '@/public/ryk-m185-diy-bom-main/data/pages-ja.json';
+import p83 from '@/public/ryk-m185-diy-bom-panel/data/pages-ja.json';
+import p84 from '@/public/ryk-m185-diy-build-main/data/pages-ja.json';
+import p85 from '@/public/ryk-m185-diy-build-panel/data/pages-ja.json';
+import p86 from '@/public/ryk-night-rider/data/pages-ja.json';
+import p87 from '@/public/ryk-night-rider-diy/data/pages-ja.json';
+import p88 from '@/public/ryk-time-slice/data/pages-ja.json';
+import p89 from '@/public/ryk-vector-wave/data/pages-ja.json';
+import p90 from '@/public/ryk-vector-wave-diy/data/pages-ja.json';
+import p91 from '@/public/shik-n32b-slim/data/pages-ja.json';
+import p92 from '@/public/weston-2v2/data/pages-ja.json';
+import p93 from '@/public/weston-h1/data/pages-ja.json';
+import p94 from '@/public/weston-hv1/data/pages-ja.json';
+import p95 from '@/public/weston-m3s/data/pages-ja.json';
+import p96 from '@/public/weston-pa0/data/pages-ja.json';
+import p97 from '@/public/weston-se1/data/pages-ja.json';
+import p98 from '@/public/weston-sf1/data/pages-ja.json';
+import p99 from '@/public/weston-sv1/data/pages-ja.json';
+import p100 from '@/public/weston-trivium/data/pages-ja.json';
+import p101 from '@/public/weston-tz0/data/pages-ja.json';
+import p102 from '@/public/wingie2/data/pages-ja.json';
 
 export const REGISTRY: Record<string, RegistryEntry> = {
   '4ms-leqa': {
@@ -380,204 +400,244 @@ export const REGISTRY: Record<string, RegistryEntry> = {
     manifest: m42 as unknown as ManualManifest,
     pagesJa: p42 as unknown as ManualPagesData,
   },
-  'addac511-svgen': {
+  'addac402-heuristic': {
     manifest: m43 as unknown as ManualManifest,
     pagesJa: p43 as unknown as ManualPagesData,
   },
-  'addac604-filter': {
+  'addac402-midi': {
     manifest: m44 as unknown as ManualManifest,
     pagesJa: p44 as unknown as ManualPagesData,
   },
-  'addac701-calibration': {
+  'addac403-clock': {
     manifest: m45 as unknown as ManualManifest,
     pagesJa: p45 as unknown as ManualPagesData,
   },
-  'addac701-diy': {
+  'addac405-relabi': {
     manifest: m46 as unknown as ManualManifest,
     pagesJa: p46 as unknown as ManualPagesData,
   },
-  'addac712-vintpre': {
+  'addac406-bender': {
     manifest: m47 as unknown as ManualManifest,
     pagesJa: p47 as unknown as ManualPagesData,
   },
-  'addac713-stereomix': {
+  'addac501-random': {
     manifest: m48 as unknown as ManualManifest,
     pagesJa: p48 as unknown as ManualPagesData,
   },
-  'addac714-vintclip': {
+  'addac501b-setup': {
     manifest: m49 as unknown as ManualManifest,
     pagesJa: p49 as unknown as ManualPagesData,
   },
-  'ai008-matrix-mixer': {
+  'addac506-stochastic': {
     manifest: m50 as unknown as ManualManifest,
     pagesJa: p50 as unknown as ManualPagesData,
   },
-  'ai017-low-pass-gate': {
+  'addac507-bezier': {
     manifest: m51 as unknown as ManualManifest,
     pagesJa: p51 as unknown as ManualPagesData,
   },
-  'ai018-stereo-matrix-mixer': {
+  'addac508-swell': {
     manifest: m52 as unknown as ManualManifest,
     pagesJa: p52 as unknown as ManualPagesData,
   },
-  'ai022-harmonic-mixer': {
+  'addac511-svgen': {
     manifest: m53 as unknown as ManualManifest,
     pagesJa: p53 as unknown as ManualPagesData,
   },
-  'ai026-line-io-interface': {
+  'addac604-filter': {
     manifest: m54 as unknown as ManualManifest,
     pagesJa: p54 as unknown as ManualPagesData,
   },
-  'ai106-west-coast-mixer': {
+  'addac701-calibration': {
     manifest: m55 as unknown as ManualManifest,
     pagesJa: p55 as unknown as ManualPagesData,
   },
-  'mordax-data': {
+  'addac701-diy': {
     manifest: m56 as unknown as ManualManifest,
     pagesJa: p56 as unknown as ManualPagesData,
   },
-  'oxi-coral': {
+  'addac712-vintpre': {
     manifest: m57 as unknown as ManualManifest,
     pagesJa: p57 as unknown as ManualPagesData,
   },
-  'oxi-e16-manual': {
+  'addac713-stereomix': {
     manifest: m58 as unknown as ManualManifest,
     pagesJa: p58 as unknown as ManualPagesData,
   },
-  'oxi-e16-quick-start': {
+  'addac714-vintclip': {
     manifest: m59 as unknown as ManualManifest,
     pagesJa: p59 as unknown as ManualPagesData,
   },
-  'oxi-meta': {
+  'ai008-matrix-mixer': {
     manifest: m60 as unknown as ManualManifest,
     pagesJa: p60 as unknown as ManualPagesData,
   },
-  'oxi-one-mk1': {
+  'ai017-low-pass-gate': {
     manifest: m61 as unknown as ManualManifest,
     pagesJa: p61 as unknown as ManualPagesData,
   },
-  'oxi-one-mk1-quick-guide': {
+  'ai018-stereo-matrix-mixer': {
     manifest: m62 as unknown as ManualManifest,
     pagesJa: p62 as unknown as ManualPagesData,
   },
-  'oxi-one-mk2': {
+  'ai022-harmonic-mixer': {
     manifest: m63 as unknown as ManualManifest,
     pagesJa: p63 as unknown as ManualPagesData,
   },
-  'recovery-cutting-room-floor-v3': {
+  'ai026-line-io-interface': {
     manifest: m64 as unknown as ManualManifest,
     pagesJa: p64 as unknown as ManualPagesData,
   },
-  'recovery-motion-pictures': {
+  'ai106-west-coast-mixer': {
     manifest: m65 as unknown as ManualManifest,
     pagesJa: p65 as unknown as ManualPagesData,
   },
-  'recovery-mystic': {
+  'mordax-data': {
     manifest: m66 as unknown as ManualManifest,
     pagesJa: p66 as unknown as ManualPagesData,
   },
-  'ryk-algo': {
+  'oxi-coral': {
     manifest: m67 as unknown as ManualManifest,
     pagesJa: p67 as unknown as ManualPagesData,
   },
-  'ryk-algo-diy': {
+  'oxi-e16-manual': {
     manifest: m68 as unknown as ManualManifest,
     pagesJa: p68 as unknown as ManualPagesData,
   },
-  'ryk-envy': {
+  'oxi-e16-quick-start': {
     manifest: m69 as unknown as ManualManifest,
     pagesJa: p69 as unknown as ManualPagesData,
   },
-  'ryk-envy-diy': {
+  'oxi-meta': {
     manifest: m70 as unknown as ManualManifest,
     pagesJa: p70 as unknown as ManualPagesData,
   },
-  'ryk-m185': {
+  'oxi-one-mk1': {
     manifest: m71 as unknown as ManualManifest,
     pagesJa: p71 as unknown as ManualPagesData,
   },
-  'ryk-m185-diy-bom-main': {
+  'oxi-one-mk1-quick-guide': {
     manifest: m72 as unknown as ManualManifest,
     pagesJa: p72 as unknown as ManualPagesData,
   },
-  'ryk-m185-diy-bom-panel': {
+  'oxi-one-mk2': {
     manifest: m73 as unknown as ManualManifest,
     pagesJa: p73 as unknown as ManualPagesData,
   },
-  'ryk-m185-diy-build-main': {
+  'recovery-cutting-room-floor-v3': {
     manifest: m74 as unknown as ManualManifest,
     pagesJa: p74 as unknown as ManualPagesData,
   },
-  'ryk-m185-diy-build-panel': {
+  'recovery-motion-pictures': {
     manifest: m75 as unknown as ManualManifest,
     pagesJa: p75 as unknown as ManualPagesData,
   },
-  'ryk-night-rider': {
+  'recovery-mystic': {
     manifest: m76 as unknown as ManualManifest,
     pagesJa: p76 as unknown as ManualPagesData,
   },
-  'ryk-night-rider-diy': {
+  'ryk-algo': {
     manifest: m77 as unknown as ManualManifest,
     pagesJa: p77 as unknown as ManualPagesData,
   },
-  'ryk-time-slice': {
+  'ryk-algo-diy': {
     manifest: m78 as unknown as ManualManifest,
     pagesJa: p78 as unknown as ManualPagesData,
   },
-  'ryk-vector-wave': {
+  'ryk-envy': {
     manifest: m79 as unknown as ManualManifest,
     pagesJa: p79 as unknown as ManualPagesData,
   },
-  'ryk-vector-wave-diy': {
+  'ryk-envy-diy': {
     manifest: m80 as unknown as ManualManifest,
     pagesJa: p80 as unknown as ManualPagesData,
   },
-  'shik-n32b-slim': {
+  'ryk-m185': {
     manifest: m81 as unknown as ManualManifest,
     pagesJa: p81 as unknown as ManualPagesData,
   },
-  'weston-2v2': {
+  'ryk-m185-diy-bom-main': {
     manifest: m82 as unknown as ManualManifest,
     pagesJa: p82 as unknown as ManualPagesData,
   },
-  'weston-h1': {
+  'ryk-m185-diy-bom-panel': {
     manifest: m83 as unknown as ManualManifest,
     pagesJa: p83 as unknown as ManualPagesData,
   },
-  'weston-hv1': {
+  'ryk-m185-diy-build-main': {
     manifest: m84 as unknown as ManualManifest,
     pagesJa: p84 as unknown as ManualPagesData,
   },
-  'weston-m3s': {
+  'ryk-m185-diy-build-panel': {
     manifest: m85 as unknown as ManualManifest,
     pagesJa: p85 as unknown as ManualPagesData,
   },
-  'weston-pa0': {
+  'ryk-night-rider': {
     manifest: m86 as unknown as ManualManifest,
     pagesJa: p86 as unknown as ManualPagesData,
   },
-  'weston-se1': {
+  'ryk-night-rider-diy': {
     manifest: m87 as unknown as ManualManifest,
     pagesJa: p87 as unknown as ManualPagesData,
   },
-  'weston-sf1': {
+  'ryk-time-slice': {
     manifest: m88 as unknown as ManualManifest,
     pagesJa: p88 as unknown as ManualPagesData,
   },
-  'weston-sv1': {
+  'ryk-vector-wave': {
     manifest: m89 as unknown as ManualManifest,
     pagesJa: p89 as unknown as ManualPagesData,
   },
-  'weston-trivium': {
+  'ryk-vector-wave-diy': {
     manifest: m90 as unknown as ManualManifest,
     pagesJa: p90 as unknown as ManualPagesData,
   },
-  'weston-tz0': {
+  'shik-n32b-slim': {
     manifest: m91 as unknown as ManualManifest,
     pagesJa: p91 as unknown as ManualPagesData,
   },
-  wingie2: {
+  'weston-2v2': {
     manifest: m92 as unknown as ManualManifest,
     pagesJa: p92 as unknown as ManualPagesData,
+  },
+  'weston-h1': {
+    manifest: m93 as unknown as ManualManifest,
+    pagesJa: p93 as unknown as ManualPagesData,
+  },
+  'weston-hv1': {
+    manifest: m94 as unknown as ManualManifest,
+    pagesJa: p94 as unknown as ManualPagesData,
+  },
+  'weston-m3s': {
+    manifest: m95 as unknown as ManualManifest,
+    pagesJa: p95 as unknown as ManualPagesData,
+  },
+  'weston-pa0': {
+    manifest: m96 as unknown as ManualManifest,
+    pagesJa: p96 as unknown as ManualPagesData,
+  },
+  'weston-se1': {
+    manifest: m97 as unknown as ManualManifest,
+    pagesJa: p97 as unknown as ManualPagesData,
+  },
+  'weston-sf1': {
+    manifest: m98 as unknown as ManualManifest,
+    pagesJa: p98 as unknown as ManualPagesData,
+  },
+  'weston-sv1': {
+    manifest: m99 as unknown as ManualManifest,
+    pagesJa: p99 as unknown as ManualPagesData,
+  },
+  'weston-trivium': {
+    manifest: m100 as unknown as ManualManifest,
+    pagesJa: p100 as unknown as ManualPagesData,
+  },
+  'weston-tz0': {
+    manifest: m101 as unknown as ManualManifest,
+    pagesJa: p101 as unknown as ManualPagesData,
+  },
+  wingie2: {
+    manifest: m102 as unknown as ManualManifest,
+    pagesJa: p102 as unknown as ManualPagesData,
   },
 };

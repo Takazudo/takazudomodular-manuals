@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "紹介 ADDAC405 VC RELABI GENERATOR ユーザーズガイド . REV01 2020年10月 ADDAC System Instruments for Sonic Expression 2009年創業 ポルトガルより愛を込めて!",
+    "url": "/addac405-relabi/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ようこそ: ADDAC405 VC RELABI GENERATOR ユーザーズガイド 概要 2009年、John Berndtはエッセイ「“Relabi”: Patterns of Self-Erasing Pulse」の中でRelabiという用語を作り、定義しました。以下は彼自身の言葉です。「Relabi(定義):明らかに協調した複数の出来事が、周期的であるように見えながら同時に均一なパターンとして認識されることを保留し、確定したパルス感を妨げる体験。したがってRelabiは、パルスがあるようにも、ないようにも等しく感じられます。それは体験上のゲシュタルトであり、部分の総和を超えた体験の質です(新しい種類のものではありますが、体験の中で持続的な統一体を形成します)。」 彼はさらに次のような問いを投げかけています。「なぜこのRelabi体験を望む人がいるのでしょうか? 音楽形式の刺激的な部分の多くは、パルスへの期待を生み出すことと、それを裏切ることの相互作用にあると私は考えています。」",
+    "url": "/addac405-relabi/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "概要 Relabi Waveは次に、TopおよびBottom Thresholdコントロールで設定される2つのスレッショルドポイントと比較されます。 Relabi Waveがこれらのスレッショルドのいずれかを横切るたびに、対応するOutputが次のようにオンになります。 Output 1:Relabi WaveがTop Thresholdより高くなったとき Output 2:Relabi WaveがTop Thresholdより低くなったとき Output 3:Relabi WaveがBottom Thresholdより高くなったとき Output 4:Relabi WaveがBottom Thresholdより低くなったとき これら4つのOutputは可変長のGate出力で、長さはGate Lengthコントロールで設定します。 Top ThresholdのLEDは、Relabi Waveがスレッショルド設定より高いときに点灯します。 Bottom ThresholdのLEDは、Relabi Waveがスレッショルド設定より低いときに点灯します。",
+    "url": "/addac405-relabi/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "ADDAC405 VC RELABI GENERATOR ロジック真理値表 単一Sine LFOによる「Relabi Wave」 +5v / TOP THRESHOLD / 0v / BOTTOM THRESHOLD / -5v TOP LED / OUT 1 / OUT 2 / OUT 3 / OUT 4 / BOTTOM LED / ALL OUTS ゲートの長さはGATE LENGTHコントロールによって決まります トリガー幅は1Ms固定 単一Sine LFOによる「Relabi Wave」- BOTTOM THRESHOLDがTOP THRESHOLDより上にある場合 +5v / BOTTOM THRESHOLD / 0v / TOP THRESHOLD / -5v TOP LED / OUT 1 / OUT 2 / OUT 3 / OUT 4 / BOTTOM LED / ALL OUTS ゲートの長さはGATE LENGTHコントロールによって決まります トリガー幅は1Ms固定",
+    "url": "/addac405-relabi/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "コントロールの説明 PLAY MODE SELECTION:PAUSE/RESET/ADVANCE(プレイモード選択) MANUAL TRIGGER(マニュアルトリガー) TOP THRESHOLD CONTROL(トップスレッショルドのコントロール) TOP THRESHOLD STATE MONITOR LED(トップスレッショルドの状態モニターLED) RELABI WAVE MONITOR LEDS(Relabi Waveモニター LED) BOTTOM THRESHOLD STATE MONITOR LED(ボトムスレッショルドの状態モニターLED) BOTTOM THRESHOLD CONTROL(ボトムスレッショルドのコントロール) GATE LENGTH CONTROL & ATTENUVERTER(ゲート長のコントロールとattenuverter) TOP & BOTTOM THRESHOLD ATTENUVERTERS & CV Inputs(トップ/ボトムスレッショルドのattenuverterとCV入力) GATE LENGTH CV",
+    "url": "/addac405-relabi/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "ADDAC405 VC RELABI GENERATOR シグナルフロー図 GATE LENGTH CV INPUT → ATTENUVERTER TOP COMPARATOR THRESHOLD CV INPUT → ATTENUVERTER FREQUENCY / OFF / GAIN LFO 1 CONTROL CV INPUT → ATTENUVERTER → LFO 1(内部LFOの代わりに外部ソースを受け付けることができます) FREQUENCY / OFF / GAIN LFO 2 CONTROL CV INPUT → ATTENUVERTER → LFO 2(LFO 1の分周または逓倍にすることもできます) FREQUENCY / OFF / GAIN LFO 3 CONTROL → LFO 3(LFO 1の分周または逓倍にすることもできます) FREQUENCY / OFF / GAIN LFO 4 CONTROL → LFO 4(LFO 1の分周または逓倍にすることもできます) PLAY MODE:PAUSE/RESET/ADVANCE",
+    "url": "/addac405-relabi/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "ご意見、ご感想、問題などがありましたら、以下までご連絡ください: addac@addacsystem.com",
+    "url": "/addac405-relabi/page/7"
+  }
+]

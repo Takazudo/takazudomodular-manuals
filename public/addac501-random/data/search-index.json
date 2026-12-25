@@ -1,0 +1,10 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC501 COMPLEX RANDOM シグナルフロー図 電圧側のコントロール（赤のライン、4つのRANDOM GENERATORすべてに共通）: VOLTAGE MODE NORMAL / BROWNIAN（トグルスイッチ） VOLTAGE MODE FREE MODE / QUANTIZED（トグルスイッチ） VOLTAGE MAXIMUM（Knob） CV INPUT → VOLTAGE MAX ATTENUATOR VOLTAGE MINIMUM（Knob） CV INPUT → VOLTAGE MIN ATTENUATOR 時間側のコントロール（青のライン、4つのRANDOM GENERATORすべてに共通）: CLOCK MODE INTERNAL / EXTERNAL（トグルスイッチ） TIME MODE NORMAL / BROWNIAN（トグルスイッチ） TIME MAXIMUM（Knob） CV INPUT → TIME MAX ATTENUATOR TIME MINIMUM（Knob） CV INPUT → TIME MIN ATTENUATOR",
+    "url": "/addac501-random/page/1"
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T01:09:19.735Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac508-swell/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC508\nSWELL PHYSICS\nUSER'S GUIDE . REV01\nJanuary.2024\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC508\nSWELL PHYSICS\nUSER'S GUIDE . REV01\nJanuary.2024</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac508-swell/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to:\nADDAC508\nSWELL PHYSICS USER'S GUIDE\n\nWELCOME\n\nFollowing our ADDC503 Marble Physics here is a new simulation of a physical system. This time imagine a small area in the middle of the ocean, in this area we place 4 equally spaced buoys anchored to the bottom in such a system that we can control the spacing between the buoys. Imagine we can control the elements and agitate the waters at will which in turn will make the buoys move up and down as the water surface moves.\nFinally imagine the buoys would wirelessly transmit their absolute height directly to your module outputs where they would be mapped to a voltage signal.\n\n1, 2, 3, 4\n\nWe use a Gerstner Wave as the motor behind the 2d wave generation. In fluid dynamics a Gerstner Wave is described as “a progressive wave of permanent form on the surface of an incompressible fluid of infinite depth”. Gerstner waves are often used in computer graphics to simulate any type of water surface, if you’ve seen any animation film or computer game with water surfaces in it most probably it features a Gerstner wave generating it.\n\nTech Specs:\n10HP\n4.5cm deep\n70mA +12V\n40mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to:\nADDAC508\nSWELL PHYSICS USER'S GUIDE</p>\n<p>WELCOME</p>\n<p>Following our ADDC503 Marble Physics here is a new simulation of a physical system. This time imagine a small area in the middle of the ocean, in this area we place 4 equally spaced buoys anchored to the bottom in such a system that we can control the spacing between the buoys. Imagine we can control the elements and agitate the waters at will which in turn will make the buoys move up and down as the water surface moves.\nFinally imagine the buoys would wirelessly transmit their absolute height directly to your module outputs where they would be mapped to a voltage signal.</p>\n<p>1, 2, 3, 4</p>\n<p>We use a Gerstner Wave as the motor behind the 2d wave generation. In fluid dynamics a Gerstner Wave is described as “a progressive wave of permanent form on the surface of an incompressible fluid of infinite depth”. Gerstner waves are often used in computer graphics to simulate any type of water surface, if you’ve seen any animation film or computer game with water surfaces in it most probably it features a Gerstner wave generating it.</p>\n<p>Tech Specs:\n10HP\n4.5cm deep\n70mA +12V\n40mA -12V</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac508-swell/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "MODULE DESCRIPTION\n\nStarting from the top [SWELL Size] controls the virtual height of the ocean swell, or more precisely the maximum amplitude between the highest crest and the lowest trough.\n\nSmall Swell Size / Big Swell Size\n\n[AGITATION] is a peculiar macro that controls wind and secondary swells that create more complex interference waves.\n\nLow Agitation / High Agitation",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>MODULE DESCRIPTION</p>\n<p>Starting from the top [SWELL Size] controls the virtual height of the ocean swell, or more precisely the maximum amplitude between the highest crest and the lowest trough.</p>\n<p>Small Swell Size / Big Swell Size</p>\n<p>[AGITATION] is a peculiar macro that controls wind and secondary swells that create more complex interference waves.</p>\n<p>Low Agitation / High Agitation</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac508-swell/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "MODULE DESCRIPTION\n\n[SPREAD] sets the distance between buoys, smaller spreads make the outputs more related or closer to each other while bigger spreads will make the outputs more unrelated.\n\nSmall Spread / Big Spread\n\n[SIMULATION SPEED] controls how fast the simulation is calculated just like a frequency control on an LFO.\n\n[OFFSET] and [OUTPUT GAIN] allow to set all 4 CV outputs to any voltage range between ±5V or 0 to +10V.\nThere’s only one CV input for these 2 functions the [CV IN] switch allows to route the input to a prefered one.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>MODULE DESCRIPTION</p>\n<p>[SPREAD] sets the distance between buoys, smaller spreads make the outputs more related or closer to each other while bigger spreads will make the outputs more unrelated.</p>\n<p>Small Spread / Big Spread</p>\n<p>[SIMULATION SPEED] controls how fast the simulation is calculated just like a frequency control on an LFO.</p>\n<p>[OFFSET] and [OUTPUT GAIN] allow to set all 4 CV outputs to any voltage range between ±5V or 0 to +10V.\nThere’s only one CV input for these 2 functions the [CV IN] switch allows to route the input to a prefered one.</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac508-swell/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "MODULE DESCRIPTION\n\n[BIPOLAR / POSITIVE] switch sets all outputs voltage range to either ±5V or 0 to +10V\n\n[A / B MODE] Sets the operation mode:\nA - Scrolling Mode\nB - Evolving Mode\nAlso used to set Clipping Mode (Page 8)\n\n[GATE 1<2] Outputs a +5V Gate On while output 1 is smaller than output 2\n\n[GATE 3>4] Outputs a +5V Gate On while output 3 is bigger than output 4\n\n[OUTPUTS 1 to 4] 16 bit CV outputs\n\n[AVERAGE OUTPUT] Average of all 4 CV Outputs\n\n[TOP LEDS] Red LEDs show the bipolar state of all outputs, Yellow LEDs show the 2 gates state.\n\n1 2 3 4, GATE 1<2, GATE 3>4",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>MODULE DESCRIPTION</p>\n<p>[BIPOLAR / POSITIVE] switch sets all outputs voltage range to either ±5V or 0 to +10V</p>\n<p>[A / B MODE] Sets the operation mode:\nA - Scrolling Mode\nB - Evolving Mode\nAlso used to set Clipping Mode (Page 8)</p>\n<p>[GATE 1&#x3C;2] Outputs a +5V Gate On while output 1 is smaller than output 2</p>\n<p>[GATE 3>4] Outputs a +5V Gate On while output 3 is bigger than output 4</p>\n<p>[OUTPUTS 1 to 4] 16 bit CV outputs</p>\n<p>[AVERAGE OUTPUT] Average of all 4 CV Outputs</p>\n<p>[TOP LEDS] Red LEDs show the bipolar state of all outputs, Yellow LEDs show the 2 gates state.</p>\n<p>1 2 3 4, GATE 1&#x3C;2, GATE 3>4</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac508-swell/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "A B MODES\n\nMODE A - SCROLLING\nScrolling is a particular way to compute a Gerstner wave. At every step we calculate a single wave position at the left most point and push all previously generated points forward.\nThis makes all buoys follow the same exact path, in this mode [SPREAD] works as a delay\n\nHere’s a Mode A plot of all buoys over time\n\n+5V / -5V\n\nHere’s the same plot with channels offsetted for better readability\n\nMODE B - EVOLVING\nEvolving is the normal computation for a Gerstner wave, at all steps all points in the wave are calculated acording to the settings and the points close by which also affect each other\nin a symbiotic relationship resulting in different paths for all buoys which are more or less related according to the settings.\n\nHere’s a Mode B plot of all buoys over time\n\n+5V / -5V\n\nHere’s the same plot with channels offsetted for better readability",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>A B MODES</p>\n<p>MODE A - SCROLLING\nScrolling is a particular way to compute a Gerstner wave. At every step we calculate a single wave position at the left most point and push all previously generated points forward.\nThis makes all buoys follow the same exact path, in this mode [SPREAD] works as a delay</p>\n<p>Here’s a Mode A plot of all buoys over time</p>\n<p>+5V / -5V</p>\n<p>Here’s the same plot with channels offsetted for better readability</p>\n<p>MODE B - EVOLVING\nEvolving is the normal computation for a Gerstner wave, at all steps all points in the wave are calculated acording to the settings and the points close by which also affect each other\nin a symbiotic relationship resulting in different paths for all buoys which are more or less related according to the settings.</p>\n<p>Here’s a Mode B plot of all buoys over time</p>\n<p>+5V / -5V</p>\n<p>Here’s the same plot with channels offsetted for better readability</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac508-swell/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "OUTPUTS - WATER SURFACE\n\nThe outputs will always reflect the state of the water surface, the controls available allow to set this surface from the stillness of a pond to the complexity of a high sea storm.\n\nIf completelly still, using [SWELL SIZE] fully ccw, the outputs will all be either zero or +5v depending if in Bipolar or Positive mode. As the user increases the [SWELL SIZE] and [AGITATION] controls the surface becomes more complex.\n\nHere are some plots of Mode B ordered by increased complexity\n\n+5V / -5V\n\nHere are some still of the water surface ordered by increased complexity",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OUTPUTS - WATER SURFACE</p>\n<p>The outputs will always reflect the state of the water surface, the controls available allow to set this surface from the stillness of a pond to the complexity of a high sea storm.</p>\n<p>If completelly still, using [SWELL SIZE] fully ccw, the outputs will all be either zero or +5v depending if in Bipolar or Positive mode. As the user increases the [SWELL SIZE] and [AGITATION] controls the surface becomes more complex.</p>\n<p>Here are some plots of Mode B ordered by increased complexity</p>\n<p>+5V / -5V</p>\n<p>Here are some still of the water surface ordered by increased complexity</p>"
+    },
+    {
+      "pageNum": 8,
+      "image": "/addac508-swell/pages/page-008.png",
+      "title": "Page 8",
+      "sectionName": null,
+      "content": "CLIPPING MODES\n\nIt is possible to clip the waveform by setting the swell size higher than 12 o’clock.\nTo change the clipping mode flick the MODE A/B switch back and fourth faster than 1/2 a second.\nThe current mode is not visible but will be reflected on the outputs.\n\nThere are 3 clipping modes available:\n\n1. Fold (default)\nLike any wavefolder it folds the wave by inverting the direction when above/below the maximum/minimum range.\n\n2. Thru\nThru forces the wave to go thru it’s minimum/maximum range into the oposite end.\n\n3. Limit\nSimply limits the wave to the minimum/maximum range",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CLIPPING MODES</p>\n<p>It is possible to clip the waveform by setting the swell size higher than 12 o’clock.\nTo change the clipping mode flick the MODE A/B switch back and fourth faster than 1/2 a second.\nThe current mode is not visible but will be reflected on the outputs.</p>\n<p>There are 3 clipping modes available:</p>\n<ol>\n<li>\n<p>Fold (default)\nLike any wavefolder it folds the wave by inverting the direction when above/below the maximum/minimum range.</p>\n</li>\n<li>\n<p>Thru\nThru forces the wave to go thru it’s minimum/maximum range into the oposite end.</p>\n</li>\n<li>\n<p>Limit\nSimply limits the wave to the minimum/maximum range</p>\n</li>\n</ol>"
+    },
+    {
+      "pageNum": 9,
+      "image": "/addac508-swell/pages/page-009.png",
+      "title": "Page 9",
+      "sectionName": null,
+      "content": "SIGNAL FLOW DIAGRAM\n\nSIZE CV IN → SIZE ATTENUVERTER; SWELL SIZE INITIAL → MCU\n\nAGITATION CV IN → AGITATION ATTENUVERTER; AGITATION INITIAL → MCU\n\nSPREAD CV IN → SPREAD ATTENUVERTER; SPREAD INITIAL → MCU\n\nSPEED CV IN → SPEED ATTENUVERTER; SIMULATION SPEED INITIAL → MCU\n\nOFFSET / GAIN CV IN → OFFSET / GAIN SWITCH; OFFSET INITIAL, OUTPUT GAIN INITIAL → MCU\n\nPOSITIVE / BIPOLAR SWITCH, MODE A / B SWITCH → MCU\n\nMCU → LOGIC: 3 > 4 → GATE OUTPUT\n\nMCU → LOGIC: 1 < 2 → GATE OUTPUT\n\nMCU → OFFSET CONTROL → GAIN CONTROL → CV OUTPUT 1, CV OUTPUT 2, CV OUTPUT 3, CV OUTPUT 4\n\nCV OUTPUT 1–4 → AVERAGE MIX → AVERAGE OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SIGNAL FLOW DIAGRAM</p>\n<p>SIZE CV IN → SIZE ATTENUVERTER; SWELL SIZE INITIAL → MCU</p>\n<p>AGITATION CV IN → AGITATION ATTENUVERTER; AGITATION INITIAL → MCU</p>\n<p>SPREAD CV IN → SPREAD ATTENUVERTER; SPREAD INITIAL → MCU</p>\n<p>SPEED CV IN → SPEED ATTENUVERTER; SIMULATION SPEED INITIAL → MCU</p>\n<p>OFFSET / GAIN CV IN → OFFSET / GAIN SWITCH; OFFSET INITIAL, OUTPUT GAIN INITIAL → MCU</p>\n<p>POSITIVE / BIPOLAR SWITCH, MODE A / B SWITCH → MCU</p>\n<p>MCU → LOGIC: 3 > 4 → GATE OUTPUT</p>\n<p>MCU → LOGIC: 1 &#x3C; 2 → GATE OUTPUT</p>\n<p>MCU → OFFSET CONTROL → GAIN CONTROL → CV OUTPUT 1, CV OUTPUT 2, CV OUTPUT 3, CV OUTPUT 4</p>\n<p>CV OUTPUT 1–4 → AVERAGE MIX → AVERAGE OUTPUT</p>"
+    },
+    {
+      "pageNum": 10,
+      "image": "/addac508-swell/pages/page-010.png",
+      "title": "Page 10",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>"
+    }
+  ]
+}

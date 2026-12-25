@@ -1,0 +1,10 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC501B Complex Random Expansion セットアップガイド EXPANSION CONNECTOR Expansionに付属しているリボンケーブルのいずれか1本を、下記の説明に従ってここに接続してください。 EXPANSION JUMPER このJumperでExpansionが有効になります。 Expansionを使用しない場合は、Jumperを取り外してください。 EXPANSION CABLE ADDAC501 Complex Randomには2つの異なるバージョンがあり、一方はExpansion Connectorが内側（inwards）を向いており、もう一方はConnectorが外側（outwards）を向いています。 お使いの構成に合うケーブルは1本だけです。Red Stripe（赤いストライプ）を下にして、お使いのComplex Randomのバージョンに適したケーブルを確認してください。 INWARD（内向き） OUTWARD（外向き）",
+    "url": "/addac501b-setup/page/1"
+  }
+]

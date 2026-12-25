@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T01:09:15.650Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac406-bender/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "INTRODUCING\n\nADDAC406 CLOCK BENDER\n\nUSER’S GUIDE . REV1\n\nApril.2026\n\nADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>INTRODUCING</p>\n<p>ADDAC406 CLOCK BENDER</p>\n<p>USER’S GUIDE . REV1</p>\n<p>April.2026</p>\n<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac406-bender/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to:\nADDAC406 CLOCK BENDER USER’S GUIDE\n\nWELCOME\n\nThis module introduces a unique approach to rhythm, it can add complexity to any pattern by superimposing extremely odd divisions creating syncopation and rhythmic complexity.\n\nIt provides extensive possibilities for rhythmic creation, transforming static rhythmic patterns into dynamic and complex rhythmic layering enhancing the rhythmic foundation set by the primary clock.\n\nIt allows users to explore and generate rhythms in previously unattainable ways.\n\nThe module operates by taking an input clock signal and generating two new independent outputs that dynamically accelerates or decelerates the BPM toward a user-defined destination BPM over a specified number of beats.\n\nMeaning that the output generation is never constant, they will always be dynamically accelerating or decelerating, where no interval between two pulses is the same, the current interval will always be shorter or longer than the previous interval.\n\nThis principle will generate unique metrics that when played against the main clock will create extremely unique patterns, from simple swing /syncopation to beyond free-jazz completely unexpected while mathematically justified metrics.\n\nTech Specs:\n8HP\n4.5cm deep\n110mA +12V\n20mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to:\nADDAC406 CLOCK BENDER USER’S GUIDE</p>\n<p>WELCOME</p>\n<p>This module introduces a unique approach to rhythm, it can add complexity to any pattern by superimposing extremely odd divisions creating syncopation and rhythmic complexity.</p>\n<p>It provides extensive possibilities for rhythmic creation, transforming static rhythmic patterns into dynamic and complex rhythmic layering enhancing the rhythmic foundation set by the primary clock.</p>\n<p>It allows users to explore and generate rhythms in previously unattainable ways.</p>\n<p>The module operates by taking an input clock signal and generating two new independent outputs that dynamically accelerates or decelerates the BPM toward a user-defined destination BPM over a specified number of beats.</p>\n<p>Meaning that the output generation is never constant, they will always be dynamically accelerating or decelerating, where no interval between two pulses is the same, the current interval will always be shorter or longer than the previous interval.</p>\n<p>This principle will generate unique metrics that when played against the main clock will create extremely unique patterns, from simple swing /syncopation to beyond free-jazz completely unexpected while mathematically justified metrics.</p>\n<p>Tech Specs:\n8HP\n4.5cm deep\n110mA +12V\n20mA -12V</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac406-bender/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "WORKING PRINCIPLE\n\nWe’ll start with an example to demonstrate a basic configuration.\n\nPatch an input clock to the [CLOCK IN], in this case a 60 BPM clock is patched and detected by the module, the detected BPM is shown on the screen.\n\n2. Set the [BPM MULTIPLIER] for the destination BPM, in this example this is set at x4 (240 BPM).\n\n3. Set the [BEATS DURATION] to any number of beats in this case 7 beats.\n\n4. Set the [BALANCE] control fully CW for a ramp progression and [LEFT CURVE] at noon for a linear interpolation.\n\n5. With the switch in the [LOOP] position the module will start generating an output clock that will go from 60 to 240 BPM over the course of 7 beats and continuously loop this new odd pattern/metric.\n\n6. With the switch in the [FINE] position one can adjust the [(PAUSE)] setting to 1 beat, this will make the output wait 1 beat before looping once again.\n\nINPUT BPM: 60 BPM\n\nBPM PROGRESSION: 240 BPM / 60 BPM, PAUSE\n\nOUTPUT A: 60>240 BPM, PAUSE\n\nBEATS\n\nSUPERIMPOSED GRAPHIC: PAUSE\n\nBEATS\n\nThis is the basic concept which can be expanded using the [BALANCE] knob to choose from an inverted saw to triangle to saw to define the progression and changing the progression curves from log to exponential using the [LEFT CURVE] and [RIGHT CURVE] knobs.\n\nNotice how the interval between each output always have a different length as the BPM is dynamically changing.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>WORKING PRINCIPLE</p>\n<p>We’ll start with an example to demonstrate a basic configuration.</p>\n<p>Patch an input clock to the [CLOCK IN], in this case a 60 BPM clock is patched and detected by the module, the detected BPM is shown on the screen.</p>\n<ol start=\"2\">\n<li>\n<p>Set the [BPM MULTIPLIER] for the destination BPM, in this example this is set at x4 (240 BPM).</p>\n</li>\n<li>\n<p>Set the [BEATS DURATION] to any number of beats in this case 7 beats.</p>\n</li>\n<li>\n<p>Set the [BALANCE] control fully CW for a ramp progression and [LEFT CURVE] at noon for a linear interpolation.</p>\n</li>\n<li>\n<p>With the switch in the [LOOP] position the module will start generating an output clock that will go from 60 to 240 BPM over the course of 7 beats and continuously loop this new odd pattern/metric.</p>\n</li>\n<li>\n<p>With the switch in the [FINE] position one can adjust the [(PAUSE)] setting to 1 beat, this will make the output wait 1 beat before looping once again.</p>\n</li>\n</ol>\n<p>INPUT BPM: 60 BPM</p>\n<p>BPM PROGRESSION: 240 BPM / 60 BPM, PAUSE</p>\n<p>OUTPUT A: 60>240 BPM, PAUSE</p>\n<p>BEATS</p>\n<p>SUPERIMPOSED GRAPHIC: PAUSE</p>\n<p>BEATS</p>\n<p>This is the basic concept which can be expanded using the [BALANCE] knob to choose from an inverted saw to triangle to saw to define the progression and changing the progression curves from log to exponential using the [LEFT CURVE] and [RIGHT CURVE] knobs.</p>\n<p>Notice how the interval between each output always have a different length as the BPM is dynamically changing.</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac406-bender/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "SCREEN\n\nThe screen will greatly help monitor the module’s state and visualizing all the current settings settings\n\n- TOTAL BEATS (DURATION + PAUSE)\n\n- CURRENT BEAT\n\n- INPUT CLOCK BPM\n\n- BALANCE POINT\n\n- LEFT CURVE REPRESENTATION\n\n- RIGHT CURVE REPRESENTATION\n\n- A/B CHANNEL SELECTION\n\n- RIGHT CURVE DURATION\n\n- LEFT CURVE DURATION\n\n- TOTAL BEATS PROGRESS BAR (shown in blue for readability)\n\n- BPM MULTIPLIER\n\n- FINAL BPM\n\n- BEATS DURATION\n\n- PAUSE DURATION\n\n- HOLD/REST MODE\n\n- LOOP / ONE SHOT MODE\n\n- SWITCH POSITION\n\nOUTPUTS A & B\n\nThere are 2 independent channels: A & B\nDouble press the [TRIGGER] button to change between channels, the current channel is shown on the screen.\nSettings are independent for each channel, CV inputs will only have effect over the channel currently chosen.\nBoth A & B output 10ms triggers.\n\nCHANNEL A\n\nCHANNEL B",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SCREEN</p>\n<p>The screen will greatly help monitor the module’s state and visualizing all the current settings settings</p>\n<ul>\n<li>\n<p>TOTAL BEATS (DURATION + PAUSE)</p>\n</li>\n<li>\n<p>CURRENT BEAT</p>\n</li>\n<li>\n<p>INPUT CLOCK BPM</p>\n</li>\n<li>\n<p>BALANCE POINT</p>\n</li>\n<li>\n<p>LEFT CURVE REPRESENTATION</p>\n</li>\n<li>\n<p>RIGHT CURVE REPRESENTATION</p>\n</li>\n<li>\n<p>A/B CHANNEL SELECTION</p>\n</li>\n<li>\n<p>RIGHT CURVE DURATION</p>\n</li>\n<li>\n<p>LEFT CURVE DURATION</p>\n</li>\n<li>\n<p>TOTAL BEATS PROGRESS BAR (shown in blue for readability)</p>\n</li>\n<li>\n<p>BPM MULTIPLIER</p>\n</li>\n<li>\n<p>FINAL BPM</p>\n</li>\n<li>\n<p>BEATS DURATION</p>\n</li>\n<li>\n<p>PAUSE DURATION</p>\n</li>\n<li>\n<p>HOLD/REST MODE</p>\n</li>\n<li>\n<p>LOOP / ONE SHOT MODE</p>\n</li>\n<li>\n<p>SWITCH POSITION</p>\n</li>\n</ul>\n<p>OUTPUTS A &#x26; B</p>\n<p>There are 2 independent channels: A &#x26; B\nDouble press the [TRIGGER] button to change between channels, the current channel is shown on the screen.\nSettings are independent for each channel, CV inputs will only have effect over the channel currently chosen.\nBoth A &#x26; B output 10ms triggers.</p>\n<p>CHANNEL A</p>\n<p>CHANNEL B</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac406-bender/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "BPM PROGRESSION STAGES\n\nThe BPM progression goes through 3 stages:\n\nStage 1:\nAccelerating or decelerating from the input BPM to the target BPM\nThe number of beats of this stage is shown on the corner\n\nStage 2:\nAccelerating or decelerating from the target BPM to the input BPM\nThe number of beats of this stage is shown on the corner\n\nThe center point between stage 1 & 2 can be edited using the [BALANCE] knob.\nWith [BALANCE] CCW or CW stage 1 or 2 is not used,\n\nStage 3:\nThe last stage Pauses the acceleration for an X amount of beats\nWhile the acceleration is paused the output at this stage can either be:\nR = Rest and stop the output during this stage\nH = Hold and keep the output at a steady rate of the last BPM\n\nThe [PAUSE] setting can be set to infinite, with this setting it will stay in Rest/Hold Mode until a trigger is received.\n\nINPUT BPM: 60 BPM\n\nBPM PROGRESSION: 240 BPM / 60 BPM\n\nOUTPUT A : PAUSE REST MODE (60>240 BPM): PAUSE - REST MODE\n\nOUTPUT A : PAUSE HOLD MODE (60>240 BPM): PAUSE - HOLD MODE KEEPS INPUT BPM\n\nBEATS\n\nSTAGE 1 : 5 Beats / STAGE 2 : 3 Beats / STAGE 3 : 4 Beats\n\nINPUT BPM: 60 BPM\n\nBPM PROGRESSION: 240 BPM / 60 BPM\n\nOUTPUT A : PAUSE REST MODE (60>240 BPM): PAUSE - REST MODE\n\nOUTPUT A : PAUSE HOLD MODE (60>240 BPM): PAUSE - HOLD MODE KEEPS TARGET BPM\n\nBEATS\n\nSTAGE 1 : 5 Beats / STAGE 3 : 4 Beats",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>BPM PROGRESSION STAGES</p>\n<p>The BPM progression goes through 3 stages:</p>\n<p>Stage 1:\nAccelerating or decelerating from the input BPM to the target BPM\nThe number of beats of this stage is shown on the corner</p>\n<p>Stage 2:\nAccelerating or decelerating from the target BPM to the input BPM\nThe number of beats of this stage is shown on the corner</p>\n<p>The center point between stage 1 &#x26; 2 can be edited using the [BALANCE] knob.\nWith [BALANCE] CCW or CW stage 1 or 2 is not used,</p>\n<p>Stage 3:\nThe last stage Pauses the acceleration for an X amount of beats\nWhile the acceleration is paused the output at this stage can either be:\nR = Rest and stop the output during this stage\nH = Hold and keep the output at a steady rate of the last BPM</p>\n<p>The [PAUSE] setting can be set to infinite, with this setting it will stay in Rest/Hold Mode until a trigger is received.</p>\n<p>INPUT BPM: 60 BPM</p>\n<p>BPM PROGRESSION: 240 BPM / 60 BPM</p>\n<p>OUTPUT A : PAUSE REST MODE (60>240 BPM): PAUSE - REST MODE</p>\n<p>OUTPUT A : PAUSE HOLD MODE (60>240 BPM): PAUSE - HOLD MODE KEEPS INPUT BPM</p>\n<p>BEATS</p>\n<p>STAGE 1 : 5 Beats / STAGE 2 : 3 Beats / STAGE 3 : 4 Beats</p>\n<p>INPUT BPM: 60 BPM</p>\n<p>BPM PROGRESSION: 240 BPM / 60 BPM</p>\n<p>OUTPUT A : PAUSE REST MODE (60>240 BPM): PAUSE - REST MODE</p>\n<p>OUTPUT A : PAUSE HOLD MODE (60>240 BPM): PAUSE - HOLD MODE KEEPS TARGET BPM</p>\n<p>BEATS</p>\n<p>STAGE 1 : 5 Beats / STAGE 3 : 4 Beats</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac406-bender/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "SWITCH BEHAVIOUR\n\nThe 3 position switch allows to choose Loop or One Shot modes.\nIn Loop mode the BPM progression will keep looping according to its settings.\nIn One Shot mode the output will stop once it reaches the total beats and will restart once the [TRIGGER] in pressed or a trigger is detected at [TRIGGER IN].\n\nThe switch (FINE) position allows access to the [(PAUSE)] parameter but also allows to dial in precise values for [BPM MULTIPLIER] and [BEATS DURATION] that can’t be reached using the coarse main knobs.\n\nWhen in [(FINE)] position the running mode that was being used, Loop or One Shot, will be kept and shown on the screen\n\nWHITE BACKGROUND CONTROLS\n\nWhen changing the swich into [(FINE)] or exiting [(FINE)] mode after changing parameters it is usual that your knobs will not be at the correct positions, when this happens the screen will show the setting in an inverted color.\nMoving the respective knob until it catches the set value will make the colors return to normal.\n\nDuring the Pause Stage the current beat value will be shown inverted.\n\nWhen an high input is detected on [TRIGGER IN] or the [TRIGGER] button is pressed the Mode color will momentarily invert.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SWITCH BEHAVIOUR</p>\n<p>The 3 position switch allows to choose Loop or One Shot modes.\nIn Loop mode the BPM progression will keep looping according to its settings.\nIn One Shot mode the output will stop once it reaches the total beats and will restart once the [TRIGGER] in pressed or a trigger is detected at [TRIGGER IN].</p>\n<p>The switch (FINE) position allows access to the [(PAUSE)] parameter but also allows to dial in precise values for [BPM MULTIPLIER] and [BEATS DURATION] that can’t be reached using the coarse main knobs.</p>\n<p>When in [(FINE)] position the running mode that was being used, Loop or One Shot, will be kept and shown on the screen</p>\n<p>WHITE BACKGROUND CONTROLS</p>\n<p>When changing the swich into [(FINE)] or exiting [(FINE)] mode after changing parameters it is usual that your knobs will not be at the correct positions, when this happens the screen will show the setting in an inverted color.\nMoving the respective knob until it catches the set value will make the colors return to normal.</p>\n<p>During the Pause Stage the current beat value will be shown inverted.</p>\n<p>When an high input is detected on [TRIGGER IN] or the [TRIGGER] button is pressed the Mode color will momentarily invert.</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac406-bender/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "CLOCK INPUT\n\nThe module needs an external clock to operate, the clock input detection expects a steady clock, it takes a few beats to stabilize and, once stable, the detected BPM will be shown on the screen.\nIf the incoming clock changes the module will detect the change and it will update the BPM once it calculates the new input BPM.\n\nSUSPENDING THE CLOCK INPUT\n\nIf the clock input is removed or paused the BPM progression will stop, the outputs however will still be outputting at the same incremental rate as the last step.\nPressing the [TRIGGER] button at this stage will stop the output.\n\nFor example if the clock is suspended while the BPM is speeding up then the output will keep speeding up indefinitely,\n\nIf the clock is suspended while slowing down then the output will keep slowing down up to a certain value.\n\nOnce the clock input signal is reestablished the progression will start from step 1.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CLOCK INPUT</p>\n<p>The module needs an external clock to operate, the clock input detection expects a steady clock, it takes a few beats to stabilize and, once stable, the detected BPM will be shown on the screen.\nIf the incoming clock changes the module will detect the change and it will update the BPM once it calculates the new input BPM.</p>\n<p>SUSPENDING THE CLOCK INPUT</p>\n<p>If the clock input is removed or paused the BPM progression will stop, the outputs however will still be outputting at the same incremental rate as the last step.\nPressing the [TRIGGER] button at this stage will stop the output.</p>\n<p>For example if the clock is suspended while the BPM is speeding up then the output will keep speeding up indefinitely,</p>\n<p>If the clock is suspended while slowing down then the output will keep slowing down up to a certain value.</p>\n<p>Once the clock input signal is reestablished the progression will start from step 1.</p>"
+    },
+    {
+      "pageNum": 8,
+      "image": "/addac406-bender/pages/page-008.png",
+      "title": "Page 8",
+      "sectionName": null,
+      "content": "TRIGGER BEHAVIOUR\n\nEverytime the BPM progression is running and a trigger is detected, be it the [TRIGGER] button or [TRIGGER IN], the current beat will be reset to 1 on the next beat.\nOn the example bellow one can see that after the trigger is detected the BPM progression is reset on the next input clock beat, restarting the BPM progression.\n\nIf the switch is in [1SHOT] position and BPM progression is not running detecting a trigger will start the BPM progression.\n\nRETRIGGERING IN THE MIDDLE OF A BPM PROGRESSION\n\nTRIGGER INPUT\n\nUsing an external clock divider into the [TRIGGER IN] allows to lock the BPM progression to a smaller part of its duration. This expands even further the possibilities as other metrics will appear that would not be possible to dial in using the module’s controls. In the graphic below the same 8 beat progression from above is being truncated at 5 beats using an external clock divider.\n\nCLOCK DIVIDER AT 5 BEATS\n\nTRIGGER BOTH CHANNELS\n\nHolding the [TRIGGER] button for 2 seconds will trigger both channels A & B.\nThe [TRIGGER IN] input will only trigger the channel selected.\n\nSAVE SETTINGS\n\nHolding the [TRIGGER] button for 5 seconds will save all setttings which will be automatically recalled at the next startup. A “Settings Saved” message will appear on the screen.\n\nFACTORY SETTINGS\n\nHolding the [TRIGGER] button while starting up the module will reset all settings to the default factory settings.\n\nALL TRIGGER FUNCTIONS CHEAT SHEAT\n\nPRESS = Resets selected channel progression to step 1\nDOUBLE PRESS = Changes selected channel\nLONG PRESS (2 seconds) = Resets both channels progression to step 1\nLONG PRESS (5 seconds) = Save both channels settings\nPRESSED AT STARTUP = Reset to factory settings",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>TRIGGER BEHAVIOUR</p>\n<p>Everytime the BPM progression is running and a trigger is detected, be it the [TRIGGER] button or [TRIGGER IN], the current beat will be reset to 1 on the next beat.\nOn the example bellow one can see that after the trigger is detected the BPM progression is reset on the next input clock beat, restarting the BPM progression.</p>\n<p>If the switch is in [1SHOT] position and BPM progression is not running detecting a trigger will start the BPM progression.</p>\n<p>RETRIGGERING IN THE MIDDLE OF A BPM PROGRESSION</p>\n<p>TRIGGER INPUT</p>\n<p>Using an external clock divider into the [TRIGGER IN] allows to lock the BPM progression to a smaller part of its duration. This expands even further the possibilities as other metrics will appear that would not be possible to dial in using the module’s controls. In the graphic below the same 8 beat progression from above is being truncated at 5 beats using an external clock divider.</p>\n<p>CLOCK DIVIDER AT 5 BEATS</p>\n<p>TRIGGER BOTH CHANNELS</p>\n<p>Holding the [TRIGGER] button for 2 seconds will trigger both channels A &#x26; B.\nThe [TRIGGER IN] input will only trigger the channel selected.</p>\n<p>SAVE SETTINGS</p>\n<p>Holding the [TRIGGER] button for 5 seconds will save all setttings which will be automatically recalled at the next startup. A “Settings Saved” message will appear on the screen.</p>\n<p>FACTORY SETTINGS</p>\n<p>Holding the [TRIGGER] button while starting up the module will reset all settings to the default factory settings.</p>\n<p>ALL TRIGGER FUNCTIONS CHEAT SHEAT</p>\n<p>PRESS = Resets selected channel progression to step 1\nDOUBLE PRESS = Changes selected channel\nLONG PRESS (2 seconds) = Resets both channels progression to step 1\nLONG PRESS (5 seconds) = Save both channels settings\nPRESSED AT STARTUP = Reset to factory settings</p>"
+    },
+    {
+      "pageNum": 9,
+      "image": "/addac406-bender/pages/page-009.png",
+      "title": "Page 9",
+      "sectionName": null,
+      "content": "GRAPHICAL EXAMPLES\n\nAll examples have an input clock at 60 BPM\nInput Clock in BLUE\nOutput in RED\n\nINPUT BPM : 60 BPM\nBPM Multiplier : x4 (240BPM)\nBeats Duration : 8\nLeft Curve : 0.5\nBalance : 1\nRight Curve : -\nPause : 0\n\nINPUT BPM : 60 BPM\nBPM Multiplier : x4 (240BPM)\nBeats Duration : 4\nLeft Curve : 0.5\nBalance : 1\nRight Curve : -\nPause : 0\n\nINPUT BPM : 60 BPM\nBPM Multiplier : x4 (240BPM)\nBeats Duration : 4\nLeft Curve : -\nBalance : 0\nRight Curve : 0.5\nPause : 4\n\n4 PAUSE BEATS\n\nINPUT BPM : 60 BPM\nBPM Multiplier : x4 (240BPM)\nBeats Duration : 8\nLeft Curve : 0.5\nBalance : 0.5\nRight Curve : 0.5\nPause : 0",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>GRAPHICAL EXAMPLES</p>\n<p>All examples have an input clock at 60 BPM\nInput Clock in BLUE\nOutput in RED</p>\n<p>INPUT BPM : 60 BPM\nBPM Multiplier : x4 (240BPM)\nBeats Duration : 8\nLeft Curve : 0.5\nBalance : 1\nRight Curve : -\nPause : 0</p>\n<p>INPUT BPM : 60 BPM\nBPM Multiplier : x4 (240BPM)\nBeats Duration : 4\nLeft Curve : 0.5\nBalance : 1\nRight Curve : -\nPause : 0</p>\n<p>INPUT BPM : 60 BPM\nBPM Multiplier : x4 (240BPM)\nBeats Duration : 4\nLeft Curve : -\nBalance : 0\nRight Curve : 0.5\nPause : 4</p>\n<p>4 PAUSE BEATS</p>\n<p>INPUT BPM : 60 BPM\nBPM Multiplier : x4 (240BPM)\nBeats Duration : 8\nLeft Curve : 0.5\nBalance : 0.5\nRight Curve : 0.5\nPause : 0</p>"
+    },
+    {
+      "pageNum": 10,
+      "image": "/addac406-bender/pages/page-010.png",
+      "title": "Page 10",
+      "sectionName": null,
+      "content": "GRAPHICAL EXAMPLES\n\nAll examples have an input clock at 60 BPM\nInput Clock in BLUE\nOutput in RED\n\nINPUT BPM : 60 BPM\nBPM Multiplier : x4 (240BPM)\nBeats Duration : 8\nLeft Curve : 0.8\nBalance : 0.5\nRight Curve : 0.8\nPause : 1\n\nINPUT BPM : 60 BPM\nBPM Multiplier : x4 (240BPM)\nBeats Duration : 4\nLeft Curve : 0.8\nBalance : 0.5\nRight Curve : 0.2\nPause : 0\n\nINPUT BPM : 60 BPM\nBPM Multiplier : x0.5 (30BPM)\nBeats Duration : 8\nLeft Curve : 0.8\nBalance : 0.7\nRight Curve : 0.8\nPause : 0\n\nWhile using a BPM Multiplier value smaller than 1 the curve will invert to show a deceleration.\n\nINPUT BPM : 60 BPM\nBPM Multiplier : x4 (240BPM)\nBeats Duration : 8\nLeft Curve : 0.5\nBalance : 0.2\nRight Curve : 0.5\nPause : 0",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>GRAPHICAL EXAMPLES</p>\n<p>All examples have an input clock at 60 BPM\nInput Clock in BLUE\nOutput in RED</p>\n<p>INPUT BPM : 60 BPM\nBPM Multiplier : x4 (240BPM)\nBeats Duration : 8\nLeft Curve : 0.8\nBalance : 0.5\nRight Curve : 0.8\nPause : 1</p>\n<p>INPUT BPM : 60 BPM\nBPM Multiplier : x4 (240BPM)\nBeats Duration : 4\nLeft Curve : 0.8\nBalance : 0.5\nRight Curve : 0.2\nPause : 0</p>\n<p>INPUT BPM : 60 BPM\nBPM Multiplier : x0.5 (30BPM)\nBeats Duration : 8\nLeft Curve : 0.8\nBalance : 0.7\nRight Curve : 0.8\nPause : 0</p>\n<p>While using a BPM Multiplier value smaller than 1 the curve will invert to show a deceleration.</p>\n<p>INPUT BPM : 60 BPM\nBPM Multiplier : x4 (240BPM)\nBeats Duration : 8\nLeft Curve : 0.5\nBalance : 0.2\nRight Curve : 0.5\nPause : 0</p>"
+    },
+    {
+      "pageNum": 11,
+      "image": "/addac406-bender/pages/page-011.png",
+      "title": "Page 11",
+      "sectionName": null,
+      "content": "SIGNAL FLOW DIAGRAM\n\nCLOCK INPUT → MCU\n\nTRIGGER → MCU\n\nTRIGGER INPUT → MCU\n\nMODE → MCU\n\nBPM MULTIPLIER + MULTIPLIER CV IN → MCU\n\nBEATS DURATION + DURATION CV IN → MCU\n\nSHAPE LEFT (- +) + SHAPE L. CV IN → MCU\n\nBALANCE (- +) + BALANCE CV IN → MCU\n\nSHAPE RIGHT (- +) + SHAPE R. CV IN → MCU\n\nMCU → OLED SCREEN\n\nMCU → GATE OUTPUT A\n\nMCU → GATE OUTPUT B",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SIGNAL FLOW DIAGRAM</p>\n<p>CLOCK INPUT → MCU</p>\n<p>TRIGGER → MCU</p>\n<p>TRIGGER INPUT → MCU</p>\n<p>MODE → MCU</p>\n<p>BPM MULTIPLIER + MULTIPLIER CV IN → MCU</p>\n<p>BEATS DURATION + DURATION CV IN → MCU</p>\n<p>SHAPE LEFT (- +) + SHAPE L. CV IN → MCU</p>\n<p>BALANCE (- +) + BALANCE CV IN → MCU</p>\n<p>SHAPE RIGHT (- +) + SHAPE R. CV IN → MCU</p>\n<p>MCU → OLED SCREEN</p>\n<p>MCU → GATE OUTPUT A</p>\n<p>MCU → GATE OUTPUT B</p>"
+    },
+    {
+      "pageNum": 12,
+      "image": "/addac406-bender/pages/page-012.png",
+      "title": "Page 12",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>"
+    }
+  ]
+}
