@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T01:09:14.059Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac403-clock/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC403\nVC TIME SIGNATURE\nCLOCK SOURCES\nUSER'S GUIDE . REV02\nApril.2021\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC403\nVC TIME SIGNATURE\nCLOCK SOURCES\nUSER'S GUIDE . REV02\nApril.2021</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac403-clock/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to:\nADDAC403 VC TIME SIGNATURE CLOCK SOURCES USER'S GUIDE\n\nDESCRIPTION\n\nThis is our long due Eurorack Clock module, featuring multiple sections for a combined total of 8 independent trigger outputs. Introducing standard time signature musical notation along with the possibility to generate syncopation, irregular tempo ratios and phasing all at once in a single straight forward unit.\n\nWe started by programming an extremelly stable digital clock with over time drift compensation and adjustable to any Beat per Minute [BPM] up to 1 decimal case (from 0.1 to 250.0 BPM).\nAlso implemented a Tap Tempo button and Pingable input for syncing to external clocks using either Soft or Hard [SYNC] modes.\n\nThe Time Signature X/Y section defined as [Beats Per Bar] / [Beat Unit] and generating 4 outputs triggering at every: Beat, Bar, Odd Beat (1,3,5...) and Even Beat (2,4,6...).\n\nA [PAUSE] button sets the Pause/Resume state of the clock also allowing different sync methods on Resume.\n\nA [RESET] button resets either each or both the Main and Phasing Clocks\n\nA Divider section can be set to any beat division in Linear (3,4,5,6,7,8,9,10) or Exponential mode (1,2,4,8,16,32,64,128)\n\nThe Phasing section features a totally independent clock that can run in two modes:\n[TEMPO] running at a slower/faster bpm phasing in and out of tempo against the main clock.\n[OFFSET] running at the same bpm but offsetted/delayed against the main clock generating a steady syncopated beat.\n\nA Tuplet section allows the generation of Triplets, Quintuplets, Septuplets and Ninelets with adjustable [LENGTH] or Span of the tuplet to any number of Beats from 1 to 16.\n4 Modes allow different [TRIGGER] and [MUTE] functionalities: they can run in a loop or one shot mode, [TRIGGER] always triggers/resets the Tuplet and [MUTE] can be set to Gate On or Gate Off. Tuplets always output irregular divisions of the Beat and allow Polybeat generation.\n\nA Swing Delay section allow to delay 1 Beat at [Every X Beats]. The [Delay] knob sets the delay in a fraction of 1 Beat, this section also allows the generation of syncopated beats.\n\nMore specific settings can be changed in the [SHOW/MENU], menu functions are labeled in gold.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to:\nADDAC403 VC TIME SIGNATURE CLOCK SOURCES USER'S GUIDE</p>\n<p>DESCRIPTION</p>\n<p>This is our long due Eurorack Clock module, featuring multiple sections for a combined total of 8 independent trigger outputs. Introducing standard time signature musical notation along with the possibility to generate syncopation, irregular tempo ratios and phasing all at once in a single straight forward unit.</p>\n<p>We started by programming an extremelly stable digital clock with over time drift compensation and adjustable to any Beat per Minute [BPM] up to 1 decimal case (from 0.1 to 250.0 BPM).\nAlso implemented a Tap Tempo button and Pingable input for syncing to external clocks using either Soft or Hard [SYNC] modes.</p>\n<p>The Time Signature X/Y section defined as [Beats Per Bar] / [Beat Unit] and generating 4 outputs triggering at every: Beat, Bar, Odd Beat (1,3,5...) and Even Beat (2,4,6...).</p>\n<p>A [PAUSE] button sets the Pause/Resume state of the clock also allowing different sync methods on Resume.</p>\n<p>A [RESET] button resets either each or both the Main and Phasing Clocks</p>\n<p>A Divider section can be set to any beat division in Linear (3,4,5,6,7,8,9,10) or Exponential mode (1,2,4,8,16,32,64,128)</p>\n<p>The Phasing section features a totally independent clock that can run in two modes:\n[TEMPO] running at a slower/faster bpm phasing in and out of tempo against the main clock.\n[OFFSET] running at the same bpm but offsetted/delayed against the main clock generating a steady syncopated beat.</p>\n<p>A Tuplet section allows the generation of Triplets, Quintuplets, Septuplets and Ninelets with adjustable [LENGTH] or Span of the tuplet to any number of Beats from 1 to 16.\n4 Modes allow different [TRIGGER] and [MUTE] functionalities: they can run in a loop or one shot mode, [TRIGGER] always triggers/resets the Tuplet and [MUTE] can be set to Gate On or Gate Off. Tuplets always output irregular divisions of the Beat and allow Polybeat generation.</p>\n<p>A Swing Delay section allow to delay 1 Beat at [Every X Beats]. The [Delay] knob sets the delay in a fraction of 1 Beat, this section also allows the generation of syncopated beats.</p>\n<p>More specific settings can be changed in the [SHOW/MENU], menu functions are labeled in gold.</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac403-clock/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "DESCRIPTION\n\nAll sections feature they're own monitor LEDs.\n\nBy default Display shows the current Time Signature status. Pressing the [SHOW/MENU] button sequentially will display each sections settings. After 3 seconds it automatically returns to default Time Signature status.\n\nAll settings can be saved to a single memory slot, upon startup the memory state will be automatically loaded.\n\nAll Knobs and Push-Buttons have their own CV/Trigger inputs except the [BPM] encoder and [SHOW/MENU] button.\n\nTech Specs:\n16HP\n4cm deep\n140mA +12V\n40mA -12V\n\nCV and TRIGGER Inputs locations\n\nCLOCK LOGIC TABLE\n\nAll Outputs Trigger/Gate length can be set globally from 1 to 4000 milliseconds.\n\nTIME SIGNATURE: 5/4\n\nBEATS\nBARS\nODDS\nEVENS\nDIVIDER: 3\nSWING: 2/0.5\nTUPLETS: 3/4\nPHASING TEMPO: +10\nPHASING OFFSET: 32/64\n\nTRIGGER LENGTHS DEPENDS ON TRIGGER LENGTH SETTING",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>DESCRIPTION</p>\n<p>All sections feature they're own monitor LEDs.</p>\n<p>By default Display shows the current Time Signature status. Pressing the [SHOW/MENU] button sequentially will display each sections settings. After 3 seconds it automatically returns to default Time Signature status.</p>\n<p>All settings can be saved to a single memory slot, upon startup the memory state will be automatically loaded.</p>\n<p>All Knobs and Push-Buttons have their own CV/Trigger inputs except the [BPM] encoder and [SHOW/MENU] button.</p>\n<p>Tech Specs:\n16HP\n4cm deep\n140mA +12V\n40mA -12V</p>\n<p>CV and TRIGGER Inputs locations</p>\n<p>CLOCK LOGIC TABLE</p>\n<p>All Outputs Trigger/Gate length can be set globally from 1 to 4000 milliseconds.</p>\n<p>TIME SIGNATURE: 5/4</p>\n<p>BEATS\nBARS\nODDS\nEVENS\nDIVIDER: 3\nSWING: 2/0.5\nTUPLETS: 3/4\nPHASING TEMPO: +10\nPHASING OFFSET: 32/64</p>\n<p>TRIGGER LENGTHS DEPENDS ON TRIGGER LENGTH SETTING</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac403-clock/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "SIGNAL FLOW DIAGRAM\n\nSHOW/MENU\nPAUSE\nPAUSE TRIGGER INPUT\nRESET\nRESET TRIGGER INPUT\nTEMPO (BPM CONTROL) ENCODER\nTAP TEMPO\nTAP/PING: TRIGGER INPUT\nSYNC: SOFT/HARD\n\nTIME SIGNATURE\nBEATS PER BAR: 1 to 16\nCV INPUT\nBARS UNIT: 1 to 32\nCV INPUT\n\nCLOCK GENERATOR\n\nDISPLAY\n\nBEATS GATE OUTPUT\nBARS GATE OUTPUT\nODDS GATE OUTPUT\nEVENS GATE OUTPUT\n\nPHASING\nPHASING CONTROL\nCV INPUT\nTYPE: OFFSET/TEMPO\nOFFSET = PHASE OFFSET\nTEMPO = BPM DEVIATION\nPHASING GATE OUTPUT\n\nSWING DELAY\nEVERY X BEATS: 1 to 16\nCV INPUT\nDELAY\nCV INPUT\nDELAY: FREE/SYNC\nFREE: 1BEAT / 128\nSYNC: 1BEAT / 16\nSWING GATE OUTPUT\n\nDIVIDER\nDIVIDER\nCV INPUT\nTYPE: LIN/EXP\nLIN: 3/4/5/6/7/9/10\nEXP: 1/2/4/8/16/32/64\nDIVIDER GATE OUTPUT\n\nTUPLETS\nTUPLET TYPE: 3/5/7/9\nCV INPUT\nLENGTH: 1 to 16 BEATS\nCV INPUT\nTAP TEMPO\nTAP/PING: TRIGGER INPUT\nTUPLETS GATE OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SIGNAL FLOW DIAGRAM</p>\n<p>SHOW/MENU\nPAUSE\nPAUSE TRIGGER INPUT\nRESET\nRESET TRIGGER INPUT\nTEMPO (BPM CONTROL) ENCODER\nTAP TEMPO\nTAP/PING: TRIGGER INPUT\nSYNC: SOFT/HARD</p>\n<p>TIME SIGNATURE\nBEATS PER BAR: 1 to 16\nCV INPUT\nBARS UNIT: 1 to 32\nCV INPUT</p>\n<p>CLOCK GENERATOR</p>\n<p>DISPLAY</p>\n<p>BEATS GATE OUTPUT\nBARS GATE OUTPUT\nODDS GATE OUTPUT\nEVENS GATE OUTPUT</p>\n<p>PHASING\nPHASING CONTROL\nCV INPUT\nTYPE: OFFSET/TEMPO\nOFFSET = PHASE OFFSET\nTEMPO = BPM DEVIATION\nPHASING GATE OUTPUT</p>\n<p>SWING DELAY\nEVERY X BEATS: 1 to 16\nCV INPUT\nDELAY\nCV INPUT\nDELAY: FREE/SYNC\nFREE: 1BEAT / 128\nSYNC: 1BEAT / 16\nSWING GATE OUTPUT</p>\n<p>DIVIDER\nDIVIDER\nCV INPUT\nTYPE: LIN/EXP\nLIN: 3/4/5/6/7/9/10\nEXP: 1/2/4/8/16/32/64\nDIVIDER GATE OUTPUT</p>\n<p>TUPLETS\nTUPLET TYPE: 3/5/7/9\nCV INPUT\nLENGTH: 1 to 16 BEATS\nCV INPUT\nTAP TEMPO\nTAP/PING: TRIGGER INPUT\nTUPLETS GATE OUTPUT</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac403-clock/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "CLOCK SECTIONS\n\nTEMPO (BPM):\nBPM can be set with the [BPM] Encoder from 0.1 to 250.0 BPM\nBPM can also be set by [TAP TEMPO], push button 4 times to set tempo, likewise for CV Input.\nButton LED will blink at every button push or trigger input.\n\nMENU SETTINGS: There's 3 Modes for when the Tempo changes to have effect:\nINSTANT: Changes have an immediate effect\nBEAT: Changes will have effect on the next Beat\nBAR: Changes will have effect on the next Bar\n\nMENU SETTINGS: There's 13 states for dividing/multiplying the incoming Tap /Ping:\nDIVISION: 1/1 to 1/8\nMULTIPLICATION: 1.5 to 4.0\n\nSYNC:\nBoth the push-button and cv input will be synced using two methods:\nSOFT: Sets new BPM but does NOT sync to the input clock.\nHARD: Sets new BPM and syncs to the input clock.\n\nTIME SIGNATURE:\n[BEATS P/BAR] sets how many Beats per BAR: 1 to 32\n[BEAT UNIT] sets the unit that represents 1 Beat:\n1:whole-note, 2:half-note, 4:quarter-note,\n8:eight-note, 16:sixteenth-note, 32:thirty-second note\n\nPAUSE:\n[PAUSE] will pause the clock while LED is ON\n\nMENU SETTINGS: There's 3 Modes for when Pause is disengaged:\nHOLD: Resumes Clock where it was paused.\nBEAT: Resumes Clock and advances to the next Beat\nBAR: Resumes Clock and Resets to the Beat 1\n\nMENU SETTINGS: There's 2 Modes for how Pause behaves:\nGATE: Pauses while Button is pressed or Gate In is On:\nTOGL: Toggles Pause State",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CLOCK SECTIONS</p>\n<p>TEMPO (BPM):\nBPM can be set with the [BPM] Encoder from 0.1 to 250.0 BPM\nBPM can also be set by [TAP TEMPO], push button 4 times to set tempo, likewise for CV Input.\nButton LED will blink at every button push or trigger input.</p>\n<p>MENU SETTINGS: There's 3 Modes for when the Tempo changes to have effect:\nINSTANT: Changes have an immediate effect\nBEAT: Changes will have effect on the next Beat\nBAR: Changes will have effect on the next Bar</p>\n<p>MENU SETTINGS: There's 13 states for dividing/multiplying the incoming Tap /Ping:\nDIVISION: 1/1 to 1/8\nMULTIPLICATION: 1.5 to 4.0</p>\n<p>SYNC:\nBoth the push-button and cv input will be synced using two methods:\nSOFT: Sets new BPM but does NOT sync to the input clock.\nHARD: Sets new BPM and syncs to the input clock.</p>\n<p>TIME SIGNATURE:\n[BEATS P/BAR] sets how many Beats per BAR: 1 to 32\n[BEAT UNIT] sets the unit that represents 1 Beat:\n1:whole-note, 2:half-note, 4:quarter-note,\n8:eight-note, 16:sixteenth-note, 32:thirty-second note</p>\n<p>PAUSE:\n[PAUSE] will pause the clock while LED is ON</p>\n<p>MENU SETTINGS: There's 3 Modes for when Pause is disengaged:\nHOLD: Resumes Clock where it was paused.\nBEAT: Resumes Clock and advances to the next Beat\nBAR: Resumes Clock and Resets to the Beat 1</p>\n<p>MENU SETTINGS: There's 2 Modes for how Pause behaves:\nGATE: Pauses while Button is pressed or Gate In is On:\nTOGL: Toggles Pause State</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac403-clock/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "CLOCK SECTIONS\n\nRESET:\n[RESET] Button and Trigger In immediatelly resets clock\n\nMENU SETTINGS: There's 3 Reset Modes:\nCLOCK: Resets Clock.\nBOTH: Resets Clock & Phasing Clock\nPHASE: Resets Phasing Clock\n\nIncoming gates will be displayed in the small dot on the screen\n\nSWING DELAY:\nSwing [DELAY] delays one Beat [EVERY X BEATS]\n\n[SYNC] The delay can be set to 2 Modes:\nFREE (0-63): Divides 1 Beat by 64.\nSYNC (0-15): Divides 1 Beat by 16.\n\nTUPLETS:\n[TYPE] Triplets, Quintuplets, Septuplets, Ninelets\n[LENGTH] Lasting how many Beats (1 to 16)\n\n[TRIGGER] Will Start/Reset the Tuplet\n[MUTE] Mutes the Tuplet Output\n\nMENU SETTINGS: How [TRIGGER] and [MUTE] behaves\n\nSHOT: Plays 1 Tuplet then Stops\n[TRIGGER] Starts/Reset the Tuplet\n[MUTE] Gate ON Mutes Tuplet Output\n\nLOOP: Plays Tuplets in a Loop\n[TRIGGER] Reset the Tuplet\n[MUTE] Gate ON Mutes Tuplet Output\n\nTOHS: Plays 1 Tuplet then Stops\n[TRIGGER] Starts/Reset the Tuplet\n[MUTE] Gate OFF Mutes Tuplet Output\n\nPOOL: Plays Tuplets in a Loop\n[TRIGGER] Reset the Tuplet\n[MUTE] Gate OFF Mutes Tuplet Output\n\nIncoming gates will be displayed in the small dots on the screen",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CLOCK SECTIONS</p>\n<p>RESET:\n[RESET] Button and Trigger In immediatelly resets clock</p>\n<p>MENU SETTINGS: There's 3 Reset Modes:\nCLOCK: Resets Clock.\nBOTH: Resets Clock &#x26; Phasing Clock\nPHASE: Resets Phasing Clock</p>\n<p>Incoming gates will be displayed in the small dot on the screen</p>\n<p>SWING DELAY:\nSwing [DELAY] delays one Beat [EVERY X BEATS]</p>\n<p>[SYNC] The delay can be set to 2 Modes:\nFREE (0-63): Divides 1 Beat by 64.\nSYNC (0-15): Divides 1 Beat by 16.</p>\n<p>TUPLETS:\n[TYPE] Triplets, Quintuplets, Septuplets, Ninelets\n[LENGTH] Lasting how many Beats (1 to 16)</p>\n<p>[TRIGGER] Will Start/Reset the Tuplet\n[MUTE] Mutes the Tuplet Output</p>\n<p>MENU SETTINGS: How [TRIGGER] and [MUTE] behaves</p>\n<p>SHOT: Plays 1 Tuplet then Stops\n[TRIGGER] Starts/Reset the Tuplet\n[MUTE] Gate ON Mutes Tuplet Output</p>\n<p>LOOP: Plays Tuplets in a Loop\n[TRIGGER] Reset the Tuplet\n[MUTE] Gate ON Mutes Tuplet Output</p>\n<p>TOHS: Plays 1 Tuplet then Stops\n[TRIGGER] Starts/Reset the Tuplet\n[MUTE] Gate OFF Mutes Tuplet Output</p>\n<p>POOL: Plays Tuplets in a Loop\n[TRIGGER] Reset the Tuplet\n[MUTE] Gate OFF Mutes Tuplet Output</p>\n<p>Incoming gates will be displayed in the small dots on the screen</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac403-clock/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "CLOCK SECTIONS\n\nPHASING:\nPHASING generates a secondary clock.\n[PHASING] sets the OFFSET/TEMPO deviation\n\n[OFFSET/TEMPO] Sets the Clock Mode:\nOFFSET: Offset to the main clock (0/16 to 15/16) - same BPM\nTEMPO: BPM decrease/increase from main clock = -16 to +16 BPM\n\nDIVIDER:\n[DIVIDER] Sets the Clock Division\n[LIN/EXP] Sets the Mode:\nLIN: 3, 4, 5, 6, 7, 8, 9, 10\nEXP: 1, 2, 4, 8, 16, 32, 64, 128\n\nSHOW/MENU:\nPressing [SHOW] button sequentially shows the current settings\nBPM: 0.1 to 250.0\nTIME: 01:01 to 16:32\nSWING: 00:00 to 16:63\nTUPLETS: 03:01 to 09:16\nPHASING: -016 to 16\nDIVISION: 001 to 128\n\nSHOW/HIDE BEHAVIOUR:\nWhenever any change happens to any knob/cv input the display will show the respective section parameters for 3 seconds.\nAs this can get confusing when using multiple external CV sources, each section can be automatic display can be hidden. To hide a section simply press the [BPM] encoder while a section is showing and the display will show HIDE informing the user that the respective section is now hidden and will not be shown when changes to the controls are made.\nTo Show parameters again simply press [SHOW] button until the desired section is shown and press the [BPM] encoder, at each press the display will toggle between SHOW and HIDE",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CLOCK SECTIONS</p>\n<p>PHASING:\nPHASING generates a secondary clock.\n[PHASING] sets the OFFSET/TEMPO deviation</p>\n<p>[OFFSET/TEMPO] Sets the Clock Mode:\nOFFSET: Offset to the main clock (0/16 to 15/16) - same BPM\nTEMPO: BPM decrease/increase from main clock = -16 to +16 BPM</p>\n<p>DIVIDER:\n[DIVIDER] Sets the Clock Division\n[LIN/EXP] Sets the Mode:\nLIN: 3, 4, 5, 6, 7, 8, 9, 10\nEXP: 1, 2, 4, 8, 16, 32, 64, 128</p>\n<p>SHOW/MENU:\nPressing [SHOW] button sequentially shows the current settings\nBPM: 0.1 to 250.0\nTIME: 01:01 to 16:32\nSWING: 00:00 to 16:63\nTUPLETS: 03:01 to 09:16\nPHASING: -016 to 16\nDIVISION: 001 to 128</p>\n<p>SHOW/HIDE BEHAVIOUR:\nWhenever any change happens to any knob/cv input the display will show the respective section parameters for 3 seconds.\nAs this can get confusing when using multiple external CV sources, each section can be automatic display can be hidden. To hide a section simply press the [BPM] encoder while a section is showing and the display will show HIDE informing the user that the respective section is now hidden and will not be shown when changes to the controls are made.\nTo Show parameters again simply press [SHOW] button until the desired section is shown and press the [BPM] encoder, at each press the display will toggle between SHOW and HIDE</p>"
+    },
+    {
+      "pageNum": 8,
+      "image": "/addac403-clock/pages/page-008.png",
+      "title": "Page 8",
+      "sectionName": null,
+      "content": "MENU\n\nSHOW/MENU:\nTo Enter Menu press [MENU] button for 3 seconds\n\nWhile in MENU STATE [PAUSE] button LED will Blink\n\nTo Exit Menu press [MENU] Button one time\n\nHolding [BPM] encoder while in MENU STATE for 5 seconds Resets the module to \"Factory Settings\"\n\nWhile in MENU STATE all gold labelling will be active.\nAll other parameters are disabled.\n\nWhile in MENU STATE any time a parameter changes it will be shown in the display.\nIt is advised to unconnect any CV/TRIGGER while inside the Menu, the incoming CV will override the knobs and buttons pushes and possibly make undesired changes.\n\nMENU CHEAT SHEAT:\n\nBPM SETTINGS:\n[BPM] encoder PRESS: INSTANT / BEAT / BAR\n\nEXTERNAL SYNC SETTINGS:\n[TAP TEMPO] button: DIVIDE / MULTIPLY\n\nPAUSE/PLAY SETTINGS:\n[PAUSE] button: HOLD / BEAT / BAR\n[BEAT UNIT] knob: GATE / TOGGLE\n\nTUPLETS SETTINGS:\n[TRIGGER] button; SHOT / LOOP / TOHS / POOL\n\nALL TRIGGERS LENGTH:\n[LENGTH] knob: Length in Milliseconds\n\nRESET SETTINGS:\n[RESET] button: CLOCK / BOTH / PHASE",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>MENU</p>\n<p>SHOW/MENU:\nTo Enter Menu press [MENU] button for 3 seconds</p>\n<p>While in MENU STATE [PAUSE] button LED will Blink</p>\n<p>To Exit Menu press [MENU] Button one time</p>\n<p>Holding [BPM] encoder while in MENU STATE for 5 seconds Resets the module to \"Factory Settings\"</p>\n<p>While in MENU STATE all gold labelling will be active.\nAll other parameters are disabled.</p>\n<p>While in MENU STATE any time a parameter changes it will be shown in the display.\nIt is advised to unconnect any CV/TRIGGER while inside the Menu, the incoming CV will override the knobs and buttons pushes and possibly make undesired changes.</p>\n<p>MENU CHEAT SHEAT:</p>\n<p>BPM SETTINGS:\n[BPM] encoder PRESS: INSTANT / BEAT / BAR</p>\n<p>EXTERNAL SYNC SETTINGS:\n[TAP TEMPO] button: DIVIDE / MULTIPLY</p>\n<p>PAUSE/PLAY SETTINGS:\n[PAUSE] button: HOLD / BEAT / BAR\n[BEAT UNIT] knob: GATE / TOGGLE</p>\n<p>TUPLETS SETTINGS:\n[TRIGGER] button; SHOT / LOOP / TOHS / POOL</p>\n<p>ALL TRIGGERS LENGTH:\n[LENGTH] knob: Length in Milliseconds</p>\n<p>RESET SETTINGS:\n[RESET] button: CLOCK / BOTH / PHASE</p>"
+    },
+    {
+      "pageNum": 9,
+      "image": "/addac403-clock/pages/page-009.png",
+      "title": "Page 9",
+      "sectionName": null,
+      "content": "SAVE\n\nSAVE:\nThere's a single save state that will be recovered at startup.\nTo save the current state get inside the Menu State and press [SAVE] button once.\n\nThe display will then show:\n\"SAVE\"\n\nPress [SAVE] button once more.\n\nThe display will then show:\n\"SURE\"\n\nConfirm you wish to overwrite the memory state by pressing the [SAVE] button once again.\n\nThe display will then show:\n\"DONE\"\n\nYour new settings are now saved!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SAVE</p>\n<p>SAVE:\nThere's a single save state that will be recovered at startup.\nTo save the current state get inside the Menu State and press [SAVE] button once.</p>\n<p>The display will then show:\n\"SAVE\"</p>\n<p>Press [SAVE] button once more.</p>\n<p>The display will then show:\n\"SURE\"</p>\n<p>Confirm you wish to overwrite the memory state by pressing the [SAVE] button once again.</p>\n<p>The display will then show:\n\"DONE\"</p>\n<p>Your new settings are now saved!</p>"
+    },
+    {
+      "pageNum": 10,
+      "image": "/addac403-clock/pages/page-010.png",
+      "title": "Page 10",
+      "sectionName": null,
+      "content": "CONTROLS OVERALL DESCRIPTION\n\n- BARS CONTROL\n\n- PAUSE\n\n- BEATS CONTROL\n\n- TEMPO : BPM (ENCODER)\n\n- TAP TEMPO\n\n- SYNC: SOFT/HARD\n\n- RESET\n\n- DIVIDER CONTROL\n\n- DIVIDER: LINEAR/EXPONENTIAL\n\n- PHASING CONTROL\n\n- PHASING MODE: OFFSET/TEMPO\n\n- EVENS OUTPUT\n\n- ODDS OUTPUT\n\n- SWINGED OUTPUT\n\n- BEATS OUTPUT\n\n- BARS OUTPUT\n\n- DIVIDER OUTPUT\n\n- SHOW/MENU(HOLD)\n\n- SWING X CONTROL\n\n- DELAY CONTROL\n\n- DELAY MODE: FREE/SYNC\n\n- TUPLET TYPE\n\n- TUPLET TRIGGER\n\n- TUPLET LENGTH\n\n- TUPLET MUTE\n\n- ALL CV & TRIGGER INPUTS\n\n- TUPLETS OUTPUT\n\n- PHASING OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS OVERALL DESCRIPTION</p>\n<ul>\n<li>\n<p>BARS CONTROL</p>\n</li>\n<li>\n<p>PAUSE</p>\n</li>\n<li>\n<p>BEATS CONTROL</p>\n</li>\n<li>\n<p>TEMPO : BPM (ENCODER)</p>\n</li>\n<li>\n<p>TAP TEMPO</p>\n</li>\n<li>\n<p>SYNC: SOFT/HARD</p>\n</li>\n<li>\n<p>RESET</p>\n</li>\n<li>\n<p>DIVIDER CONTROL</p>\n</li>\n<li>\n<p>DIVIDER: LINEAR/EXPONENTIAL</p>\n</li>\n<li>\n<p>PHASING CONTROL</p>\n</li>\n<li>\n<p>PHASING MODE: OFFSET/TEMPO</p>\n</li>\n<li>\n<p>EVENS OUTPUT</p>\n</li>\n<li>\n<p>ODDS OUTPUT</p>\n</li>\n<li>\n<p>SWINGED OUTPUT</p>\n</li>\n<li>\n<p>BEATS OUTPUT</p>\n</li>\n<li>\n<p>BARS OUTPUT</p>\n</li>\n<li>\n<p>DIVIDER OUTPUT</p>\n</li>\n<li>\n<p>SHOW/MENU(HOLD)</p>\n</li>\n<li>\n<p>SWING X CONTROL</p>\n</li>\n<li>\n<p>DELAY CONTROL</p>\n</li>\n<li>\n<p>DELAY MODE: FREE/SYNC</p>\n</li>\n<li>\n<p>TUPLET TYPE</p>\n</li>\n<li>\n<p>TUPLET TRIGGER</p>\n</li>\n<li>\n<p>TUPLET LENGTH</p>\n</li>\n<li>\n<p>TUPLET MUTE</p>\n</li>\n<li>\n<p>ALL CV &#x26; TRIGGER INPUTS</p>\n</li>\n<li>\n<p>TUPLETS OUTPUT</p>\n</li>\n<li>\n<p>PHASING OUTPUT</p>\n</li>\n</ul>"
+    },
+    {
+      "pageNum": 11,
+      "image": "/addac403-clock/pages/page-011.png",
+      "title": "Page 11",
+      "sectionName": null,
+      "content": "FIRMWARE UPDATE\n\nWhile powering up the module will show: HELLO\nfollowed by the firmware version installed, in this case C9:\n\nIf no version is shown then the firmware is below C8 and an update is advised.\n\nUpdate Process;\n\n1. Download this App:\nhttps://www.pjrc.com/teensy/loader.html\n\n2. Next download and unpack the Firmware file:\nhttp://media.addacsystem.com/firmwares/ADDAC403_Firmware.zip\n\n3. Open the App, go to: File>Open HEX File and choose the .hex file downloaded.\n\n4. Remove your module from the frame but keep it connected to your busboard and keep power ON.\n\n5. Find the micro usb connector located at the bottom of the module and plug a usb cable to your computer.\n\n6. Then look for a small white push button on the small board where the USB is connected to, use some plastic tool (metal may short some pins when reaching in) to reach in and press the button once.\n\n7. On your computer hit upload on the teensy loader app, wait for it to complete and you're all done.\n\nMicro USB on the bottom",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>FIRMWARE UPDATE</p>\n<p>While powering up the module will show: HELLO\nfollowed by the firmware version installed, in this case C9:</p>\n<p>If no version is shown then the firmware is below C8 and an update is advised.</p>\n<p>Update Process;</p>\n<ol>\n<li>\n<p>Download this App:\n<a href=\"https://www.pjrc.com/teensy/loader.html\">https://www.pjrc.com/teensy/loader.html</a></p>\n</li>\n<li>\n<p>Next download and unpack the Firmware file:\n<a href=\"http://media.addacsystem.com/firmwares/ADDAC403_Firmware.zip\">http://media.addacsystem.com/firmwares/ADDAC403_Firmware.zip</a></p>\n</li>\n<li>\n<p>Open the App, go to: File>Open HEX File and choose the .hex file downloaded.</p>\n</li>\n<li>\n<p>Remove your module from the frame but keep it connected to your busboard and keep power ON.</p>\n</li>\n<li>\n<p>Find the micro usb connector located at the bottom of the module and plug a usb cable to your computer.</p>\n</li>\n<li>\n<p>Then look for a small white push button on the small board where the USB is connected to, use some plastic tool (metal may short some pins when reaching in) to reach in and press the button once.</p>\n</li>\n<li>\n<p>On your computer hit upload on the teensy loader app, wait for it to complete and you're all done.</p>\n</li>\n</ol>\n<p>Micro USB on the bottom</p>"
+    },
+    {
+      "pageNum": 12,
+      "image": "/addac403-clock/pages/page-012.png",
+      "title": "Page 12",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>"
+    },
+    {
+      "pageNum": 13,
+      "image": "/addac403-clock/pages/page-013.png",
+      "title": "Page 13",
+      "sectionName": null,
+      "content": "",
+      "hasContent": false,
+      "tags": [],
+      "contentHtml": ""
+    }
+  ]
+}

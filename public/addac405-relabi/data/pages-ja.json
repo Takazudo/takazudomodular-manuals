@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T01:09:14.818Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac405-relabi/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "紹介\n\nADDAC405 VC RELABI GENERATOR\n\nユーザーズガイド . REV01\n\n2020年10月\n\nADDAC System\nInstruments for Sonic Expression\n2009年創業\n\nポルトガルより愛を込めて!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>紹介</p>\n<p>ADDAC405 VC RELABI GENERATOR</p>\n<p>ユーザーズガイド . REV01</p>\n<p>2020年10月</p>\n<p>ADDAC System\nInstruments for Sonic Expression\n2009年創業</p>\n<p>ポルトガルより愛を込めて!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac405-relabi/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ようこそ:\nADDAC405 VC RELABI GENERATOR ユーザーズガイド\n\n概要\n\n2009年、John Berndtはエッセイ「“Relabi”: Patterns of Self-Erasing Pulse」の中でRelabiという用語を作り、定義しました。以下は彼自身の言葉です。「Relabi(定義):明らかに協調した複数の出来事が、周期的であるように見えながら同時に均一なパターンとして認識されることを保留し、確定したパルス感を妨げる体験。したがってRelabiは、パルスがあるようにも、ないようにも等しく感じられます。それは体験上のゲシュタルトであり、部分の総和を超えた体験の質です(新しい種類のものではありますが、体験の中で持続的な統一体を形成します)。」\n\n彼はさらに次のような問いを投げかけています。「なぜこのRelabi体験を望む人がいるのでしょうか? 音楽形式の刺激的な部分の多くは、パルスへの期待を生み出すことと、それを裏切ることの相互作用にあると私は考えています。」\n\nこのアイデアに触発されて、私たちはこのモジュールを開発しました。本機はgate/triggerジェネレーターであると同時にCVジェネレーターでもあり、イベントのトリガーにも、複雑なモジュレーションソースとしても自由に使用できます。\n\n内部では4つのSine LFOが生成され、それぞれにgain、frequency、mute(off)のコントロールがあります。これら4つのLFOはミックスされ、Berndtが「Relabi Wave」と名付けたものを生成します。この「wave」は複雑なバイポーラーCVソースとなります。この±5vのバイポーラー「wave」は2つの専用LEDでモニターでき、専用のOutputからも出力されます。\n\nLFOのセカンダリー機能:\nすべてのセカンダリー機能は、スイッチを上の位置(FREQ.)から中央の位置(OFF)へすばやく切り替え、再び上の位置に戻すことで変更できます。この変更を確認できるよう、左側の機能ではTrigger ButtonのLEDが1回、右側の機能では2回点滅します(INT/EXT & FREE/LOCK1)。\n\nLFO1 INT/EXT:\n\n- 左側の機能INTでは、LFOが内部(INTernal)LFOとして動作します。この場合、CV入力はスイッチの位置に応じてFrequencyまたはGainを変化させます。\n\n- 右側の機能EXTでは、CV入力がLFOミックスへの直接のCV入力となります。このCV入力は残りのアクティブなLFOとミックスされ、「Relabi Wave」を作り出します。この設定ではGainスイッチの位置は効果を持ちません。CVはすでに専用のattenuverterで減衰できるためです。\n\nLFO2, 3 & 4 FREE/LOCK1:\n\n- 左側の機能FREEでは、各LFOがLFO1から独立して動作します。\n\n- 右側の機能LOCK1では、各LFOがLFO1の周波数にロックされます。この場合、Frequencyの設定はLFO1の分周/逓倍として機能します(1/16, 1/8, 1/4, 1/3, 1/2, 1/1.5, 1/1.33333, 1*1.25, 1*1.333333f, 1*1.5, 1*1.75, 1*2, 1*3, 1*4, 1*5, 1*6, 1*7, 1*8)。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ようこそ:\nADDAC405 VC RELABI GENERATOR ユーザーズガイド</p>\n<p>概要</p>\n<p>2009年、John Berndtはエッセイ「“Relabi”: Patterns of Self-Erasing Pulse」の中でRelabiという用語を作り、定義しました。以下は彼自身の言葉です。「Relabi(定義):明らかに協調した複数の出来事が、周期的であるように見えながら同時に均一なパターンとして認識されることを保留し、確定したパルス感を妨げる体験。したがってRelabiは、パルスがあるようにも、ないようにも等しく感じられます。それは体験上のゲシュタルトであり、部分の総和を超えた体験の質です(新しい種類のものではありますが、体験の中で持続的な統一体を形成します)。」</p>\n<p>彼はさらに次のような問いを投げかけています。「なぜこのRelabi体験を望む人がいるのでしょうか? 音楽形式の刺激的な部分の多くは、パルスへの期待を生み出すことと、それを裏切ることの相互作用にあると私は考えています。」</p>\n<p>このアイデアに触発されて、私たちはこのモジュールを開発しました。本機はgate/triggerジェネレーターであると同時にCVジェネレーターでもあり、イベントのトリガーにも、複雑なモジュレーションソースとしても自由に使用できます。</p>\n<p>内部では4つのSine LFOが生成され、それぞれにgain、frequency、mute(off)のコントロールがあります。これら4つのLFOはミックスされ、Berndtが「Relabi Wave」と名付けたものを生成します。この「wave」は複雑なバイポーラーCVソースとなります。この±5vのバイポーラー「wave」は2つの専用LEDでモニターでき、専用のOutputからも出力されます。</p>\n<p>LFOのセカンダリー機能:\nすべてのセカンダリー機能は、スイッチを上の位置(FREQ.)から中央の位置(OFF)へすばやく切り替え、再び上の位置に戻すことで変更できます。この変更を確認できるよう、左側の機能ではTrigger ButtonのLEDが1回、右側の機能では2回点滅します(INT/EXT &#x26; FREE/LOCK1)。</p>\n<p>LFO1 INT/EXT:</p>\n<ul>\n<li>\n<p>左側の機能INTでは、LFOが内部(INTernal)LFOとして動作します。この場合、CV入力はスイッチの位置に応じてFrequencyまたはGainを変化させます。</p>\n</li>\n<li>\n<p>右側の機能EXTでは、CV入力がLFOミックスへの直接のCV入力となります。このCV入力は残りのアクティブなLFOとミックスされ、「Relabi Wave」を作り出します。この設定ではGainスイッチの位置は効果を持ちません。CVはすでに専用のattenuverterで減衰できるためです。</p>\n</li>\n</ul>\n<p>LFO2, 3 &#x26; 4 FREE/LOCK1:</p>\n<ul>\n<li>\n<p>左側の機能FREEでは、各LFOがLFO1から独立して動作します。</p>\n</li>\n<li>\n<p>右側の機能LOCK1では、各LFOがLFO1の周波数にロックされます。この場合、Frequencyの設定はLFO1の分周/逓倍として機能します(1/16, 1/8, 1/4, 1/3, 1/2, 1/1.5, 1/1.33333, 1<em>1.25, 1</em>1.333333f, 1<em>1.5, 1</em>1.75, 1<em>2, 1</em>3, 1<em>4, 1</em>5, 1<em>6, 1</em>7, 1*8)。</p>\n</li>\n</ul>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac405-relabi/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "概要\n\nRelabi Waveは次に、TopおよびBottom Thresholdコントロールで設定される2つのスレッショルドポイントと比較されます。\nRelabi Waveがこれらのスレッショルドのいずれかを横切るたびに、対応するOutputが次のようにオンになります。\nOutput 1:Relabi WaveがTop Thresholdより高くなったとき\nOutput 2:Relabi WaveがTop Thresholdより低くなったとき\nOutput 3:Relabi WaveがBottom Thresholdより高くなったとき\nOutput 4:Relabi WaveがBottom Thresholdより低くなったとき\n\nこれら4つのOutputは可変長のGate出力で、長さはGate Lengthコントロールで設定します。\n\nTop ThresholdのLEDは、Relabi Waveがスレッショルド設定より高いときに点灯します。\nBottom ThresholdのLEDは、Relabi Waveがスレッショルド設定より低いときに点灯します。\n\n4つのOutputはTriggerにも変換され、ALL OUTSジャックにミックスダウンされます。\n\nMEMORY(メモリー)\nすべてのLFO設定はメモリーに保存され、起動時に復元されます。\n\nPLAY MODES(プレイモード)\nPAUSE:PAUSEモードでは、Trigger ButtonとTrigger Inputでジェネレーターが一時停止し、ボタンのLEDが点灯します。\n\nRESET:TRIGGER Buttonを押すたび、またはTrigger Inputを受けるたびに、すべてのLFOがリセットされて同期します。これにより、繰り返し可能なパターンを生成できます。\n\nADVANCE:TRIGGER Buttonを押すたび、またはTrigger Inputを受けるたびに、ジェネレーターは自身のタイミングで動作を開始し、次の交差ポイントに達すると一時停止します。ALL OUTSを使用すると、非常に独特なトリガーディレイが得られます。\n\n本モジュールはフルDIYキットとしても提供される予定です。\n\n技術仕様:\n10HP\n奥行き4cm\n100mA +12V\n40mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>概要</p>\n<p>Relabi Waveは次に、TopおよびBottom Thresholdコントロールで設定される2つのスレッショルドポイントと比較されます。\nRelabi Waveがこれらのスレッショルドのいずれかを横切るたびに、対応するOutputが次のようにオンになります。\nOutput 1:Relabi WaveがTop Thresholdより高くなったとき\nOutput 2:Relabi WaveがTop Thresholdより低くなったとき\nOutput 3:Relabi WaveがBottom Thresholdより高くなったとき\nOutput 4:Relabi WaveがBottom Thresholdより低くなったとき</p>\n<p>これら4つのOutputは可変長のGate出力で、長さはGate Lengthコントロールで設定します。</p>\n<p>Top ThresholdのLEDは、Relabi Waveがスレッショルド設定より高いときに点灯します。\nBottom ThresholdのLEDは、Relabi Waveがスレッショルド設定より低いときに点灯します。</p>\n<p>4つのOutputはTriggerにも変換され、ALL OUTSジャックにミックスダウンされます。</p>\n<p>MEMORY(メモリー)\nすべてのLFO設定はメモリーに保存され、起動時に復元されます。</p>\n<p>PLAY MODES(プレイモード)\nPAUSE:PAUSEモードでは、Trigger ButtonとTrigger Inputでジェネレーターが一時停止し、ボタンのLEDが点灯します。</p>\n<p>RESET:TRIGGER Buttonを押すたび、またはTrigger Inputを受けるたびに、すべてのLFOがリセットされて同期します。これにより、繰り返し可能なパターンを生成できます。</p>\n<p>ADVANCE:TRIGGER Buttonを押すたび、またはTrigger Inputを受けるたびに、ジェネレーターは自身のタイミングで動作を開始し、次の交差ポイントに達すると一時停止します。ALL OUTSを使用すると、非常に独特なトリガーディレイが得られます。</p>\n<p>本モジュールはフルDIYキットとしても提供される予定です。</p>\n<p>技術仕様:\n10HP\n奥行き4cm\n100mA +12V\n40mA -12V</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac405-relabi/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ADDAC405 VC RELABI GENERATOR ロジック真理値表\n\n単一Sine LFOによる「Relabi Wave」\n\n+5v / TOP THRESHOLD / 0v / BOTTOM THRESHOLD / -5v\n\nTOP LED / OUT 1 / OUT 2 / OUT 3 / OUT 4 / BOTTOM LED / ALL OUTS\n\nゲートの長さはGATE LENGTHコントロールによって決まります\n\nトリガー幅は1Ms固定\n\n単一Sine LFOによる「Relabi Wave」- BOTTOM THRESHOLDがTOP THRESHOLDより上にある場合\n\n+5v / BOTTOM THRESHOLD / 0v / TOP THRESHOLD / -5v\n\nTOP LED / OUT 1 / OUT 2 / OUT 3 / OUT 4 / BOTTOM LED / ALL OUTS\n\nゲートの長さはGATE LENGTHコントロールによって決まります\n\nトリガー幅は1Ms固定",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC405 VC RELABI GENERATOR ロジック真理値表</p>\n<p>単一Sine LFOによる「Relabi Wave」</p>\n<p>+5v / TOP THRESHOLD / 0v / BOTTOM THRESHOLD / -5v</p>\n<p>TOP LED / OUT 1 / OUT 2 / OUT 3 / OUT 4 / BOTTOM LED / ALL OUTS</p>\n<p>ゲートの長さはGATE LENGTHコントロールによって決まります</p>\n<p>トリガー幅は1Ms固定</p>\n<p>単一Sine LFOによる「Relabi Wave」- BOTTOM THRESHOLDがTOP THRESHOLDより上にある場合</p>\n<p>+5v / BOTTOM THRESHOLD / 0v / TOP THRESHOLD / -5v</p>\n<p>TOP LED / OUT 1 / OUT 2 / OUT 3 / OUT 4 / BOTTOM LED / ALL OUTS</p>\n<p>ゲートの長さはGATE LENGTHコントロールによって決まります</p>\n<p>トリガー幅は1Ms固定</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac405-relabi/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "コントロールの説明\n\n- PLAY MODE SELECTION:PAUSE/RESET/ADVANCE(プレイモード選択)\n\n- MANUAL TRIGGER(マニュアルトリガー)\n\n- TOP THRESHOLD CONTROL(トップスレッショルドのコントロール)\n\n- TOP THRESHOLD STATE MONITOR LED(トップスレッショルドの状態モニターLED)\n\n- RELABI WAVE MONITOR LEDS(Relabi Waveモニター LED)\n\n- BOTTOM THRESHOLD STATE MONITOR LED(ボトムスレッショルドの状態モニターLED)\n\n- BOTTOM THRESHOLD CONTROL(ボトムスレッショルドのコントロール)\n\n- GATE LENGTH CONTROL & ATTENUVERTER(ゲート長のコントロールとattenuverter)\n\n- TOP & BOTTOM THRESHOLD ATTENUVERTERS & CV Inputs(トップ/ボトムスレッショルドのattenuverterとCV入力)\n\n- GATE LENGTH CV INPUT(ゲート長のCV入力)\n\n- TRIGGER INPUT(トリガー入力)\n\n- LFO 1 CONTROLS(LFO 1のコントロール)\n\n- LFO 2 CONTROLS(LFO 2のコントロール)\n\n- LFO 3 CONTROLS(LFO 3のコントロール)\n\n- LFO 4 CONTROLS(LFO 4のコントロール)\n\n- LFO 1 & 2 ATTENUVERTERS & CV Inputs(LFO 1 & 2のattenuverterとCV入力)\n\n- ALL TRIGGER OUTPUTS(全トリガー出力)\n\n- ±5V RELABI WAVE CV OUTPUT(±5VのRelabi Wave CV出力)\n\n- TOP THRESHOLD OUTPUT 1 & 2(トップスレッショルドのOUTPUT 1 & 2)\n\n- BOTTOM THRESHOLD OUTPUT 3 & 4(ボトムスレッショルドのOUTPUT 3 & 4)",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>コントロールの説明</p>\n<ul>\n<li>\n<p>PLAY MODE SELECTION:PAUSE/RESET/ADVANCE(プレイモード選択)</p>\n</li>\n<li>\n<p>MANUAL TRIGGER(マニュアルトリガー)</p>\n</li>\n<li>\n<p>TOP THRESHOLD CONTROL(トップスレッショルドのコントロール)</p>\n</li>\n<li>\n<p>TOP THRESHOLD STATE MONITOR LED(トップスレッショルドの状態モニターLED)</p>\n</li>\n<li>\n<p>RELABI WAVE MONITOR LEDS(Relabi Waveモニター LED)</p>\n</li>\n<li>\n<p>BOTTOM THRESHOLD STATE MONITOR LED(ボトムスレッショルドの状態モニターLED)</p>\n</li>\n<li>\n<p>BOTTOM THRESHOLD CONTROL(ボトムスレッショルドのコントロール)</p>\n</li>\n<li>\n<p>GATE LENGTH CONTROL &#x26; ATTENUVERTER(ゲート長のコントロールとattenuverter)</p>\n</li>\n<li>\n<p>TOP &#x26; BOTTOM THRESHOLD ATTENUVERTERS &#x26; CV Inputs(トップ/ボトムスレッショルドのattenuverterとCV入力)</p>\n</li>\n<li>\n<p>GATE LENGTH CV INPUT(ゲート長のCV入力)</p>\n</li>\n<li>\n<p>TRIGGER INPUT(トリガー入力)</p>\n</li>\n<li>\n<p>LFO 1 CONTROLS(LFO 1のコントロール)</p>\n</li>\n<li>\n<p>LFO 2 CONTROLS(LFO 2のコントロール)</p>\n</li>\n<li>\n<p>LFO 3 CONTROLS(LFO 3のコントロール)</p>\n</li>\n<li>\n<p>LFO 4 CONTROLS(LFO 4のコントロール)</p>\n</li>\n<li>\n<p>LFO 1 &#x26; 2 ATTENUVERTERS &#x26; CV Inputs(LFO 1 &#x26; 2のattenuverterとCV入力)</p>\n</li>\n<li>\n<p>ALL TRIGGER OUTPUTS(全トリガー出力)</p>\n</li>\n<li>\n<p>±5V RELABI WAVE CV OUTPUT(±5VのRelabi Wave CV出力)</p>\n</li>\n<li>\n<p>TOP THRESHOLD OUTPUT 1 &#x26; 2(トップスレッショルドのOUTPUT 1 &#x26; 2)</p>\n</li>\n<li>\n<p>BOTTOM THRESHOLD OUTPUT 3 &#x26; 4(ボトムスレッショルドのOUTPUT 3 &#x26; 4)</p>\n</li>\n</ul>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac405-relabi/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "ADDAC405 VC RELABI GENERATOR シグナルフロー図\n\nGATE LENGTH\nCV INPUT → ATTENUVERTER\n\nTOP COMPARATOR THRESHOLD\nCV INPUT → ATTENUVERTER\n\nFREQUENCY / OFF / GAIN\nLFO 1 CONTROL\nCV INPUT → ATTENUVERTER\n→ LFO 1(内部LFOの代わりに外部ソースを受け付けることができます)\n\nFREQUENCY / OFF / GAIN\nLFO 2 CONTROL\nCV INPUT → ATTENUVERTER\n→ LFO 2(LFO 1の分周または逓倍にすることもできます)\n\nFREQUENCY / OFF / GAIN\nLFO 3 CONTROL\n→ LFO 3(LFO 1の分周または逓倍にすることもできます)\n\nFREQUENCY / OFF / GAIN\nLFO 4 CONTROL\n→ LFO 4(LFO 1の分周または逓倍にすることもできます)\n\nPLAY MODE:PAUSE/RESET/ADVANCE\n\nTRIGGER/GATE:PAUSE/RESET/ADVANCE\n\nTRIGGER/GATE INPUT:PAUSE/RESET/ADVANCE\n\nLFOS MIX「RELABI WAVE」(LFOのミックス)\n\nTOP COMPARATOR\n→ TOP COMPARATOR MONITOR LED(スレッショルドを上回っている間点灯)\n→ OUTPUT 1 TRIGGER/GATE(上昇方向にスレッショルドを横切ったとき)\n→ OUTPUT 2 TRIGGER/GATE(下降方向にスレッショルドを横切ったとき)\n\nALL OUTS(4つの出力すべてをトリガーに変換してミックス)\n\nBOTTOM COMPARATOR\n→ OUTPUT 3 TRIGGER/GATE:(下降方向にスレッショルドを横切ったとき)\n→ OUTPUT 4 TRIGGER/GATE:(上昇方向にスレッショルドを横切ったとき)\n→ BOTTOM COMPARATOR MONITOR LED(スレッショルドを下回っている間点灯)\n\nRELABI WAVE CV OUTPUT\n\nRELABI WAVE MONITOR LEDS\n\nBOTTOM COMPARATOR THRESHOLD\nCV INPUT → ATTENUVERTER",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC405 VC RELABI GENERATOR シグナルフロー図</p>\n<p>GATE LENGTH\nCV INPUT → ATTENUVERTER</p>\n<p>TOP COMPARATOR THRESHOLD\nCV INPUT → ATTENUVERTER</p>\n<p>FREQUENCY / OFF / GAIN\nLFO 1 CONTROL\nCV INPUT → ATTENUVERTER\n→ LFO 1(内部LFOの代わりに外部ソースを受け付けることができます)</p>\n<p>FREQUENCY / OFF / GAIN\nLFO 2 CONTROL\nCV INPUT → ATTENUVERTER\n→ LFO 2(LFO 1の分周または逓倍にすることもできます)</p>\n<p>FREQUENCY / OFF / GAIN\nLFO 3 CONTROL\n→ LFO 3(LFO 1の分周または逓倍にすることもできます)</p>\n<p>FREQUENCY / OFF / GAIN\nLFO 4 CONTROL\n→ LFO 4(LFO 1の分周または逓倍にすることもできます)</p>\n<p>PLAY MODE:PAUSE/RESET/ADVANCE</p>\n<p>TRIGGER/GATE:PAUSE/RESET/ADVANCE</p>\n<p>TRIGGER/GATE INPUT:PAUSE/RESET/ADVANCE</p>\n<p>LFOS MIX「RELABI WAVE」(LFOのミックス)</p>\n<p>TOP COMPARATOR\n→ TOP COMPARATOR MONITOR LED(スレッショルドを上回っている間点灯)\n→ OUTPUT 1 TRIGGER/GATE(上昇方向にスレッショルドを横切ったとき)\n→ OUTPUT 2 TRIGGER/GATE(下降方向にスレッショルドを横切ったとき)</p>\n<p>ALL OUTS(4つの出力すべてをトリガーに変換してミックス)</p>\n<p>BOTTOM COMPARATOR\n→ OUTPUT 3 TRIGGER/GATE:(下降方向にスレッショルドを横切ったとき)\n→ OUTPUT 4 TRIGGER/GATE:(上昇方向にスレッショルドを横切ったとき)\n→ BOTTOM COMPARATOR MONITOR LED(スレッショルドを下回っている間点灯)</p>\n<p>RELABI WAVE CV OUTPUT</p>\n<p>RELABI WAVE MONITOR LEDS</p>\n<p>BOTTOM COMPARATOR THRESHOLD\nCV INPUT → ATTENUVERTER</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac405-relabi/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "ご意見、ご感想、問題などがありましたら、以下までご連絡ください:\naddac@addacsystem.com",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、問題などがありましたら、以下までご連絡ください:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T01:09:18.904Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac507-bezier/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC507\nRANDOM BÉZIER WAVES\nUSER'S GUIDE . REV01\nMarch.2024\n\nA collaboration with:\nMONOTRAIL\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC507\nRANDOM BÉZIER WAVES\nUSER'S GUIDE . REV01\nMarch.2024</p>\n<p>A collaboration with:\nMONOTRAIL</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac507-bezier/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to:\nADDAC507\nRANDOM BÉZIER WAVES USER'S GUIDE\n\nWELCOME\n\nThis module started with an idea from Rijnder Kamerbeek aka Monotrail, a straightforward random generator with interpolation between random points making it something like a complex, ever evolving, LFO\n\nThe concept is simple. It contains two identical smooth random voltage generators. Each has a frequency, level, offset and curve control. The frequency control sets a steady pace with which bipolar random voltages are generated. The level control works like an attenuator/VCA on the output, reaching from max output to closed. The offset allows shifting the whole wave up and down on the voltage range. Curve determines the shape of the interpolation.The bipolar activity on the main outputs as well as gate outputs are visualised with LEDs.\n\nBoth Frequency and Level controls have a CV input with attenuator. When there is nothing patched into the CV inputs, these are internally connected to the main output of the other channel. This normalization makes it very easy to add randomization to the frequency or level for more depth, or of course, add cross-modulation for chaotic voltages.\n\nThe output VCAs are usefull to dial in subtle and time-based modulation without the need for external VCAs. For example, to modulate the amount over time with an envelope, or use the other generator with slower speeds to add random changes to the level of a random voltage.\n\nBoth generators also have two other outputs. One is an exact inversion of the main output, so it responds to the level and CV input. This is great for stereo or inversed effect patches. The other is a simple pulse output, here there are two different behaviours, channel A outputs a pulse at every random generation, channel B acts like a comparator. Whenever the main is positive this comparator output is a high gate. And whenever the main output is negative or close to 0, there is no gate output. Great for random triggers or firing other events like envelopes.\n\nA couple other outputs are also available and are obtained by averaging both channel main outputs. The first output is the average while the second is an inverted average.\n\nCHANNEL A\nCHANNEL B\n\nTech Specs:\n10HP\n4.5cm deep\n70mA +12V\n40mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to:\nADDAC507\nRANDOM BÉZIER WAVES USER'S GUIDE</p>\n<p>WELCOME</p>\n<p>This module started with an idea from Rijnder Kamerbeek aka Monotrail, a straightforward random generator with interpolation between random points making it something like a complex, ever evolving, LFO</p>\n<p>The concept is simple. It contains two identical smooth random voltage generators. Each has a frequency, level, offset and curve control. The frequency control sets a steady pace with which bipolar random voltages are generated. The level control works like an attenuator/VCA on the output, reaching from max output to closed. The offset allows shifting the whole wave up and down on the voltage range. Curve determines the shape of the interpolation.The bipolar activity on the main outputs as well as gate outputs are visualised with LEDs.</p>\n<p>Both Frequency and Level controls have a CV input with attenuator. When there is nothing patched into the CV inputs, these are internally connected to the main output of the other channel. This normalization makes it very easy to add randomization to the frequency or level for more depth, or of course, add cross-modulation for chaotic voltages.</p>\n<p>The output VCAs are usefull to dial in subtle and time-based modulation without the need for external VCAs. For example, to modulate the amount over time with an envelope, or use the other generator with slower speeds to add random changes to the level of a random voltage.</p>\n<p>Both generators also have two other outputs. One is an exact inversion of the main output, so it responds to the level and CV input. This is great for stereo or inversed effect patches. The other is a simple pulse output, here there are two different behaviours, channel A outputs a pulse at every random generation, channel B acts like a comparator. Whenever the main is positive this comparator output is a high gate. And whenever the main output is negative or close to 0, there is no gate output. Great for random triggers or firing other events like envelopes.</p>\n<p>A couple other outputs are also available and are obtained by averaging both channel main outputs. The first output is the average while the second is an inverted average.</p>\n<p>CHANNEL A\nCHANNEL B</p>\n<p>Tech Specs:\n10HP\n4.5cm deep\n70mA +12V\n40mA -12V</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac507-bezier/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION\n\n[FREQUENCY] sets the cycle/interval time between random steps, At every cycle a new random voltage is generated. It will then interpolate from the current value to the newly generated value during the cycle time.\n\nFREQUENCY CYCLE, INTERPOLATION, CURRENT VALUE, NEXT VALUE, WAVE OUTPUT, +5v / 0v / -5v\n\n[LEVEL] sets the voltage output range, with a maximum range of ±5V\n\n[LIMIT/FOLD/THRU] sets what happens when the voltage hits the maximum range:\nLIMIT: limits the value to the maximum ±5v\nFOLD: folds the voltage like a standard wavefolder. In this setting the output voltage range is multiplied by 2 to allow more folds to happen.\nTHRU: voltage gets inverted and appears at the other polarity.\n\nLIMIT, FOLD, THRU, +5v / 0v / -5v\n\n[OFFSET] moves the whole voltage output up or down with a maximum range of ±5V\n\n[CURVE] sets the interpolation Bézier control points from exponential to linear to logarithmic.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION</p>\n<p>[FREQUENCY] sets the cycle/interval time between random steps, At every cycle a new random voltage is generated. It will then interpolate from the current value to the newly generated value during the cycle time.</p>\n<p>FREQUENCY CYCLE, INTERPOLATION, CURRENT VALUE, NEXT VALUE, WAVE OUTPUT, +5v / 0v / -5v</p>\n<p>[LEVEL] sets the voltage output range, with a maximum range of ±5V</p>\n<p>[LIMIT/FOLD/THRU] sets what happens when the voltage hits the maximum range:\nLIMIT: limits the value to the maximum ±5v\nFOLD: folds the voltage like a standard wavefolder. In this setting the output voltage range is multiplied by 2 to allow more folds to happen.\nTHRU: voltage gets inverted and appears at the other polarity.</p>\n<p>LIMIT, FOLD, THRU, +5v / 0v / -5v</p>\n<p>[OFFSET] moves the whole voltage output up or down with a maximum range of ±5V</p>\n<p>[CURVE] sets the interpolation Bézier control points from exponential to linear to logarithmic.</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac507-bezier/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "OUTPUTS DESCRIPTION\n\n[AB AVERAGE] & [INVERTED AVERAGE] the average and inverted average of channel A & B: (A+B)/2\n\nCHANNEL A, CHANNEL B, AVERAGE / AVERAGE, INVERTED AVERAGE\n\n[WAVE] The ”wave” CV output\n\n[INVERTED WAVE] The ”wave” inverted CV output\n\nLEDS MONITOR\nThe leds on top monitor each channel voltage and gate outputs\n\n+ / − / G",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OUTPUTS DESCRIPTION</p>\n<p>[AB AVERAGE] &#x26; [INVERTED AVERAGE] the average and inverted average of channel A &#x26; B: (A+B)/2</p>\n<p>CHANNEL A, CHANNEL B, AVERAGE / AVERAGE, INVERTED AVERAGE</p>\n<p>[WAVE] The ”wave” CV output</p>\n<p>[INVERTED WAVE] The ”wave” inverted CV output</p>\n<p>LEDS MONITOR\nThe leds on top monitor each channel voltage and gate outputs</p>\n<ul>\n<li>/ − / G</li>\n</ul>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac507-bezier/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "GATE OUTPUT\n\nThere are two [GATE] output behaviour depending on the channel.\n\nCHANNEL A - CLOCK OUTPUT\nThe Gate output will be output a 15ms trigger at every new cycle.\n\nCHANNEL B - COMPARATOR OUTPUT\nThe Gate output will be ON when the voltage output is above it’s mid range position. As an example, if no offset is applied the gate will be ON while on the positive side and OFF when on the negative side\n\nVOLTAGE, GATE A — CHANNEL A: CLOCKED, GATE B — CHANNEL B: COMPARATOR, +5v / 0v / -5v",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>GATE OUTPUT</p>\n<p>There are two [GATE] output behaviour depending on the channel.</p>\n<p>CHANNEL A - CLOCK OUTPUT\nThe Gate output will be output a 15ms trigger at every new cycle.</p>\n<p>CHANNEL B - COMPARATOR OUTPUT\nThe Gate output will be ON when the voltage output is above it’s mid range position. As an example, if no offset is applied the gate will be ON while on the positive side and OFF when on the negative side</p>\n<p>VOLTAGE, GATE A — CHANNEL A: CLOCKED, GATE B — CHANNEL B: COMPARATOR, +5v / 0v / -5v</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac507-bezier/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "BÉZIER INTERPOLATION\n\nAs described in wikipedia “Bézier curves are widely used in computer graphics to model smooth curves. As the curve is completely contained in the convex hull of its control points, the points can be graphically displayed and used to manipulate the curve intuitively”\n\nHere we take advantage of these control points to interpolate between the 2 random points, we approach the control points in a very controlled manner: they move vertically when the control knob turned counter clockwise (up to half the diference of the 2 random points) and move horizontally when turned clockwise (up to half of the cycle period). At noon the interpolation is linear.\nThe graphics on the right show examples of these principles with control points in red.\n\nCURVE INTERPOLATION\n\nShown below are three examples of the curve shapes over time, these are 3 particular cases with control knob positioned at: fully counter clockwise, noon and fully clockwise.\nAlso shown the inverted wave output.\n\nREGULAR OUTPUT / INVERTED OUTPUT\nCURVE — CURVE KNOB: COUNTER CLOCKWISE (VOLTAGE, GATES: CHANNEL A: CLOCKED GATE, CHANNEL B: COMPARATOR GATE)\nCURVE — CURVE KNOB: NOON (VOLTAGE, GATE B)\nCURVE — CURVE KNOB: CLOCKWISE (VOLTAGE, GATE B)\n\nHere you can see these three examples overlapped\n\nCURVES OVERLAPPED",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>BÉZIER INTERPOLATION</p>\n<p>As described in wikipedia “Bézier curves are widely used in computer graphics to model smooth curves. As the curve is completely contained in the convex hull of its control points, the points can be graphically displayed and used to manipulate the curve intuitively”</p>\n<p>Here we take advantage of these control points to interpolate between the 2 random points, we approach the control points in a very controlled manner: they move vertically when the control knob turned counter clockwise (up to half the diference of the 2 random points) and move horizontally when turned clockwise (up to half of the cycle period). At noon the interpolation is linear.\nThe graphics on the right show examples of these principles with control points in red.</p>\n<p>CURVE INTERPOLATION</p>\n<p>Shown below are three examples of the curve shapes over time, these are 3 particular cases with control knob positioned at: fully counter clockwise, noon and fully clockwise.\nAlso shown the inverted wave output.</p>\n<p>REGULAR OUTPUT / INVERTED OUTPUT\nCURVE — CURVE KNOB: COUNTER CLOCKWISE (VOLTAGE, GATES: CHANNEL A: CLOCKED GATE, CHANNEL B: COMPARATOR GATE)\nCURVE — CURVE KNOB: NOON (VOLTAGE, GATE B)\nCURVE — CURVE KNOB: CLOCKWISE (VOLTAGE, GATE B)</p>\n<p>Here you can see these three examples overlapped</p>\n<p>CURVES OVERLAPPED</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac507-bezier/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "CROSS PATCHING\n\nTo allow for more dynamic and unpredictable behaviour, by default the module ships with Channel A output internally routed to Channel B Frequency and Level as well as Channel B output internally routed to Channel A Frequency and Level.\nThe attenuverters control the gain of each input.\n\nAs we all know it is almost physically impossible to completely attenuate a cv input using attenuverters, there’s always some minor leakage, if this effect in not desired It is possible to internally disabling this routings via jumpers on the back.\n\nNotice the jumpers location on the back pcb and the desired position for each of the 4 jumpers on the graphic below.\n\nWhenever a jack is inserted this internal routing is physically disabled.\n\nDEFAULT STATE — ON / OFF\nCHANNEL 2 OUTPUT TO: FREQUENCY A, LEVEL A\nCHANNEL 1 OUTPUT TO: FREQUENCY B, LEVEL B",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CROSS PATCHING</p>\n<p>To allow for more dynamic and unpredictable behaviour, by default the module ships with Channel A output internally routed to Channel B Frequency and Level as well as Channel B output internally routed to Channel A Frequency and Level.\nThe attenuverters control the gain of each input.</p>\n<p>As we all know it is almost physically impossible to completely attenuate a cv input using attenuverters, there’s always some minor leakage, if this effect in not desired It is possible to internally disabling this routings via jumpers on the back.</p>\n<p>Notice the jumpers location on the back pcb and the desired position for each of the 4 jumpers on the graphic below.</p>\n<p>Whenever a jack is inserted this internal routing is physically disabled.</p>\n<p>DEFAULT STATE — ON / OFF\nCHANNEL 2 OUTPUT TO: FREQUENCY A, LEVEL A\nCHANNEL 1 OUTPUT TO: FREQUENCY B, LEVEL B</p>"
+    },
+    {
+      "pageNum": 8,
+      "image": "/addac507-bezier/pages/page-008.png",
+      "title": "Page 8",
+      "sectionName": null,
+      "content": "SIGNAL FLOW DIAGRAM\n\nB TO A NORMALIZATION: ON / OFF BACK JUMPER → FREQUENCY A CV IN; ON / OFF BACK JUMPER → LEVEL A CV IN\n\nFREQUENCY A INITIAL, FREQUENCY A ATTENUVERTER, LEVEL A INITIAL, LEVEL A ATTENUVERTER, CLIPPING A: LIMIT / FOLD / THRU, OFFSET A, CURVE A → MCU\n\nA TO B NORMALIZATION: ON / OFF BACK JUMPER → FREQUENCY B CV IN; ON / OFF BACK JUMPER → LEVEL B CV IN\n\nFREQUENCY B INITIAL, FREQUENCY B ATTENUVERTER, LEVEL B INITIAL, LEVEL B ATTENUVERTER, OFFSET B, CURVE B, CLIPPING B: LIMIT / FOLD / THRU → MCU\n\nMCU (A) → GATE A OUTPUT, INVERTED A WAVE OUTPUT, WAVE A OUTPUT\n\nAVERAGE MIX → AVERAGE OUTPUT; INVERTER → INVERTED AVERAGE OUTPUT\n\nMCU (B) → WAVE A OUTPUT, INVERTED A WAVE OUTPUT, GATE A OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SIGNAL FLOW DIAGRAM</p>\n<p>B TO A NORMALIZATION: ON / OFF BACK JUMPER → FREQUENCY A CV IN; ON / OFF BACK JUMPER → LEVEL A CV IN</p>\n<p>FREQUENCY A INITIAL, FREQUENCY A ATTENUVERTER, LEVEL A INITIAL, LEVEL A ATTENUVERTER, CLIPPING A: LIMIT / FOLD / THRU, OFFSET A, CURVE A → MCU</p>\n<p>A TO B NORMALIZATION: ON / OFF BACK JUMPER → FREQUENCY B CV IN; ON / OFF BACK JUMPER → LEVEL B CV IN</p>\n<p>FREQUENCY B INITIAL, FREQUENCY B ATTENUVERTER, LEVEL B INITIAL, LEVEL B ATTENUVERTER, OFFSET B, CURVE B, CLIPPING B: LIMIT / FOLD / THRU → MCU</p>\n<p>MCU (A) → GATE A OUTPUT, INVERTED A WAVE OUTPUT, WAVE A OUTPUT</p>\n<p>AVERAGE MIX → AVERAGE OUTPUT; INVERTER → INVERTED AVERAGE OUTPUT</p>\n<p>MCU (B) → WAVE A OUTPUT, INVERTED A WAVE OUTPUT, GATE A OUTPUT</p>"
+    },
+    {
+      "pageNum": 9,
+      "image": "/addac507-bezier/pages/page-009.png",
+      "title": "Page 9",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T01:09:16.463Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac501-random/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC501\nCOMPLEX RANDOM シグナルフロー図\n\n電圧側のコントロール（赤のライン、4つのRANDOM GENERATORすべてに共通）:\n- VOLTAGE MODE NORMAL / BROWNIAN（トグルスイッチ）\n- VOLTAGE MODE FREE MODE / QUANTIZED（トグルスイッチ）\n- VOLTAGE MAXIMUM（Knob）\n- CV INPUT → VOLTAGE MAX ATTENUATOR\n- VOLTAGE MINIMUM（Knob）\n- CV INPUT → VOLTAGE MIN ATTENUATOR\n\n時間側のコントロール（青のライン、4つのRANDOM GENERATORすべてに共通）:\n- CLOCK MODE INTERNAL / EXTERNAL（トグルスイッチ）\n- TIME MODE NORMAL / BROWNIAN（トグルスイッチ）\n- TIME MAXIMUM（Knob）\n- CV INPUT → TIME MAX ATTENUATOR\n- TIME MINIMUM（Knob）\n- CV INPUT → TIME MIN ATTENUATOR\n\nジェネレーターと出力:\n- RANDOM GENERATOR 1 → OUTPUT 1\n- RANDOM GENERATOR 2 → OUTPUT 2\n- RANDOM GENERATOR 3 → OUTPUT 3\n- RANDOM GENERATOR 4 → OUTPUT 4",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC501\nCOMPLEX RANDOM シグナルフロー図</p>\n<p>電圧側のコントロール（赤のライン、4つのRANDOM GENERATORすべてに共通）:</p>\n<ul>\n<li>VOLTAGE MODE NORMAL / BROWNIAN（トグルスイッチ）</li>\n<li>VOLTAGE MODE FREE MODE / QUANTIZED（トグルスイッチ）</li>\n<li>VOLTAGE MAXIMUM（Knob）</li>\n<li>CV INPUT → VOLTAGE MAX ATTENUATOR</li>\n<li>VOLTAGE MINIMUM（Knob）</li>\n<li>CV INPUT → VOLTAGE MIN ATTENUATOR</li>\n</ul>\n<p>時間側のコントロール（青のライン、4つのRANDOM GENERATORすべてに共通）:</p>\n<ul>\n<li>CLOCK MODE INTERNAL / EXTERNAL（トグルスイッチ）</li>\n<li>TIME MODE NORMAL / BROWNIAN（トグルスイッチ）</li>\n<li>TIME MAXIMUM（Knob）</li>\n<li>CV INPUT → TIME MAX ATTENUATOR</li>\n<li>TIME MINIMUM（Knob）</li>\n<li>CV INPUT → TIME MIN ATTENUATOR</li>\n</ul>\n<p>ジェネレーターと出力:</p>\n<ul>\n<li>RANDOM GENERATOR 1 → OUTPUT 1</li>\n<li>RANDOM GENERATOR 2 → OUTPUT 2</li>\n<li>RANDOM GENERATOR 3 → OUTPUT 3</li>\n<li>RANDOM GENERATOR 4 → OUTPUT 4</li>\n</ul>"
+    }
+  ]
+}

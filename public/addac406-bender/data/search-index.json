@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "紹介 ADDAC406 CLOCK BENDER ユーザーズガイド . REV1 2026年4月 ADDAC System Instruments for Sonic Expression 2009年創業 ポルトガルより愛を込めて!",
+    "url": "/addac406-bender/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ようこそ: ADDAC406 CLOCK BENDER ユーザーズガイド はじめに このモジュールはリズムに対する独自のアプローチを提供します。極めて変則的な分割を重ね合わせることで、あらゆるパターンに複雑さを加え、シンコペーションとリズムの複雑さを生み出します。 本機はリズム作りに幅広い可能性をもたらし、静的なリズムパターンをダイナミックで複雑なリズムのレイヤーへと変化させ、メインクロックが作るリズムの土台をさらに豊かにします。 これまで実現できなかった方法で、リズムを探求し生成することができます。 本モジュールは入力クロック信号を受け取り、2つの新しい独立した出力を生成します。これらの出力は、指定した拍数をかけて、ユーザーが設定した目標BPMに向かってBPMをダイナミックに加速または減速させます。 つまり、出力の生成は決して一定ではありません。出力は常にダイナミックに加速または減速しており、2つのパルス間の間隔が同じになることはなく、現在の間隔は常に前の間隔より短いか長くなります。",
+    "url": "/addac406-bender/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "動作原理 まずは基本的な設定を示す例から始めましょう。 [CLOCK IN]に入力クロックをパッチします。この例では60 BPMのクロックをパッチしており、モジュールがそれを検出します。検出されたBPMは画面に表示されます。 目標BPMを決める[BPM MULTIPLIER]を設定します。この例ではx4(240 BPM)に設定しています。 [BEATS DURATION]を任意の拍数に設定します。この例では7拍です。 ランプ状の推移にするため[BALANCE]コントロールを右いっぱい(CW)に回し、リニアな補間にするため[LEFT CURVE]を12時の位置にします。 スイッチを[LOOP]の位置にすると、モジュールは7拍をかけて60 BPMから240 BPMへ変化する出力クロックの生成を開始し、この新しい変則的なパターン/メトリックを連続してループします。 スイッチを[FINE]の位置にすると、[(PAUSE)]の設定を1拍に調整できます。これにより、出力は再びループする前に1拍待機します。 INPUT BPM:60 BPM BPM PROGRESSION:240 BPM / 60",
+    "url": "/addac406-bender/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "SCREEN(画面) 画面は、モジュールの状態を監視し、現在のすべての設定を視覚的に確認するのに大いに役立ちます。 TOTAL BEATS (DURATION + PAUSE)(総拍数:DURATION + PAUSE) CURRENT BEAT(現在の拍) INPUT CLOCK BPM(入力クロックのBPM) BALANCE POINT(バランスポイント) LEFT CURVE REPRESENTATION(左カーブの表示) RIGHT CURVE REPRESENTATION(右カーブの表示) A/B CHANNEL SELECTION(A/Bチャンネル選択) RIGHT CURVE DURATION(右カーブの長さ) LEFT CURVE DURATION(左カーブの長さ) TOTAL BEATS PROGRESS BAR(総拍数のプログレスバー。見やすさのため青で表示しています) BPM MULTIPLIER(BPM倍率) FINAL BPM(最終BPM) BEATS DURATION(拍の長さ) PAUSE DURATION(ポーズの長さ) HOLD/REST",
+    "url": "/addac406-bender/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "BPM PROGRESSION STAGES(BPM推移のステージ) BPMの推移は3つのステージを経ます。 Stage 1: 入力BPMから目標BPMへ加速または減速します。 このステージの拍数は画面の隅に表示されます。 Stage 2: 目標BPMから入力BPMへ加速または減速します。 このステージの拍数は画面の隅に表示されます。 Stage 1と2の間の中心点は[BALANCE]ノブで編集できます。 [BALANCE]を左いっぱい(CCW)または右いっぱい(CW)にすると、Stage 1または2は使用されません。 Stage 3: 最後のステージでは、X拍のあいだ加速を一時停止します。 加速が一時停止している間、このステージでの出力は次のいずれかになります。 R = Rest:このステージの間、出力を停止します H = Hold:直前のBPMの一定のレートで出力を続けます [PAUSE]の設定は無限にすることもできます。この設定では、トリガーを受信するまでRest/Holdモードのままになります。 INPUT BPM:60 BPM BPM PROGRESSION:240 BPM",
+    "url": "/addac406-bender/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "SWITCH BEHAVIOUR(スイッチの動作) 3ポジションスイッチでLoopモードとOne Shotモードを選択できます。 Loopモードでは、BPMの推移が設定に従ってループし続けます。 One Shotモードでは、総拍数に達すると出力が停止し、[TRIGGER]が押されるか[TRIGGER IN]でトリガーが検出されると再スタートします。 スイッチの(FINE)位置では[(PAUSE)]パラメーターにアクセスできるほか、粗調整用のメインノブでは設定できない[BPM MULTIPLIER]と[BEATS DURATION]の正確な値を設定することもできます。 [(FINE)]位置にある間も、それまで使用していた動作モード(LoopまたはOne Shot)は維持され、画面に表示されます。 WHITE BACKGROUND CONTROLS(白背景表示のコントロール) パラメーターを変更した後にスイッチを[(FINE)]に切り替えたり[(FINE)]モードから抜けたりすると、通常ノブは正しい位置にありません。この場合、画面にはその設定が反転色で表示されます。",
+    "url": "/addac406-bender/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "CLOCK INPUT(クロック入力) 本モジュールの動作には外部クロックが必要です。クロック入力の検出は安定したクロックを前提としており、安定するまでに数拍かかります。安定すると、検出されたBPMが画面に表示されます。 入力クロックが変化した場合、モジュールはその変化を検出し、新しい入力BPMを算出した時点でBPMを更新します。 SUSPENDING THE CLOCK INPUT(クロック入力の中断) クロック入力が取り外されたり一時停止したりすると、BPMの推移は停止します。ただし出力は、直前のステップと同じ増減レートで出力を続けます。 この状態で[TRIGGER]ボタンを押すと、出力が停止します。 たとえば、BPMが加速している最中にクロックが中断された場合、出力は際限なく加速し続けます。 減速している最中にクロックが中断された場合、出力はある値まで減速し続けます。 クロック入力信号が復帰すると、推移はステップ1から開始されます。",
+    "url": "/addac406-bender/page/7"
+  },
+  {
+    "id": "8",
+    "pageNum": 8,
+    "title": "Page 8",
+    "sectionName": null,
+    "body": "TRIGGER BEHAVIOUR(トリガーの動作) BPMの推移が動作中にトリガーが検出されると、それが[TRIGGER]ボタンであっても[TRIGGER IN]であっても、次の拍で現在の拍が1にリセットされます。 下の例では、トリガーが検出された後、次の入力クロックの拍でBPMの推移がリセットされ、BPMの推移が再スタートしていることがわかります。 スイッチが[1SHOT]位置にあり、BPMの推移が動作していない場合、トリガーを検出するとBPMの推移が開始されます。 BPM推移の途中でのリトリガー TRIGGER INPUT [TRIGGER IN]に外部クロックディバイダーを使用すると、BPMの推移をその長さの一部分にロックできます。これにより、モジュールのコントロールだけでは設定できない別のメトリックが現れ、可能性がさらに広がります。下の図では、上と同じ8拍の推移を外部クロックディバイダーで5拍に切り詰めています。 CLOCK DIVIDER AT 5 BEATS(5拍のクロックディバイダー) TRIGGER BOTH CHANNELS(両チャンネルのトリガー)",
+    "url": "/addac406-bender/page/8"
+  },
+  {
+    "id": "9",
+    "pageNum": 9,
+    "title": "Page 9",
+    "sectionName": null,
+    "body": "GRAPHICAL EXAMPLES(グラフによる例) すべての例で入力クロックは60 BPMです。 入力クロックは青(BLUE) 出力は赤(RED) INPUT BPM:60 BPM BPM Multiplier:x4 (240BPM) Beats Duration:8 Left Curve:0.5 Balance:1 Right Curve:- Pause:0 INPUT BPM:60 BPM BPM Multiplier:x4 (240BPM) Beats Duration:4 Left Curve:0.5 Balance:1 Right Curve:- Pause:0 INPUT BPM:60 BPM BPM Multiplier:x4 (240BPM) Beats Duration:4 Left Curve:- Balance:0 Right Curve:0.5 Pause:4 4 PAUSE BEATS(4拍のポーズ) INPUT BPM:60 BPM BPM Multiplier:x4 (240BPM) Beats Duration:8 Left Curve:0.5",
+    "url": "/addac406-bender/page/9"
+  },
+  {
+    "id": "10",
+    "pageNum": 10,
+    "title": "Page 10",
+    "sectionName": null,
+    "body": "GRAPHICAL EXAMPLES(グラフによる例) すべての例で入力クロックは60 BPMです。 入力クロックは青(BLUE) 出力は赤(RED) INPUT BPM:60 BPM BPM Multiplier:x4 (240BPM) Beats Duration:8 Left Curve:0.8 Balance:0.5 Right Curve:0.8 Pause:1 INPUT BPM:60 BPM BPM Multiplier:x4 (240BPM) Beats Duration:4 Left Curve:0.8 Balance:0.5 Right Curve:0.2 Pause:0 INPUT BPM:60 BPM BPM Multiplier:x0.5 (30BPM) Beats Duration:8 Left Curve:0.8 Balance:0.7 Right Curve:0.8 Pause:0 BPM Multiplierの値を1より小さくすると、減速を示すためにカーブが反転します。 INPUT BPM:60 BPM BPM Multiplier:x4",
+    "url": "/addac406-bender/page/10"
+  },
+  {
+    "id": "11",
+    "pageNum": 11,
+    "title": "Page 11",
+    "sectionName": null,
+    "body": "SIGNAL FLOW DIAGRAM(シグナルフロー図) CLOCK INPUT → MCU TRIGGER → MCU TRIGGER INPUT → MCU MODE → MCU BPM MULTIPLIER + MULTIPLIER CV IN → MCU BEATS DURATION + DURATION CV IN → MCU SHAPE LEFT (- +) + SHAPE L. CV IN → MCU BALANCE (- +) + BALANCE CV IN → MCU SHAPE RIGHT (- +) + SHAPE R. CV IN → MCU MCU → OLED SCREEN MCU → GATE OUTPUT A MCU → GATE OUTPUT B",
+    "url": "/addac406-bender/page/11"
+  },
+  {
+    "id": "12",
+    "pageNum": 12,
+    "title": "Page 12",
+    "sectionName": null,
+    "body": "ご意見、ご感想、問題などがありましたら、以下までご連絡ください: addac@addacsystem.com",
+    "url": "/addac406-bender/page/12"
+  }
+]

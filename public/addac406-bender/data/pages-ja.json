@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T01:09:15.650Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac406-bender/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "紹介\n\nADDAC406 CLOCK BENDER\n\nユーザーズガイド . REV1\n\n2026年4月\n\nADDAC System\nInstruments for Sonic Expression\n2009年創業\n\nポルトガルより愛を込めて!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>紹介</p>\n<p>ADDAC406 CLOCK BENDER</p>\n<p>ユーザーズガイド . REV1</p>\n<p>2026年4月</p>\n<p>ADDAC System\nInstruments for Sonic Expression\n2009年創業</p>\n<p>ポルトガルより愛を込めて!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac406-bender/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ようこそ:\nADDAC406 CLOCK BENDER ユーザーズガイド\n\nはじめに\n\nこのモジュールはリズムに対する独自のアプローチを提供します。極めて変則的な分割を重ね合わせることで、あらゆるパターンに複雑さを加え、シンコペーションとリズムの複雑さを生み出します。\n\n本機はリズム作りに幅広い可能性をもたらし、静的なリズムパターンをダイナミックで複雑なリズムのレイヤーへと変化させ、メインクロックが作るリズムの土台をさらに豊かにします。\n\nこれまで実現できなかった方法で、リズムを探求し生成することができます。\n\n本モジュールは入力クロック信号を受け取り、2つの新しい独立した出力を生成します。これらの出力は、指定した拍数をかけて、ユーザーが設定した目標BPMに向かってBPMをダイナミックに加速または減速させます。\n\nつまり、出力の生成は決して一定ではありません。出力は常にダイナミックに加速または減速しており、2つのパルス間の間隔が同じになることはなく、現在の間隔は常に前の間隔より短いか長くなります。\n\nこの原理により独自のメトリック(拍節)が生まれ、メインクロックに対して鳴らすと極めてユニークなパターンが作られます。シンプルなスウィングやシンコペーションから、フリージャズをも超える、まったく予想外でありながら数学的に裏付けられたメトリックまで生み出せます。\n\n技術仕様:\n8HP\n奥行き4.5cm\n110mA +12V\n20mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ようこそ:\nADDAC406 CLOCK BENDER ユーザーズガイド</p>\n<p>はじめに</p>\n<p>このモジュールはリズムに対する独自のアプローチを提供します。極めて変則的な分割を重ね合わせることで、あらゆるパターンに複雑さを加え、シンコペーションとリズムの複雑さを生み出します。</p>\n<p>本機はリズム作りに幅広い可能性をもたらし、静的なリズムパターンをダイナミックで複雑なリズムのレイヤーへと変化させ、メインクロックが作るリズムの土台をさらに豊かにします。</p>\n<p>これまで実現できなかった方法で、リズムを探求し生成することができます。</p>\n<p>本モジュールは入力クロック信号を受け取り、2つの新しい独立した出力を生成します。これらの出力は、指定した拍数をかけて、ユーザーが設定した目標BPMに向かってBPMをダイナミックに加速または減速させます。</p>\n<p>つまり、出力の生成は決して一定ではありません。出力は常にダイナミックに加速または減速しており、2つのパルス間の間隔が同じになることはなく、現在の間隔は常に前の間隔より短いか長くなります。</p>\n<p>この原理により独自のメトリック(拍節)が生まれ、メインクロックに対して鳴らすと極めてユニークなパターンが作られます。シンプルなスウィングやシンコペーションから、フリージャズをも超える、まったく予想外でありながら数学的に裏付けられたメトリックまで生み出せます。</p>\n<p>技術仕様:\n8HP\n奥行き4.5cm\n110mA +12V\n20mA -12V</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac406-bender/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "動作原理\n\nまずは基本的な設定を示す例から始めましょう。\n\n[CLOCK IN]に入力クロックをパッチします。この例では60 BPMのクロックをパッチしており、モジュールがそれを検出します。検出されたBPMは画面に表示されます。\n\n2. 目標BPMを決める[BPM MULTIPLIER]を設定します。この例ではx4(240 BPM)に設定しています。\n\n3. [BEATS DURATION]を任意の拍数に設定します。この例では7拍です。\n\n4. ランプ状の推移にするため[BALANCE]コントロールを右いっぱい(CW)に回し、リニアな補間にするため[LEFT CURVE]を12時の位置にします。\n\n5. スイッチを[LOOP]の位置にすると、モジュールは7拍をかけて60 BPMから240 BPMへ変化する出力クロックの生成を開始し、この新しい変則的なパターン/メトリックを連続してループします。\n\n6. スイッチを[FINE]の位置にすると、[(PAUSE)]の設定を1拍に調整できます。これにより、出力は再びループする前に1拍待機します。\n\nINPUT BPM:60 BPM\n\nBPM PROGRESSION:240 BPM / 60 BPM、PAUSE\n\nOUTPUT A:60>240 BPM、PAUSE\n\nBEATS(拍)\n\nSUPERIMPOSED GRAPHIC(重ね合わせ図):PAUSE\n\nBEATS(拍)\n\nこれが基本的なコンセプトです。[BALANCE]ノブで逆ノコギリ波から三角波、ノコギリ波までを選んで推移の形を決めたり、[LEFT CURVE]と[RIGHT CURVE]ノブで推移カーブをログ(対数)からエクスポネンシャル(指数)まで変化させたりすることで、さらに発展させることができます。\n\nBPMがダイナミックに変化しているため、各出力間の間隔が常に異なる長さになっている点に注目してください。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>動作原理</p>\n<p>まずは基本的な設定を示す例から始めましょう。</p>\n<p>[CLOCK IN]に入力クロックをパッチします。この例では60 BPMのクロックをパッチしており、モジュールがそれを検出します。検出されたBPMは画面に表示されます。</p>\n<ol start=\"2\">\n<li>\n<p>目標BPMを決める[BPM MULTIPLIER]を設定します。この例ではx4(240 BPM)に設定しています。</p>\n</li>\n<li>\n<p>[BEATS DURATION]を任意の拍数に設定します。この例では7拍です。</p>\n</li>\n<li>\n<p>ランプ状の推移にするため[BALANCE]コントロールを右いっぱい(CW)に回し、リニアな補間にするため[LEFT CURVE]を12時の位置にします。</p>\n</li>\n<li>\n<p>スイッチを[LOOP]の位置にすると、モジュールは7拍をかけて60 BPMから240 BPMへ変化する出力クロックの生成を開始し、この新しい変則的なパターン/メトリックを連続してループします。</p>\n</li>\n<li>\n<p>スイッチを[FINE]の位置にすると、[(PAUSE)]の設定を1拍に調整できます。これにより、出力は再びループする前に1拍待機します。</p>\n</li>\n</ol>\n<p>INPUT BPM:60 BPM</p>\n<p>BPM PROGRESSION:240 BPM / 60 BPM、PAUSE</p>\n<p>OUTPUT A:60>240 BPM、PAUSE</p>\n<p>BEATS(拍)</p>\n<p>SUPERIMPOSED GRAPHIC(重ね合わせ図):PAUSE</p>\n<p>BEATS(拍)</p>\n<p>これが基本的なコンセプトです。[BALANCE]ノブで逆ノコギリ波から三角波、ノコギリ波までを選んで推移の形を決めたり、[LEFT CURVE]と[RIGHT CURVE]ノブで推移カーブをログ(対数)からエクスポネンシャル(指数)まで変化させたりすることで、さらに発展させることができます。</p>\n<p>BPMがダイナミックに変化しているため、各出力間の間隔が常に異なる長さになっている点に注目してください。</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac406-bender/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "SCREEN(画面)\n\n画面は、モジュールの状態を監視し、現在のすべての設定を視覚的に確認するのに大いに役立ちます。\n\n- TOTAL BEATS (DURATION + PAUSE)(総拍数:DURATION + PAUSE)\n\n- CURRENT BEAT(現在の拍)\n\n- INPUT CLOCK BPM(入力クロックのBPM)\n\n- BALANCE POINT(バランスポイント)\n\n- LEFT CURVE REPRESENTATION(左カーブの表示)\n\n- RIGHT CURVE REPRESENTATION(右カーブの表示)\n\n- A/B CHANNEL SELECTION(A/Bチャンネル選択)\n\n- RIGHT CURVE DURATION(右カーブの長さ)\n\n- LEFT CURVE DURATION(左カーブの長さ)\n\n- TOTAL BEATS PROGRESS BAR(総拍数のプログレスバー。見やすさのため青で表示しています)\n\n- BPM MULTIPLIER(BPM倍率)\n\n- FINAL BPM(最終BPM)\n\n- BEATS DURATION(拍の長さ)\n\n- PAUSE DURATION(ポーズの長さ)\n\n- HOLD/REST MODE(HOLD/RESTモード)\n\n- LOOP / ONE SHOT MODE(LOOP / ONE SHOTモード)\n\n- SWITCH POSITION(スイッチの位置)\n\nOUTPUTS A & B(出力AとB)\n\nAとBの2つの独立したチャンネルがあります。\n[TRIGGER]ボタンをダブルプレスするとチャンネルが切り替わり、現在のチャンネルは画面に表示されます。\n設定はチャンネルごとに独立しており、CV入力は現在選択しているチャンネルにのみ作用します。\nAとBはどちらも10msのトリガーを出力します。\n\nCHANNEL A\n\nCHANNEL B",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SCREEN(画面)</p>\n<p>画面は、モジュールの状態を監視し、現在のすべての設定を視覚的に確認するのに大いに役立ちます。</p>\n<ul>\n<li>\n<p>TOTAL BEATS (DURATION + PAUSE)(総拍数:DURATION + PAUSE)</p>\n</li>\n<li>\n<p>CURRENT BEAT(現在の拍)</p>\n</li>\n<li>\n<p>INPUT CLOCK BPM(入力クロックのBPM)</p>\n</li>\n<li>\n<p>BALANCE POINT(バランスポイント)</p>\n</li>\n<li>\n<p>LEFT CURVE REPRESENTATION(左カーブの表示)</p>\n</li>\n<li>\n<p>RIGHT CURVE REPRESENTATION(右カーブの表示)</p>\n</li>\n<li>\n<p>A/B CHANNEL SELECTION(A/Bチャンネル選択)</p>\n</li>\n<li>\n<p>RIGHT CURVE DURATION(右カーブの長さ)</p>\n</li>\n<li>\n<p>LEFT CURVE DURATION(左カーブの長さ)</p>\n</li>\n<li>\n<p>TOTAL BEATS PROGRESS BAR(総拍数のプログレスバー。見やすさのため青で表示しています)</p>\n</li>\n<li>\n<p>BPM MULTIPLIER(BPM倍率)</p>\n</li>\n<li>\n<p>FINAL BPM(最終BPM)</p>\n</li>\n<li>\n<p>BEATS DURATION(拍の長さ)</p>\n</li>\n<li>\n<p>PAUSE DURATION(ポーズの長さ)</p>\n</li>\n<li>\n<p>HOLD/REST MODE(HOLD/RESTモード)</p>\n</li>\n<li>\n<p>LOOP / ONE SHOT MODE(LOOP / ONE SHOTモード)</p>\n</li>\n<li>\n<p>SWITCH POSITION(スイッチの位置)</p>\n</li>\n</ul>\n<p>OUTPUTS A &#x26; B(出力AとB)</p>\n<p>AとBの2つの独立したチャンネルがあります。\n[TRIGGER]ボタンをダブルプレスするとチャンネルが切り替わり、現在のチャンネルは画面に表示されます。\n設定はチャンネルごとに独立しており、CV入力は現在選択しているチャンネルにのみ作用します。\nAとBはどちらも10msのトリガーを出力します。</p>\n<p>CHANNEL A</p>\n<p>CHANNEL B</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac406-bender/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "BPM PROGRESSION STAGES(BPM推移のステージ)\n\nBPMの推移は3つのステージを経ます。\n\nStage 1:\n入力BPMから目標BPMへ加速または減速します。\nこのステージの拍数は画面の隅に表示されます。\n\nStage 2:\n目標BPMから入力BPMへ加速または減速します。\nこのステージの拍数は画面の隅に表示されます。\n\nStage 1と2の間の中心点は[BALANCE]ノブで編集できます。\n[BALANCE]を左いっぱい(CCW)または右いっぱい(CW)にすると、Stage 1または2は使用されません。\n\nStage 3:\n最後のステージでは、X拍のあいだ加速を一時停止します。\n加速が一時停止している間、このステージでの出力は次のいずれかになります。\nR = Rest:このステージの間、出力を停止します\nH = Hold:直前のBPMの一定のレートで出力を続けます\n\n[PAUSE]の設定は無限にすることもできます。この設定では、トリガーを受信するまでRest/Holdモードのままになります。\n\nINPUT BPM:60 BPM\n\nBPM PROGRESSION:240 BPM / 60 BPM\n\nOUTPUT A : PAUSE REST MODE(60>240 BPM):PAUSE - REST MODE\n\nOUTPUT A : PAUSE HOLD MODE(60>240 BPM):PAUSE - HOLD MODE(入力BPMを維持)\n\nBEATS(拍)\n\nSTAGE 1:5拍 / STAGE 2:3拍 / STAGE 3:4拍\n\nINPUT BPM:60 BPM\n\nBPM PROGRESSION:240 BPM / 60 BPM\n\nOUTPUT A : PAUSE REST MODE(60>240 BPM):PAUSE - REST MODE\n\nOUTPUT A : PAUSE HOLD MODE(60>240 BPM):PAUSE - HOLD MODE(目標BPMを維持)\n\nBEATS(拍)\n\nSTAGE 1:5拍 / STAGE 3:4拍",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>BPM PROGRESSION STAGES(BPM推移のステージ)</p>\n<p>BPMの推移は3つのステージを経ます。</p>\n<p>Stage 1:\n入力BPMから目標BPMへ加速または減速します。\nこのステージの拍数は画面の隅に表示されます。</p>\n<p>Stage 2:\n目標BPMから入力BPMへ加速または減速します。\nこのステージの拍数は画面の隅に表示されます。</p>\n<p>Stage 1と2の間の中心点は[BALANCE]ノブで編集できます。\n[BALANCE]を左いっぱい(CCW)または右いっぱい(CW)にすると、Stage 1または2は使用されません。</p>\n<p>Stage 3:\n最後のステージでは、X拍のあいだ加速を一時停止します。\n加速が一時停止している間、このステージでの出力は次のいずれかになります。\nR = Rest:このステージの間、出力を停止します\nH = Hold:直前のBPMの一定のレートで出力を続けます</p>\n<p>[PAUSE]の設定は無限にすることもできます。この設定では、トリガーを受信するまでRest/Holdモードのままになります。</p>\n<p>INPUT BPM:60 BPM</p>\n<p>BPM PROGRESSION:240 BPM / 60 BPM</p>\n<p>OUTPUT A : PAUSE REST MODE(60>240 BPM):PAUSE - REST MODE</p>\n<p>OUTPUT A : PAUSE HOLD MODE(60>240 BPM):PAUSE - HOLD MODE(入力BPMを維持)</p>\n<p>BEATS(拍)</p>\n<p>STAGE 1:5拍 / STAGE 2:3拍 / STAGE 3:4拍</p>\n<p>INPUT BPM:60 BPM</p>\n<p>BPM PROGRESSION:240 BPM / 60 BPM</p>\n<p>OUTPUT A : PAUSE REST MODE(60>240 BPM):PAUSE - REST MODE</p>\n<p>OUTPUT A : PAUSE HOLD MODE(60>240 BPM):PAUSE - HOLD MODE(目標BPMを維持)</p>\n<p>BEATS(拍)</p>\n<p>STAGE 1:5拍 / STAGE 3:4拍</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac406-bender/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "SWITCH BEHAVIOUR(スイッチの動作)\n\n3ポジションスイッチでLoopモードとOne Shotモードを選択できます。\nLoopモードでは、BPMの推移が設定に従ってループし続けます。\nOne Shotモードでは、総拍数に達すると出力が停止し、[TRIGGER]が押されるか[TRIGGER IN]でトリガーが検出されると再スタートします。\n\nスイッチの(FINE)位置では[(PAUSE)]パラメーターにアクセスできるほか、粗調整用のメインノブでは設定できない[BPM MULTIPLIER]と[BEATS DURATION]の正確な値を設定することもできます。\n\n[(FINE)]位置にある間も、それまで使用していた動作モード(LoopまたはOne Shot)は維持され、画面に表示されます。\n\nWHITE BACKGROUND CONTROLS(白背景表示のコントロール)\n\nパラメーターを変更した後にスイッチを[(FINE)]に切り替えたり[(FINE)]モードから抜けたりすると、通常ノブは正しい位置にありません。この場合、画面にはその設定が反転色で表示されます。\n該当するノブを動かして設定値に追いつかせると、表示色は通常に戻ります。\n\nPauseステージの間は、現在の拍の値が反転表示されます。\n\n[TRIGGER IN]でハイ入力が検出されるか[TRIGGER]ボタンが押されると、Modeの表示色が一瞬反転します。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SWITCH BEHAVIOUR(スイッチの動作)</p>\n<p>3ポジションスイッチでLoopモードとOne Shotモードを選択できます。\nLoopモードでは、BPMの推移が設定に従ってループし続けます。\nOne Shotモードでは、総拍数に達すると出力が停止し、[TRIGGER]が押されるか[TRIGGER IN]でトリガーが検出されると再スタートします。</p>\n<p>スイッチの(FINE)位置では[(PAUSE)]パラメーターにアクセスできるほか、粗調整用のメインノブでは設定できない[BPM MULTIPLIER]と[BEATS DURATION]の正確な値を設定することもできます。</p>\n<p>[(FINE)]位置にある間も、それまで使用していた動作モード(LoopまたはOne Shot)は維持され、画面に表示されます。</p>\n<p>WHITE BACKGROUND CONTROLS(白背景表示のコントロール)</p>\n<p>パラメーターを変更した後にスイッチを[(FINE)]に切り替えたり[(FINE)]モードから抜けたりすると、通常ノブは正しい位置にありません。この場合、画面にはその設定が反転色で表示されます。\n該当するノブを動かして設定値に追いつかせると、表示色は通常に戻ります。</p>\n<p>Pauseステージの間は、現在の拍の値が反転表示されます。</p>\n<p>[TRIGGER IN]でハイ入力が検出されるか[TRIGGER]ボタンが押されると、Modeの表示色が一瞬反転します。</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac406-bender/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "CLOCK INPUT(クロック入力)\n\n本モジュールの動作には外部クロックが必要です。クロック入力の検出は安定したクロックを前提としており、安定するまでに数拍かかります。安定すると、検出されたBPMが画面に表示されます。\n入力クロックが変化した場合、モジュールはその変化を検出し、新しい入力BPMを算出した時点でBPMを更新します。\n\nSUSPENDING THE CLOCK INPUT(クロック入力の中断)\n\nクロック入力が取り外されたり一時停止したりすると、BPMの推移は停止します。ただし出力は、直前のステップと同じ増減レートで出力を続けます。\nこの状態で[TRIGGER]ボタンを押すと、出力が停止します。\n\nたとえば、BPMが加速している最中にクロックが中断された場合、出力は際限なく加速し続けます。\n\n減速している最中にクロックが中断された場合、出力はある値まで減速し続けます。\n\nクロック入力信号が復帰すると、推移はステップ1から開始されます。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CLOCK INPUT(クロック入力)</p>\n<p>本モジュールの動作には外部クロックが必要です。クロック入力の検出は安定したクロックを前提としており、安定するまでに数拍かかります。安定すると、検出されたBPMが画面に表示されます。\n入力クロックが変化した場合、モジュールはその変化を検出し、新しい入力BPMを算出した時点でBPMを更新します。</p>\n<p>SUSPENDING THE CLOCK INPUT(クロック入力の中断)</p>\n<p>クロック入力が取り外されたり一時停止したりすると、BPMの推移は停止します。ただし出力は、直前のステップと同じ増減レートで出力を続けます。\nこの状態で[TRIGGER]ボタンを押すと、出力が停止します。</p>\n<p>たとえば、BPMが加速している最中にクロックが中断された場合、出力は際限なく加速し続けます。</p>\n<p>減速している最中にクロックが中断された場合、出力はある値まで減速し続けます。</p>\n<p>クロック入力信号が復帰すると、推移はステップ1から開始されます。</p>"
+    },
+    {
+      "pageNum": 8,
+      "image": "/addac406-bender/pages/page-008.png",
+      "title": "Page 8",
+      "sectionName": null,
+      "content": "TRIGGER BEHAVIOUR(トリガーの動作)\n\nBPMの推移が動作中にトリガーが検出されると、それが[TRIGGER]ボタンであっても[TRIGGER IN]であっても、次の拍で現在の拍が1にリセットされます。\n下の例では、トリガーが検出された後、次の入力クロックの拍でBPMの推移がリセットされ、BPMの推移が再スタートしていることがわかります。\n\nスイッチが[1SHOT]位置にあり、BPMの推移が動作していない場合、トリガーを検出するとBPMの推移が開始されます。\n\nBPM推移の途中でのリトリガー\n\nTRIGGER INPUT\n\n[TRIGGER IN]に外部クロックディバイダーを使用すると、BPMの推移をその長さの一部分にロックできます。これにより、モジュールのコントロールだけでは設定できない別のメトリックが現れ、可能性がさらに広がります。下の図では、上と同じ8拍の推移を外部クロックディバイダーで5拍に切り詰めています。\n\nCLOCK DIVIDER AT 5 BEATS(5拍のクロックディバイダー)\n\nTRIGGER BOTH CHANNELS(両チャンネルのトリガー)\n\n[TRIGGER]ボタンを2秒間押し続けると、チャンネルAとBの両方がトリガーされます。\n[TRIGGER IN]入力は、選択しているチャンネルのみをトリガーします。\n\nSAVE SETTINGS(設定の保存)\n\n[TRIGGER]ボタンを5秒間押し続けると、すべての設定が保存され、次回起動時に自動的に呼び出されます。画面には「Settings Saved」というメッセージが表示されます。\n\nFACTORY SETTINGS(工場出荷時設定)\n\n[TRIGGER]ボタンを押しながらモジュールを起動すると、すべての設定が工場出荷時のデフォルト設定にリセットされます。\n\n全トリガー機能のチートシート\n\nPRESS(短押し)= 選択中のチャンネルの推移をステップ1にリセット\nDOUBLE PRESS(ダブルプレス)= 選択チャンネルを切り替え\nLONG PRESS(2秒長押し)= 両チャンネルの推移をステップ1にリセット\nLONG PRESS(5秒長押し)= 両チャンネルの設定を保存\nPRESSED AT STARTUP(起動時に押す)= 工場出荷時設定にリセット",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>TRIGGER BEHAVIOUR(トリガーの動作)</p>\n<p>BPMの推移が動作中にトリガーが検出されると、それが[TRIGGER]ボタンであっても[TRIGGER IN]であっても、次の拍で現在の拍が1にリセットされます。\n下の例では、トリガーが検出された後、次の入力クロックの拍でBPMの推移がリセットされ、BPMの推移が再スタートしていることがわかります。</p>\n<p>スイッチが[1SHOT]位置にあり、BPMの推移が動作していない場合、トリガーを検出するとBPMの推移が開始されます。</p>\n<p>BPM推移の途中でのリトリガー</p>\n<p>TRIGGER INPUT</p>\n<p>[TRIGGER IN]に外部クロックディバイダーを使用すると、BPMの推移をその長さの一部分にロックできます。これにより、モジュールのコントロールだけでは設定できない別のメトリックが現れ、可能性がさらに広がります。下の図では、上と同じ8拍の推移を外部クロックディバイダーで5拍に切り詰めています。</p>\n<p>CLOCK DIVIDER AT 5 BEATS(5拍のクロックディバイダー)</p>\n<p>TRIGGER BOTH CHANNELS(両チャンネルのトリガー)</p>\n<p>[TRIGGER]ボタンを2秒間押し続けると、チャンネルAとBの両方がトリガーされます。\n[TRIGGER IN]入力は、選択しているチャンネルのみをトリガーします。</p>\n<p>SAVE SETTINGS(設定の保存)</p>\n<p>[TRIGGER]ボタンを5秒間押し続けると、すべての設定が保存され、次回起動時に自動的に呼び出されます。画面には「Settings Saved」というメッセージが表示されます。</p>\n<p>FACTORY SETTINGS(工場出荷時設定)</p>\n<p>[TRIGGER]ボタンを押しながらモジュールを起動すると、すべての設定が工場出荷時のデフォルト設定にリセットされます。</p>\n<p>全トリガー機能のチートシート</p>\n<p>PRESS(短押し)= 選択中のチャンネルの推移をステップ1にリセット\nDOUBLE PRESS(ダブルプレス)= 選択チャンネルを切り替え\nLONG PRESS(2秒長押し)= 両チャンネルの推移をステップ1にリセット\nLONG PRESS(5秒長押し)= 両チャンネルの設定を保存\nPRESSED AT STARTUP(起動時に押す)= 工場出荷時設定にリセット</p>"
+    },
+    {
+      "pageNum": 9,
+      "image": "/addac406-bender/pages/page-009.png",
+      "title": "Page 9",
+      "sectionName": null,
+      "content": "GRAPHICAL EXAMPLES(グラフによる例)\n\nすべての例で入力クロックは60 BPMです。\n入力クロックは青(BLUE)\n出力は赤(RED)\n\nINPUT BPM:60 BPM\nBPM Multiplier:x4 (240BPM)\nBeats Duration:8\nLeft Curve:0.5\nBalance:1\nRight Curve:-\nPause:0\n\nINPUT BPM:60 BPM\nBPM Multiplier:x4 (240BPM)\nBeats Duration:4\nLeft Curve:0.5\nBalance:1\nRight Curve:-\nPause:0\n\nINPUT BPM:60 BPM\nBPM Multiplier:x4 (240BPM)\nBeats Duration:4\nLeft Curve:-\nBalance:0\nRight Curve:0.5\nPause:4\n\n4 PAUSE BEATS(4拍のポーズ)\n\nINPUT BPM:60 BPM\nBPM Multiplier:x4 (240BPM)\nBeats Duration:8\nLeft Curve:0.5\nBalance:0.5\nRight Curve:0.5\nPause:0",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>GRAPHICAL EXAMPLES(グラフによる例)</p>\n<p>すべての例で入力クロックは60 BPMです。\n入力クロックは青(BLUE)\n出力は赤(RED)</p>\n<p>INPUT BPM:60 BPM\nBPM Multiplier:x4 (240BPM)\nBeats Duration:8\nLeft Curve:0.5\nBalance:1\nRight Curve:-\nPause:0</p>\n<p>INPUT BPM:60 BPM\nBPM Multiplier:x4 (240BPM)\nBeats Duration:4\nLeft Curve:0.5\nBalance:1\nRight Curve:-\nPause:0</p>\n<p>INPUT BPM:60 BPM\nBPM Multiplier:x4 (240BPM)\nBeats Duration:4\nLeft Curve:-\nBalance:0\nRight Curve:0.5\nPause:4</p>\n<p>4 PAUSE BEATS(4拍のポーズ)</p>\n<p>INPUT BPM:60 BPM\nBPM Multiplier:x4 (240BPM)\nBeats Duration:8\nLeft Curve:0.5\nBalance:0.5\nRight Curve:0.5\nPause:0</p>"
+    },
+    {
+      "pageNum": 10,
+      "image": "/addac406-bender/pages/page-010.png",
+      "title": "Page 10",
+      "sectionName": null,
+      "content": "GRAPHICAL EXAMPLES(グラフによる例)\n\nすべての例で入力クロックは60 BPMです。\n入力クロックは青(BLUE)\n出力は赤(RED)\n\nINPUT BPM:60 BPM\nBPM Multiplier:x4 (240BPM)\nBeats Duration:8\nLeft Curve:0.8\nBalance:0.5\nRight Curve:0.8\nPause:1\n\nINPUT BPM:60 BPM\nBPM Multiplier:x4 (240BPM)\nBeats Duration:4\nLeft Curve:0.8\nBalance:0.5\nRight Curve:0.2\nPause:0\n\nINPUT BPM:60 BPM\nBPM Multiplier:x0.5 (30BPM)\nBeats Duration:8\nLeft Curve:0.8\nBalance:0.7\nRight Curve:0.8\nPause:0\n\nBPM Multiplierの値を1より小さくすると、減速を示すためにカーブが反転します。\n\nINPUT BPM:60 BPM\nBPM Multiplier:x4 (240BPM)\nBeats Duration:8\nLeft Curve:0.5\nBalance:0.2\nRight Curve:0.5\nPause:0",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>GRAPHICAL EXAMPLES(グラフによる例)</p>\n<p>すべての例で入力クロックは60 BPMです。\n入力クロックは青(BLUE)\n出力は赤(RED)</p>\n<p>INPUT BPM:60 BPM\nBPM Multiplier:x4 (240BPM)\nBeats Duration:8\nLeft Curve:0.8\nBalance:0.5\nRight Curve:0.8\nPause:1</p>\n<p>INPUT BPM:60 BPM\nBPM Multiplier:x4 (240BPM)\nBeats Duration:4\nLeft Curve:0.8\nBalance:0.5\nRight Curve:0.2\nPause:0</p>\n<p>INPUT BPM:60 BPM\nBPM Multiplier:x0.5 (30BPM)\nBeats Duration:8\nLeft Curve:0.8\nBalance:0.7\nRight Curve:0.8\nPause:0</p>\n<p>BPM Multiplierの値を1より小さくすると、減速を示すためにカーブが反転します。</p>\n<p>INPUT BPM:60 BPM\nBPM Multiplier:x4 (240BPM)\nBeats Duration:8\nLeft Curve:0.5\nBalance:0.2\nRight Curve:0.5\nPause:0</p>"
+    },
+    {
+      "pageNum": 11,
+      "image": "/addac406-bender/pages/page-011.png",
+      "title": "Page 11",
+      "sectionName": null,
+      "content": "SIGNAL FLOW DIAGRAM(シグナルフロー図)\n\nCLOCK INPUT → MCU\n\nTRIGGER → MCU\n\nTRIGGER INPUT → MCU\n\nMODE → MCU\n\nBPM MULTIPLIER + MULTIPLIER CV IN → MCU\n\nBEATS DURATION + DURATION CV IN → MCU\n\nSHAPE LEFT (- +) + SHAPE L. CV IN → MCU\n\nBALANCE (- +) + BALANCE CV IN → MCU\n\nSHAPE RIGHT (- +) + SHAPE R. CV IN → MCU\n\nMCU → OLED SCREEN\n\nMCU → GATE OUTPUT A\n\nMCU → GATE OUTPUT B",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SIGNAL FLOW DIAGRAM(シグナルフロー図)</p>\n<p>CLOCK INPUT → MCU</p>\n<p>TRIGGER → MCU</p>\n<p>TRIGGER INPUT → MCU</p>\n<p>MODE → MCU</p>\n<p>BPM MULTIPLIER + MULTIPLIER CV IN → MCU</p>\n<p>BEATS DURATION + DURATION CV IN → MCU</p>\n<p>SHAPE LEFT (- +) + SHAPE L. CV IN → MCU</p>\n<p>BALANCE (- +) + BALANCE CV IN → MCU</p>\n<p>SHAPE RIGHT (- +) + SHAPE R. CV IN → MCU</p>\n<p>MCU → OLED SCREEN</p>\n<p>MCU → GATE OUTPUT A</p>\n<p>MCU → GATE OUTPUT B</p>"
+    },
+    {
+      "pageNum": 12,
+      "image": "/addac406-bender/pages/page-012.png",
+      "title": "Page 12",
+      "sectionName": null,
+      "content": "ご意見、ご感想、問題などがありましたら、以下までご連絡ください:\naddac@addacsystem.com",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、問題などがありましたら、以下までご連絡ください:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>"
+    }
+  ]
+}

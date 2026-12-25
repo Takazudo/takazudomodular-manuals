@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC System Instruments for Sonic Expression Est.2009 INTRODUCING ADDAC403 VC TIME SIGNATURE CLOCK SOURCES USER'S GUIDE . REV02 April.2021 ポルトガルより愛をこめて！",
+    "url": "/addac403-clock/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ようこそ： ADDAC403 VC TIME SIGNATURE CLOCK SOURCES ユーザーズガイド 概要 本機は、私たちが長らく待ち望まれていたEurorack用Clockモジュールです。複数のセクションを備え、合計8系統の独立したトリガー出力を持ちます。標準的な拍子記号（Time Signature）による音楽的な表記を導入するとともに、シンコペーション、不規則なテンポ比、フェイジングを、1台のシンプルなユニットで同時に生成できます。 まず、時間経過によるドリフトを補正する非常に安定したデジタルクロックをプログラムしました。テンポは小数点以下1桁まで任意のBPM（Beat per Minute）に設定できます（0.1〜250.0 BPM）。 また、Tap Tempoボタンと、外部クロックに同期するためのPing入力も実装しており、Soft／Hardの2つの[SYNC]モードで同期できます。 Time Signature X/Yセクションは[Beats Per Bar]／[Beat",
+    "url": "/addac403-clock/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "概要 すべてのセクションに、それぞれ専用のモニターLEDが備わっています。 デフォルトでは、ディスプレイは現在のTime Signatureの状態を表示します。[SHOW/MENU]ボタンを繰り返し押すと、各セクションの設定が順番に表示されます。3秒経つと自動的にデフォルトのTime Signature表示に戻ります。 すべての設定は1つのメモリースロットに保存でき、起動時にはそのメモリー状態が自動的に読み込まれます。 [BPM]エンコーダーと[SHOW/MENU]ボタンを除き、すべてのノブとプッシュボタンにはそれぞれ専用のCV／トリガー入力があります。 仕様： 16HP 奥行き4cm 140mA +12V 40mA -12V CV入力およびトリガー入力の位置 CLOCK LOGIC TABLE（クロックロジック表） すべての出力のトリガー／ゲート長は、1〜4000ミリ秒の範囲で一括設定できます。 TIME SIGNATURE: 5/4 BEATS BARS ODDS EVENS DIVIDER: 3 SWING: 2/0.5 TUPLETS: 3/4 PHASING TEMPO:",
+    "url": "/addac403-clock/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "SIGNAL FLOW DIAGRAM（シグナルフロー図） SHOW/MENU PAUSE PAUSE TRIGGER INPUT（PAUSEトリガー入力） RESET RESET TRIGGER INPUT（RESETトリガー入力） TEMPO（BPMコントロール）エンコーダー TAP TEMPO TAP/PING：トリガー入力 SYNC: SOFT/HARD TIME SIGNATURE BEATS PER BAR: 1〜16 CV入力 BARS UNIT: 1〜32 CV入力 CLOCK GENERATOR（クロックジェネレーター） DISPLAY（ディスプレイ） BEATS GATE OUTPUT（BEATSゲート出力） BARS GATE OUTPUT（BARSゲート出力） ODDS GATE OUTPUT（ODDSゲート出力） EVENS GATE OUTPUT（EVENSゲート出力） PHASING PHASING CONTROL CV入力 TYPE: OFFSET/TEMPO OFFSET = 位相オフセット TEMPO = BPMの偏差 PHASING GATE",
+    "url": "/addac403-clock/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "CLOCK SECTIONS（クロックの各セクション） TEMPO (BPM): BPMは[BPM]エンコーダーで0.1〜250.0 BPMの範囲で設定できます。 BPMは[TAP TEMPO]でも設定できます。ボタンを4回押すとテンポが設定されます。CV入力でも同様です。 ボタンを押すたび、またはトリガーが入力されるたびにボタンのLEDが点滅します。 MENU SETTINGS：テンポの変更をいつ反映させるかについて、3つのモードがあります： INSTANT：変更は即座に反映されます BEAT：変更は次のBeatで反映されます BAR：変更は次のBarで反映されます MENU SETTINGS：入力されるTap／Pingを分周／逓倍するための13の状態があります： DIVISION: 1/1〜1/8 MULTIPLICATION: 1.5〜4.0 SYNC: プッシュボタンとCV入力はどちらも、次の2つの方法で同期されます： SOFT：新しいBPMを設定しますが、入力クロックには同期しません。 HARD：新しいBPMを設定し、入力クロックに同期します。 TIME",
+    "url": "/addac403-clock/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "CLOCK SECTIONS（クロックの各セクション） RESET: [RESET]ボタンおよびトリガー入力により、クロックが即座にリセットされます。 MENU SETTINGS：3つのリセットモードがあります： CLOCK：クロックをリセットします。 BOTH：クロックとPhasingクロックをリセットします。 PHASE：Phasingクロックをリセットします。 入力されたゲートは、画面上の小さなドットに表示されます。 SWING DELAY: Swingの[DELAY]は、[EVERY X BEATS]ごとに1拍を遅らせます。 [SYNC] ディレイは2つのモードに設定できます： FREE (0-63)：1拍を64分割します。 SYNC (0-15)：1拍を16分割します。 TUPLETS: [TYPE] 3連符（Triplets）、5連符（Quintuplets）、7連符（Septuplets）、9連符（Ninelets） [LENGTH] 何拍分続くか（1〜16） [TRIGGER] Tupletを開始／リセットします [MUTE] Tuplet出力をミュートします",
+    "url": "/addac403-clock/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "CLOCK SECTIONS（クロックの各セクション） PHASING: PHASINGはセカンダリークロックを生成します。 [PHASING]はOFFSET／TEMPOの偏差量を設定します。 [OFFSET/TEMPO] クロックモードを設定します： OFFSET：メインクロックに対するオフセット（0/16〜15/16）- BPMは同じ TEMPO：メインクロックからのBPMの減少／増加 = -16〜+16 BPM DIVIDER: [DIVIDER] クロックの分周数を設定します [LIN/EXP] モードを設定します： LIN: 3, 4, 5, 6, 7, 8, 9, 10 EXP: 1, 2, 4, 8, 16, 32, 64, 128 SHOW/MENU: [SHOW]ボタンを繰り返し押すと、現在の設定が順番に表示されます。 BPM: 0.1〜250.0 TIME: 01:01〜16:32 SWING: 00:00〜16:63 TUPLETS: 03:01〜09:16 PHASING: -016〜16 DIVISION: 001〜128 SHOW/HIDE",
+    "url": "/addac403-clock/page/7"
+  },
+  {
+    "id": "8",
+    "pageNum": 8,
+    "title": "Page 8",
+    "sectionName": null,
+    "body": "MENU（メニュー） SHOW/MENU: メニューに入るには、[MENU]ボタンを3秒間押し続けます。 MENU STATE（メニュー状態）の間は、[PAUSE]ボタンのLEDが点滅します。 メニューを終了するには、[MENU]ボタンを1回押します。 MENU STATEの間に[BPM]エンコーダーを5秒間押し続けると、モジュールが「工場出荷時設定」にリセットされます。 MENU STATEの間は、金色のラベルの機能がすべて有効になります。 それ以外のパラメーターはすべて無効になります。 MENU STATEの間は、パラメーターが変更されるたびにその内容がディスプレイに表示されます。 メニュー内にいる間は、CV／トリガーの接続をすべて外しておくことをおすすめします。入力されたCVがノブやボタン操作を上書きし、意図しない変更が加わる可能性があります。 MENU CHEAT SHEAT（メニュー早見表）: BPM SETTINGS: [BPM]エンコーダーを押す：INSTANT / BEAT / BAR EXTERNAL SYNC SETTINGS: [TAP",
+    "url": "/addac403-clock/page/8"
+  },
+  {
+    "id": "9",
+    "pageNum": 9,
+    "title": "Page 9",
+    "sectionName": null,
+    "body": "SAVE（保存） SAVE: 保存できる状態は1つだけで、起動時に呼び出されます。 現在の状態を保存するには、Menu Stateに入り、[SAVE]ボタンを1回押します。 するとディスプレイに次のように表示されます： \"SAVE\" [SAVE]ボタンをもう一度押します。 するとディスプレイに次のように表示されます： \"SURE\" [SAVE]ボタンをさらにもう一度押して、メモリーの状態を上書きすることを確定します。 するとディスプレイに次のように表示されます： \"DONE\" これで新しい設定が保存されました！",
+    "url": "/addac403-clock/page/9"
+  },
+  {
+    "id": "10",
+    "pageNum": 10,
+    "title": "Page 10",
+    "sectionName": null,
+    "body": "CONTROLS OVERALL DESCRIPTION（コントロール全体の説明） BARS CONTROL（BARSコントロール） PAUSE BEATS CONTROL（BEATSコントロール） TEMPO : BPM（エンコーダー） TAP TEMPO SYNC: SOFT/HARD RESET DIVIDER CONTROL（DIVIDERコントロール） DIVIDER: LINEAR/EXPONENTIAL PHASING CONTROL（PHASINGコントロール） PHASING MODE: OFFSET/TEMPO EVENS OUTPUT（EVENS出力） ODDS OUTPUT（ODDS出力） SWINGED OUTPUT（SWINGED出力） BEATS OUTPUT（BEATS出力） BARS OUTPUT（BARS出力） DIVIDER OUTPUT（DIVIDER出力） SHOW/MENU（長押し） SWING X CONTROL（SWING Xコントロール） DELAY CONTROL（DELAYコントロール） DELAY MODE: FREE/SYNC",
+    "url": "/addac403-clock/page/10"
+  },
+  {
+    "id": "11",
+    "pageNum": 11,
+    "title": "Page 11",
+    "sectionName": null,
+    "body": "FIRMWARE UPDATE（ファームウェアアップデート） 電源投入時、モジュールには次のように表示されます：HELLO 続いて、インストールされているファームウェアのバージョンが表示されます（この例ではC9）： バージョンが表示されない場合、ファームウェアはC8より古いため、アップデートをおすすめします。 アップデート手順： 次のアプリをダウンロードします： https://www.pjrc.com/teensy/loader.html 次に、ファームウェアファイルをダウンロードして解凍します： http://media.addacsystem.com/firmwares/ADDAC403_Firmware.zip アプリを開き、File>Open HEX File を選んで、ダウンロードした.hexファイルを選択します。 モジュールをケースから取り外しますが、バスボードには接続したまま、電源もONのままにしておきます。 モジュールの下部にあるmicro USBコネクターを見つけ、USBケーブルでコンピューターに接続します。",
+    "url": "/addac403-clock/page/11"
+  },
+  {
+    "id": "12",
+    "pageNum": 12,
+    "title": "Page 12",
+    "sectionName": null,
+    "body": "ご意見、ご感想、問題がございましたら、以下までご連絡ください： addac@addacsystem.com",
+    "url": "/addac403-clock/page/12"
+  }
+]
