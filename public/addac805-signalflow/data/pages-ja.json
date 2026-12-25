@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:25.122Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac805-signalflow/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC805 VC SIGNAL ROUTER SIGNAL FLOW DIAGRAM（信号の流れの図）\n\nRevision.01 July.2019\n\nPOSSIBILITIES（可能な使い方）：\n\n- 4チャンネルのx-fadeモノ「ミキサー」、または2基の独立したモノx-fader\n- 2チャンネルのx-fadeステレオ「ミキサー」（マスターVCA付きのステレオdry/wetコントローラー）\n- マスターVCA付きの2チャンネル・ステレオ・クロスバランス\n\nこの図では、赤い線がCONTROLS PATH（コントロール経路）、黒い線がAUDIO PATH（オーディオ経路）を示します。\n\nLEFT INPUTS X-FADE：AUDIO INPUT 1とAUDIO INPUT 2をクロスフェードします（1 ↔ 2）。X-FADE INITIAL KNOBと、CV INPUT → ATTENUVERTER KNOBでコントロールします。\n\nRIGHT INPUTS X-FADE：AUDIO INPUT 3とAUDIO INPUT 4をクロスフェードします（3 ↔ 4）。X-FADE INITIAL KNOBと、CV INPUT → ATTENUVERTER KNOBでコントロールします。\n\nAUDIO INPUT 1/2はAUDIO INPUT 3/4へ、LEFT側のCV INPUTはRIGHT側のCV INPUTへノーマル接続されています（Normalled）。\n\n各X-FADEの出力はPRE / POSTスイッチを経由し、PREではMIXへ直接、POSTではMASTERへ送られます。\n\nDIRECT INPUT LはDIRECT INPUT Rへノーマル接続されています（Normalled）。DIRECT STEREO ROUTINGスイッチにより、PRE（MIXへ直接）またはPOST（MASTERへ）を選択します。\n\nMASTER：STEREO VCA / X-FADE。X-FADE / VOLUME INITIAL KNOB、CV INPUT → ATTENUVERTER KNOB、X-FADE / STEREO VCAスイッチでコントロールします。\n\n2つのMIXの出力がLEFT OUTPUTとRIGHT OUTPUTになり、さらに両者をMIXしたものがMONO SUMに出力されます。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC805 VC SIGNAL ROUTER SIGNAL FLOW DIAGRAM（信号の流れの図）</p>\n<p>Revision.01 July.2019</p>\n<p>POSSIBILITIES（可能な使い方）：</p>\n<ul>\n<li>4チャンネルのx-fadeモノ「ミキサー」、または2基の独立したモノx-fader</li>\n<li>2チャンネルのx-fadeステレオ「ミキサー」（マスターVCA付きのステレオdry/wetコントローラー）</li>\n<li>マスターVCA付きの2チャンネル・ステレオ・クロスバランス</li>\n</ul>\n<p>この図では、赤い線がCONTROLS PATH（コントロール経路）、黒い線がAUDIO PATH（オーディオ経路）を示します。</p>\n<p>LEFT INPUTS X-FADE：AUDIO INPUT 1とAUDIO INPUT 2をクロスフェードします（1 ↔ 2）。X-FADE INITIAL KNOBと、CV INPUT → ATTENUVERTER KNOBでコントロールします。</p>\n<p>RIGHT INPUTS X-FADE：AUDIO INPUT 3とAUDIO INPUT 4をクロスフェードします（3 ↔ 4）。X-FADE INITIAL KNOBと、CV INPUT → ATTENUVERTER KNOBでコントロールします。</p>\n<p>AUDIO INPUT 1/2はAUDIO INPUT 3/4へ、LEFT側のCV INPUTはRIGHT側のCV INPUTへノーマル接続されています（Normalled）。</p>\n<p>各X-FADEの出力はPRE / POSTスイッチを経由し、PREではMIXへ直接、POSTではMASTERへ送られます。</p>\n<p>DIRECT INPUT LはDIRECT INPUT Rへノーマル接続されています（Normalled）。DIRECT STEREO ROUTINGスイッチにより、PRE（MIXへ直接）またはPOST（MASTERへ）を選択します。</p>\n<p>MASTER：STEREO VCA / X-FADE。X-FADE / VOLUME INITIAL KNOB、CV INPUT → ATTENUVERTER KNOB、X-FADE / STEREO VCAスイッチでコントロールします。</p>\n<p>2つのMIXの出力がLEFT OUTPUTとRIGHT OUTPUTになり、さらに両者をMIXしたものがMONO SUMに出力されます。</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac805-signalflow/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC805 VC SIGNAL ROUTER SIGNAL FLOW DIAGRAM（信号の流れの図）\n\nRevision.01 July.2019\n\n赤い線がCONTROLS PATH（コントロール経路）、黒い線がAUDIO PATH（オーディオ経路）を示します。\n\n4 QUADRANT MIXER EXAMPLE（4象限ミキサーの例）\n\nAUDIO INPUT 1と2はLEFT INPUTS X-FADE（1 ↔ 2）へ、AUDIO INPUT 3と4はRIGHT INPUTS X-FADE（3 ↔ 4）へ入力されます。それぞれX-FADE INITIAL KNOBと、CV INPUT → ATTENUVERTER KNOBでコントロールします。\n\n両方のX-FADE出力はMASTERのX-FADE（1/2 ↔ 3/4）に送られます。MASTERはX-FADE / VOLUME INITIAL KNOB、CV INPUT → ATTENUVERTER KNOB、X-FADE / STEREO VCAスイッチでコントロールします。\n\nMASTERの出力はMONO MIXでまとめられ、MONO SUMから出力されます。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC805 VC SIGNAL ROUTER SIGNAL FLOW DIAGRAM（信号の流れの図）</p>\n<p>Revision.01 July.2019</p>\n<p>赤い線がCONTROLS PATH（コントロール経路）、黒い線がAUDIO PATH（オーディオ経路）を示します。</p>\n<p>4 QUADRANT MIXER EXAMPLE（4象限ミキサーの例）</p>\n<p>AUDIO INPUT 1と2はLEFT INPUTS X-FADE（1 ↔ 2）へ、AUDIO INPUT 3と4はRIGHT INPUTS X-FADE（3 ↔ 4）へ入力されます。それぞれX-FADE INITIAL KNOBと、CV INPUT → ATTENUVERTER KNOBでコントロールします。</p>\n<p>両方のX-FADE出力はMASTERのX-FADE（1/2 ↔ 3/4）に送られます。MASTERはX-FADE / VOLUME INITIAL KNOB、CV INPUT → ATTENUVERTER KNOB、X-FADE / STEREO VCAスイッチでコントロールします。</p>\n<p>MASTERの出力はMONO MIXでまとめられ、MONO SUMから出力されます。</p>"
+    }
+  ]
+}

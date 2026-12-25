@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC System Instruments for Sonic Expression Est.2009 INTRODUCING ADDAC809S STEREO CHAIN ROUTER USER'S GUIDE（ユーザーズガイド）. REV01 April.2026（2026年4月） From Portugal with Love!（ポルトガルより愛を込めて！）",
+    "url": "/addac809s-chain-router/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "Welcome to: ADDAC809S STEREO CHAIN ROUTER USER'S GUIDE Revision.01 April.2026 DESCRIPTION（概要） ADDAC809S は、CV で動的に操作できる I/O ルーターです。ステレオソース（オーディオまたは2系統の CV）を、2系統の異なるチェーン（1台以上のモジュールで構成）に通してから出力へ送ることができます。 次の6つのルーティングパターンに対応しています： IN > OUT IN > CHAIN A > OUT IN > CHAIN B > OUT IN > CHAIN A > CHAIN B > OUT IN > CHAIN B > CHAIN A > OUT IN > CHAIN A / CHAIN B（並列）> OUT 実用的な例として、オーディオソース、ディレイ、ルーパーがある場合を考えてみましょう。ここで問題になるのが、ディレイをルーパーの前に置くべきか、後に置くべきかということです。ディレイをかけた状態のオーディオをサンプリングしたい場合もあれば、素のオーディオソースをサンプリング",
+    "url": "/addac809s-chain-router/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "ADDAC809S User's Guide ROUTING PATTERNS（ルーティングパターン） 6つのルーティングパターンを選択する方法は2通りあります。 ボタン：フロントパネルのプッシュボタン、および／または専用のトリガー入力を使い、2つの状態の間で切り替え（ラッチ）ます。 BYPASS： Pattern 1 とそれ以外のパターンを切り替えます。 PARALLEL： Pattern 6 とそれ以外のパターンを切り替えます。 ORDER： A→B の順か、B→A の順かを選択します。 DUAL/SINGLE： デュアルチェーン（A>B または B>A）とシングルチェーン（A または B）のどちらを使うかを選択します。 CV： 専用の CV 入力は 0〜+5V の入力を想定しており、約 0.83V 刻みの電圧範囲によって、目的のルーティングパターンへ直接ジャンプできます。 Pattern 1：0V〜0.83V Pattern 2：0.83V〜1.66V Pattern 3：1.66V〜2.5V Pattern 4：2.5V〜3.33V Pattern 5：3.33V〜4.16V",
+    "url": "/addac809s-chain-router/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "ADDAC809S CHAIN ROUTER I/O FLOW DIAGRAM（入出力フロー図） 入出力の信号の流れを示す図です。 INPUT (L / R) > ADDAC809S ROUTER > OUTPUT (L / R) ADDAC809S ROUTER > TO A (L / R) > CHAIN A > FROM A (L / R) > ADDAC809S ROUTER ADDAC809S ROUTER > TO B (L / R) > CHAIN B > FROM B (L / R) > ADDAC809S ROUTER STATES（各状態） 6つのルーティング状態を示す図です。 INPUT > OUTPUT INPUT > CHAIN A > OUTPUT INPUT > CHAIN B > OUTPUT INPUT > CHAIN A > CHAIN B > OUTPUT INPUT > CHAIN B > CHAIN A > OUTPUT INPUT > CHAIN A / CHAIN B（並列）> OUTPUT",
+    "url": "/addac809s-chain-router/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "ご意見、ご感想、不具合などについては、以下までお問い合わせください： addac@addacsystem.com ADDAC809S USER'S GUIDE Revision.01 April.2026",
+    "url": "/addac809s-chain-router/page/5"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC System Instruments for Sonic Expression Est.2009 INTRODUCING ADDAC813 STEREO MIXER + USER'S GUIDE . REV01 March.2024 From Portugal with Love!",
+    "url": "/addac813-stereomix/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ようこそ：ADDAC813 STEREO MIXER + ユーザーズガイド Revision.01 March.2024 DESCRIPTION（概要） ADDAC813は、シンプルで分かりやすいステレオミキサーです。5つのステレオチャンネル（うち4つはアッテネーター付き）、パラレル処理用のモノラルSend/Returnパス、さらにステレオ出力とモノラル出力を備えています。 Inputs（入力） 4つのチャンネルはステレオ入力とゲインノブを備えています。 5番目のチャンネルはゲインノブのないステレオ入力で、さらに多くのチャンネルが必要な場合に複数のADDAC813をカスケード接続する際に推奨される入力です。 Master Output（マスター出力） [Master Output]は入力ミックスのレベルをコントロールします。 2つのLEDが入力ミックスをモニターします。 Mono Send / Return（モノラルSend / Return）",
+    "url": "/addac813-stereomix/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "ADDAC813 STEREO MIXER+ SIGNAL FLOW DIAGRAM（シグナルフロー図） 入力： CH1 LEFT INPUT / CH1 RIGHT INPUT → GAIN CONTROL CH2 LEFT INPUT / CH2 RIGHT INPUT → GAIN CONTROL CH3 LEFT INPUT / CH3 RIGHT INPUT → GAIN CONTROL CH4 LEFT INPUT / CH4 RIGHT INPUT → GAIN CONTROL CH5 LEFT INPUT / CH5 RIGHT INPUT（ゲインコントロールなし） 各チャンネルのLeft入力はRight入力にノーマル接続されています。すべてのチャンネルはINPUTS MIXに送られます。 INPUTS MIX → SEND MONO MIX → SYNTH/LINE SEND GAIN CONTROL（背面ジャンパーで切替）→ SEND OUTPUT INPUTS MIX → INPUTS MIX MASTER GAIN CONTROL（x2",
+    "url": "/addac813-stereomix/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "CONTROLS DESCRIPTION（コントロールの説明） Channel 1 Gain control（INPUT 1 GAIN）：チャンネル1のゲインコントロール Channel 2 Gain control（INPUT 2 GAIN）：チャンネル2のゲインコントロール Channel 3 Gain control（INPUT 3 GAIN）：チャンネル3のゲインコントロール Channel 4 Gain control（INPUT 4 GAIN）：チャンネル4のゲインコントロール Return Gain control（RETURN GAIN）：Returnのゲインコントロール Led L+R level monitors：L+Rレベルモニター用LED Master Mix Gain control（MASTER OUTPUT）：マスターミックスのゲインコントロール Channel 1 Inputs（IN1 LEFT / IN1 RIGHT）：チャンネル1入力（LeftはRightにノーマル接続） Channel 2 Inputs（IN2 LEFT / IN2",
+    "url": "/addac813-stereomix/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "ご意見、ご感想、問題などがございましたら、こちらまでご連絡ください： addac@addacsystem.com ADDAC813 ユーザーズガイド Revision.01 March.2024",
+    "url": "/addac813-stereomix/page/5"
+  }
+]

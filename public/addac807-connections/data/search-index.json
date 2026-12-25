@@ -1,0 +1,10 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC807 CV STEREO SUMMING MIXER ー SYSTEM CONNECTIONS（システム接続） !!! WARNING !!! ー !!! すべてのコネクターで赤いストライプを下側にしてください !!! ボックスヘッダーの切り欠きにも注意してください。誤って電源レールに挿してしまうことを防ぐため、エクスパンション用のコネクターは向きが逆になっています。 接続図の各ラベル： 807A+ EXPANSION：ADDAC807A+（個別出力エクスパンション）とADDAC807Aのエクスパンションコネクターを接続します。 POWER RAILS：各基板の電源レール（+12V / -12V、RED STRIPE側） CONSOLE TO INPUTS - A / CONSOLE TO INPUTS - B：ADDAC807A（VC STEREO SUMMING MIXER MAIN CONSOLE）からADDAC807B（INPUTS CONSOLE）のINPUTS - A / INPUTS - Bへ接続します。 CONSOLE TO 807C",
+    "url": "/addac807-connections/page/1"
+  }
+]

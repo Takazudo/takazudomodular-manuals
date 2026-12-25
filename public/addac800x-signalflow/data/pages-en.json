@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:19.316Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac800x-signalflow/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC800X SIGNAL FLOW\n\nHIGH-END OUTPUTS ADDAC800X\n\nHEADPHONES AMPLIFIER: VOLUME, STEREO OUT, LEFT IN, LEFT / RIGHT, RIGHT IN\n\nTRASNFORMER ISOLATED LEFT OUTPUT: +6dB / -10dB, LIFT / FLOAT / GND, OVLD, INPUT, OUT 1\n\nTRANSFORMER ISOLATED RIGHT OUTPUT: +6dB / -10dB, LIFT / FLOAT / GND, OVLD, INPUT, OUT 2\n\nHEADPHONES SECTION\n\n- LEFT INPUT → HEADPHONES STEREO OUTPUT\n- LEFT INPUT → LEFT / RIGHT → HEADPHONES STEREO OUTPUT\n- RIGHT INPUT → LEFT / RIGHT\n- INPUT 1 → LEFT INPUT, INPUT 2 → RIGHT INPUT\n\nISOLATED OUTPUTS\n\n- INPUT 1 → +6db / -10db → XLR OUTPUT 1 (CLIPPING LED)\n- INPUT 1 → LIFT / FLOAT / GND → XLR OUTPUT 1\n- INPUT 1 → INPUT 2\n- INPUT 2 → +6db / -10db → XLR OUTPUT 2 (CLIPPING LED)\n- INPUT 2 → LIFT / FLOAT / GND → XLR OUTPUT 2\n\nADDAC System . 2017",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC800X SIGNAL FLOW</p>\n<p>HIGH-END OUTPUTS ADDAC800X</p>\n<p>HEADPHONES AMPLIFIER: VOLUME, STEREO OUT, LEFT IN, LEFT / RIGHT, RIGHT IN</p>\n<p>TRASNFORMER ISOLATED LEFT OUTPUT: +6dB / -10dB, LIFT / FLOAT / GND, OVLD, INPUT, OUT 1</p>\n<p>TRANSFORMER ISOLATED RIGHT OUTPUT: +6dB / -10dB, LIFT / FLOAT / GND, OVLD, INPUT, OUT 2</p>\n<p>HEADPHONES SECTION</p>\n<ul>\n<li>LEFT INPUT → HEADPHONES STEREO OUTPUT</li>\n<li>LEFT INPUT → LEFT / RIGHT → HEADPHONES STEREO OUTPUT</li>\n<li>RIGHT INPUT → LEFT / RIGHT</li>\n<li>INPUT 1 → LEFT INPUT, INPUT 2 → RIGHT INPUT</li>\n</ul>\n<p>ISOLATED OUTPUTS</p>\n<ul>\n<li>INPUT 1 → +6db / -10db → XLR OUTPUT 1 (CLIPPING LED)</li>\n<li>INPUT 1 → LIFT / FLOAT / GND → XLR OUTPUT 1</li>\n<li>INPUT 1 → INPUT 2</li>\n<li>INPUT 2 → +6db / -10db → XLR OUTPUT 2 (CLIPPING LED)</li>\n<li>INPUT 2 → LIFT / FLOAT / GND → XLR OUTPUT 2</li>\n</ul>\n<p>ADDAC System . 2017</p>"
+    }
+  ]
+}

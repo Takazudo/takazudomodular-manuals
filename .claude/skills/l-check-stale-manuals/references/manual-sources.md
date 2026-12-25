@@ -6,7 +6,7 @@ Where each committed manual's currently-published revision lives, per brand — 
 
 ## Table of contents
 
-- [ADDAC System (52)](#addac-system-52)
+- [ADDAC System (63)](#addac-system-63)
 - [Weston Precision Audio (10)](#weston-precision-audio-10)
 - [OXI Instruments (7)](#oxi-instruments-7)
 - [AI Synthesis (6)](#ai-synthesis-6)
@@ -14,7 +14,7 @@ Where each committed manual's currently-published revision lives, per brand — 
 - [Recovery Effects And Devices (3)](#recovery-effects-and-devices-3)
 - [Single-manual brands (4)](#single-manual-brands-4)
 
-## ADDAC System (52)
+## ADDAC System (63)
 
 - **Site**: www.addacsystem.com — custom site (NOT Wix). User manuals are static links under `https://www.addacsystem.com/contents/productdownload/<FILENAME>.pdf`; DIY/assembly guides under `https://media.addacsystem.com/diy_guides/<MODULE>_DIYkit.pdf`.
 - **Versioning — two parallel schemes**: analogue modules print `Revision.NN` on the cover with a letter-generation filename suffix (`A_0`, `A_1`, `B_0`); microcontroller modules (ADDAC112, ADDAC207, ADDAC511) are **firmware-tied** — the product page lists one guide per firmware release (`FW1.6` … `FW2.0`) and keeps ALL older editions online. "Current" must be read from the newest product-page link text, never inferred from a filename.
@@ -75,6 +75,17 @@ Where each committed manual's currently-published revision lives, per brand — 
 | addac506-stochastic | .../addac500-series/addac506 (506B shares it) | contents/productdownload/ADDAC506_SignalFlow.pdf — Revision.01, July 2018; 2 pages |
 | addac507-bezier | .../addac500-series/addac507 | contents/productdownload/ADDAC507_BezierWaves_A_2.pdf — 9 pages |
 | addac508-swell | .../addac500-series/addac508 | contents/productdownload/ADDAC508_SwellPhysics_A_1-compressed.pdf — 10 pages |
+| addac800x-signalflow | .../addac800-series/addac800x | contents/productdownload/ADDAC800X_SignalFlow.pdf — 1-page signal flow diagram; downloaded 2026-12-25 |
+| addac805-router | .../addac800-series/addac805vs2 | contents/productdownload/ADDAC805_VCSignalRouter_A_0.pdf — user's guide; downloaded 2026-12-25 (page also links the DIY kit guide, not ours) |
+| addac805-signalflow | .../addac800-series/addac805vs2 | contents/productdownload/ADDAC805_SignalFlow_A_1.pdf — signal flow diagrams; downloaded 2026-12-25 |
+| addac807-diagrams | .../addac800-series/addac807 | contents/productdownload/ADDAC807_StereoMixerDiagrams_A_1.pdf — signal flow diagrams; downloaded 2026-12-25 |
+| addac807-connections | .../addac800-series/addac807 (807 A+, C, C+ link the same file) | contents/productdownload/ADDAC807_connections_A_2.pdf — connections sheet; downloaded 2026-12-25. Front panel drawing on the same page is not ours |
+| addac809-chain-router | .../addac800-series/addac809 | contents/productdownload/ADDAC809_ChainRouter_A_0.pdf — Revision.01, June 2022; downloaded 2026-12-25 |
+| addac809s-chain-router | .../addac800-series/addac809s | contents/productdownload/ADDAC809S_StereoChainRouter.pdf — downloaded 2026-12-25 |
+| addac813-stereomix | .../addac800-series/addac813 | contents/productdownload/ADDAC813_StereoMixer_A_3.pdf — downloaded 2026-12-25 (DIY kit guide on the page is not ours) |
+| addac814-matrix | .../addac800-series/addac814 | contents/productdownload/ADDAC814_MatrixMixer_REV02_3366.pdf — REV02; downloaded 2026-12-25 (DIY kit guide on the page is not ours) |
+| addac815-mixology | .../addac800-series/addac815 | contents/productdownload/ADDAC816_Mixology.pdf — ADDAC's file name says 816 but it is the ADDAC815 Mixology guide (January 2026); downloaded 2026-12-25 |
+| addac816-perc-vca | .../addac800-series/addac816 | contents/productdownload/ADDAC816_PercussionVCA.pdf — downloaded 2026-12-25 |
 
 ### Standalone clamp source notes (2026-11-19)
 

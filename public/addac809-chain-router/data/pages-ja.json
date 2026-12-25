@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:33.110Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac809-chain-router/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC809 CHAIN ROUTER\nUSER'S GUIDE（ユーザーズガイド）. REV01\nJune.2022（2022年6月）\n\nFrom Portugal with Love!（ポルトガルより愛を込めて！）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC809 CHAIN ROUTER\nUSER'S GUIDE（ユーザーズガイド）. REV01\nJune.2022（2022年6月）</p>\n<p>From Portugal with Love!（ポルトガルより愛を込めて！）</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac809-chain-router/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to:\nADDAC809 CHAIN ROUTER USER'S GUIDE\nRevision.01 June.2022\n\nDESCRIPTION（概要）\n\nADDAC809 は、CV で動的に操作できる I/O ルーターです。1つのソース（オーディオまたは CV）を、2系統の異なるチェーン（1台以上のモジュールで構成）に通してから出力へ送ることができます。\n\n次の6つのルーティングパターンに対応しています：\n1. IN > OUT\n2. IN > CHAIN A > OUT\n3. IN > CHAIN B > OUT\n4. IN > CHAIN A > CHAIN B > OUT\n5. IN > CHAIN B > CHAIN A > OUT\n6. IN > CHAIN A / CHAIN B（並列）> OUT\n\n実用的な例として、オーディオソース、ディレイ、ルーパーがある場合を考えてみましょう。ここで問題になるのが、ディレイをルーパーの前に置くべきか、後に置くべきかということです。ディレイをかけた状態のオーディオをサンプリングしたい場合もあれば、素のオーディオソースをサンプリングしてから後でディレイをかけたい場合もあり、状況によってディレイをルーパーの前に置く必要が出てきます。\nこの小さなユーティリティモジュールは、パッチを組み直すことなく、この問題をその場で解決します。\n\nINPUTS & OUTPUTS（入出力）\n\nTO CHAIN B：\nChain B の入力に接続します。\n\nFROM CHAIN B：\nChain B の出力に接続します。\n\nTO CHAIN A：\nChain A の入力に接続します。\n\nFROM CHAIN A：\nChain A の出力に接続します。\n\nINPUT：\n入力ソースに接続します。\n\nOUTPUT：\n出力先に接続します。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to:\nADDAC809 CHAIN ROUTER USER'S GUIDE\nRevision.01 June.2022</p>\n<p>DESCRIPTION（概要）</p>\n<p>ADDAC809 は、CV で動的に操作できる I/O ルーターです。1つのソース（オーディオまたは CV）を、2系統の異なるチェーン（1台以上のモジュールで構成）に通してから出力へ送ることができます。</p>\n<p>次の6つのルーティングパターンに対応しています：</p>\n<ol>\n<li>IN > OUT</li>\n<li>IN > CHAIN A > OUT</li>\n<li>IN > CHAIN B > OUT</li>\n<li>IN > CHAIN A > CHAIN B > OUT</li>\n<li>IN > CHAIN B > CHAIN A > OUT</li>\n<li>IN > CHAIN A / CHAIN B（並列）> OUT</li>\n</ol>\n<p>実用的な例として、オーディオソース、ディレイ、ルーパーがある場合を考えてみましょう。ここで問題になるのが、ディレイをルーパーの前に置くべきか、後に置くべきかということです。ディレイをかけた状態のオーディオをサンプリングしたい場合もあれば、素のオーディオソースをサンプリングしてから後でディレイをかけたい場合もあり、状況によってディレイをルーパーの前に置く必要が出てきます。\nこの小さなユーティリティモジュールは、パッチを組み直すことなく、この問題をその場で解決します。</p>\n<p>INPUTS &#x26; OUTPUTS（入出力）</p>\n<p>TO CHAIN B：\nChain B の入力に接続します。</p>\n<p>FROM CHAIN B：\nChain B の出力に接続します。</p>\n<p>TO CHAIN A：\nChain A の入力に接続します。</p>\n<p>FROM CHAIN A：\nChain A の出力に接続します。</p>\n<p>INPUT：\n入力ソースに接続します。</p>\n<p>OUTPUT：\n出力先に接続します。</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac809-chain-router/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "ADDAC405 User's Guide\n\nROUTING PATTERNS（ルーティングパターン）\n\n6つのルーティングパターンを選択する方法は2通りあります。\n\nボタン：フロントパネルのプッシュボタン、および／または専用のトリガー入力を使い、2つの状態の間で切り替え（ラッチ）ます。\n\nBYPASS：\nPattern 1 とそれ以外のパターンを切り替えます。\n\nPARALLEL：\nPattern 6 とそれ以外のパターンを切り替えます。\n\nORDER：\nA→B の順か、B→A の順かを選択します。\n\nDUAL/SINGLE：\nデュアルチェーン（A>B または B>A）とシングルチェーン（A または B）のどちらを使うかを選択します。\n\nCV：\n専用の CV 入力は 0〜+5V の入力を想定しており、約 0.83V 刻みの電圧範囲によって、目的のルーティングパターンへ直接ジャンプできます。\nPattern 1：0V〜0.83V\nPattern 2：0.83V〜1.66V\nPattern 3：1.66V〜2.5V\nPattern 4：2.5V〜3.33V\nPattern 5：3.33V〜4.16V\nPattern 6：4.16V〜5V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC405 User's Guide</p>\n<p>ROUTING PATTERNS（ルーティングパターン）</p>\n<p>6つのルーティングパターンを選択する方法は2通りあります。</p>\n<p>ボタン：フロントパネルのプッシュボタン、および／または専用のトリガー入力を使い、2つの状態の間で切り替え（ラッチ）ます。</p>\n<p>BYPASS：\nPattern 1 とそれ以外のパターンを切り替えます。</p>\n<p>PARALLEL：\nPattern 6 とそれ以外のパターンを切り替えます。</p>\n<p>ORDER：\nA→B の順か、B→A の順かを選択します。</p>\n<p>DUAL/SINGLE：\nデュアルチェーン（A>B または B>A）とシングルチェーン（A または B）のどちらを使うかを選択します。</p>\n<p>CV：\n専用の CV 入力は 0〜+5V の入力を想定しており、約 0.83V 刻みの電圧範囲によって、目的のルーティングパターンへ直接ジャンプできます。\nPattern 1：0V〜0.83V\nPattern 2：0.83V〜1.66V\nPattern 3：1.66V〜2.5V\nPattern 4：2.5V〜3.33V\nPattern 5：3.33V〜4.16V\nPattern 6：4.16V〜5V</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac809-chain-router/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ADDAC809 CHAIN ROUTER\n\nI/O FLOW DIAGRAM（入出力フロー図）\n\n入出力の信号の流れを示す図です。\n\nINPUT > ADDAC809 ROUTER > OUTPUT\n\nADDAC809 ROUTER > TO A > CHAIN A > FROM A > ADDAC809 ROUTER\n\nADDAC809 ROUTER > TO B > CHAIN B > FROM B > ADDAC809 ROUTER\n\nSTATES（各状態）\n\n6つのルーティング状態を示す図です。\n\nINPUT > OUTPUT\n\nINPUT > CHAIN A > OUTPUT\n\nINPUT > CHAIN B > OUTPUT\n\nINPUT > CHAIN A > CHAIN B > OUTPUT\n\nINPUT > CHAIN B > CHAIN A > OUTPUT\n\nINPUT > CHAIN A / CHAIN B（並列）> OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC809 CHAIN ROUTER</p>\n<p>I/O FLOW DIAGRAM（入出力フロー図）</p>\n<p>入出力の信号の流れを示す図です。</p>\n<p>INPUT > ADDAC809 ROUTER > OUTPUT</p>\n<p>ADDAC809 ROUTER > TO A > CHAIN A > FROM A > ADDAC809 ROUTER</p>\n<p>ADDAC809 ROUTER > TO B > CHAIN B > FROM B > ADDAC809 ROUTER</p>\n<p>STATES（各状態）</p>\n<p>6つのルーティング状態を示す図です。</p>\n<p>INPUT > OUTPUT</p>\n<p>INPUT > CHAIN A > OUTPUT</p>\n<p>INPUT > CHAIN B > OUTPUT</p>\n<p>INPUT > CHAIN A > CHAIN B > OUTPUT</p>\n<p>INPUT > CHAIN B > CHAIN A > OUTPUT</p>\n<p>INPUT > CHAIN A / CHAIN B（並列）> OUTPUT</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac809-chain-router/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "ご意見、ご感想、不具合などについては、以下までお問い合わせください：\naddac@addacsystem.com\n\nADDAC809 USER'S GUIDE\nRevision.01 June.2022",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、不具合などについては、以下までお問い合わせください：\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC809 USER'S GUIDE\nRevision.01 June.2022</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac809-chain-router/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "（このページは空白です）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>（このページは空白です）</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac809-chain-router/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "（このページは空白です）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>（このページは空白です）</p>"
+    }
+  ]
+}

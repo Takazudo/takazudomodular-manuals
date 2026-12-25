@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:30.486Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac807-connections/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC807 CV STEREO SUMMING MIXER - SYSTEM CONNECTIONS\n\n!!! WARNING !!! - !!! RED STRIPE DOWN ON ALL CONNECTORS !!!\n\nAlso notice the indentation in the boxed headers, expansions have reversed connectors to avoid mistakenly plugging one of the to a power rail\n\n- 807A+ EXPANSION\n- POWER RAILS\n- CONSOLE TO INPUTS - A / CONSOLE TO INPUTS - B (ADDAC807A VC STEREO SUMMING MIXER MAIN CONSOLE → ADDAC807B VC STEREO SUMMING MIXER INPUTS CONSOLE: INPUTS - A / INPUTS - B)\n- CONSOLE TO 807C EXPANSION (ADDAC807C VC STEREO SUMMING MIXER EXPANSION)\n- EITHER ONE OF THE TWO CONNECTORS\n- 807C TO ANOTHER 807C\n- 807C+ EXPANSION\n- TO YET ANOTHER 807C EXPANSION",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC807 CV STEREO SUMMING MIXER - SYSTEM CONNECTIONS</p>\n<p>!!! WARNING !!! - !!! RED STRIPE DOWN ON ALL CONNECTORS !!!</p>\n<p>Also notice the indentation in the boxed headers, expansions have reversed connectors to avoid mistakenly plugging one of the to a power rail</p>\n<ul>\n<li>807A+ EXPANSION</li>\n<li>POWER RAILS</li>\n<li>CONSOLE TO INPUTS - A / CONSOLE TO INPUTS - B (ADDAC807A VC STEREO SUMMING MIXER MAIN CONSOLE → ADDAC807B VC STEREO SUMMING MIXER INPUTS CONSOLE: INPUTS - A / INPUTS - B)</li>\n<li>CONSOLE TO 807C EXPANSION (ADDAC807C VC STEREO SUMMING MIXER EXPANSION)</li>\n<li>EITHER ONE OF THE TWO CONNECTORS</li>\n<li>807C TO ANOTHER 807C</li>\n<li>807C+ EXPANSION</li>\n<li>TO YET ANOTHER 807C EXPANSION</li>\n</ul>"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:22.465Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac805-router/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC805 VC SIGNAL ROUTER\n\nUSER'S GUIDE . REV01\n\nOctober.2019\n\n（パネル表記：VC SIGNAL ROUTER ADDAC805 . VS2）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC805 VC SIGNAL ROUTER</p>\n<p>USER'S GUIDE . REV01</p>\n<p>October.2019</p>\n<p>（パネル表記：VC SIGNAL ROUTER ADDAC805 . VS2）</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac805-router/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ようこそ：ADDAC805 VC SIGNAL ROUTER ユーザーズガイド\n\nRevision.01 October.2019\n\nOVERALL DESCRIPTION（概要）\n\n当社のADDAC701 VCOの波形ミキシングセクションから着想を得た新しいVC Signal Routerは、従来のX-Fade/Pannerをステレオ構成へとアップデートし、さらに4象限ミキシングも可能にしています。\n2基の専用X-faderと、3基目のX-Faderとしても使えるステレオVCAを備えています。すべてのコントロールに専用のCV入力とAttenuverterがあり、精密なコントロールが可能です。\n\n4象限ミキシングは、ステレオMasterを左右チャンネル間のX-faderとして使うことで実現します。これにより4つのオーディオソースを接続し、3基のx-faderを使ってそれらの任意の間をスイープ／クロスフェードできます。任意の4つのソース（VCOの4つの波形、4つのLFO、4つのエンベロープなど）を接続し、スイープしてモーフィングさせたり、すべてをミックスしたりできます。\n\nその他の構成では、LeftとRightのX-faderチャンネルをMasterのステレオVCAに通すことも、出力へ直接送ることもできます。ステレオのDirect入力も、Master VCAに通すか出力へ直接送るかを選べます。\n\nMono Sum出力は常にLeftとRightの出力をミックスするため、このモジュールを一風変わった6チャンネルのモノミキサーとして使うこともできます。\n\nAudio信号とCV信号のどちらにも使用できます。\n\nFeatures（特長）：\n\n- 6系統のモノ入力\n- Control knob + CV InputとAttenuverterを備えた2基の専用X-fader\n- 各X-faderは、Master mixに通すことも出力へ直接送ることもできます。\n- Masterチャンネルは、ステレオVCAまたはX-faderとして使用できます。\n- ステレオのダイレクト入力は、Master mixに通すことも出力へ直接送ることもできます。\n- 高品質・低ノイズのVCAによる完全アナログのオーディオ経路",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ようこそ：ADDAC805 VC SIGNAL ROUTER ユーザーズガイド</p>\n<p>Revision.01 October.2019</p>\n<p>OVERALL DESCRIPTION（概要）</p>\n<p>当社のADDAC701 VCOの波形ミキシングセクションから着想を得た新しいVC Signal Routerは、従来のX-Fade/Pannerをステレオ構成へとアップデートし、さらに4象限ミキシングも可能にしています。\n2基の専用X-faderと、3基目のX-Faderとしても使えるステレオVCAを備えています。すべてのコントロールに専用のCV入力とAttenuverterがあり、精密なコントロールが可能です。</p>\n<p>4象限ミキシングは、ステレオMasterを左右チャンネル間のX-faderとして使うことで実現します。これにより4つのオーディオソースを接続し、3基のx-faderを使ってそれらの任意の間をスイープ／クロスフェードできます。任意の4つのソース（VCOの4つの波形、4つのLFO、4つのエンベロープなど）を接続し、スイープしてモーフィングさせたり、すべてをミックスしたりできます。</p>\n<p>その他の構成では、LeftとRightのX-faderチャンネルをMasterのステレオVCAに通すことも、出力へ直接送ることもできます。ステレオのDirect入力も、Master VCAに通すか出力へ直接送るかを選べます。</p>\n<p>Mono Sum出力は常にLeftとRightの出力をミックスするため、このモジュールを一風変わった6チャンネルのモノミキサーとして使うこともできます。</p>\n<p>Audio信号とCV信号のどちらにも使用できます。</p>\n<p>Features（特長）：</p>\n<ul>\n<li>6系統のモノ入力</li>\n<li>Control knob + CV InputとAttenuverterを備えた2基の専用X-fader</li>\n<li>各X-faderは、Master mixに通すことも出力へ直接送ることもできます。</li>\n<li>Masterチャンネルは、ステレオVCAまたはX-faderとして使用できます。</li>\n<li>ステレオのダイレクト入力は、Master mixに通すことも出力へ直接送ることもできます。</li>\n<li>高品質・低ノイズのVCAによる完全アナログのオーディオ経路</li>\n</ul>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac805-router/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION（各部の説明）\n\nLEFT Section（左セクション）\n\n- LEFT Section Monitor Leds：LEFTセクションのモニターLED\n- LEFT Section X-Fade Initial Control：LEFTセクションのX-Fade初期値コントロール\n- LEFT Section X-Fade CV Attenuverter：LEFTセクションのX-Fade CVアッテヌバーター\n- LEFT Section Routing: Direct to OUTPUT / to MASTER VCA：LEFTセクションのルーティング（OUTPUTへ直接／MASTER VCAへ）\n- LEFT Section CV Input：LEFTセクションのCV入力\n- LEFT Section Inputs 1&2：LEFTセクションの入力1と2\n- LEFT Section Output：LEFTセクションの出力\n\nRIGHT Section（右セクション）\n\n- RIGHT Section Monitor Leds：RIGHTセクションのモニターLED\n- RIGHT Section X-Fade Initial Control：RIGHTセクションのX-Fade初期値コントロール\n- RIGHT Section X-Fade CV Attenuverter：RIGHTセクションのX-Fade CVアッテヌバーター\n- RIGHT Section Routing: Direct to OUTPUT / to MASTER VCA：RIGHTセクションのルーティング（OUTPUTへ直接／MASTER VCAへ）\n- RIGHT Section CV Input：RIGHTセクションのCV入力\n- RIGHT Section Inputs 3&4：RIGHTセクションの入力3と4\n- RIGHT Section Output：RIGHTセクションの出力\n\nMASTER Section（マスターセクション）\n\n- MASTER VCA Monitor Leds：MASTER VCAのモニターLED\n- MASTER VCA Initial Control：MASTER VCAの初期値コントロール\n- MASTER VCA Operating Mode：MASTER VCAの動作モード（STEREO VCA / X-FADE）\n- MASTER VCA CV Attenuverter：MASTER VCAのCVアッテヌバーター\n- MASTER Section CV Input：MASTERセクションのCV入力\n\nDIRECT INPUTS Section（ダイレクト入力セクション）\n\n- Direct Inputs Routing: Direct to OUTPUT / to MASTER：ダイレクト入力のルーティング（OUTPUTへ直接／MASTERへ）\n- Direct Inputs L&R：ダイレクト入力LとR\n\n- MONO Sum Output：MONO SUM出力",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION（各部の説明）</p>\n<p>LEFT Section（左セクション）</p>\n<ul>\n<li>LEFT Section Monitor Leds：LEFTセクションのモニターLED</li>\n<li>LEFT Section X-Fade Initial Control：LEFTセクションのX-Fade初期値コントロール</li>\n<li>LEFT Section X-Fade CV Attenuverter：LEFTセクションのX-Fade CVアッテヌバーター</li>\n<li>LEFT Section Routing: Direct to OUTPUT / to MASTER VCA：LEFTセクションのルーティング（OUTPUTへ直接／MASTER VCAへ）</li>\n<li>LEFT Section CV Input：LEFTセクションのCV入力</li>\n<li>LEFT Section Inputs 1&#x26;2：LEFTセクションの入力1と2</li>\n<li>LEFT Section Output：LEFTセクションの出力</li>\n</ul>\n<p>RIGHT Section（右セクション）</p>\n<ul>\n<li>RIGHT Section Monitor Leds：RIGHTセクションのモニターLED</li>\n<li>RIGHT Section X-Fade Initial Control：RIGHTセクションのX-Fade初期値コントロール</li>\n<li>RIGHT Section X-Fade CV Attenuverter：RIGHTセクションのX-Fade CVアッテヌバーター</li>\n<li>RIGHT Section Routing: Direct to OUTPUT / to MASTER VCA：RIGHTセクションのルーティング（OUTPUTへ直接／MASTER VCAへ）</li>\n<li>RIGHT Section CV Input：RIGHTセクションのCV入力</li>\n<li>RIGHT Section Inputs 3&#x26;4：RIGHTセクションの入力3と4</li>\n<li>RIGHT Section Output：RIGHTセクションの出力</li>\n</ul>\n<p>MASTER Section（マスターセクション）</p>\n<ul>\n<li>MASTER VCA Monitor Leds：MASTER VCAのモニターLED</li>\n<li>MASTER VCA Initial Control：MASTER VCAの初期値コントロール</li>\n<li>MASTER VCA Operating Mode：MASTER VCAの動作モード（STEREO VCA / X-FADE）</li>\n<li>MASTER VCA CV Attenuverter：MASTER VCAのCVアッテヌバーター</li>\n<li>MASTER Section CV Input：MASTERセクションのCV入力</li>\n</ul>\n<p>DIRECT INPUTS Section（ダイレクト入力セクション）</p>\n<ul>\n<li>\n<p>Direct Inputs Routing: Direct to OUTPUT / to MASTER：ダイレクト入力のルーティング（OUTPUTへ直接／MASTERへ）</p>\n</li>\n<li>\n<p>Direct Inputs L&#x26;R：ダイレクト入力LとR</p>\n</li>\n<li>\n<p>MONO Sum Output：MONO SUM出力</p>\n</li>\n</ul>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac805-router/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ADDAC805 VC SIGNAL ROUTER SIGNAL FLOW DIAGRAM（信号の流れの図）\n\nこの図では、赤い線がCONTROLS PATH（コントロール経路）、黒い線がAUDIO PATH（オーディオ経路）を示します。\n\nLEFT INPUTS X-FADE：AUDIO INPUT 1とAUDIO INPUT 2をクロスフェードします（1 ↔ 2）。X-FADE INITIAL KNOBと、CV INPUT → ATTENUVERTER KNOBでコントロールします。\n\nRIGHT INPUTS X-FADE：AUDIO INPUT 3とAUDIO INPUT 4をクロスフェードします（3 ↔ 4）。X-FADE INITIAL KNOBと、CV INPUT → ATTENUVERTER KNOBでコントロールします。\n\nAUDIO INPUT 1/2はAUDIO INPUT 3/4へ、LEFT側のCV INPUTはRIGHT側のCV INPUTへノーマル接続されています（Normalled）。\n\n各X-FADEの出力はPRE / POSTスイッチを経由し、PREではMIXへ直接、POSTではMASTERへ送られます。\n\nDIRECT INPUT LはDIRECT INPUT Rへノーマル接続されています（Normalled）。DIRECT STEREO ROUTINGスイッチにより、PRE（MIXへ直接）またはPOST（MASTERへ）を選択します。\n\nMASTER：STEREO VCA / X-FADE。X-FADE / VOLUME INITIAL KNOB、CV INPUT → ATTENUVERTER KNOB、X-FADE / STEREO VCAスイッチでコントロールします。\n\n2つのMIXの出力がLEFT OUTPUTとRIGHT OUTPUTになり、さらに両者をMIXしたものがMONO SUMに出力されます。\n\n4 QUADRANT MIXER EXAMPLE（4象限ミキサーの例）\n\nAUDIO INPUT 1と2はLEFT INPUTS X-FADE（1 ↔ 2）へ、AUDIO INPUT 3と4はRIGHT INPUTS X-FADE（3 ↔ 4）へ入力されます。それぞれX-FADE INITIAL KNOBと、CV INPUT → ATTENUVERTER KNOBでコントロールします。\n\n両方のX-FADE出力はMASTERのX-FADE（1/2 ↔ 3/4）に送られます。MASTERはX-FADE / VOLUME INITIAL KNOB、CV INPUT → ATTENUVERTER KNOB、X-FADE / STEREO VCAスイッチでコントロールします。\n\nMASTERの出力はMONO MIXでまとめられ、MONO SUMから出力されます。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC805 VC SIGNAL ROUTER SIGNAL FLOW DIAGRAM（信号の流れの図）</p>\n<p>この図では、赤い線がCONTROLS PATH（コントロール経路）、黒い線がAUDIO PATH（オーディオ経路）を示します。</p>\n<p>LEFT INPUTS X-FADE：AUDIO INPUT 1とAUDIO INPUT 2をクロスフェードします（1 ↔ 2）。X-FADE INITIAL KNOBと、CV INPUT → ATTENUVERTER KNOBでコントロールします。</p>\n<p>RIGHT INPUTS X-FADE：AUDIO INPUT 3とAUDIO INPUT 4をクロスフェードします（3 ↔ 4）。X-FADE INITIAL KNOBと、CV INPUT → ATTENUVERTER KNOBでコントロールします。</p>\n<p>AUDIO INPUT 1/2はAUDIO INPUT 3/4へ、LEFT側のCV INPUTはRIGHT側のCV INPUTへノーマル接続されています（Normalled）。</p>\n<p>各X-FADEの出力はPRE / POSTスイッチを経由し、PREではMIXへ直接、POSTではMASTERへ送られます。</p>\n<p>DIRECT INPUT LはDIRECT INPUT Rへノーマル接続されています（Normalled）。DIRECT STEREO ROUTINGスイッチにより、PRE（MIXへ直接）またはPOST（MASTERへ）を選択します。</p>\n<p>MASTER：STEREO VCA / X-FADE。X-FADE / VOLUME INITIAL KNOB、CV INPUT → ATTENUVERTER KNOB、X-FADE / STEREO VCAスイッチでコントロールします。</p>\n<p>2つのMIXの出力がLEFT OUTPUTとRIGHT OUTPUTになり、さらに両者をMIXしたものがMONO SUMに出力されます。</p>\n<p>4 QUADRANT MIXER EXAMPLE（4象限ミキサーの例）</p>\n<p>AUDIO INPUT 1と2はLEFT INPUTS X-FADE（1 ↔ 2）へ、AUDIO INPUT 3と4はRIGHT INPUTS X-FADE（3 ↔ 4）へ入力されます。それぞれX-FADE INITIAL KNOBと、CV INPUT → ATTENUVERTER KNOBでコントロールします。</p>\n<p>両方のX-FADE出力はMASTERのX-FADE（1/2 ↔ 3/4）に送られます。MASTERはX-FADE / VOLUME INITIAL KNOB、CV INPUT → ATTENUVERTER KNOB、X-FADE / STEREO VCAスイッチでコントロールします。</p>\n<p>MASTERの出力はMONO MIXでまとめられ、MONO SUMから出力されます。</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac805-router/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "ご意見、ご感想、不具合などについては、以下までお問い合わせください：\naddac@addacsystem.com\n\nADDAC805 USER'S GUIDE\nRevision.01 October.2019",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、不具合などについては、以下までお問い合わせください：\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC805 USER'S GUIDE\nRevision.01 October.2019</p>"
+    }
+  ]
+}

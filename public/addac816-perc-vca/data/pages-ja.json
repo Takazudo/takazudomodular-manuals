@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:46.908Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac816-perc-vca/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC816 PERCUSSION VCA\n\nUSER'S GUIDE . REV01\nAugust.2025\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC816 PERCUSSION VCA</p>\n<p>USER'S GUIDE . REV01\nAugust.2025</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac816-perc-vca/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ようこそ：ADDAC816 PERCUSSION VCA ユーザーズガイド\nRevision.01 August.2025\n\nDESCRIPTION（概要）\n\nその魂の奥底にはエクスポネンシャルレスポンスを持つ標準的なVCAがあり、そのままVCAとして使用できます。そしてその心臓部では、鋭いアタックと可変ディケイを持つADエンベロープが脈打っており、VCAのコントロール入力に内部接続されています。口を開けば耳元でささやくこともできますが、この穏やかな物腰にだまされてはいけません。極限までドライブすれば牙をむき、荒々しく噛みついて、あなたの蝸牛を全力で噛み砕きます。\n\nADエンベロープは固定の短いAttackを持ち、Gate信号でVCAをコントロールする際に起こりがちな「クリック」を避けるのに十分な長さになっています。一方、エンベロープのDecayはノブでコントロールできるほか、CV入力とアッテニューバーターを使ってボルテージコントロールすることもできます。\n\nほとんどの打楽器はこのADエンベロープと同様に鋭いアタックと可変のディケイを持つため、Percussion VCAと名付けました。ただし、DCカップリングの信号経路を持つため、CV信号を含め、VCAが必要なあらゆる用途に使用できます。\n\nさらに、ディケイをコントロールしながらシンプルなGate信号でドライブすることもできます。これにより、ノイズソースやVCO、あらゆるオーディオを入力して、そのソースをパーカッシブな要素に簡単に変えることができます。\n\n本モジュールはフルDIYキットとしても提供される予定です。\n\nTech Specs（技術仕様）：\n5HP\n奥行き4cm\n80mA +12V\n80mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ようこそ：ADDAC816 PERCUSSION VCA ユーザーズガイド\nRevision.01 August.2025</p>\n<p>DESCRIPTION（概要）</p>\n<p>その魂の奥底にはエクスポネンシャルレスポンスを持つ標準的なVCAがあり、そのままVCAとして使用できます。そしてその心臓部では、鋭いアタックと可変ディケイを持つADエンベロープが脈打っており、VCAのコントロール入力に内部接続されています。口を開けば耳元でささやくこともできますが、この穏やかな物腰にだまされてはいけません。極限までドライブすれば牙をむき、荒々しく噛みついて、あなたの蝸牛を全力で噛み砕きます。</p>\n<p>ADエンベロープは固定の短いAttackを持ち、Gate信号でVCAをコントロールする際に起こりがちな「クリック」を避けるのに十分な長さになっています。一方、エンベロープのDecayはノブでコントロールできるほか、CV入力とアッテニューバーターを使ってボルテージコントロールすることもできます。</p>\n<p>ほとんどの打楽器はこのADエンベロープと同様に鋭いアタックと可変のディケイを持つため、Percussion VCAと名付けました。ただし、DCカップリングの信号経路を持つため、CV信号を含め、VCAが必要なあらゆる用途に使用できます。</p>\n<p>さらに、ディケイをコントロールしながらシンプルなGate信号でドライブすることもできます。これにより、ノイズソースやVCO、あらゆるオーディオを入力して、そのソースをパーカッシブな要素に簡単に変えることができます。</p>\n<p>本モジュールはフルDIYキットとしても提供される予定です。</p>\n<p>Tech Specs（技術仕様）：\n5HP\n奥行き4cm\n80mA +12V\n80mA -12V</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac816-perc-vca/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "FRONTPANEL（フロントパネル）\n\nエンベロープには[ENV. GAIN]ノブ付きの入力があり、最大で入力信号を50倍に増幅できます。**これは非常に重要なコントロールです（詳しくは次のページで説明します）。**\n\n[ENV. IN]はTrigger、Gate、CVのどの信号でも受け付けます。\nどの入力が接続されても、その信号は非常に短いAttackと、[ENV. DECAY]ノブでコントロール可能なDecayを持つスルー回路に送られます。\nDecayは、CV入力とAttenuverterノブを使ってコントロールすることもできます。\n\nDecayのレンジは[TIME]スイッチで設定できます。\nDecayスイッチをOFFにすると、短いアタックのみが残り、ディケイは適用されません。\n\n生成されたエンベロープ信号はVCAのコントロールに使われます。\nエンベロープは[CV OUT]と、上部のLEDモニターにも送られます。\n\n[VCA IN]入力は、ADエンベロープをバイパスしてVCAに直接入る入力です。この場合、[ENV. GAIN]はオフセットとして機能します。\n\n[SIGNAL IN]と[SIGNAL OUT]は信号経路を担い、オーディオソースにもCVソースにも使用できます。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>FRONTPANEL（フロントパネル）</p>\n<p>エンベロープには[ENV. GAIN]ノブ付きの入力があり、最大で入力信号を50倍に増幅できます。<strong>これは非常に重要なコントロールです（詳しくは次のページで説明します）。</strong></p>\n<p>[ENV. IN]はTrigger、Gate、CVのどの信号でも受け付けます。\nどの入力が接続されても、その信号は非常に短いAttackと、[ENV. DECAY]ノブでコントロール可能なDecayを持つスルー回路に送られます。\nDecayは、CV入力とAttenuverterノブを使ってコントロールすることもできます。</p>\n<p>Decayのレンジは[TIME]スイッチで設定できます。\nDecayスイッチをOFFにすると、短いアタックのみが残り、ディケイは適用されません。</p>\n<p>生成されたエンベロープ信号はVCAのコントロールに使われます。\nエンベロープは[CV OUT]と、上部のLEDモニターにも送られます。</p>\n<p>[VCA IN]入力は、ADエンベロープをバイパスしてVCAに直接入る入力です。この場合、[ENV. GAIN]はオフセットとして機能します。</p>\n<p>[SIGNAL IN]と[SIGNAL OUT]は信号経路を担い、オーディオソースにもCVソースにも使用できます。</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac816-perc-vca/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ENVELOPE GAIN（エンベロープゲイン）\n\n通常、Attack/Decayエンベロープの最大電圧は+5vで、入力Gateが+5vでもそれ以上でも、ADは+5vでクリップします。本機ではこのクリッピング方式を採用せず、入力電圧によってADの最大電圧が決まるようにしています。つまり、+5vのGateが入力されればADの最大電圧は+5vになり、+10vのGateが送られればADの最大電圧は+10vになります。\nこれは、入力電圧が高いほど、ディケイの下降速度は同じでも、0vに戻るまでの範囲が長くなるため、低い電圧のときよりもディケイが長くなることも意味します。\n前述のとおり、[INPUT GAIN]ノブは入力を最大2倍まで増幅できるため、標準的な+5vのGateやエンベロープを使って、結果として得られるADを+10vまで上げることができます。\n\nAD信号はVCAを開く役割を担っています。\n+5vまではVCAはユニティゲインまで開き、この値を超えるとVCAは増幅を始め、最終的にはサチュレートして歪みます。\n\nVCA RESPONSE & LIMITER（VCAレスポンスとリミッター）\n\n以下は、VCAのエクスポネンシャルレスポンスを示すグラフです。\nあわせて、ノブ位置とそれぞれの増幅率も示しています。約1時半の位置でゲインは1:1となり、この位置から右いっぱいまで回すと、増幅率は最大50倍までエクスポネンシャルに増加し、入力信号を完全に歪ませることができます。\n極端な音量を避けるため、クリッピングダイオードで信号を約±5.5vに制限しています。\n\nグラフ：\n- CV INPUT（0v / +5v / +10v）\n- AUDIO INPUT - TRIANGLE WAVE（オーディオ入力 - 三角波、±5v）\n- AUDIO OUTPUT - EXPONENTIAL RESPONSE AND CLIPPING（オーディオ出力 - エクスポネンシャルレスポンスとクリッピング、±5v）\n- CV OUTPUT (with Decay OFF)（CV出力、Decay OFF時、0v / +5v / +10v）\n\nENV. GAINノブの位置：\n- x1 Amplification (Unity gain)：1倍増幅（ユニティゲイン）\n- Amplification x2 Envelope x50 Signal：増幅率 エンベロープ2倍 / 信号50倍",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ENVELOPE GAIN（エンベロープゲイン）</p>\n<p>通常、Attack/Decayエンベロープの最大電圧は+5vで、入力Gateが+5vでもそれ以上でも、ADは+5vでクリップします。本機ではこのクリッピング方式を採用せず、入力電圧によってADの最大電圧が決まるようにしています。つまり、+5vのGateが入力されればADの最大電圧は+5vになり、+10vのGateが送られればADの最大電圧は+10vになります。\nこれは、入力電圧が高いほど、ディケイの下降速度は同じでも、0vに戻るまでの範囲が長くなるため、低い電圧のときよりもディケイが長くなることも意味します。\n前述のとおり、[INPUT GAIN]ノブは入力を最大2倍まで増幅できるため、標準的な+5vのGateやエンベロープを使って、結果として得られるADを+10vまで上げることができます。</p>\n<p>AD信号はVCAを開く役割を担っています。\n+5vまではVCAはユニティゲインまで開き、この値を超えるとVCAは増幅を始め、最終的にはサチュレートして歪みます。</p>\n<p>VCA RESPONSE &#x26; LIMITER（VCAレスポンスとリミッター）</p>\n<p>以下は、VCAのエクスポネンシャルレスポンスを示すグラフです。\nあわせて、ノブ位置とそれぞれの増幅率も示しています。約1時半の位置でゲインは1:1となり、この位置から右いっぱいまで回すと、増幅率は最大50倍までエクスポネンシャルに増加し、入力信号を完全に歪ませることができます。\n極端な音量を避けるため、クリッピングダイオードで信号を約±5.5vに制限しています。</p>\n<p>グラフ：</p>\n<ul>\n<li>CV INPUT（0v / +5v / +10v）</li>\n<li>AUDIO INPUT - TRIANGLE WAVE（オーディオ入力 - 三角波、±5v）</li>\n<li>AUDIO OUTPUT - EXPONENTIAL RESPONSE AND CLIPPING（オーディオ出力 - エクスポネンシャルレスポンスとクリッピング、±5v）</li>\n<li>CV OUTPUT (with Decay OFF)（CV出力、Decay OFF時、0v / +5v / +10v）</li>\n</ul>\n<p>ENV. GAINノブの位置：</p>\n<ul>\n<li>x1 Amplification (Unity gain)：1倍増幅（ユニティゲイン）</li>\n<li>Amplification x2 Envelope x50 Signal：増幅率 エンベロープ2倍 / 信号50倍</li>\n</ul>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac816-perc-vca/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "DECAY TIME（ディケイタイム）\n\nDecayタイムは[TIME]スイッチで設定します。\nShortとLongの2つのレンジがあり、OffにするとDecayが無効になります。\nShortレンジは10〜1000ミリ秒です。\nLongレンジは1〜10秒です。\n\nこれら2つのレンジは、モジュール側面のトリマーで工場出荷時にキャリブレーションされています。ユーザーは工場出荷時の設定を変更して、Decayレンジを短くしたり長くしたりすることができます。\n\n以下は、CV入力またはGate入力を使用した際のDecayの動作を示すグラフです。\n\nグラフ：\n- CV INPUT → ENVELOPE\n- GATE INPUT → ENVELOPE\n- SHORT：DECAY（約100〜2500ミリ秒）\n- DECAY OFF\n- LONG：DECAY（約0.6〜14秒）\n\nVCA INPUT（VCA入力）\n\nVCA入力はエンベロープをバイパスし、減衰なしでVCAのボリュームコントロールに直接入ります。この場合、[ENV. GAIN]はVCA入力に対するオフセットとして機能します。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>DECAY TIME（ディケイタイム）</p>\n<p>Decayタイムは[TIME]スイッチで設定します。\nShortとLongの2つのレンジがあり、OffにするとDecayが無効になります。\nShortレンジは10〜1000ミリ秒です。\nLongレンジは1〜10秒です。</p>\n<p>これら2つのレンジは、モジュール側面のトリマーで工場出荷時にキャリブレーションされています。ユーザーは工場出荷時の設定を変更して、Decayレンジを短くしたり長くしたりすることができます。</p>\n<p>以下は、CV入力またはGate入力を使用した際のDecayの動作を示すグラフです。</p>\n<p>グラフ：</p>\n<ul>\n<li>CV INPUT → ENVELOPE</li>\n<li>GATE INPUT → ENVELOPE</li>\n<li>SHORT：DECAY（約100〜2500ミリ秒）</li>\n<li>DECAY OFF</li>\n<li>LONG：DECAY（約0.6〜14秒）</li>\n</ul>\n<p>VCA INPUT（VCA入力）</p>\n<p>VCA入力はエンベロープをバイパスし、減衰なしでVCAのボリュームコントロールに直接入ります。この場合、[ENV. GAIN]はVCA入力に対するオフセットとして機能します。</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac816-perc-vca/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "SIGNAL FLOW DIAGRAM（シグナルフロー図）\n\nSIGNAL IN → VCA → SIGNAL OUTPUT\nVCA IN → VCA\n\nENVELOPE INPUT → ENV. GAIN (0 to x50) → VCA DECAY SLEW → VCA / LED MONITOR / ENVELOPE OUTPUT\n\nVCA DECAY SLEWへのコントロール：\n- DECAY INITIAL（ディケイ初期値ノブ）\n- DECAY CV IN → DECAY ATTENUVERTER（+ / -）\n- SHORT / OFF / LONG（スイッチ）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SIGNAL FLOW DIAGRAM（シグナルフロー図）</p>\n<p>SIGNAL IN → VCA → SIGNAL OUTPUT\nVCA IN → VCA</p>\n<p>ENVELOPE INPUT → ENV. GAIN (0 to x50) → VCA DECAY SLEW → VCA / LED MONITOR / ENVELOPE OUTPUT</p>\n<p>VCA DECAY SLEWへのコントロール：</p>\n<ul>\n<li>DECAY INITIAL（ディケイ初期値ノブ）</li>\n<li>DECAY CV IN → DECAY ATTENUVERTER（+ / -）</li>\n<li>SHORT / OFF / LONG（スイッチ）</li>\n</ul>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac816-perc-vca/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "ご意見、ご感想、問題などがございましたら、こちらまでご連絡ください：\naddac@addacsystem.com\n\nADDAC816 ユーザーズガイド\nRevision.01 August.2025",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、問題などがございましたら、こちらまでご連絡ください：\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC816 ユーザーズガイド\nRevision.01 August.2025</p>"
+    }
+  ]
+}

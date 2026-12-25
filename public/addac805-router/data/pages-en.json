@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:22.465Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac805-router/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC805 VC SIGNAL ROUTER\n\nUSER'S GUIDE . REV01\n\nOctober.2019",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC805 VC SIGNAL ROUTER</p>\n<p>USER'S GUIDE . REV01</p>\n<p>October.2019</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac805-router/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to: ADDAC805 VC SIGNAL ROUTER USER'S GUIDE\n\nRevision.01 October.2019\n\nOVERALL DESCRIPTION\n\nInspired by our ADDAC701 VCO waveform mixing section, our new VC Signal Router also updates our legacy X-Fade/Panner to a stereo configuration that also allows 4 quadrant mixing.\nFeaturing two dedicated X-faders and a stereo VCA that can also be used as a third X-Fader. All controls have their own CV inputs and dedicated Attenuverters for precision control.\n\n4 quadrant mixing is achieved by using the stereo Master as a X-fader between left and right channels, this way you can plug 4 audio sources and sweep/crossfade between each and any of them using the 3 x-faders. Plug any 4 sources (4 waveforms of a VCO, 4 LFOs, 4 envelopes...) and sweep through morph through or have them all mixed together.\n\nFor other configuration types Left and Right X-fader channels can be routed through the Master stereo VCA or sent directly to the outputs. A stereo Direct input can also be routed through the Master VCA or sent straight to the outputs.\n\nThe Mono Sum output always mix Left and Right outputs together allowing the possibility to use the module as a peculiar 6 channel mono mixer.\n\nIt can be used for both Audio or CV Signals.\n\nFeatures;\n\n- 6 mono inputs\n- 2 dedicated X-faders with Control knob + CV Input and Attenuverter\n- Each X-fader can be routed through the Master mix or straight into the outputs.\n- Master channel can be used as a stereo VCA or an X-fader\n- Stereo direct inputs can be routed through the Master mix or straight into the outputs.\n- Fully analog audio path with high quality/low noise VCAs.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to: ADDAC805 VC SIGNAL ROUTER USER'S GUIDE</p>\n<p>Revision.01 October.2019</p>\n<p>OVERALL DESCRIPTION</p>\n<p>Inspired by our ADDAC701 VCO waveform mixing section, our new VC Signal Router also updates our legacy X-Fade/Panner to a stereo configuration that also allows 4 quadrant mixing.\nFeaturing two dedicated X-faders and a stereo VCA that can also be used as a third X-Fader. All controls have their own CV inputs and dedicated Attenuverters for precision control.</p>\n<p>4 quadrant mixing is achieved by using the stereo Master as a X-fader between left and right channels, this way you can plug 4 audio sources and sweep/crossfade between each and any of them using the 3 x-faders. Plug any 4 sources (4 waveforms of a VCO, 4 LFOs, 4 envelopes...) and sweep through morph through or have them all mixed together.</p>\n<p>For other configuration types Left and Right X-fader channels can be routed through the Master stereo VCA or sent directly to the outputs. A stereo Direct input can also be routed through the Master VCA or sent straight to the outputs.</p>\n<p>The Mono Sum output always mix Left and Right outputs together allowing the possibility to use the module as a peculiar 6 channel mono mixer.</p>\n<p>It can be used for both Audio or CV Signals.</p>\n<p>Features;</p>\n<ul>\n<li>6 mono inputs</li>\n<li>2 dedicated X-faders with Control knob + CV Input and Attenuverter</li>\n<li>Each X-fader can be routed through the Master mix or straight into the outputs.</li>\n<li>Master channel can be used as a stereo VCA or an X-fader</li>\n<li>Stereo direct inputs can be routed through the Master mix or straight into the outputs.</li>\n<li>Fully analog audio path with high quality/low noise VCAs.</li>\n</ul>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac805-router/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION\n\nLEFT SECTION\n\n- LEFT Section Monitor Leds\n- LEFT Section X-Fade Initial Control\n- LEFT Section X-Fade CV Attenuverter\n- LEFT Section Routing: Direct to OUTPUT / to MASTER VCA\n- LEFT Section CV Input\n- LEFT Section Inputs 1&2\n- LEFT Section Output\n\nRIGHT SECTION\n\n- RIGHT Section Monitor Leds\n- RIGHT Section X-Fade Initial Control\n- RIGHT Section X-Fade CV Attenuverter\n- RIGHT Section Routing: Direct to OUTPUT / to MASTER VCA\n- RIGHT Section CV Input\n- RIGHT Section Inputs 3&4\n- RIGHT Section Output\n\nMASTER SECTION\n\n- MASTER VCA Monitor Leds\n- MASTER VCA Initial Control\n- MASTER VCA Operating Mode\n- MASTER VCA CV Attenuverter\n- MASTER Section CV Input\n\nDIRECT INPUTS SECTION\n\n- Direct Inputs Routing: Direct to OUTPUT / to MASTER\n- Direct Inputs L&R\n\n- MONO Sum Output",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION</p>\n<p>LEFT SECTION</p>\n<ul>\n<li>LEFT Section Monitor Leds</li>\n<li>LEFT Section X-Fade Initial Control</li>\n<li>LEFT Section X-Fade CV Attenuverter</li>\n<li>LEFT Section Routing: Direct to OUTPUT / to MASTER VCA</li>\n<li>LEFT Section CV Input</li>\n<li>LEFT Section Inputs 1&#x26;2</li>\n<li>LEFT Section Output</li>\n</ul>\n<p>RIGHT SECTION</p>\n<ul>\n<li>RIGHT Section Monitor Leds</li>\n<li>RIGHT Section X-Fade Initial Control</li>\n<li>RIGHT Section X-Fade CV Attenuverter</li>\n<li>RIGHT Section Routing: Direct to OUTPUT / to MASTER VCA</li>\n<li>RIGHT Section CV Input</li>\n<li>RIGHT Section Inputs 3&#x26;4</li>\n<li>RIGHT Section Output</li>\n</ul>\n<p>MASTER SECTION</p>\n<ul>\n<li>MASTER VCA Monitor Leds</li>\n<li>MASTER VCA Initial Control</li>\n<li>MASTER VCA Operating Mode</li>\n<li>MASTER VCA CV Attenuverter</li>\n<li>MASTER Section CV Input</li>\n</ul>\n<p>DIRECT INPUTS SECTION</p>\n<ul>\n<li>\n<p>Direct Inputs Routing: Direct to OUTPUT / to MASTER</p>\n</li>\n<li>\n<p>Direct Inputs L&#x26;R</p>\n</li>\n<li>\n<p>MONO Sum Output</p>\n</li>\n</ul>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac805-router/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ADDAC805 VC SIGNAL ROUTER SIGNAL FLOW DIAGRAM\n\nCONTROLS PATH\n\nAUDIO PATH\n\nLEFT INPUTS X-FADE (1 / 2): AUDIO INPUT 1, AUDIO INPUT 2, X-FADE INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB\n\nRIGHT INPUTS X-FADE (3 / 4): AUDIO INPUT 3, AUDIO INPUT 4, X-FADE INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB\n\n(Normalled)\n\nPRE / POST\n\nDIRECT INPUT L, DIRECT INPUT R (Normalled), DIRECT STEREO ROUTING (PRE / POST)\n\nMASTER: STEREO VCA / X-FADE. X-FADE / VOLUME INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB, X-FADE / STEREO VCA\n\nMIX → LEFT OUTPUT\n\nMIX → RIGHT OUTPUT\n\nMIX → MONO SUM\n\n4 QUADRANT MIXER EXAMPLE\n\nLEFT INPUTS X-FADE (1 / 2): AUDIO INPUT 1, AUDIO INPUT 2, X-FADE INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB\n\nRIGHT INPUTS X-FADE (3 / 4): AUDIO INPUT 3, AUDIO INPUT 4, X-FADE INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB\n\nMASTER X-FADE (1/2 / 3/4): X-FADE / VOLUME INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB, X-FADE / STEREO VCA\n\nMONO MIX → MONO SUM",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC805 VC SIGNAL ROUTER SIGNAL FLOW DIAGRAM</p>\n<p>CONTROLS PATH</p>\n<p>AUDIO PATH</p>\n<p>LEFT INPUTS X-FADE (1 / 2): AUDIO INPUT 1, AUDIO INPUT 2, X-FADE INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB</p>\n<p>RIGHT INPUTS X-FADE (3 / 4): AUDIO INPUT 3, AUDIO INPUT 4, X-FADE INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB</p>\n<p>(Normalled)</p>\n<p>PRE / POST</p>\n<p>DIRECT INPUT L, DIRECT INPUT R (Normalled), DIRECT STEREO ROUTING (PRE / POST)</p>\n<p>MASTER: STEREO VCA / X-FADE. X-FADE / VOLUME INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB, X-FADE / STEREO VCA</p>\n<p>MIX → LEFT OUTPUT</p>\n<p>MIX → RIGHT OUTPUT</p>\n<p>MIX → MONO SUM</p>\n<p>4 QUADRANT MIXER EXAMPLE</p>\n<p>LEFT INPUTS X-FADE (1 / 2): AUDIO INPUT 1, AUDIO INPUT 2, X-FADE INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB</p>\n<p>RIGHT INPUTS X-FADE (3 / 4): AUDIO INPUT 3, AUDIO INPUT 4, X-FADE INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB</p>\n<p>MASTER X-FADE (1/2 / 3/4): X-FADE / VOLUME INITIAL KNOB, CV INPUT → ATTENUVERTER KNOB, X-FADE / STEREO VCA</p>\n<p>MONO MIX → MONO SUM</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac805-router/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com\n\nADDAC805 USER'S GUIDE\nRevision.01 October.2019",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC805 USER'S GUIDE\nRevision.01 October.2019</p>"
+    }
+  ]
+}
