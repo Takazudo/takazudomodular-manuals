@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:30:21.903Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac601-filterbank/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC601 VC FIXED FILTERBANK USER’S GUIDE",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC601 VC FIXED FILTERBANK USER’S GUIDE</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac601-filterbank/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC601 VC FIXED FILTERBANK USER’S GUIDE\n\nJuly.2012\n\nINDEX\n\n3. AUDIO INPUTS\n\n4. BAND AMPLITUDE\n\n5. BAND KILL SWITCHES\n\n6. ENVELOPE FOLLOWERS\n\n7. BAND OUTPUTS\n\n8. ODDS & EVENS\n\n9. MAIN OUTPUTS\n\n10. TECH SPECS",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC601 VC FIXED FILTERBANK USER’S GUIDE</p>\n<p>July.2012</p>\n<p>INDEX</p>\n<ol start=\"3\">\n<li>\n<p>AUDIO INPUTS</p>\n</li>\n<li>\n<p>BAND AMPLITUDE</p>\n</li>\n<li>\n<p>BAND KILL SWITCHES</p>\n</li>\n<li>\n<p>ENVELOPE FOLLOWERS</p>\n</li>\n<li>\n<p>BAND OUTPUTS</p>\n</li>\n<li>\n<p>ODDS &#x26; EVENS</p>\n</li>\n<li>\n<p>MAIN OUTPUTS</p>\n</li>\n<li>\n<p>TECH SPECS</p>\n</li>\n</ol>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac601-filterbank/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "AUDIO INPUTS\n\nThere are 2 different Audio Inputs.\n\nAudio input 1 is a Line Level input and has a dedicated attenuator knob.\n\nAudio input 2 is a Synth Level input with no attenuator knob.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>AUDIO INPUTS</p>\n<p>There are 2 different Audio Inputs.</p>\n<p>Audio input 1 is a Line Level input and has a dedicated attenuator knob.</p>\n<p>Audio input 2 is a Synth Level input with no attenuator knob.</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac601-filterbank/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "BANDS' AMPLITUDES\n\nThere are 8 independent VCA's in this section.\n\nThe Amplitude (Volume) of each band can be manually defined in these 8 knobs. All outputs (Independent Bands Outputs, Evens, Odds, Wet & Mix) are influenced by these settings.\n\nWhen a CV jack is plugged the knob behaviour changes to an attenuator/initial position. Start by setting the Knob to mid position, if the CV input voltage goes up it amplifies that band amplitude.\n\nTurning the knob to the right will define the initial amplitude. Positive CV will then bring the amplitude to the unity gain value. Negative CV will bring the amplitude below the knob initial setting.\n\nThe CV inputs are bipolar ±5v.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>BANDS' AMPLITUDES</p>\n<p>There are 8 independent VCA's in this section.</p>\n<p>The Amplitude (Volume) of each band can be manually defined in these 8 knobs. All outputs (Independent Bands Outputs, Evens, Odds, Wet &#x26; Mix) are influenced by these settings.</p>\n<p>When a CV jack is plugged the knob behaviour changes to an attenuator/initial position. Start by setting the Knob to mid position, if the CV input voltage goes up it amplifies that band amplitude.</p>\n<p>Turning the knob to the right will define the initial amplitude. Positive CV will then bring the amplitude to the unity gain value. Negative CV will bring the amplitude below the knob initial setting.</p>\n<p>The CV inputs are bipolar ±5v.</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac601-filterbank/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "BANDS' KILL SWITCHES\n\nThese 8 switches determine if each particular band follows it's path to the main Wet & Mix Outputs. If the band is ON it follows it's path down to the outputs, if OFF it's disabled from the main outputs.\n\nEvens & Odds Outputs are not affected by these switches.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>BANDS' KILL SWITCHES</p>\n<p>These 8 switches determine if each particular band follows it's path to the main Wet &#x26; Mix Outputs. If the band is ON it follows it's path down to the outputs, if OFF it's disabled from the main outputs.</p>\n<p>Evens &#x26; Odds Outputs are not affected by these switches.</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac601-filterbank/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "ENVELOPE FOLLOWERS\n\nThere are 8 independent Envelope Followers, one for each of the band. These convert the sound amplitude to a respective voltage between 0 to +10v",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ENVELOPE FOLLOWERS</p>\n<p>There are 8 independent Envelope Followers, one for each of the band. These convert the sound amplitude to a respective voltage between 0 to +10v</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac601-filterbank/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "INDEPENDENT BAND OUTPUTS\n\nThese are 8 Audio Outputs, one for each of the bands. These are Post VCA",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>INDEPENDENT BAND OUTPUTS</p>\n<p>These are 8 Audio Outputs, one for each of the bands. These are Post VCA</p>"
+    },
+    {
+      "pageNum": 8,
+      "image": "/addac601-filterbank/pages/page-008.png",
+      "title": "Page 8",
+      "sectionName": null,
+      "content": "ODDS & EVENS\n\nThese are 2 Audio Outputs, one with a mix of all odd bands(1,3,5,7) and the other with all the even bands (2,4,6,8)",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ODDS &#x26; EVENS</p>\n<p>These are 2 Audio Outputs, one with a mix of all odd bands(1,3,5,7) and the other with all the even bands (2,4,6,8)</p>"
+    },
+    {
+      "pageNum": 9,
+      "image": "/addac601-filterbank/pages/page-009.png",
+      "title": "Page 9",
+      "sectionName": null,
+      "content": "MAIN OUTPUTS\n\nThere are 2 main Audio Outputs. Wet is a mix from all bands (post vca and post band active switch).\n\nMix can be adjusted from Dry to Wet through the top left knob.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>MAIN OUTPUTS</p>\n<p>There are 2 main Audio Outputs. Wet is a mix from all bands (post vca and post band active switch).</p>\n<p>Mix can be adjusted from Dry to Wet through the top left knob.</p>"
+    },
+    {
+      "pageNum": 10,
+      "image": "/addac601-filterbank/pages/page-010.png",
+      "title": "Page 10",
+      "sectionName": null,
+      "content": "Tech Specs\n\nMechanical:\n- Format: Eurorack\n- Width: 20 HP\n- Depth: 5.5 cm\n\nControl Voltage I/O:\n- CV inputs: ±5v\n- CV outputs: 0 - 10v\n\nElectrical:\n- Compatible with +-12v and +-15v power supplies.\n- Max current: 260mA.\n- Bus Board Cable: 8 × 2 IDC (Doepfer style) connector.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Tech Specs</p>\n<p>Mechanical:</p>\n<ul>\n<li>Format: Eurorack</li>\n<li>Width: 20 HP</li>\n<li>Depth: 5.5 cm</li>\n</ul>\n<p>Control Voltage I/O:</p>\n<ul>\n<li>CV inputs: ±5v</li>\n<li>CV outputs: 0 - 10v</li>\n</ul>\n<p>Electrical:</p>\n<ul>\n<li>Compatible with +-12v and +-15v power supplies.</li>\n<li>Max current: 260mA.</li>\n<li>Bus Board Cable: 8 × 2 IDC (Doepfer style) connector.</li>\n</ul>"
+    },
+    {
+      "pageNum": 11,
+      "image": "/addac601-filterbank/pages/page-011.png",
+      "title": "Page 11",
+      "sectionName": null,
+      "content": "USER’S GUIDE\n\nADDAC601 VC FIXED FILTERBANK\n\nJuly.2012\n\nADDAC SYSTEM",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>USER’S GUIDE</p>\n<p>ADDAC601 VC FIXED FILTERBANK</p>\n<p>July.2012</p>\n<p>ADDAC SYSTEM</p>"
+    }
+  ]
+}

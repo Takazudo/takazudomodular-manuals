@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC605 VC SPECTRAL TILT ユーザーズガイド",
+    "url": "/addac605-tilt/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ADDAC605 VC SPECTRAL TILT ユーザーズガイドへようこそ Revision.01 2020年8月 OVERALL FEATURES（全体の特徴） TILT EQのコンセプトは、1970年代にQuad Ltd社がプリアンプ「model 34」で初めて導入したものです。チルト・コントロールは、高域を持ち上げると同時に低域を下げる（またはその逆）ことで、オーディオ信号の周波数スペクトルを傾けます。シンプルに使えて、しかも強力なEQです。 Quad Ltd社によると、これは全体の主観的な音量を変えずに、音楽の帯域全体でごくなだらかにバランスを変えるために設計されました。低域から高域（またはその逆）へなだらかに変化するため急な変化がなく、そのため音に「色付け」が加わりません。音はまったく自然なまま、少しだけ低域や高域が加わります。 実際には、可聴帯域の周波数特性の大部分を1kHzを軸に回転させることで、聴感上の音量や音の「色」を変えずに、全体のバランスを温かい方向から冷たい方向へ変えます。",
+    "url": "/addac605-tilt/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "CONTROLS DESCRIPTION（各部の説明） Spectral Motion Direction: スペクトルの動く方向（Left=Right / Left ≠ Right） TILT Control: チルト・コントロール TILT ATTENUVERTER & CV Input: TILTのアッテヌバーターとCV入力 LEFT & RIGHT Inputs: 左右の入力（LeftはRightにノーマル接続） LEFT & RIGHT Outputs: 左右の出力",
+    "url": "/addac605-tilt/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "ADDAC605 VC SPECTRAL TILT シグナルフロー図 SPECTRAL TILT KNOB: スペクトル・チルトのノブ CV INPUT、ATTENUVERTER: CV入力とアッテヌバーター SPECTRAL MOTION: 右チャンネル側のINVERTER（反転）を切り替えるスイッチ LEFT INPUT → SPECTRAL TILT → LEFT OUTPUT（右チャンネルも同じ構成です。図では右チャンネルもLEFTと表記されています）",
+    "url": "/addac605-tilt/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください。 addac@addacsystem.com ADDAC605 ユーザーズガイド Revision.01 2020年8月",
+    "url": "/addac605-tilt/page/5"
+  }
+]
