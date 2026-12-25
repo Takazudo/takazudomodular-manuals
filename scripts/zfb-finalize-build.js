@@ -55,6 +55,9 @@ console.log('Finalizing zfb build for root `/` Cloudflare Workers deploy...\n');
 // ---------------------------------------------------------------------------
 console.log('1. Copying original PDFs to dist/<slug>/original.pdf...');
 let pdfCopied = 0;
+// Cloudflare Workers static assets reject any single file over 25 MiB, which fails the whole deploy.
+const MAX_ASSET_BYTES = 25 * 1024 * 1024;
+const oversizedPdfs = [];
 if (existsSync(manualPdfDir)) {
   const slugs = readdirSync(manualPdfDir).filter((f) =>
     statSync(join(manualPdfDir, f)).isDirectory(),
@@ -64,7 +67,9 @@ if (existsSync(manualPdfDir)) {
     const pdf = readdirSync(sourceDir).find((f) => f.endsWith('.pdf') && !f.startsWith('.'));
     const destDir = join(distDir, slug);
     // Only copy where the manual was actually rendered (zfb emitted its pages).
-    if (pdf && existsSync(destDir)) {
+    if (pdf && statSync(join(sourceDir, pdf)).size > MAX_ASSET_BYTES) {
+      oversizedPdfs.push(`manual-pdf/${slug}/${pdf}`);
+    } else if (pdf && existsSync(destDir)) {
       copyFileSync(join(sourceDir, pdf), join(destDir, 'original.pdf'));
       pdfCopied++;
     } else if (pdf && !existsSync(destDir)) {
@@ -80,6 +85,14 @@ if (existsSync(manualPdfDir)) {
   }
 }
 console.log(`   Copied ${pdfCopied} original PDF(s)`);
+if (oversizedPdfs.length > 0) {
+  console.error(
+    `   ERROR: source PDF(s) over the 25 MiB Cloudflare Workers asset limit:\n     ` +
+      oversizedPdfs.join('\n     ') +
+      '\n   Recompress the embedded images before committing (the deploy would fail).',
+  );
+  process.exit(1);
+}
 
 // ---------------------------------------------------------------------------
 // Step 2: emit dist/.assetsignore to exclude CF adapter internals from the
