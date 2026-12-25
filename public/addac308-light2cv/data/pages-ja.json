@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:24:46.185Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac308-light2cv/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "",
+      "hasContent": false,
+      "tags": [],
+      "contentHtml": ""
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac308-light2cv/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC308 LIGHT TO CV ユーザーズガイド\nDecember.2020 Revision.01\n\nようこそ\n\n説明\n\nADDAC300のExpressive Controlsシリーズに加わる新たなモジュールです。\n\nこのモジュールは、外部の光センサーに当たる光を2つのバイポーラCVストリームに変換します。\n\nOutput：光が多いほどCV出力が高くなります\n\nInverted Output：光が多いほどCV出力が低くなります\n\n外部センサーはジャックソケットに収められているため、任意の標準的なジャックケーブルで使用でき、Eurorackフレームの外のどこにでも設置できます。\n\nCV出力の信号を調整するためのコントロールがいくつかあります。\n\nSensitivity：\n光に対する光センサーの感度を調整します。感度が高いほど、暗い環境でもよく反応します。\n\nResponse：\n3段階の固定設定（medium/fast/slow）で、センサーから来る生の信号にかけるスルーを設定します。\n\nGain：\n両方の出力のゲインを設定します。\n\nOffset：\nメインのOutputのオフセットを調整します。\n\nInverted Offset：\nInverted Outputのオフセットを調整します。\n\n仕様：\n\n4hp\n\n±50mA\n\n奥行き4.5cm",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC308 LIGHT TO CV ユーザーズガイド\nDecember.2020 Revision.01</p>\n<p>ようこそ</p>\n<p>説明</p>\n<p>ADDAC300のExpressive Controlsシリーズに加わる新たなモジュールです。</p>\n<p>このモジュールは、外部の光センサーに当たる光を2つのバイポーラCVストリームに変換します。</p>\n<p>Output：光が多いほどCV出力が高くなります</p>\n<p>Inverted Output：光が多いほどCV出力が低くなります</p>\n<p>外部センサーはジャックソケットに収められているため、任意の標準的なジャックケーブルで使用でき、Eurorackフレームの外のどこにでも設置できます。</p>\n<p>CV出力の信号を調整するためのコントロールがいくつかあります。</p>\n<p>Sensitivity：\n光に対する光センサーの感度を調整します。感度が高いほど、暗い環境でもよく反応します。</p>\n<p>Response：\n3段階の固定設定（medium/fast/slow）で、センサーから来る生の信号にかけるスルーを設定します。</p>\n<p>Gain：\n両方の出力のゲインを設定します。</p>\n<p>Offset：\nメインのOutputのオフセットを調整します。</p>\n<p>Inverted Offset：\nInverted Outputのオフセットを調整します。</p>\n<p>仕様：</p>\n<p>4hp</p>\n<p>±50mA</p>\n<p>奥行き4.5cm</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac308-light2cv/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "コントロールの説明\n\nADDAC308 ユーザーズガイド\n\n出力CVのゲイン\n\nセンサー入力\n\n光感度の設定\n反時計回り：感度が低くなります\n時計回り：感度が高くなります\n\nCVオフセット\n\n反転CVオフセット\n\n光応答のスルー\nMedium / Fast / Slow\n\nCV出力\n\n反転CV出力\n\nバイポーラモニターLED\n\nバイポーラモニターLED",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>コントロールの説明</p>\n<p>ADDAC308 ユーザーズガイド</p>\n<p>出力CVのゲイン</p>\n<p>センサー入力</p>\n<p>光感度の設定\n反時計回り：感度が低くなります\n時計回り：感度が高くなります</p>\n<p>CVオフセット</p>\n<p>反転CVオフセット</p>\n<p>光応答のスルー\nMedium / Fast / Slow</p>\n<p>CV出力</p>\n<p>反転CV出力</p>\n<p>バイポーラモニターLED</p>\n<p>バイポーラモニターLED</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac308-light2cv/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ADDAC308 ユーザーズガイド\n\nADDAC308\n\nLIGHT TO CV 信号フロー図\n\nMEDIUM\nFAST\nSLOW\n\n外部光センサー\n\nセンサー入力\n\nCV出力\n\nSENSITIVITYノブ\n\nSENSITIVITY\n\nRESPONSE SLEW\n\n反転CV出力\n\nOFFSETノブ\n\nOFFSET\n\nINVERTED OFFSET\n\nOFFSETノブ\n\nGAINノブ\n\nGAIN",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC308 ユーザーズガイド</p>\n<p>ADDAC308</p>\n<p>LIGHT TO CV 信号フロー図</p>\n<p>MEDIUM\nFAST\nSLOW</p>\n<p>外部光センサー</p>\n<p>センサー入力</p>\n<p>CV出力</p>\n<p>SENSITIVITYノブ</p>\n<p>SENSITIVITY</p>\n<p>RESPONSE SLEW</p>\n<p>反転CV出力</p>\n<p>OFFSETノブ</p>\n<p>OFFSET</p>\n<p>INVERTED OFFSET</p>\n<p>OFFSETノブ</p>\n<p>GAINノブ</p>\n<p>GAIN</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac308-light2cv/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "ご意見、ご感想、不具合については、以下までご連絡ください。\n\naddac@addacsystem.com\n\nADDAC308 ユーザーズガイド\nDecember.2020 Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、不具合については、以下までご連絡ください。</p>\n<p><a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC308 ユーザーズガイド\nDecember.2020 Revision.01</p>"
+    }
+  ]
+}

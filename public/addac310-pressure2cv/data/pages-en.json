@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:24:50.168Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac310-pressure2cv/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "June.2024\n\nUSER’S GUIDE . REV01\n\nADDAC310\nPRESSURE TO CV\n\nINTRODUCING",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>June.2024</p>\n<p>USER’S GUIDE . REV01</p>\n<p>ADDAC310\nPRESSURE TO CV</p>\n<p>INTRODUCING</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac310-pressure2cv/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to:\n\nWELCOME\n\nThis module expands our line of expressive controls, it follows the heritage of wind/breath controllers with one major diference, the pipe has no air escape creating pressure inside the tube controlled by the user’s mouth. For a seasoned woodwind or brass musicians this working principle may sound unorthodox, however this way pressure can be controlled for longer without the need to breath in or learning circular breathing techniques. It’s relatively easy to control the pressure in your mouth while still breathing through the nose.\n\nThe module is provided with a standard melodica pipe which connects to an air filter (providing a receptacle for condensation to form and isolate the sensor) and lastly connects to the module frontpanel.\n\nThe signal captured by the sensor is then sent to two independent sections with exactly the same functions as seen in the signal flow diagram below.\n\nAs an example the two sections can be used with diferent settings to independently control the VCA and VCF of any standard analog voice patch.\n\nTech Specs:\n\n10HP\n4.5cm deep\n70mA +12V\n40mA -12V\n\nPIPE INPUT\n\nATTACK\nENVELOPE PROCESSING\nDECAY\n\nGAIN\nOFFSET\nGAIN\nOFFSET\n\nTHRESHOLD\n\nGATE FOLLOW MODES ROUTING\nGATE HOLD MODES ROUTING\n\nHOLD\nGATE A OUTPUT\n\nATTACK\nENVELOPE PROCESSING\nDECAY\n\nRESPONSE CURVE　RESPONSE CURVE\n\nGAIN\nOFFSET\n\nTHRESHOLD\n\nHOLD\nGATE A OUTPUT\n\nINVERTER\nCV OUTPUT\nINVERTED CV OUTPUT\n\nCV OUTPUT\nINVERTED CV OUTPUT　INVERTER\n\nGAIN\nOFFSET\n\nGATE FOLLOW MODE ROUTING\nGATE HOLD MODES ROUTING\n\nCHANNEL A　CHANNEL B",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to:</p>\n<p>WELCOME</p>\n<p>This module expands our line of expressive controls, it follows the heritage of wind/breath controllers with one major diference, the pipe has no air escape creating pressure inside the tube controlled by the user’s mouth. For a seasoned woodwind or brass musicians this working principle may sound unorthodox, however this way pressure can be controlled for longer without the need to breath in or learning circular breathing techniques. It’s relatively easy to control the pressure in your mouth while still breathing through the nose.</p>\n<p>The module is provided with a standard melodica pipe which connects to an air filter (providing a receptacle for condensation to form and isolate the sensor) and lastly connects to the module frontpanel.</p>\n<p>The signal captured by the sensor is then sent to two independent sections with exactly the same functions as seen in the signal flow diagram below.</p>\n<p>As an example the two sections can be used with diferent settings to independently control the VCA and VCF of any standard analog voice patch.</p>\n<p>Tech Specs:</p>\n<p>10HP\n4.5cm deep\n70mA +12V\n40mA -12V</p>\n<p>PIPE INPUT</p>\n<p>ATTACK\nENVELOPE PROCESSING\nDECAY</p>\n<p>GAIN\nOFFSET\nGAIN\nOFFSET</p>\n<p>THRESHOLD</p>\n<p>GATE FOLLOW MODES ROUTING\nGATE HOLD MODES ROUTING</p>\n<p>HOLD\nGATE A OUTPUT</p>\n<p>ATTACK\nENVELOPE PROCESSING\nDECAY</p>\n<p>RESPONSE CURVE　RESPONSE CURVE</p>\n<p>GAIN\nOFFSET</p>\n<p>THRESHOLD</p>\n<p>HOLD\nGATE A OUTPUT</p>\n<p>INVERTER\nCV OUTPUT\nINVERTED CV OUTPUT</p>\n<p>CV OUTPUT\nINVERTED CV OUTPUT　INVERTER</p>\n<p>GAIN\nOFFSET</p>\n<p>GATE FOLLOW MODE ROUTING\nGATE HOLD MODES ROUTING</p>\n<p>CHANNEL A　CHANNEL B</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac310-pressure2cv/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION\n\n[CV OUTPUT LEDS] Two leds for each channel monitors the bipolar CV Output.\n\n[HOLD PUSH BUTTON] Latch button turns the hold function On or Off.\n\n[ATTACK] & [DECAY] Sets the Attack & Decay that will slew the sensor raw value.\n\n[GAIN] Sets the channel CV gain.\n\n[OFFSET] Sets the channel CV offset.\n\n[RESPONSE] Sets the sensor calibration response curve.\n\n[GATE THRESHOLD] Sets the threshold for the gate output.\n\n[PIPE INPUT] The sensor input to connect the external pipe.\n\n[GATE STATE LED] Monitors the Gate Output state.\n\n[HOLD GATE INPUT] Gate input for the Hold function.\n\n[GATE OUTPUT]\n\n[INVERTED CV OUTPUT]\n\n[CV OUTPUT]\n\nPIPE\n\nWe’re using a standard Melodica pipe into an air filter that will keep condensation away from the sensor. The air filter is then connected to the frontpanel sensor input using a silicone tube.\n\nSENSOR CALIBRATION\n\n[RESPONSE] is the main control to calibrate the pressure curve, the knob goes from exponential to logarithmic with linear at 12 o’clock. Exponential will be more reactive to high pressures, logarithmic to lower pressures.\n\nRESPONSE:　EXP　LIN　LOG",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION</p>\n<p>[CV OUTPUT LEDS] Two leds for each channel monitors the bipolar CV Output.</p>\n<p>[HOLD PUSH BUTTON] Latch button turns the hold function On or Off.</p>\n<p>[ATTACK] &#x26; [DECAY] Sets the Attack &#x26; Decay that will slew the sensor raw value.</p>\n<p>[GAIN] Sets the channel CV gain.</p>\n<p>[OFFSET] Sets the channel CV offset.</p>\n<p>[RESPONSE] Sets the sensor calibration response curve.</p>\n<p>[GATE THRESHOLD] Sets the threshold for the gate output.</p>\n<p>[PIPE INPUT] The sensor input to connect the external pipe.</p>\n<p>[GATE STATE LED] Monitors the Gate Output state.</p>\n<p>[HOLD GATE INPUT] Gate input for the Hold function.</p>\n<p>[GATE OUTPUT]</p>\n<p>[INVERTED CV OUTPUT]</p>\n<p>[CV OUTPUT]</p>\n<p>PIPE</p>\n<p>We’re using a standard Melodica pipe into an air filter that will keep condensation away from the sensor. The air filter is then connected to the frontpanel sensor input using a silicone tube.</p>\n<p>SENSOR CALIBRATION</p>\n<p>[RESPONSE] is the main control to calibrate the pressure curve, the knob goes from exponential to logarithmic with linear at 12 o’clock. Exponential will be more reactive to high pressures, logarithmic to lower pressures.</p>\n<p>RESPONSE:　EXP　LIN　LOG</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac310-pressure2cv/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ATTACK & DECAY\n\nThe [ATTACK] & [DECAY] controls will slew the incoming raw sensor value\n\nGAIN & OFFSET\n\nThe [GAIN] & [OFFSET] controls allow to map the output voltages to the precise range needed.\n\nGATE TRESHOLD & GATE OUTPUT\n\nThe Gate output will be ON when the voltage output is above the [THRESHOLD] control knob setting.\n\nCONTROLS DESCRIPTION\n\nATTACK & DECAY:　SENSOR RAW　POST ATTACK DEACY\n+5v\n-5v　0v\n\nGAIN & OFFSET:　CV OUTPUT　INVERTED CV OUTPUT\n+5v\n-5v　0v\n+5v\n-5v　0v\n\nThreshold\n\nGATE OUT:　CV OUTPUT　GATE OUTPUT　+5v\n0v",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ATTACK &#x26; DECAY</p>\n<p>The [ATTACK] &#x26; [DECAY] controls will slew the incoming raw sensor value</p>\n<p>GAIN &#x26; OFFSET</p>\n<p>The [GAIN] &#x26; [OFFSET] controls allow to map the output voltages to the precise range needed.</p>\n<p>GATE TRESHOLD &#x26; GATE OUTPUT</p>\n<p>The Gate output will be ON when the voltage output is above the [THRESHOLD] control knob setting.</p>\n<p>CONTROLS DESCRIPTION</p>\n<p>ATTACK &#x26; DECAY:　SENSOR RAW　POST ATTACK DEACY\n+5v\n-5v　0v</p>\n<p>GAIN &#x26; OFFSET:　CV OUTPUT　INVERTED CV OUTPUT\n+5v\n-5v　0v\n+5v\n-5v　0v</p>\n<p>Threshold</p>\n<p>GATE OUT:　CV OUTPUT　GATE OUTPUT　+5v\n0v</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac310-pressure2cv/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "HOLD FUNCTION\n\nThis feature allows to hold the current voltage value with the hold is engaged (button led on), the state can be changed either by the push button or the trigger input in a latching manner (push or gate on to change state).\n\nGATE OUTPUT HOLD MODES\n\nThere are 2 modes for the behaviour of the [GATE OUTPUT] while the [HOLD] function is on.\n\nTo change between modes just keep the [HOLD] button pressed for a second, after releasing the button the button led will blink once for Mode A and twice for Mode B.\n\nMode A (default):\n[GATE OUTPUT] follows the virtual output\n\nMode B:\n[GATE OUTPUT] follows the [CV OUTPUT]\n\nGATE OUTPUT FOLLOW MODES\n\nThere are 2 modes for the behaviour of the [GATE OUTPUT] depending what the Gate is following.\n\nTo change between modes quickly press twice the channel button you want to change. The button led will blink once for Mode A and twice for Mode B.\n\nMode A (default):\n[GATE OUTPUT] follows the module [CV OUTPUT]\n\nMode B:\n[GATE OUTPUT] follows the sensor value before the Attack and Decay slew is applied.\n\nHOLD FUNCTION\n\nHOLD ON/OFF:　HOLD ON　VIRTUAL OUTPUT　CV OUTPUT\n\nHOLD ON/OFF:\nThreshold\nMode A\nMode B\n\nVIRTUAL OUTPUT　CV OUT　GATE OUT　HOLD ON\n\nThreshold\nMode A\nMode B\n\nVIRTUAL SENSOR VALUE　CV OUT　GATE OUT\n\nBoth Modes are saved in internal memory and will be recalled at startup.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>HOLD FUNCTION</p>\n<p>This feature allows to hold the current voltage value with the hold is engaged (button led on), the state can be changed either by the push button or the trigger input in a latching manner (push or gate on to change state).</p>\n<p>GATE OUTPUT HOLD MODES</p>\n<p>There are 2 modes for the behaviour of the [GATE OUTPUT] while the [HOLD] function is on.</p>\n<p>To change between modes just keep the [HOLD] button pressed for a second, after releasing the button the button led will blink once for Mode A and twice for Mode B.</p>\n<p>Mode A (default):\n[GATE OUTPUT] follows the virtual output</p>\n<p>Mode B:\n[GATE OUTPUT] follows the [CV OUTPUT]</p>\n<p>GATE OUTPUT FOLLOW MODES</p>\n<p>There are 2 modes for the behaviour of the [GATE OUTPUT] depending what the Gate is following.</p>\n<p>To change between modes quickly press twice the channel button you want to change. The button led will blink once for Mode A and twice for Mode B.</p>\n<p>Mode A (default):\n[GATE OUTPUT] follows the module [CV OUTPUT]</p>\n<p>Mode B:\n[GATE OUTPUT] follows the sensor value before the Attack and Decay slew is applied.</p>\n<p>HOLD FUNCTION</p>\n<p>HOLD ON/OFF:　HOLD ON　VIRTUAL OUTPUT　CV OUTPUT</p>\n<p>HOLD ON/OFF:\nThreshold\nMode A\nMode B</p>\n<p>VIRTUAL OUTPUT　CV OUT　GATE OUT　HOLD ON</p>\n<p>Threshold\nMode A\nMode B</p>\n<p>VIRTUAL SENSOR VALUE　CV OUT　GATE OUT</p>\n<p>Both Modes are saved in internal memory and will be recalled at startup.</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac310-pressure2cv/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\n\naddac@addacsystem.com\n\nADDAC310　USER’S GUIDE\n\nJune.2024　Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:</p>\n<p><a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC310　USER’S GUIDE</p>\n<p>June.2024　Revision.01</p>"
+    }
+  ]
+}

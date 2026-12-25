@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:24:50.168Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac310-pressure2cv/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "June.2024\n\nユーザーガイド . REV01\n\nADDAC310\nPRESSURE TO CV\n\nのご紹介",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>June.2024</p>\n<p>ユーザーガイド . REV01</p>\n<p>ADDAC310\nPRESSURE TO CV</p>\n<p>のご紹介</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac310-pressure2cv/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ようこそ\n\nこのモジュールは、当社の表現系コントローラーのラインを拡張する製品です。ウインド／ブレスコントローラーの系譜を受け継いでいますが、大きな違いが1つあります。パイプには空気の逃げ道がなく、ユーザーが口でコントロールする圧力がチューブ内に生まれます。熟練した木管楽器や金管楽器の奏者には、この動作原理は型破りに聞こえるかもしれません。しかしこの方式なら、息継ぎをしたり循環呼吸の技法を習得したりすることなく、より長く圧力をコントロールできます。鼻で呼吸をしながら口の中の圧力をコントロールするのは、比較的簡単です。\n\nモジュールには標準的なメロディカ用パイプが付属しています。このパイプはエアフィルター（結露がたまる受け皿となり、センサーを隔離します）に接続し、最後にモジュールのフロントパネルに接続します。\n\nセンサーが捉えた信号は、2つの独立したセクションに送られます。どちらのセクションも、下のシグナルフロー図に示すとおり、まったく同じ機能を備えています。\n\n例えば、2つのセクションをそれぞれ異なる設定にすることで、一般的なアナログボイスのパッチのVCAとVCFを独立してコントロールできます。\n\n技術仕様:\n\n10HP\n奥行き 4.5cm\n70mA +12V\n40mA -12V\n\nPIPE INPUT\n\nATTACK\nENVELOPE PROCESSING\nDECAY\n\nGAIN\nOFFSET\nGAIN\nOFFSET\n\nTHRESHOLD\n\nGATE FOLLOW MODES ROUTING\nGATE HOLD MODES ROUTING\n\nHOLD\nGATE A OUTPUT\n\nATTACK\nENVELOPE PROCESSING\nDECAY\n\nRESPONSE CURVE　RESPONSE CURVE\n\nGAIN\nOFFSET\n\nTHRESHOLD\n\nHOLD\nGATE A OUTPUT\n\nINVERTER\nCV OUTPUT\nINVERTED CV OUTPUT\n\nCV OUTPUT\nINVERTED CV OUTPUT　INVERTER\n\nGAIN\nOFFSET\n\nGATE FOLLOW MODE ROUTING\nGATE HOLD MODES ROUTING\n\nCHANNEL A　CHANNEL B",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ようこそ</p>\n<p>このモジュールは、当社の表現系コントローラーのラインを拡張する製品です。ウインド／ブレスコントローラーの系譜を受け継いでいますが、大きな違いが1つあります。パイプには空気の逃げ道がなく、ユーザーが口でコントロールする圧力がチューブ内に生まれます。熟練した木管楽器や金管楽器の奏者には、この動作原理は型破りに聞こえるかもしれません。しかしこの方式なら、息継ぎをしたり循環呼吸の技法を習得したりすることなく、より長く圧力をコントロールできます。鼻で呼吸をしながら口の中の圧力をコントロールするのは、比較的簡単です。</p>\n<p>モジュールには標準的なメロディカ用パイプが付属しています。このパイプはエアフィルター（結露がたまる受け皿となり、センサーを隔離します）に接続し、最後にモジュールのフロントパネルに接続します。</p>\n<p>センサーが捉えた信号は、2つの独立したセクションに送られます。どちらのセクションも、下のシグナルフロー図に示すとおり、まったく同じ機能を備えています。</p>\n<p>例えば、2つのセクションをそれぞれ異なる設定にすることで、一般的なアナログボイスのパッチのVCAとVCFを独立してコントロールできます。</p>\n<p>技術仕様:</p>\n<p>10HP\n奥行き 4.5cm\n70mA +12V\n40mA -12V</p>\n<p>PIPE INPUT</p>\n<p>ATTACK\nENVELOPE PROCESSING\nDECAY</p>\n<p>GAIN\nOFFSET\nGAIN\nOFFSET</p>\n<p>THRESHOLD</p>\n<p>GATE FOLLOW MODES ROUTING\nGATE HOLD MODES ROUTING</p>\n<p>HOLD\nGATE A OUTPUT</p>\n<p>ATTACK\nENVELOPE PROCESSING\nDECAY</p>\n<p>RESPONSE CURVE　RESPONSE CURVE</p>\n<p>GAIN\nOFFSET</p>\n<p>THRESHOLD</p>\n<p>HOLD\nGATE A OUTPUT</p>\n<p>INVERTER\nCV OUTPUT\nINVERTED CV OUTPUT</p>\n<p>CV OUTPUT\nINVERTED CV OUTPUT　INVERTER</p>\n<p>GAIN\nOFFSET</p>\n<p>GATE FOLLOW MODE ROUTING\nGATE HOLD MODES ROUTING</p>\n<p>CHANNEL A　CHANNEL B</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac310-pressure2cv/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "各コントロールの説明\n\n[CV OUTPUT LEDS] 各チャンネルに2つあるLEDで、バイポーラのCV Outputをモニターします。\n\n[HOLD PUSH BUTTON] ラッチ式のボタンで、ホールド機能をオン／オフします。\n\n[ATTACK] & [DECAY] センサーの生の値をスルーするAttackとDecayを設定します。\n\n[GAIN] チャンネルのCVゲインを設定します。\n\n[OFFSET] チャンネルのCVオフセットを設定します。\n\n[RESPONSE] センサーキャリブレーションのレスポンスカーブを設定します。\n\n[GATE THRESHOLD] ゲート出力のスレッショルドを設定します。\n\n[PIPE INPUT] 外部パイプを接続するセンサー入力です。\n\n[GATE STATE LED] Gate Outputの状態をモニターします。\n\n[HOLD GATE INPUT] Hold機能用のゲート入力です。\n\n[GATE OUTPUT]\n\n[INVERTED CV OUTPUT]\n\n[CV OUTPUT]\n\nPIPE\n\n標準的なメロディカ用パイプをエアフィルターに接続して使用します。エアフィルターは結露がセンサーに及ぶのを防ぎます。エアフィルターは、シリコンチューブでフロントパネルのセンサー入力に接続します。\n\nSENSOR CALIBRATION（センサーキャリブレーション）\n\n[RESPONSE] は圧力カーブを調整するためのメインコントロールです。ノブはexponentialからlogarithmicまで変化し、12時の位置がlinearです。Exponentialは高い圧力に、logarithmicは低い圧力に、より敏感に反応します。\n\nRESPONSE:　EXP　LIN　LOG",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>各コントロールの説明</p>\n<p>[CV OUTPUT LEDS] 各チャンネルに2つあるLEDで、バイポーラのCV Outputをモニターします。</p>\n<p>[HOLD PUSH BUTTON] ラッチ式のボタンで、ホールド機能をオン／オフします。</p>\n<p>[ATTACK] &#x26; [DECAY] センサーの生の値をスルーするAttackとDecayを設定します。</p>\n<p>[GAIN] チャンネルのCVゲインを設定します。</p>\n<p>[OFFSET] チャンネルのCVオフセットを設定します。</p>\n<p>[RESPONSE] センサーキャリブレーションのレスポンスカーブを設定します。</p>\n<p>[GATE THRESHOLD] ゲート出力のスレッショルドを設定します。</p>\n<p>[PIPE INPUT] 外部パイプを接続するセンサー入力です。</p>\n<p>[GATE STATE LED] Gate Outputの状態をモニターします。</p>\n<p>[HOLD GATE INPUT] Hold機能用のゲート入力です。</p>\n<p>[GATE OUTPUT]</p>\n<p>[INVERTED CV OUTPUT]</p>\n<p>[CV OUTPUT]</p>\n<p>PIPE</p>\n<p>標準的なメロディカ用パイプをエアフィルターに接続して使用します。エアフィルターは結露がセンサーに及ぶのを防ぎます。エアフィルターは、シリコンチューブでフロントパネルのセンサー入力に接続します。</p>\n<p>SENSOR CALIBRATION（センサーキャリブレーション）</p>\n<p>[RESPONSE] は圧力カーブを調整するためのメインコントロールです。ノブはexponentialからlogarithmicまで変化し、12時の位置がlinearです。Exponentialは高い圧力に、logarithmicは低い圧力に、より敏感に反応します。</p>\n<p>RESPONSE:　EXP　LIN　LOG</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac310-pressure2cv/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ATTACK & DECAY\n\n[ATTACK] と [DECAY] のコントロールは、入力されるセンサーの生の値をスルーします。\n\nGAIN & OFFSET\n\n[GAIN] と [OFFSET] のコントロールにより、出力電圧を必要な範囲に正確にマッピングできます。\n\nGATE TRESHOLD & GATE OUTPUT\n\n出力電圧が [THRESHOLD] ノブの設定値を超えている間、Gate出力がONになります。\n\n各コントロールの説明\n\nATTACK & DECAY:　SENSOR RAW　POST ATTACK DEACY\n+5v\n0v　-5v\n\nGAIN & OFFSET:　CV OUTPUT　INVERTED CV OUTPUT\n+5v\n0v　-5v\n+5v\n0v　-5v\n\nThreshold\n\nGATE OUT:　CV OUTPUT　GATE OUTPUT　+5v\n0v",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ATTACK &#x26; DECAY</p>\n<p>[ATTACK] と [DECAY] のコントロールは、入力されるセンサーの生の値をスルーします。</p>\n<p>GAIN &#x26; OFFSET</p>\n<p>[GAIN] と [OFFSET] のコントロールにより、出力電圧を必要な範囲に正確にマッピングできます。</p>\n<p>GATE TRESHOLD &#x26; GATE OUTPUT</p>\n<p>出力電圧が [THRESHOLD] ノブの設定値を超えている間、Gate出力がONになります。</p>\n<p>各コントロールの説明</p>\n<p>ATTACK &#x26; DECAY:　SENSOR RAW　POST ATTACK DEACY\n+5v\n0v　-5v</p>\n<p>GAIN &#x26; OFFSET:　CV OUTPUT　INVERTED CV OUTPUT\n+5v\n0v　-5v\n+5v\n0v　-5v</p>\n<p>Threshold</p>\n<p>GATE OUT:　CV OUTPUT　GATE OUTPUT　+5v\n0v</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac310-pressure2cv/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "HOLD FUNCTION（ホールド機能）\n\nこの機能を使うと、ホールドがかかっている間（ボタンのLEDが点灯）、現在の電圧値を保持できます。状態はプッシュボタンまたはトリガー入力で、ラッチ式に切り替えられます（押すか、ゲートがオンになると状態が変わります）。\n\nGATE OUTPUT HOLD MODES\n\n[HOLD] 機能がオンの間の [GATE OUTPUT] の動作には、2つのモードがあります。\n\nモードを切り替えるには、[HOLD] ボタンを1秒間押し続けます。ボタンを離すと、ボタンのLEDがMode Aの場合は1回、Mode Bの場合は2回点滅します。\n\nMode A（デフォルト）:\n[GATE OUTPUT] は仮想出力に追従します\n\nMode B:\n[GATE OUTPUT] は [CV OUTPUT] に追従します\n\nGATE OUTPUT FOLLOW MODES\n\nGateが何に追従するかによって、[GATE OUTPUT] の動作には2つのモードがあります。\n\nモードを切り替えるには、変更したいチャンネルのボタンを素早く2回押します。ボタンのLEDがMode Aの場合は1回、Mode Bの場合は2回点滅します。\n\nMode A（デフォルト）:\n[GATE OUTPUT] はモジュールの [CV OUTPUT] に追従します\n\nMode B:\n[GATE OUTPUT] は、AttackとDecayのスルーが適用される前のセンサー値に追従します。\n\nHOLD FUNCTION（ホールド機能）\n\nHOLD ON/OFF:　HOLD ON　VIRTUAL OUTPUT　CV OUTPUT\n\nHOLD ON/OFF:\nThreshold\nMode A\nMode B\n\nVIRTUAL OUTPUT　CV OUT　GATE OUT　HOLD ON\n\nThreshold\nMode A\nMode B\n\nVIRTUAL SENSOR VALUE　CV OUT　GATE OUT\n\nどちらのモードも内部メモリーに保存され、起動時に呼び出されます。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>HOLD FUNCTION（ホールド機能）</p>\n<p>この機能を使うと、ホールドがかかっている間（ボタンのLEDが点灯）、現在の電圧値を保持できます。状態はプッシュボタンまたはトリガー入力で、ラッチ式に切り替えられます（押すか、ゲートがオンになると状態が変わります）。</p>\n<p>GATE OUTPUT HOLD MODES</p>\n<p>[HOLD] 機能がオンの間の [GATE OUTPUT] の動作には、2つのモードがあります。</p>\n<p>モードを切り替えるには、[HOLD] ボタンを1秒間押し続けます。ボタンを離すと、ボタンのLEDがMode Aの場合は1回、Mode Bの場合は2回点滅します。</p>\n<p>Mode A（デフォルト）:\n[GATE OUTPUT] は仮想出力に追従します</p>\n<p>Mode B:\n[GATE OUTPUT] は [CV OUTPUT] に追従します</p>\n<p>GATE OUTPUT FOLLOW MODES</p>\n<p>Gateが何に追従するかによって、[GATE OUTPUT] の動作には2つのモードがあります。</p>\n<p>モードを切り替えるには、変更したいチャンネルのボタンを素早く2回押します。ボタンのLEDがMode Aの場合は1回、Mode Bの場合は2回点滅します。</p>\n<p>Mode A（デフォルト）:\n[GATE OUTPUT] はモジュールの [CV OUTPUT] に追従します</p>\n<p>Mode B:\n[GATE OUTPUT] は、AttackとDecayのスルーが適用される前のセンサー値に追従します。</p>\n<p>HOLD FUNCTION（ホールド機能）</p>\n<p>HOLD ON/OFF:　HOLD ON　VIRTUAL OUTPUT　CV OUTPUT</p>\n<p>HOLD ON/OFF:\nThreshold\nMode A\nMode B</p>\n<p>VIRTUAL OUTPUT　CV OUT　GATE OUT　HOLD ON</p>\n<p>Threshold\nMode A\nMode B</p>\n<p>VIRTUAL SENSOR VALUE　CV OUT　GATE OUT</p>\n<p>どちらのモードも内部メモリーに保存され、起動時に呼び出されます。</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac310-pressure2cv/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "フィードバック、ご意見、不具合などは、以下までご連絡ください。\n\naddac@addacsystem.com\n\nADDAC310　ユーザーガイド\n\nJune.2024　Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>フィードバック、ご意見、不具合などは、以下までご連絡ください。</p>\n<p><a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC310　ユーザーガイド</p>\n<p>June.2024　Revision.01</p>"
+    }
+  ]
+}

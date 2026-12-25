@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "November.2023 ユーザーガイド . REV01 ADDAC309 CV TO EXPRESSION のご紹介",
+    "url": "/addac309-cv2exp/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ようこそ 概要 シグナルフロー図 ADDAC309 CV to Expressionは、モジュラーと、エクスプレッションペダル用のTRS入力を備えたエフェクトペダルとを、シンプルかつ簡単に接続できるモジュールです。 エクスプレッションペダルをエフェクトペダルにつなぐ代わりに、このモジュールをCVソースと、コントロールしたいエフェクトペダルとの間に接続して使用できます。 エフェクトペダルで操作できるパラメーターを、CVソースから直接コントロールできる便利な方法です。 ADDAC309は2つのチャンネルを備え、それぞれにアッテネーター付きのCV Inputと1/4インチのジャック出力があります。 これはパッシブモジュールです。動作に必要な電力はモジュラーのフレームではなくペダルの電源から取るため、ペダルの動作電圧（3.3vから9vの範囲）に完全に合わせることができます。 技術仕様: 4HP 奥行き 3,5 cm 0mA +12V 0mA -12V TO PEDAL 2 EXPRESSION INPUT EFFECT PEDAL 2 EXPRESSION INPUT (TRS) CV",
+    "url": "/addac309-cv2exp/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "フィードバック、ご意見、不具合などは、以下までご連絡ください。 addac@addacsystem.com ADDAC309 ユーザーガイド November.2023 Revision.01",
+    "url": "/addac309-cv2exp/page/3"
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:25:00.746Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac-toe-twisters/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "November.2025\nUSER’S GUIDE . REV01\n\nADDAC\nTOE TWISTERS\n\\- Performance Knobs -\n\nINTRODUCING",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>November.2025\nUSER’S GUIDE . REV01</p>\n<p>ADDAC\nTOE TWISTERS\n- Performance Knobs -</p>\n<p>INTRODUCING</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac-toe-twisters/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC\nTOE TWISTERS USER’S GUIDE\nNovember.2025 Revision.01\n\nWelcome to:\n\nWELCOME\n\nAt ADDAC we’re always interested in simple effective solutions for sonic expression, as a by product of a new product development we came up with a simple solution for pedal users.\n\nA special large knob that can replace any pedal knob and allows easy feet control.\n\nThis knob is tall enough so that it towers above the remaining pedal knobs, fitting in very tight spaces.\n\nAt the same time creates enough clearance so that it’s accessible without obstruction and easier to find with your toe.\n\nThe side grooves create friction against the shoe.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC\nTOE TWISTERS USER’S GUIDE\nNovember.2025 Revision.01</p>\n<p>Welcome to:</p>\n<p>WELCOME</p>\n<p>At ADDAC we’re always interested in simple effective solutions for sonic expression, as a by product of a new product development we came up with a simple solution for pedal users.</p>\n<p>A special large knob that can replace any pedal knob and allows easy feet control.</p>\n<p>This knob is tall enough so that it towers above the remaining pedal knobs, fitting in very tight spaces.</p>\n<p>At the same time creates enough clearance so that it’s accessible without obstruction and easier to find with your toe.</p>\n<p>The side grooves create friction against the shoe.</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac-toe-twisters/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "Simply remove the knob from the potentiometer to be controlled, rotate the potentiometer all the way counter clockwise and place the Toe Twister with its arrow pointing to the Minimum position.\n\nAllways be carefull while pushing the Toe Twister into the potentiometer.\n\nRemoving a knob from a potentiometer should be easy but it mostly depends on the pedal. Most knobs come out fairly easy just by pulling on them, some others have grub screws on their side that attach to the potentiometer shaft and need to be loosen to be removed, some others will have a very tight fit, for these there are special tools to help remove them without causing any cosmetic damage however with some care and practice using a screwdriver as a lever pushing from under the knob can be very effective.\n\nINSTALLATION\n\n40MM\n17MM\n35MM\n\nThe design fits to the potentiometer shaft by friction, the grooves inside the Toe Twister act as a spring allowing a simple press fit that works well for every shaft types: Solid, Knurled T18 or D-shafts.\n\nThis friction fit design also acts as a fail safe mechanism preventing breaking a potentiometer if turned too far. When enough force is applied at either end of the potentiometer range the design allows slippage avoiding breaking the potentiometer shaft.\n\nOnce this slippage happens the pot arrow will no longer be aligned and will need to be repositioned by hand.\n\nEven though this fail safe mechanism exists users should not depend on it as using it too much will degrade the spring quality of the mechanism.\n\nFRICTION FIT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Simply remove the knob from the potentiometer to be controlled, rotate the potentiometer all the way counter clockwise and place the Toe Twister with its arrow pointing to the Minimum position.</p>\n<p>Allways be carefull while pushing the Toe Twister into the potentiometer.</p>\n<p>Removing a knob from a potentiometer should be easy but it mostly depends on the pedal. Most knobs come out fairly easy just by pulling on them, some others have grub screws on their side that attach to the potentiometer shaft and need to be loosen to be removed, some others will have a very tight fit, for these there are special tools to help remove them without causing any cosmetic damage however with some care and practice using a screwdriver as a lever pushing from under the knob can be very effective.</p>\n<p>INSTALLATION</p>\n<p>40MM\n17MM\n35MM</p>\n<p>The design fits to the potentiometer shaft by friction, the grooves inside the Toe Twister act as a spring allowing a simple press fit that works well for every shaft types: Solid, Knurled T18 or D-shafts.</p>\n<p>This friction fit design also acts as a fail safe mechanism preventing breaking a potentiometer if turned too far. When enough force is applied at either end of the potentiometer range the design allows slippage avoiding breaking the potentiometer shaft.</p>\n<p>Once this slippage happens the pot arrow will no longer be aligned and will need to be repositioned by hand.</p>\n<p>Even though this fail safe mechanism exists users should not depend on it as using it too much will degrade the spring quality of the mechanism.</p>\n<p>FRICTION FIT</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac-toe-twisters/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "Compatible with 6mm shaft potentiometers\nWe can also provide a 6.35mm version upon request\n\nCOMPATIBILITY\n\nSolid D-Shaft\nKnurled T18 Tall Trimmers",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Compatible with 6mm shaft potentiometers\nWe can also provide a 6.35mm version upon request</p>\n<p>COMPATIBILITY</p>\n<p>Solid D-Shaft\nKnurled T18 Tall Trimmers</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac-toe-twisters/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com\n\nADDAC TOE TWISTERS USER’S GUIDE\nNovember.2025 Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC TOE TWISTERS USER’S GUIDE\nNovember.2025 Revision.01</p>"
+    }
+  ]
+}

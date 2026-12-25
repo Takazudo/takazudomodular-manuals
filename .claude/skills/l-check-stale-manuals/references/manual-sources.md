@@ -23,6 +23,9 @@ Where each committed manual's currently-published revision lives, per brand — 
 
 | slug | product page | manual PDF (last known) |
 | --- | --- | --- |
+| addac005-cv2exp | https://www.addacsystem.com/en/products/standalone/cv-2-expression | contents/productdownload/ADDAC005_StandaloneCV2Expression.pdf — REV01, April 2026; 3 pages; fetched 2026-12-25 |
+| addac-mixology-pedal | https://www.addacsystem.com/en/products/standalone/mixology | contents/productdownload/ADDAC_MixologyPedal.pdf — Revision.01, October 2025; 15 pages; fetched 2026-12-25. Standalone pedal, not the Eurorack ADDAC815 Mixology |
+| addac-toe-twisters | https://www.addacsystem.com/en/products/standalone/addac-toe-twisters | contents/productdownload/ADDAC_ToeTwisters.pdf — Revision.01, November 2025; 5 pages; fetched 2026-12-25 |
 | addac006-rotary-exciter | https://www.addacsystem.com/en/products/standalone/rotary-exciter | contents/productdownload/ADDAC006_RotaryClamp_A_0.pdf — REV01, October 2026; 4 pages; user-provided PDF verified 2026-11-19. Standalone ADDAC006, not Eurorack ADDAC126 |
 | addac007-resonator | https://www.addacsystem.com/en/products/standalone/resonator | contents/productdownload/ADDAC007_ResonatorClamp.pdf — REV01, October 2026; 7 pages; user-provided PDF verified 2026-11-19. Covers ADDAC007 and ADDAC007W, not Eurorack ADDAC129 |
 | addac104-tnetw | addacsystem.com/en/products/modules/addac100-series/addac104 | contents/productdownload/ADDAC104_VCTNet_A_1.pdf |
@@ -49,6 +52,12 @@ Where each committed manual's currently-published revision lives, per brand — 
 | addac223-cv-to-dmx | .../addac200-series/addac223 | contents/productdownload/ADDAC223_CV2DMX.pdf — Revision.01, May 2025; downloaded 2026-12-24 |
 | addac304-manualgates-diy | .../addac300-series/addac304 | media.addacsystem.com/diy_guides/ADDAC304_DIYkit.pdf |
 | addac305-latches-diy | .../addac300-series/addac305 | media.addacsystem.com/diy_guides/ADDAC305_DIYkit.pdf |
+| addac300-starvation | .../addac300-series/addac300-rev02 | contents/productdownload/ADDAC300_PowerStarvation.pdf — REV.02 module, guide Revision.01 February 2025; 6 pages; fetched 2026-12-25 |
+| addac308-light2cv | .../addac300-series/addac308 | contents/productdownload/ADDAC308_LightCV_A_0-compressed.pdf — Revision.01, December 2020; 5 pages; fetched 2026-12-25 |
+| addac309-cv2exp | .../addac300-series/addac309 | contents/productdownload/ADDAC309_CV2Expression_A_1_.pdf — Revision.01, November 2023; 3 pages; fetched 2026-12-25 |
+| addac310-pressure2cv | .../addac300-series/addac310 | contents/productdownload/ADDAC310_Pressure2cv_B_1.pdf — Revision.01, June 2024; 6 pages; fetched 2026-12-25 |
+| addac311-ultrafloor | .../addac300-series/addac311 | contents/productdownload/ADDAC311_UltraFloor_A_1.pdf — Revision.01, April 2022; 7 pages; fetched 2026-12-25 |
+| addac320-servo | .../addac300-series/addac320 | contents/productdownload/ADDAC320_ServoControl.pdf — Revision.01, April 2025; 8 pages; fetched 2026-12-25 |
 | addac511-svgen | .../addac500-series/addac511 | contents/productdownload/ADDAC511_VCSVGenerator_FW20.pdf — firmware-tied, newest link wins |
 | addac604-filter | .../addac600-series/addac604 | contents/productdownload/ADDAC604_DualFilter_A_0_3077.pdf |
 | addac701-diy | .../addac700-series/addac701rev2 | media.addacsystem.com/diy_guides/ADDAC701_DIYkit.pdf |

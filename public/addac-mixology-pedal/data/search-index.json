@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC MIXOLOGY PEDALのご紹介 ユーザーガイド REV1 2025年10月",
+    "url": "/addac-mixology-pedal/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ようこそ October.2025 Revision.01 MIXES EXPRESSION CONTROLS 9V IN INSTRUMENT INPUT OUT FX2 CHAIN FX1 CHAIN",
+    "url": "/addac-mixology-pedal/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "ようこそ このペダルは、2系統のエフェクトチェインを扱うルーター兼フィードバッカーで、幅広いミキシング構成を可能にします。エフェクトチェインを配線し直すことなく、直列から並列まで、A>BでもB>Aでも切り替えられます。 以下は、モジュールの基本的な信号経路です。 入力信号のゲインは、[INPUT GAIN] knob、または外部のExpression Pedalでコントロールします。 続いて入力信号は、FX1、FX2、DRYへ送られます。 両FXのReturn信号は、[FX1 | FX2] コントロールknob、または外部のExpression Pedalでバランスを調整できます。 Return MixとDry信号は、[WET | DRY] コントロールknob、または外部のExpression Pedalでバランスを調整できます。 こうして得られた最終的な信号がOutputへ送られます。 INPUT INPUT GAIN FX1 SEND FX2 SEND FX1 RETURN FX2 RETURN FX1 / FX2 CROSSFADE WET / DRY CROSSFADE",
+    "url": "/addac-mixology-pedal/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "コントロールの説明 実際の信号経路は、前のページで示したものよりも少し複雑です。 各FXチャンネルは、その入力をDry Input信号、または反対側のFXのReturn信号のどちらにするかを切り替えられます。これにより、並列または直列の構成に加え、FX1からFX2へ、あるいはFX2からFX1へといったFXの順序の入れ替えも可能です。 さらに、2系統のフィードバックループがあります。各FXチェインのReturnを、自身のSendまたは反対側のFXのSendへフィードバックできます。これにより、個別のフィードバックや、たとえばFX1をFX2へ送り、FX2をFX1へフィードバックするといった直列のフィードバックループを作れます。 出力の手前には、2つのクロスオーバーミックスがあります。 [FX1 | FX2] はFX1とFX2の間をクロスフェードします [WET | DRY] はFX1|FX2の入力とDry信号の間をクロスフェードします INPUT 1 INPUT 2 INPUTS SUM INPUT GAIN EXPRESSION PEDAL FX1 SEND FX2 SEND FX1",
+    "url": "/addac-mixology-pedal/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "プロセッシング構成 最終的な結果は、FX1チェインとFX2チェインの構成に、[FX1 FX2 MIX] knobと[WET DRY MIX] knobを組み合わせた複雑なものになります。 入力の直列プロセッシング FX Sendスイッチを使ってSERIESチェインを構成する例です。INPUTはFX1チェインを通った後、FX2チェインへ送られます（[FX2 SEND] スイッチをFX1に設定した場合）。 入力の並列プロセッシング FX SendスイッチでParallelチェインを構成する、最もシンプルな例です。INPUTはFX1とFX2の両方のチェインを通ります。 並列と直列（フィードバック）のプロセッシング FX Sendスイッチを使ってInput並列プロセッシングのチェインを構成する例です。InputはFX1とFX2の両方のチェインを通り、同時にFX1 Feedbackを使ってFX1チェインをFX2チェインに加算します。 その結果、Input信号は両方のFXチェインで並列に処理されます。 ただし、FX2チェインは次の2つの信号を処理します。 Input信号（[FX2 SEND]",
+    "url": "/addac-mixology-pedal/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "ミキシング基本チャート [WET|DRY] と [FX MIX] のコントロールだけで実現できる、さまざまなミキシングの選択肢をまとめたチャートです。 INPUT: 0% FX1: 100% FX2: 0% INPUT: 0% FX1: 50% FX2: 50% INPUT: 20% FX1: 40% FX2: 40% INPUT: 50% FX1: 25% FX2: 25% INPUT: 75% FX1: 18.75% FX2: 6.25% INPUT: 100% FX1: 0% FX2: 0% INPUT: 0% FX1: 0% FX2: 100%",
+    "url": "/addac-mixology-pedal/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "セットアップ構成 さまざまなセットアップ構成の例をいくつか紹介します。 FX2 CHAIN FX1 CHAIN FX2をLINE INPUTとして使用 FX1をLINE INPUTとして使用",
+    "url": "/addac-mixology-pedal/page/7"
+  },
+  {
+    "id": "8",
+    "pageNum": 8,
+    "title": "Page 8",
+    "sectionName": null,
+    "body": "フィードバックループ FXチャンネルごとに1つずつ、計2系統のフィードバックループがあります。FXチェインのReturnをそのSendへ戻し、接続されたエフェクトに強制的にフィードバックをかけます。 フィードバックの強さは、FEEDBACK knobまたはExpression Pedal入力でコントロールします。 この強制フィードバックに対する反応はエフェクトごとに異なります。小さい音量で使えば、コントロールされた形でとても面白いエフェクトを作り出せます。 音量を上げると、どんな機器も圧倒し、やがて歪んで自己発振します。 これらのFeedbackチェインは、独立して使うことも、[FEEDBACK ROUTING] スイッチで反対側のFXチャンネルへルーティングすることもできます。 [FEEDBACK ROUTING] スイッチを自身に設定すると、各FXチェイン内でフィードバックを発生させられます。 [FEEDBACK ROUTING] スイッチを反対側のFXチャンネルに設定すると、フィードバックにはならず、代わりにFX AをFX Bへルーティングしてミックスします。 両方のFX",
+    "url": "/addac-mixology-pedal/page/8"
+  },
+  {
+    "id": "9",
+    "pageNum": 9,
+    "title": "Page 9",
+    "sectionName": null,
+    "body": "Expression Pedalの可変範囲 Expression Pedalの動作は2通りあります。 [WET | DRY] と [FX MIX] をコントロールする場合 この2つの入力を使う場合、Expression Pedalはknobをそのまま置き換えます。そのため、knobの位置は影響しません。 [IN GAIN]、[FX1 FEEDBACK]、[FX2 FEEDBACK] をコントロールする場合 これらの入力では、コントロールknobがExpression Pedalの最大範囲を設定し、Expression Pedalがどの程度影響を与えるかを決められます。 Expression Pedalの可変範囲 HEEL TOE MIN MAX",
+    "url": "/addac-mixology-pedal/page/9"
+  },
+  {
+    "id": "10",
+    "pageNum": 10,
+    "title": "Page 10",
+    "sectionName": null,
+    "body": "クロスフェード [WET | DRY] と [FX1 | FX2] knobの挙動 2つのソース間のクロスフェードには、リニア特性の10kポテンショメーターを使用しています。信号のレスポンスは下のグラフのとおりです。12時の位置では、両方の信号が約-6db減衰します。 ヘッドルーム ±12v バイポーラ信号経路 DC入力は+9vですが、内部に±12vのバイポーラ電源を追加し、信号経路全体でより大きなヘッドルームを確保しています。 dB: 0、-5、-10、-20、-30、-inf.",
+    "url": "/addac-mixology-pedal/page/10"
+  },
+  {
+    "id": "11",
+    "pageNum": 11,
+    "title": "Page 11",
+    "sectionName": null,
+    "body": "ミキシングの例 INPUT: 100% FX1: 0% FX2: 0% INPUT: 50% FX1: 50% FX2: 0%",
+    "url": "/addac-mixology-pedal/page/11"
+  },
+  {
+    "id": "12",
+    "pageNum": 12,
+    "title": "Page 12",
+    "sectionName": null,
+    "body": "ミキシングの例 INPUT: 50% FX1: 25% FX2: 25% INPUT: 0% FX1: 50% FX2: 50%",
+    "url": "/addac-mixology-pedal/page/12"
+  },
+  {
+    "id": "13",
+    "pageNum": 13,
+    "title": "Page 13",
+    "sectionName": null,
+    "body": "ミキシングの例 INPUT: 0% FX1: 100% FX2: 0% INPUT: 0% FX1: 0% FX2: 100%",
+    "url": "/addac-mixology-pedal/page/13"
+  },
+  {
+    "id": "14",
+    "pageNum": 14,
+    "title": "Page 14",
+    "sectionName": null,
+    "body": "MIXOLOGY PEDAL 信号フロー図 エフェクト信号フロー図 MONO INPUT INPUT GAIN EXPRESSION PEDAL FX CHAIN 1 ROUTE INPUT OR FX2 TO FX1 SEND ROUTE FX1 SEND FROM INPUT FX1 SEND 外部エフェクトへ FX1 RETURN 外部エフェクトから FX1 FEEDBACK ROUTE FEEDBACK TO FX1 OR FX2 FX CHAIN 2 ROUTE INPUT OR FX2 TO FX2 SEND FROM INPUT FROM FX2 TO FX2 SEND FX2 SEND 外部エフェクトへ FX2 RETURN 外部エフェクトから FX2 FEEDBACK TO FX MIX FX1 / FX2 CROSSFADE DRY / WET CROSSFADE OUTPUT VOLUME OUTPUT",
+    "url": "/addac-mixology-pedal/page/14"
+  },
+  {
+    "id": "15",
+    "pageNum": 15,
+    "title": "Page 15",
+    "sectionName": null,
+    "body": "ご意見、コメント、不具合のご報告は、以下までご連絡ください。 addac@addacsystem.com October.2025 Revision.01",
+    "url": "/addac-mixology-pedal/page/15"
+  }
+]

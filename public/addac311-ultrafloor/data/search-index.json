@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "2022年4月 ユーザーズガイド . REV01 ADDAC311 ULTRA FLOOR CONTROL のご紹介",
+    "url": "/addac311-ultrafloor/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ADDAC311 ULTRA FLOOR CONTROL ユーザーズガイド 2022年4月 Revision.01 ようこそ 概要 ほとんどのミュージシャンは、ピアノのペダル、サステインペダル、ギターペダルを踏むなど、足を演奏の延長として使っています。 私たちは、モジュラーを扱う際に足が過小評価されてきたと考えています。以前、その突破口となるように、サステインペダルやエクスプレッションペダルを使って信号をトリガーしたりコントロールしたりする一連のモジュールをリリースしました。それらは小型で、シンプルな用途には今でも便利ですが、今回はより専用性の高いものを作りたいと考えました。 新しいソリューションは、5つのフットスイッチと、外部エクスプレッションペダル用の5つの入力を備え、それぞれに独立したコントロールがあります。 HPのラックスペースを節約するため、すべてのフットスイッチとコントロールを備えた外部フロアペダルを作り、モジュールには10個の出力と外部フロアペダルへのコネクターだけを配置して、HP数を最小限に抑えました。 特長: 8HPモジュール 外部フロアペダル",
+    "url": "/addac311-ultrafloor/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "フットスイッチのコントロール: ACTION INVERSIONトグルスイッチ ON TO OFF > 踏み込む = GATEオフ OFF TO ON > 踏み込む = GATEオン ACTION MODEスライドスイッチ G = GATE: フットスイッチを踏んでいる間、出力をオン/オフします T = TRIGGER: ペダルを踏むと、出力にTriggerパルスを送ります L = LATCH: 踏むたびに出力の状態が切り替わります 外部エクスプレッションペダルのコントロール: PEDAL ACTION MODEトグルスイッチ TOE TO HEEL: つま先側 0v / かかと側 +5v MUTE: 0v HEEL TO TOE: かかと側 0v / つま先側 +5v ATTENUVERTER Attenuverterでは、入力される0〜+5vのペダルの範囲を減衰および反転して、次の範囲にできます: Positive: 最大 0〜+5v Negative: 最大 0〜-5v エクスプレッションペダル入力 ATTENUVERTER PEDAL ACTION TOE TO HEEL /",
+    "url": "/addac311-ultrafloor/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "FOOTSWITCH 1 出力 FOOTSWITCH 3 出力 FOOTSWITCH 5 出力 EXPRESSION PEDAL 1 出力 EXPRESSION PEDAL 2 出力 EXPRESSION PEDAL 3 出力 FOOTSWITCH 2 出力 FOOTSWITCH 4 出力 DB25コネクター 外部ペダルに接続します EXPRESSION PEDAL 4 出力 EXPRESSION PEDAL 5 出力 ADDAC311 ULTRA FLOOR CONTROL モジュール概要",
+    "url": "/addac311-ultrafloor/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "ADDAC311 ULTRA FLOOR CONTROL 外部ペダル概要 FOOTSWITCH 5 FOOTSWITCH 4 FOOTSWITCH 3 FOOTSWITCH 2 FOOTSWITCH 1 フットスイッチの コントロール エクスプレッションペダルの コントロール 背面 前面 TRSエクスプレッション ペダル入力 5 （ジャンパーによりTSにも対応可能） TRSエクスプレッション ペダル入力 4 （ジャンパーによりRTSにも対応可能） DB25コネクター モジュールに接続します TRSエクスプレッション ペダル入力 3 TRSエクスプレッション ペダル入力 2 TRSエクスプレッション ペダル入力 1",
+    "url": "/addac311-ultrafloor/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "ADDAC311 ULTRA FLOOR CONTROL 外部ペダルのコントロール 出力状態LEDモニター 0v=OFF 5v=ON ACTION INVERSIONスイッチ ACTION MODEスイッチ G: GATE T: TRIGGER L: LATCH 出力状態LEDモニター 緑: -5v〜0v 赤: 0〜+5v PEDAL ACTION MODE: TOE TO HEEL MUTE = 0v出力 HEEL TO TOE エクスプレッションペダル ATTENUVERTER 最大範囲: -5v〜0v | 0v〜+5v",
+    "url": "/addac311-ultrafloor/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "ご意見、ご感想、不具合については、こちらまでご連絡ください: addac@addacsystem.com ADDAC311 ユーザーズガイド 2022年4月 Revision.01",
+    "url": "/addac311-ultrafloor/page/7"
+  }
+]
