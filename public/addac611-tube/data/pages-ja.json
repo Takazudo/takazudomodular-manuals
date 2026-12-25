@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:30:31.964Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac611-tube/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC611 GOTHARMAN'S VC TUBE FILTER シグナルフロー図\n\nRevision.01 2019年5月\n\nAUDIO PATH（オーディオの経路）\n\n- AUDIO INPUT 1（GAIN KNOB）、AUDIO INPUT 2（GAIN KNOB）、AUDIO INPUT 3 / FEEDBACK（GAIN KNOB）→ INPUTS MIX（入力のミックス）\n- → DRIVE → FILTER\n- FILTER → HP OUTPUT（GAIN TRIM）、LP OUTPUT（GAIN TRIM）、BP OUTPUT（GAIN KNOB、PHASE SWITCHによる位相反転）\n- MIX → MIX OUTPUT（GAIN KNOB、PHASE SWITCHによる位相反転）\n\nCONTROLS PATH（コントロールの経路）\n\n- DRIVE INITIAL KNOB、CV INPUT ATTENUVERTER KNOB: ドライブ\n- CUTOFF INITIAL KNOB、CV INPUT ATTENUVERTER KNOB: カットオフ\n- RESONANCE INITIAL KNOB、CV INPUT ATTENUVERTER KNOB: レゾナンス\n- MIX INITIAL KNOB、CV INPUT ATTENUVERTER KNOB: ミックス",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC611 GOTHARMAN'S VC TUBE FILTER シグナルフロー図</p>\n<p>Revision.01 2019年5月</p>\n<p>AUDIO PATH（オーディオの経路）</p>\n<ul>\n<li>AUDIO INPUT 1（GAIN KNOB）、AUDIO INPUT 2（GAIN KNOB）、AUDIO INPUT 3 / FEEDBACK（GAIN KNOB）→ INPUTS MIX（入力のミックス）</li>\n<li>→ DRIVE → FILTER</li>\n<li>FILTER → HP OUTPUT（GAIN TRIM）、LP OUTPUT（GAIN TRIM）、BP OUTPUT（GAIN KNOB、PHASE SWITCHによる位相反転）</li>\n<li>MIX → MIX OUTPUT（GAIN KNOB、PHASE SWITCHによる位相反転）</li>\n</ul>\n<p>CONTROLS PATH（コントロールの経路）</p>\n<ul>\n<li>DRIVE INITIAL KNOB、CV INPUT ATTENUVERTER KNOB: ドライブ</li>\n<li>CUTOFF INITIAL KNOB、CV INPUT ATTENUVERTER KNOB: カットオフ</li>\n<li>RESONANCE INITIAL KNOB、CV INPUT ATTENUVERTER KNOB: レゾナンス</li>\n<li>MIX INITIAL KNOB、CV INPUT ATTENUVERTER KNOB: ミックス</li>\n</ul>"
+    }
+  ]
+}

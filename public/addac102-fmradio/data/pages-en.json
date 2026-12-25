@@ -1,0 +1,111 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-24T23:30:23.060Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac102-fmradio/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "-- 1 of 1 --",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>-- 1 of 1 --</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac102-fmradio/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC102 VC RADIO USER’S GUIDE\n\nAndré Gonçalves. February.2012\n\nINDEX\n\n3. RESET\n\n4. TUNE\n\n5. VOLUME\n\n6. SEEK\n\n7. SEARCH\n\n8. OUTPUTS\n\n9. TECH SPECS",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC102 VC RADIO USER’S GUIDE</p>\n<p>André Gonçalves. February.2012</p>\n<p>INDEX</p>\n<ol start=\"3\">\n<li>\n<p>RESET</p>\n</li>\n<li>\n<p>TUNE</p>\n</li>\n<li>\n<p>VOLUME</p>\n</li>\n<li>\n<p>SEEK</p>\n</li>\n<li>\n<p>SEARCH</p>\n</li>\n<li>\n<p>OUTPUTS</p>\n</li>\n<li>\n<p>TECH SPECS</p>\n</li>\n</ol>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac102-fmradio/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "RESET FUNCTION\n\nRESET is used to restart the digital radio inside.\n\nIf your radio doesn’t start up immediately after powering your system, or if it stops during playback:\n\nPRESS BOTH SEEK & MUTE BUTTONS\n\nIt will startup after 4 seconds.\n\nRESET COMBO",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>RESET FUNCTION</p>\n<p>RESET is used to restart the digital radio inside.</p>\n<p>If your radio doesn’t start up immediately after powering your system, or if it stops during playback:</p>\n<p>PRESS BOTH SEEK &#x26; MUTE BUTTONS</p>\n<p>It will startup after 4 seconds.</p>\n<p>RESET COMBO</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac102-fmradio/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "TUNE FUNCTION\n\nINITIAL KNOB\n\nThis is the Initial Tunning point, from 86 to 106 Mhz\n\nif set to ex.96 then CV only searches between 96 to 106 Mhz\n\nCV ATT(enuator) KNOB\n\nThis is the CV Atenuator knob\nBehaves like a volume knob:\nfull clockwise = no attenuation\n\nPolarity Switch\n\nTUNE CV INPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>TUNE FUNCTION</p>\n<p>INITIAL KNOB</p>\n<p>This is the Initial Tunning point, from 86 to 106 Mhz</p>\n<p>if set to ex.96 then CV only searches between 96 to 106 Mhz</p>\n<p>CV ATT(enuator) KNOB</p>\n<p>This is the CV Atenuator knob\nBehaves like a volume knob:\nfull clockwise = no attenuation</p>\n<p>Polarity Switch</p>\n<p>TUNE CV INPUT</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac102-fmradio/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "VOLUME FUNCTION\n\nINITIAL KNOB\n\nThis is the Initial Volume setting\nif set half way then CV only affects the remaining range\n\nCV ATT(enuator) KNOB\n\nThis is the CV Atenuator knob\nBehaves like a volume knob:\nfull clockwise = no attenuation\n\nPolarity Switch\n\nUse POSITIVE for 0/+10v\n\nUse BIPOLAR for -10v/+10v\n\nVOLUME CV INPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>VOLUME FUNCTION</p>\n<p>INITIAL KNOB</p>\n<p>This is the Initial Volume setting\nif set half way then CV only affects the remaining range</p>\n<p>CV ATT(enuator) KNOB</p>\n<p>This is the CV Atenuator knob\nBehaves like a volume knob:\nfull clockwise = no attenuation</p>\n<p>Polarity Switch</p>\n<p>Use POSITIVE for 0/+10v</p>\n<p>Use BIPOLAR for -10v/+10v</p>\n<p>VOLUME CV INPUT</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac102-fmradio/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "MUTE STATE\n\nMUTE is an ON/OFF state\n\nTo change the MUTE STATE either:\n\n- Press the SWITCH Button\n- Use a GATE/TRIGGER input signal\n\nWhen an action is received:\n\n- if MUTE ON then OFF\n- if MUTE OFF then ON\n\nMUTE SWITCH\n\nMUTE is ACTIVE / ON when the LED is lit\n\nMUTE GATE INPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>MUTE STATE</p>\n<p>MUTE is an ON/OFF state</p>\n<p>To change the MUTE STATE either:</p>\n<ul>\n<li>Press the SWITCH Button</li>\n<li>Use a GATE/TRIGGER input signal</li>\n</ul>\n<p>When an action is received:</p>\n<ul>\n<li>if MUTE ON then OFF</li>\n<li>if MUTE OFF then ON</li>\n</ul>\n<p>MUTE SWITCH</p>\n<p>MUTE is ACTIVE / ON when the LED is lit</p>\n<p>MUTE GATE INPUT</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac102-fmradio/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "SEEK FUNCTION\n\nThe SEEK FUNCTION trys to seek for the next “good” station\n\nSTATE\n\nThis function has 2 states, UP and DOWN:\n\n- UP - seeks for a higher frequency station\n- DOWN - seeks for a lower frequency station\n\nBOTH STATES WRAP AROUND, meaning that if for ex. while seeking up, it reaches the top frequency value it “wraps around” to the lower frequency value and keeps seeking up or vice versa\n\n“GO” TRIGGER\n\nThis function triggers the SEEK fuction to “GO” up or down as defined in the STATE function\n\nSEEK STATE PUSH-SWITCH\n\nThis is the MANUAL STATE SELECTOR\nIf UP state changes to DOWN and vice-versa\n\nSEEK STATE LED MONITOR: if UP LED is ON, if DOWN LED is OFF\n\nSEEK “GO” PUSH-SWITCH\n\nThis is the MANUAL TRIGGER to GO to the next or previous station according to the state selected\n\nSTATE GATE INPUT\n\nThe GATE/TRIGGER INPUT for the STATE SELECTOR\nIf UP state changes to DOWN and vice-versa\n\nTRIGGER “GO” CV INPUT\n\nThe GATE/TRIGGER INPUT for the “GO” function\nGOES to the next “good” station as defined by the UP/DOWN STATE",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SEEK FUNCTION</p>\n<p>The SEEK FUNCTION trys to seek for the next “good” station</p>\n<p>STATE</p>\n<p>This function has 2 states, UP and DOWN:</p>\n<ul>\n<li>UP - seeks for a higher frequency station</li>\n<li>DOWN - seeks for a lower frequency station</li>\n</ul>\n<p>BOTH STATES WRAP AROUND, meaning that if for ex. while seeking up, it reaches the top frequency value it “wraps around” to the lower frequency value and keeps seeking up or vice versa</p>\n<p>“GO” TRIGGER</p>\n<p>This function triggers the SEEK fuction to “GO” up or down as defined in the STATE function</p>\n<p>SEEK STATE PUSH-SWITCH</p>\n<p>This is the MANUAL STATE SELECTOR\nIf UP state changes to DOWN and vice-versa</p>\n<p>SEEK STATE LED MONITOR: if UP LED is ON, if DOWN LED is OFF</p>\n<p>SEEK “GO” PUSH-SWITCH</p>\n<p>This is the MANUAL TRIGGER to GO to the next or previous station according to the state selected</p>\n<p>STATE GATE INPUT</p>\n<p>The GATE/TRIGGER INPUT for the STATE SELECTOR\nIf UP state changes to DOWN and vice-versa</p>\n<p>TRIGGER “GO” CV INPUT</p>\n<p>The GATE/TRIGGER INPUT for the “GO” function\nGOES to the next “good” station as defined by the UP/DOWN STATE</p>"
+    },
+    {
+      "pageNum": 8,
+      "image": "/addac102-fmradio/pages/page-008.png",
+      "title": "Page 8",
+      "sectionName": null,
+      "content": "SEARCH FUNCTION\n\nThe SEARCH FUNCTION goes UP or DOWN in frequency\n\nSTATE\n\nThis function has 2 states, UP and DOWN:\n\n- UP - advances to the higher tunning frequency\n- DOWN - regresses to a lower tunning frequency\n\nBOTH STATES WRAP AROUND, meaning that if for ex. while searching up, it reaches the top frequency value it “wraps around” to the lower frequency value and keeps searching up or vice versa\n\n“GO” TRIGGER\n\nThis function triggers the SEARCH fuction to “GO” up or down as defined in the STATE function\n\nSEARCH STATE PUSH-SWITCH\n\nThis is the MANUAL STATE SELECTOR\nIf UP state changes to DOWN and vice-versa\n\nSEEK STATE LED MONITOR: if UP LED is ON, if DOWN LED is OFF\n\nSEARCH “GO” PUSH-SWITCH\n\nThis is the MANUAL TRIGGER to GO to increase / decrease the tunning frequency as defined by the UP/DOWN STATE\n\nSTATE GATE INPUT\n\nThe GATE/TRIGGER INPUT for the STATE SELECTOR\nIf UP state changes to DOWN and vice-versa\n\nTRIGGER “GO” CV INPUT\n\nThe GATE/TRIGGER INPUT for the “GO” function to increase/decrease the tunning frequency as defined by the UP/DOWN STATE",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SEARCH FUNCTION</p>\n<p>The SEARCH FUNCTION goes UP or DOWN in frequency</p>\n<p>STATE</p>\n<p>This function has 2 states, UP and DOWN:</p>\n<ul>\n<li>UP - advances to the higher tunning frequency</li>\n<li>DOWN - regresses to a lower tunning frequency</li>\n</ul>\n<p>BOTH STATES WRAP AROUND, meaning that if for ex. while searching up, it reaches the top frequency value it “wraps around” to the lower frequency value and keeps searching up or vice versa</p>\n<p>“GO” TRIGGER</p>\n<p>This function triggers the SEARCH fuction to “GO” up or down as defined in the STATE function</p>\n<p>SEARCH STATE PUSH-SWITCH</p>\n<p>This is the MANUAL STATE SELECTOR\nIf UP state changes to DOWN and vice-versa</p>\n<p>SEEK STATE LED MONITOR: if UP LED is ON, if DOWN LED is OFF</p>\n<p>SEARCH “GO” PUSH-SWITCH</p>\n<p>This is the MANUAL TRIGGER to GO to increase / decrease the tunning frequency as defined by the UP/DOWN STATE</p>\n<p>STATE GATE INPUT</p>\n<p>The GATE/TRIGGER INPUT for the STATE SELECTOR\nIf UP state changes to DOWN and vice-versa</p>\n<p>TRIGGER “GO” CV INPUT</p>\n<p>The GATE/TRIGGER INPUT for the “GO” function to increase/decrease the tunning frequency as defined by the UP/DOWN STATE</p>"
+    },
+    {
+      "pageNum": 9,
+      "image": "/addac102-fmradio/pages/page-009.png",
+      "title": "Page 9",
+      "sectionName": null,
+      "content": "OUTPUTS\n\nThere’s 2 Audio Outputs: LEFT and RIGHT\n\nSTEREO LED\n\nThe STEREO LED goes:\n\n- ON if reception is in STEREO\n- OFF if reception is in MONO\n\nLEFT OUTPUT / RIGHT OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OUTPUTS</p>\n<p>There’s 2 Audio Outputs: LEFT and RIGHT</p>\n<p>STEREO LED</p>\n<p>The STEREO LED goes:</p>\n<ul>\n<li>ON if reception is in STEREO</li>\n<li>OFF if reception is in MONO</li>\n</ul>\n<p>LEFT OUTPUT / RIGHT OUTPUT</p>"
+    },
+    {
+      "pageNum": 10,
+      "image": "/addac102-fmradio/pages/page-010.png",
+      "title": "Page 10",
+      "sectionName": null,
+      "content": "ADDAC102 VC FM RADIO USER’S GUIDE\n\nFebruary.2012",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC102 VC FM RADIO USER’S GUIDE</p>\n<p>February.2012</p>"
+    }
+  ]
+}

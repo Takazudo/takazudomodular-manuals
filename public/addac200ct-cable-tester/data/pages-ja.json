@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:59:18.624Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac200ct-cable-tester/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC200CT CABLE TESTER\n\nUSER'S GUIDE . REV01\nMarch.2024\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC200CT CABLE TESTER</p>\n<p>USER'S GUIDE . REV01\nMarch.2024</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac200ct-cable-tester/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to:\nADDAC200CT CABLE TESTER USER'S GUIDE\nRevision.01 March.2024\n\nDESCRIPTION\n\nADDACのCable Testerをご紹介します。これはモノラルジャックケーブルとリボンケーブルの両方の導通を確実にテストできるデスクトップ型ユーティリティで、すべての接続が確実で電気的に健全であることを確認できます。\n\n個別ワイヤーテスト：リボンケーブル内の各ワイヤーをそれぞれ独立してテストでき、ワイヤーごとに専用のLEDを備えているため、各接続の状態を視覚的に明確に確認できます。また、各ワイヤーは隣接するワイヤーとの間でもテストされ、ショートを検出します。\n\n本機はデスクトップ型デバイスです。ラックに接続できるよう、長い電源ケーブルが付属しています。\n安全上の注意として、ケーブルをテストする必要があるときだけ本ボードに電源を入れてください。\n常時ONのままにしておくと意図しない問題のある誤使用につながる可能性があり、最悪の場合、EurorackのPSUをショートさせてしまうおそれがあります。\n\n! WARNING !\nテスト用ソケットからモジュールに電源を供給しないでください!!\n\nBUSBOARD MONITOR\nBusboard Monitor LEDを使うと、バスボードの電源ラインの状態や、特殊なCV/Gate機能の状態を確認できます。\nバスボードに+5vの供給がない場合、そのLEDは消灯します。CV/Gate機能についても、使用されていない場合は同様に消灯します。\n（図中ラベル：BUSBOARD / CV / GATE / +5v / +12V / -12V）\n\nRIBBON CABLE COMPATIBILITY\n\nADDAC Systemのすべてのリボンケーブル（電源、エクスパンション、相互接続用：112、213、807）に対応しています。\nまた、標準的なEurorack電源リボンケーブル（2x5 to 2x8、または2x8 to 2x8）にも対応しています。\n\n! WARNING !\nすべてのメーカーがこれらの規格に従っているわけではありません！\nヘッダーの向きには常に注意してください。\nお使いのケーブルが規格に従っていない場合、ほぼ確実に互換性はありません。\n\n（図：BOTTOM VIEW WITH INDENTS / TOP VIEW、2x8 to 2x5、2x8 to 2x8）\n\nTech Specs:\nDesktop\n30mA +12V\n30mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to:\nADDAC200CT CABLE TESTER USER'S GUIDE\nRevision.01 March.2024</p>\n<p>DESCRIPTION</p>\n<p>ADDACのCable Testerをご紹介します。これはモノラルジャックケーブルとリボンケーブルの両方の導通を確実にテストできるデスクトップ型ユーティリティで、すべての接続が確実で電気的に健全であることを確認できます。</p>\n<p>個別ワイヤーテスト：リボンケーブル内の各ワイヤーをそれぞれ独立してテストでき、ワイヤーごとに専用のLEDを備えているため、各接続の状態を視覚的に明確に確認できます。また、各ワイヤーは隣接するワイヤーとの間でもテストされ、ショートを検出します。</p>\n<p>本機はデスクトップ型デバイスです。ラックに接続できるよう、長い電源ケーブルが付属しています。\n安全上の注意として、ケーブルをテストする必要があるときだけ本ボードに電源を入れてください。\n常時ONのままにしておくと意図しない問題のある誤使用につながる可能性があり、最悪の場合、EurorackのPSUをショートさせてしまうおそれがあります。</p>\n<p>! WARNING !\nテスト用ソケットからモジュールに電源を供給しないでください!!</p>\n<p>BUSBOARD MONITOR\nBusboard Monitor LEDを使うと、バスボードの電源ラインの状態や、特殊なCV/Gate機能の状態を確認できます。\nバスボードに+5vの供給がない場合、そのLEDは消灯します。CV/Gate機能についても、使用されていない場合は同様に消灯します。\n（図中ラベル：BUSBOARD / CV / GATE / +5v / +12V / -12V）</p>\n<p>RIBBON CABLE COMPATIBILITY</p>\n<p>ADDAC Systemのすべてのリボンケーブル（電源、エクスパンション、相互接続用：112、213、807）に対応しています。\nまた、標準的なEurorack電源リボンケーブル（2x5 to 2x8、または2x8 to 2x8）にも対応しています。</p>\n<p>! WARNING !\nすべてのメーカーがこれらの規格に従っているわけではありません！\nヘッダーの向きには常に注意してください。\nお使いのケーブルが規格に従っていない場合、ほぼ確実に互換性はありません。</p>\n<p>（図：BOTTOM VIEW WITH INDENTS / TOP VIEW、2x8 to 2x5、2x8 to 2x8）</p>\n<p>Tech Specs:\nDesktop\n30mA +12V\n30mA -12V</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac200ct-cable-tester/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "ADDAC200CT User's Guide\n\nTEST PROCEDURE\n\n電源を供給すると、±12V Monitor LEDが点灯します。\nテストするケーブルが対応品であることを確認したら、赤いストライプを下側に保ったまま、リボンケーブルの一方の端を[A SIDE]に差し込み、もう一方の端を[B SIDE]側に差し込みます。\n次にLEDを確認します。すべてのLEDが点灯していれば、ケーブルは正常です。\n\n正しくテストを行うために：\nヘッダーの向きには常に注意してください。\nケーブルをねじらないでください。\n常に赤いストライプを下側にしてください。\n\nテスト中、ケーブルが損傷していて1本以上のワイヤーがショートしている場合があります。その場合、該当するワイヤーによっては、いくつか、またはすべてのLEDが消灯します。このような場合は、そのケーブルを絶対にモジュールに使用しないでください。\n\n本モジュールは、不良ケーブルによるショートから保護されています！\n\n[A SIDE]のすべてのピンは[B SIDE]のすべてのピンに対してテストされることを覚えておいてください。電源ケーブルの場合、すべてのLEDが点灯していなくても、冗長構成のためにケーブルが機能することがあります。電源ケーブルには+12V用に2本、-12V用に2本、GND用に6本のワイヤーがあるため、+12Vのワイヤーの1本が断線していても（例：LED 10が消灯）、ワイヤー9が引き続きモジュールに+12Vを供給するので、ケーブルは機能します。\nこの原則は、当社のADDAC112、ADDAC213、ADDAC807で使用されるような相互接続ケーブルをテストする場合には当てはまりません。この場合、1本のワイヤーが断線していると、1つの入力／出力が機能しなくなります。\n\n（図：A SIDE → CABLE BEING TESTED → B SIDE → RESULT、LED ON = TEST PASSED）\n\n（パネル図ラベル：ADDAC200CT CABLE TESTER ADDAC SYSTEM AG.2024 / POWER RAILS（+12V、-12V RED STRIPE） / BUSBOARD MONITOR（BUSBOARD、CV、GATE、+5v、+12V、-12V） / A SIDE・B SIDE：2x13、2x8、2x5、PIN1、RED STRIPE DOWN / DIAGNOSIS：TIP・SLEEVE、LED 1〜26（JACK、CV、GATE、+5V、+12V、GND、-12V） / TOP VIEW）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC200CT User's Guide</p>\n<p>TEST PROCEDURE</p>\n<p>電源を供給すると、±12V Monitor LEDが点灯します。\nテストするケーブルが対応品であることを確認したら、赤いストライプを下側に保ったまま、リボンケーブルの一方の端を[A SIDE]に差し込み、もう一方の端を[B SIDE]側に差し込みます。\n次にLEDを確認します。すべてのLEDが点灯していれば、ケーブルは正常です。</p>\n<p>正しくテストを行うために：\nヘッダーの向きには常に注意してください。\nケーブルをねじらないでください。\n常に赤いストライプを下側にしてください。</p>\n<p>テスト中、ケーブルが損傷していて1本以上のワイヤーがショートしている場合があります。その場合、該当するワイヤーによっては、いくつか、またはすべてのLEDが消灯します。このような場合は、そのケーブルを絶対にモジュールに使用しないでください。</p>\n<p>本モジュールは、不良ケーブルによるショートから保護されています！</p>\n<p>[A SIDE]のすべてのピンは[B SIDE]のすべてのピンに対してテストされることを覚えておいてください。電源ケーブルの場合、すべてのLEDが点灯していなくても、冗長構成のためにケーブルが機能することがあります。電源ケーブルには+12V用に2本、-12V用に2本、GND用に6本のワイヤーがあるため、+12Vのワイヤーの1本が断線していても（例：LED 10が消灯）、ワイヤー9が引き続きモジュールに+12Vを供給するので、ケーブルは機能します。\nこの原則は、当社のADDAC112、ADDAC213、ADDAC807で使用されるような相互接続ケーブルをテストする場合には当てはまりません。この場合、1本のワイヤーが断線していると、1つの入力／出力が機能しなくなります。</p>\n<p>（図：A SIDE → CABLE BEING TESTED → B SIDE → RESULT、LED ON = TEST PASSED）</p>\n<p>（パネル図ラベル：ADDAC200CT CABLE TESTER ADDAC SYSTEM AG.2024 / POWER RAILS（+12V、-12V RED STRIPE） / BUSBOARD MONITOR（BUSBOARD、CV、GATE、+5v、+12V、-12V） / A SIDE・B SIDE：2x13、2x8、2x5、PIN1、RED STRIPE DOWN / DIAGNOSIS：TIP・SLEEVE、LED 1〜26（JACK、CV、GATE、+5V、+12V、GND、-12V） / TOP VIEW）</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac200ct-cable-tester/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "フィードバック、ご意見、問題がございましたら、以下までご連絡ください：\naddac@addacsystem.com\n\nADDAC200CT USER'S GUIDE\nRevision.01 March.2024",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>フィードバック、ご意見、問題がございましたら、以下までご連絡ください：\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC200CT USER'S GUIDE\nRevision.01 March.2024</p>"
+    }
+  ]
+}

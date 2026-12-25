@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:30:34.299Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac710-balouts/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "INTRODUCING\n\nADDAC710\n\nBALANCED OUTPUTS\n\nUSER’S GUIDE . REV01\n\nAugust.2022\n\nFrom Portugal with Love!\n\nInstruments for Sonic Expression\n\nEst.2009",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>INTRODUCING</p>\n<p>ADDAC710</p>\n<p>BALANCED OUTPUTS</p>\n<p>USER’S GUIDE . REV01</p>\n<p>August.2022</p>\n<p>From Portugal with Love!</p>\n<p>Instruments for Sonic Expression</p>\n<p>Est.2009</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac710-balouts/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC710 BALANCED OUTPUTS USER’S GUIDE\n\nAugust.2022 Revision.01\n\nDESCRIPTION\n\nADDAC710 is a dual channel Isolated DI box and is all about keeping the sound coming from your Modular free from any undesired noisy interferences, making sure that what you’re getting from your outputs is what your Modular is actually producing. It provides galvanic electrical isolation between the Modular system and external sources preventing impedance mismatch and ground loop induced hum.\n\nADDAC’s 710 circuit is designed around a unity 1:1 type Low-cost Audio Transformer operating in the 20 Hz to 20 KHz range, this impedance matching transformer provides two fully balanced outputs (via XLR connectors).\n\nADDAC710 is a low-cost alternative to our ADDAC800X High-End Outputs module, we redesigned the original circuit using a smaller low-cost transformer that also reduced it’s depth allowing it to fit shallow Eurorack cases.\n\nThere are two independent channels on the module with:\n\n- Audio Input\n- LIFT/FLOAT/GND toggle switch\n- Signal overload warning led\n- XLR Output\n\nThe LIFT/FLOAT/GND 3-way switch lets you choose between lift, ground or floating ground.\n\nIn the LIFT position (left) the module circuit will be “lifted” to ground through a 100R resistor and a 10nF capacitor.\n\nIn the FLOAT position (middle) Ground will not be shared leaving ins and outs grounds completely apart from each other fully isolating both signals.\n\nin the GND position (right) Ground will be shared between inputs and outputs, here no isolation is used.\n\nAny of these three positions may be the best form of avoiding ground loops or any other undesired interference occurring between your modular and the sound system you’re plugging it into.\n\nTry out which one of these options will work best in any given situation.\n\nThis module will also be available as a full DIY kit..\n\nTech Specs:\n- 6HP\n- 4 cm deep\n- 40mA +12V\n- 40mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC710 BALANCED OUTPUTS USER’S GUIDE</p>\n<p>August.2022 Revision.01</p>\n<p>DESCRIPTION</p>\n<p>ADDAC710 is a dual channel Isolated DI box and is all about keeping the sound coming from your Modular free from any undesired noisy interferences, making sure that what you’re getting from your outputs is what your Modular is actually producing. It provides galvanic electrical isolation between the Modular system and external sources preventing impedance mismatch and ground loop induced hum.</p>\n<p>ADDAC’s 710 circuit is designed around a unity 1:1 type Low-cost Audio Transformer operating in the 20 Hz to 20 KHz range, this impedance matching transformer provides two fully balanced outputs (via XLR connectors).</p>\n<p>ADDAC710 is a low-cost alternative to our ADDAC800X High-End Outputs module, we redesigned the original circuit using a smaller low-cost transformer that also reduced it’s depth allowing it to fit shallow Eurorack cases.</p>\n<p>There are two independent channels on the module with:</p>\n<ul>\n<li>Audio Input</li>\n<li>LIFT/FLOAT/GND toggle switch</li>\n<li>Signal overload warning led</li>\n<li>XLR Output</li>\n</ul>\n<p>The LIFT/FLOAT/GND 3-way switch lets you choose between lift, ground or floating ground.</p>\n<p>In the LIFT position (left) the module circuit will be “lifted” to ground through a 100R resistor and a 10nF capacitor.</p>\n<p>In the FLOAT position (middle) Ground will not be shared leaving ins and outs grounds completely apart from each other fully isolating both signals.</p>\n<p>in the GND position (right) Ground will be shared between inputs and outputs, here no isolation is used.</p>\n<p>Any of these three positions may be the best form of avoiding ground loops or any other undesired interference occurring between your modular and the sound system you’re plugging it into.</p>\n<p>Try out which one of these options will work best in any given situation.</p>\n<p>This module will also be available as a full DIY kit..</p>\n<p>Tech Specs:</p>\n<ul>\n<li>6HP</li>\n<li>4 cm deep</li>\n<li>40mA +12V</li>\n<li>40mA -12V</li>\n</ul>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac710-balouts/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "DESCRIPTION\n\nThe importance of using Audio Transformers\n\nApplying a transformer balanced output isolation has lots of advantages over other less expensive ways for dealing with ground loop issues. This method provides the chance to set a very simple and clean circuit in which the signal transfer process develops smoothly and humming free. The transformer is a device that performs both signal balancing and high-to-low (or vice-versa) impedance conversion, while rejecting straggled DC voltage and Radio Frequency Interference from signal passing through a magnetic bridge. In a transformer, two (or more) coils (called windings) of insulated wire wound around a magnetic metal core allow for its input(s) and output(s) not to be physically connected together. When an AC signal passes through the input winding (the primary), a perfectly related AC signal appears on the output winding (the secondary). This way, by the fact that signal flows via inductive coupling between the two windings of the transformer, this module presents a most accurate electrical isolation between its input and output. A same number of windings on each coil guarantees that there’s no gain loss when audio signal passes from the primary to the secondary windings. Furthermore, since these two windings are insulated from each other, the transformer will electrically isolate ADDAC710 from any other device, preventing hum problems coming from an outsider ground.\n\nBeing a low-cost transformer the frequency response curve is not as linear as our 800X, still the -0.2dB attenuation at 50Hz feels negligible.\n\nTRANSFORMER FREQUENCY RESPONSE\n\nPhantom Power\n\n+48V Phantom Power is NOT needed for the module to operate. In any case having Phatom Power ON won’t influence the module operation.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>DESCRIPTION</p>\n<p>The importance of using Audio Transformers</p>\n<p>Applying a transformer balanced output isolation has lots of advantages over other less expensive ways for dealing with ground loop issues. This method provides the chance to set a very simple and clean circuit in which the signal transfer process develops smoothly and humming free. The transformer is a device that performs both signal balancing and high-to-low (or vice-versa) impedance conversion, while rejecting straggled DC voltage and Radio Frequency Interference from signal passing through a magnetic bridge. In a transformer, two (or more) coils (called windings) of insulated wire wound around a magnetic metal core allow for its input(s) and output(s) not to be physically connected together. When an AC signal passes through the input winding (the primary), a perfectly related AC signal appears on the output winding (the secondary). This way, by the fact that signal flows via inductive coupling between the two windings of the transformer, this module presents a most accurate electrical isolation between its input and output. A same number of windings on each coil guarantees that there’s no gain loss when audio signal passes from the primary to the secondary windings. Furthermore, since these two windings are insulated from each other, the transformer will electrically isolate ADDAC710 from any other device, preventing hum problems coming from an outsider ground.</p>\n<p>Being a low-cost transformer the frequency response curve is not as linear as our 800X, still the -0.2dB attenuation at 50Hz feels negligible.</p>\n<p>TRANSFORMER FREQUENCY RESPONSE</p>\n<p>Phantom Power</p>\n<p>+48V Phantom Power is NOT needed for the module to operate. In any case having Phatom Power ON won’t influence the module operation.</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac710-balouts/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION\n\n- Channel 1 Input / Channel 2 Input\n- Channel 1 Grounding / Channel 2 Grounding\n- Channel 1 Clipping Led / Channel 2 Clipping Led\n- Channel 1 Output / Channel 2 Output",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION</p>\n<ul>\n<li>Channel 1 Input / Channel 2 Input</li>\n<li>Channel 1 Grounding / Channel 2 Grounding</li>\n<li>Channel 1 Clipping Led / Channel 2 Clipping Led</li>\n<li>Channel 1 Output / Channel 2 Output</li>\n</ul>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac710-balouts/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\n\naddac@addacsystem.com\n\nADDAC710 USER’S GUIDE\n\nAugust.2022 Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:</p>\n<p><a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC710 USER’S GUIDE</p>\n<p>August.2022 Revision.01</p>"
+    }
+  ]
+}

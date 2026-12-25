@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:24:56.539Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac005-cv2exp/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "2026年4月\n\nユーザーズガイド . REV01\n\nADDAC005\nSTANDALONE CV TO EXPRESSION\n\nのご紹介",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>2026年4月</p>\n<p>ユーザーズガイド . REV01</p>\n<p>ADDAC005\nSTANDALONE CV TO EXPRESSION</p>\n<p>のご紹介</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac005-cv2exp/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC005 STANDALONE CV TO EXPRESSION\nユーザーズガイド\n\n2026年4月　Revision.01\n\nようこそ\n\n概要\n\n信号フロー図\n\nTRSジャックの互換性\n\nADDAC005 CV to Expressionを使うと、CV信号と、エクスプレッションペダル用のTRS入力を備えたエフェクトペダルを、シンプルかつ簡単に接続できます。\n\nエフェクトペダルにエクスプレッションペダルを接続する代わりに、CVソースとコントロールしたいエフェクトペダルの間にこのデバイスを挟んで使用できます。\n\nエフェクトペダルで利用できるパラメーターを、CVソースから直接コントロールするのに最適な方法です。\n\nADDAC005は、Eurorack用の3.5mmジャックと、より大型のフォーマットのシンセサイザー用の1/4インチジャックという2つの入力を備えています。\n\nそのほかに、アッテネーターと1/4インチジャック出力があります。\n\n3.5mmジャックは1/4インチジャックより優先されるため、両方のジャックを接続した場合は3.5mmのみが使用されます。\n\nどのジャックも接続していない場合、アッテネーターのノブはコントロールノブとして機能します。\n\nこれはパッシブデバイスで、動作に必要な電力はTRSの電源ピンを介してペダルから供給されます。そのため、3.3vから9vまで幅があるペダルの動作電圧に完全に一致させることができます。\n\nペダルへ\n\nエクスプレッション\n入力\n\nエフェクト\nペダル\n\nエクスプレッション\n入力（TRS）\n\nCV入力　CV\nアッテネーター\n\nTIP = 信号\nSLEEVE = グラウンド\nRING = 電源\n\n入力\n\nTRS出力",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC005 STANDALONE CV TO EXPRESSION\nユーザーズガイド</p>\n<p>2026年4月　Revision.01</p>\n<p>ようこそ</p>\n<p>概要</p>\n<p>信号フロー図</p>\n<p>TRSジャックの互換性</p>\n<p>ADDAC005 CV to Expressionを使うと、CV信号と、エクスプレッションペダル用のTRS入力を備えたエフェクトペダルを、シンプルかつ簡単に接続できます。</p>\n<p>エフェクトペダルにエクスプレッションペダルを接続する代わりに、CVソースとコントロールしたいエフェクトペダルの間にこのデバイスを挟んで使用できます。</p>\n<p>エフェクトペダルで利用できるパラメーターを、CVソースから直接コントロールするのに最適な方法です。</p>\n<p>ADDAC005は、Eurorack用の3.5mmジャックと、より大型のフォーマットのシンセサイザー用の1/4インチジャックという2つの入力を備えています。</p>\n<p>そのほかに、アッテネーターと1/4インチジャック出力があります。</p>\n<p>3.5mmジャックは1/4インチジャックより優先されるため、両方のジャックを接続した場合は3.5mmのみが使用されます。</p>\n<p>どのジャックも接続していない場合、アッテネーターのノブはコントロールノブとして機能します。</p>\n<p>これはパッシブデバイスで、動作に必要な電力はTRSの電源ピンを介してペダルから供給されます。そのため、3.3vから9vまで幅があるペダルの動作電圧に完全に一致させることができます。</p>\n<p>ペダルへ</p>\n<p>エクスプレッション\n入力</p>\n<p>エフェクト\nペダル</p>\n<p>エクスプレッション\n入力（TRS）</p>\n<p>CV入力　CV\nアッテネーター</p>\n<p>TIP = 信号\nSLEEVE = グラウンド\nRING = 電源</p>\n<p>入力</p>\n<p>TRS出力</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac005-cv2exp/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "ご意見、ご感想、不具合については、こちらまでご連絡ください:\naddac@addacsystem.com\n\nADDAC005 ユーザーズガイド\n2026年4月　Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、不具合については、こちらまでご連絡ください:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC005 ユーザーズガイド\n2026年4月　Revision.01</p>"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:41.357Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac814-matrix/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC814\n6x6 STEREO MATRIX MIXER\n\nUSER’S GUIDE . REV02\nMarch.2026\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC814\n6x6 STEREO MATRIX MIXER</p>\n<p>USER’S GUIDE . REV02\nMarch.2026</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac814-matrix/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to:\nADDAC814\n6x6 STEREO MATRIX MIXER USER’S GUIDE\nRevision.02 March.2026\n\nTech Specs:\n25HP + 8HP\n(33HP total)\n4.5cm deep\n140mA +12V\n140mA -12V\n\nWELCOME\n\nWe’re pleased to announce our take on matrix mixers, a 6x6 stereo matrix easily expandable to larger configurations.\n\nMatrix mixers may need some time to get used to but they are very much self explanatory, each knob controls the volume of a matrix point routing the respective input to the desired output.\n\nThe flexibility of a matrix mixer is far superior to a standard mixer, the possibility to route any input to any single or multiple outputs allow for very complex chains, combining parallel and series processing while easily reconfigurable without any extra patching.\n\nAll Inputs Left channels are normalled to the Right Inputs.\n\nBlank areas on the left and bottom edges of the panel allow for the user to write all the inputs and outputs sources that each channel is connected to.\n\nDifferent colored knobs for faster visual recalling:\nBlack for A,C,E Outputs\nDark Red for B,D,F Outputs\nCream knobs for potential feedback diagonal: 1A, 2B, 3C, 4D, 5E, 6F.\n\nDC coupled circuitry, can be used to mix both audio or cv signals.\n\nJumpers on the back of both modules allow the user to set each channel independently to Line or Synth Level, making it easier to integrate with external sources, sound processors or guitar pedals.\n\nINTERNAL CONNECTIONS\n\nThe control and input modules are connected via a large 36 wire ribbon cable, only the control module needs to be connected to the Busboard.\n\nExtra IDC sockets are used for connecting larger configurations like 12x12 or 18x18.\nOther configurations are also possible: 6x12, 12x6, 18x6, etc...\n\nUp to 12x12 all ribbon cables are provided, for larger matrixes custom ones will be necessary, contact us directly if planning to go BIG.\n\n25HP / 8HP\n\nA: POWER RAILS RIBBON CABLE (Red Stripe Down)\n\nB: INS/OUTS RIBBON CABLE (2x17 Connectors)\n\nSYNTH / LINE LEVEL JUMPERS:\nJumpers set the Output level of each channel:.\nNo jumper = Synth level\nWith jumper = Line level\n\nOUTPUTS JUMPERS\n\nINPUTS JUMPERS",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to:\nADDAC814\n6x6 STEREO MATRIX MIXER USER’S GUIDE\nRevision.02 March.2026</p>\n<p>Tech Specs:\n25HP + 8HP\n(33HP total)\n4.5cm deep\n140mA +12V\n140mA -12V</p>\n<p>WELCOME</p>\n<p>We’re pleased to announce our take on matrix mixers, a 6x6 stereo matrix easily expandable to larger configurations.</p>\n<p>Matrix mixers may need some time to get used to but they are very much self explanatory, each knob controls the volume of a matrix point routing the respective input to the desired output.</p>\n<p>The flexibility of a matrix mixer is far superior to a standard mixer, the possibility to route any input to any single or multiple outputs allow for very complex chains, combining parallel and series processing while easily reconfigurable without any extra patching.</p>\n<p>All Inputs Left channels are normalled to the Right Inputs.</p>\n<p>Blank areas on the left and bottom edges of the panel allow for the user to write all the inputs and outputs sources that each channel is connected to.</p>\n<p>Different colored knobs for faster visual recalling:\nBlack for A,C,E Outputs\nDark Red for B,D,F Outputs\nCream knobs for potential feedback diagonal: 1A, 2B, 3C, 4D, 5E, 6F.</p>\n<p>DC coupled circuitry, can be used to mix both audio or cv signals.</p>\n<p>Jumpers on the back of both modules allow the user to set each channel independently to Line or Synth Level, making it easier to integrate with external sources, sound processors or guitar pedals.</p>\n<p>INTERNAL CONNECTIONS</p>\n<p>The control and input modules are connected via a large 36 wire ribbon cable, only the control module needs to be connected to the Busboard.</p>\n<p>Extra IDC sockets are used for connecting larger configurations like 12x12 or 18x18.\nOther configurations are also possible: 6x12, 12x6, 18x6, etc...</p>\n<p>Up to 12x12 all ribbon cables are provided, for larger matrixes custom ones will be necessary, contact us directly if planning to go BIG.</p>\n<p>25HP / 8HP</p>\n<p>A: POWER RAILS RIBBON CABLE (Red Stripe Down)</p>\n<p>B: INS/OUTS RIBBON CABLE (2x17 Connectors)</p>\n<p>SYNTH / LINE LEVEL JUMPERS:\nJumpers set the Output level of each channel:.\nNo jumper = Synth level\nWith jumper = Line level</p>\n<p>OUTPUTS JUMPERS</p>\n<p>INPUTS JUMPERS</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac814-matrix/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "FEEDBACK\n\nFeedback diagonal\n\nThis diagonal in matrix mixers routes the input X to the same X output. Depending on what is connected in those Ins/Outs it has the potential to generate feedbacks.\nFor ex: if we plug a VCO into input 1 and use the output A as the mixer output then when raising the level of input 1 to output A this will simply act as a volume control of the VCO into the output.\nIf we add a Filter in In 2/Out B, patching the output of a Filter module into input 2 and the Matrix output B to the Filter input.\nThen we can route the VCO through the Filter using the 1B Knob and forward the filter output to the master output using the 2A Knob.\n\nIn this setup whenever we raise the level of knob 2B we’ll be routing the output of the Filter module into it’s input generating a feedback in the Filter module (similar as increasing the filter’s resonance). This can be used as a feature but also requires attention as it can lead to a drastic result.\nWe decided to use a different color for these knobs to highlight these special cases.\n\nDiagram labels: VCO, FILTER, OUTPUT, MASTER OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>FEEDBACK</p>\n<p>Feedback diagonal</p>\n<p>This diagonal in matrix mixers routes the input X to the same X output. Depending on what is connected in those Ins/Outs it has the potential to generate feedbacks.\nFor ex: if we plug a VCO into input 1 and use the output A as the mixer output then when raising the level of input 1 to output A this will simply act as a volume control of the VCO into the output.\nIf we add a Filter in In 2/Out B, patching the output of a Filter module into input 2 and the Matrix output B to the Filter input.\nThen we can route the VCO through the Filter using the 1B Knob and forward the filter output to the master output using the 2A Knob.</p>\n<p>In this setup whenever we raise the level of knob 2B we’ll be routing the output of the Filter module into it’s input generating a feedback in the Filter module (similar as increasing the filter’s resonance). This can be used as a feature but also requires attention as it can lead to a drastic result.\nWe decided to use a different color for these knobs to highlight these special cases.</p>\n<p>Diagram labels: VCO, FILTER, OUTPUT, MASTER OUTPUT</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac814-matrix/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "SIGNAL FLOW DIAGRAM\n\nINPUT 1–6 LEFT / INPUT 1–6 RIGHT (LEFT NORMALLED TO RIGHT)\n\nINPUT 1–6 LEVEL > TO OUTPUT A–F\n\nOUTPUT A–F STEREO MIX\n\nOUTPUT A–F LEFT / OUTPUT A–F RIGHT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SIGNAL FLOW DIAGRAM</p>\n<p>INPUT 1–6 LEFT / INPUT 1–6 RIGHT (LEFT NORMALLED TO RIGHT)</p>\n<p>INPUT 1–6 LEVEL > TO OUTPUT A–F</p>\n<p>OUTPUT A–F STEREO MIX</p>\n<p>OUTPUT A–F LEFT / OUTPUT A–F RIGHT</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac814-matrix/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "ROUTING EXAMPLE\n\nThis example shows the potential for complex chains with both parallel and series processing as well as some feedback action on a Delay > Reverb chain.\n\nInputs (rows): ADDAC112 Granular, DELAY, REVERB, DISTORTION, COMPRESSOR, INSTRUMENT Input\n\nOutputs (columns): ADDAC112 Granular, DELAY, REVERB, DISTORTION, COMPRESSOR, MAIN OUTPUT\n\nRouting Diagram\n\nINSTRUMENT Input, ADDAC112 Granular, DELAY, REVERB, DISTORTION, COMPRESSOR, MAIN OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ROUTING EXAMPLE</p>\n<p>This example shows the potential for complex chains with both parallel and series processing as well as some feedback action on a Delay > Reverb chain.</p>\n<p>Inputs (rows): ADDAC112 Granular, DELAY, REVERB, DISTORTION, COMPRESSOR, INSTRUMENT Input</p>\n<p>Outputs (columns): ADDAC112 Granular, DELAY, REVERB, DISTORTION, COMPRESSOR, MAIN OUTPUT</p>\n<p>Routing Diagram</p>\n<p>INSTRUMENT Input, ADDAC112 Granular, DELAY, REVERB, DISTORTION, COMPRESSOR, MAIN OUTPUT</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac814-matrix/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "LINE / SYNTH LEVEL JUMPERS\n\nJumper locations and labelling\n\nHere’s the location and labelling of the Line/Synth level jumpers on the back of the 814 jacks and controls modules.\n\nCH1–CH6 L / CH1–CH6 R\n\nINS & OUTS\n\nMAIN CONTROLS",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>LINE / SYNTH LEVEL JUMPERS</p>\n<p>Jumper locations and labelling</p>\n<p>Here’s the location and labelling of the Line/Synth level jumpers on the back of the 814 jacks and controls modules.</p>\n<p>CH1–CH6 L / CH1–CH6 R</p>\n<p>INS &#x26; OUTS</p>\n<p>MAIN CONTROLS</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac814-matrix/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "OTHER CONFIGURATIONS\n\nEXPANDING THE MATRIX\n\nExpanding to larger matrixes is possible using the Expansion module, below you can see the diferences between the modules and their connections.\nDepending on the desired configuration the user will require diferent modules as described in the next pages.\n\nADDAC814 is sold as a pair: ADDAC814A + ADDAC814B\nADDAC814A & ADDAC814C can be bought indvidually as expansions.\n\nADDAC814:\nADDAC814A INS & OUTS\nADDAC814B MAIN CONTROLS\n\nADDAC814C EXPANSION CONTROLS\n\nA: POWER RAILS RIBBON CABLE\n\nB: INS/OUTS RIBBON CABLE (2x17 Connectors)\n\nC: EXPANSION RIBBON CABLE (2x8 Connectors)\n\nD: EXPANSION RIBBON CABLE (2x8 Connectors)",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OTHER CONFIGURATIONS</p>\n<p>EXPANDING THE MATRIX</p>\n<p>Expanding to larger matrixes is possible using the Expansion module, below you can see the diferences between the modules and their connections.\nDepending on the desired configuration the user will require diferent modules as described in the next pages.</p>\n<p>ADDAC814 is sold as a pair: ADDAC814A + ADDAC814B\nADDAC814A &#x26; ADDAC814C can be bought indvidually as expansions.</p>\n<p>ADDAC814:\nADDAC814A INS &#x26; OUTS\nADDAC814B MAIN CONTROLS</p>\n<p>ADDAC814C EXPANSION CONTROLS</p>\n<p>A: POWER RAILS RIBBON CABLE</p>\n<p>B: INS/OUTS RIBBON CABLE (2x17 Connectors)</p>\n<p>C: EXPANSION RIBBON CABLE (2x8 Connectors)</p>\n<p>D: EXPANSION RIBBON CABLE (2x8 Connectors)</p>"
+    },
+    {
+      "pageNum": 8,
+      "image": "/addac814-matrix/pages/page-008.png",
+      "title": "Page 8",
+      "sectionName": null,
+      "content": "OTHER CONFIGURATIONS\n\n12x6 Configuration\n\nWith an ADDAC814 + an Expander Set (ADDAC814A + ADDAC814C) one can expand the matrix to a 12x6 configuration.\nThis will use 2 rows of your frame and take a 33HP space in each.\nIn the 12x6 configuration the second jack panel outputs are not used.\n\nADDAC814: INPUTS 1 to 6, OUTPUTS 1 to 6\n\nADDAC814 EXPANDER SET (ADDAC814A + ADDAC814C): INPUTS 7 to 12, OUTPUTS UNUSED\n\nJUMPERS: OUTPUTS 1 to 6 (SYNTH/LINE)\n\nJUMPERS: INPUTS 1 to 6 (SYNTH/LINE)\n\nJUMPERS: INPUTS 7 to 12 (SYNTH/LINE)\n\nA: POWER RAILS RIBBON CABLE\n\nB: INS/OUTS RIBBON CABLE (2x17 Connectors)\n\nD: Vertical CONNECTION RIBBON CABLE (2x8 Connectors)",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OTHER CONFIGURATIONS</p>\n<p>12x6 Configuration</p>\n<p>With an ADDAC814 + an Expander Set (ADDAC814A + ADDAC814C) one can expand the matrix to a 12x6 configuration.\nThis will use 2 rows of your frame and take a 33HP space in each.\nIn the 12x6 configuration the second jack panel outputs are not used.</p>\n<p>ADDAC814: INPUTS 1 to 6, OUTPUTS 1 to 6</p>\n<p>ADDAC814 EXPANDER SET (ADDAC814A + ADDAC814C): INPUTS 7 to 12, OUTPUTS UNUSED</p>\n<p>JUMPERS: OUTPUTS 1 to 6 (SYNTH/LINE)</p>\n<p>JUMPERS: INPUTS 1 to 6 (SYNTH/LINE)</p>\n<p>JUMPERS: INPUTS 7 to 12 (SYNTH/LINE)</p>\n<p>A: POWER RAILS RIBBON CABLE</p>\n<p>B: INS/OUTS RIBBON CABLE (2x17 Connectors)</p>\n<p>D: Vertical CONNECTION RIBBON CABLE (2x8 Connectors)</p>"
+    },
+    {
+      "pageNum": 9,
+      "image": "/addac814-matrix/pages/page-009.png",
+      "title": "Page 9",
+      "sectionName": null,
+      "content": "OTHER CONFIGURATIONS\n\n6x12 Configuration\n\nWith two ADDAC814 one can expand the matrix to a 6x12 configuration.\nThis will take an overall of 66HP.\nIn this configuration the second jack panel inputs are not used.\n\nADDAC814: INPUTS 1 to 6, OUTPUTS 1 to 6\n\nADDAC814 (with no cream knobs): INPUTS UNUSED, OUTPUTS 7 to 12\n\nADDAC814A / ADDAC814B / ADDAC814B / ADDAC814A\n\nJUMPERS: OUTPUTS 7 to 12 (SYNTH/LINE)\n\nJUMPERS: OUTPUTS 1 to 6 (SYNTH/LINE)\n\nJUMPERS: INPUTS 1 to 6 (SYNTH/LINE)\n\nA: POWER RAILS RIBBON CABLE\n\nB: INS/OUTS RIBBON CABLE (2x17 Connectors)\n\nC: Horizontal CONNECTION RIBBON CABLE (2x8 Connectors)",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OTHER CONFIGURATIONS</p>\n<p>6x12 Configuration</p>\n<p>With two ADDAC814 one can expand the matrix to a 6x12 configuration.\nThis will take an overall of 66HP.\nIn this configuration the second jack panel inputs are not used.</p>\n<p>ADDAC814: INPUTS 1 to 6, OUTPUTS 1 to 6</p>\n<p>ADDAC814 (with no cream knobs): INPUTS UNUSED, OUTPUTS 7 to 12</p>\n<p>ADDAC814A / ADDAC814B / ADDAC814B / ADDAC814A</p>\n<p>JUMPERS: OUTPUTS 7 to 12 (SYNTH/LINE)</p>\n<p>JUMPERS: OUTPUTS 1 to 6 (SYNTH/LINE)</p>\n<p>JUMPERS: INPUTS 1 to 6 (SYNTH/LINE)</p>\n<p>A: POWER RAILS RIBBON CABLE</p>\n<p>B: INS/OUTS RIBBON CABLE (2x17 Connectors)</p>\n<p>C: Horizontal CONNECTION RIBBON CABLE (2x8 Connectors)</p>"
+    },
+    {
+      "pageNum": 10,
+      "image": "/addac814-matrix/pages/page-010.png",
+      "title": "Page 10",
+      "sectionName": null,
+      "content": "OTHER CONFIGURATIONS\n\n12x12 Configuration\n\nWith two sets of ADDAC814 plus a pair of ADDAC814C one can expand the matrix to a 12x12 configuration.\nThis will use 2 rows of your frame and take a 58HP space in each.\n\nTop row: ADDAC814C, ADDAC814B, ADDAC814A\nBottom row: ADDAC814B, ADDAC814C, ADDAC814A\n\nJUMPERS: INPUTS 1 to 6 (SYNTH/LINE)\n\nJUMPERS: INPUTS 7 to 12 (SYNTH/LINE)\n\nJUMPERS: OUTPUTS 1 to 6 (SYNTH/LINE)\n\nJUMPERS: OUTPUTS 7 to 12 (SYNTH/LINE)\n\nA: POWER RAILS RIBBON CABLE\n\nB: INS/OUTS RIBBON CABLE (2x17 Connectors)\n\nC: Horizontal CONNECTION RIBBON CABLE (2x8 Connectors)\n\nD: Vertical CONNECTION RIBBON CABLE (2x8 Connectors)",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OTHER CONFIGURATIONS</p>\n<p>12x12 Configuration</p>\n<p>With two sets of ADDAC814 plus a pair of ADDAC814C one can expand the matrix to a 12x12 configuration.\nThis will use 2 rows of your frame and take a 58HP space in each.</p>\n<p>Top row: ADDAC814C, ADDAC814B, ADDAC814A\nBottom row: ADDAC814B, ADDAC814C, ADDAC814A</p>\n<p>JUMPERS: INPUTS 1 to 6 (SYNTH/LINE)</p>\n<p>JUMPERS: INPUTS 7 to 12 (SYNTH/LINE)</p>\n<p>JUMPERS: OUTPUTS 1 to 6 (SYNTH/LINE)</p>\n<p>JUMPERS: OUTPUTS 7 to 12 (SYNTH/LINE)</p>\n<p>A: POWER RAILS RIBBON CABLE</p>\n<p>B: INS/OUTS RIBBON CABLE (2x17 Connectors)</p>\n<p>C: Horizontal CONNECTION RIBBON CABLE (2x8 Connectors)</p>\n<p>D: Vertical CONNECTION RIBBON CABLE (2x8 Connectors)</p>"
+    },
+    {
+      "pageNum": 11,
+      "image": "/addac814-matrix/pages/page-011.png",
+      "title": "Page 11",
+      "sectionName": null,
+      "content": "OTHER CONFIGURATIONS\n\n18x18 Configuration\n\nWith 3 sets of ADDAC814 plus 6 ADDAC814C one can grow the matrix to a 18x18 configuration.\nThis will take an overall of 83HP in each 3 rows.\nCustom ribbon cables will be necessary, contact us directly if planning to go this BIG.\n\nJUMPERS: INPUTS 1 to 6 (SYNTH/LINE)\n\nJUMPERS: INPUTS 7 to 12 (SYNTH/LINE)\n\nJUMPERS: INPUTS 13 to 18 (SYNTH/LINE)\n\nJUMPERS: OUTPUTS 1 to 6 (SYNTH/LINE)\n\nJUMPERS: OUTPUTS 7 to 12 (SYNTH/LINE)\n\nJUMPERS: OUTPUTS 13 to 18 (SYNTH/LINE)\n\nA: POWER RAILS RIBBON CABLE\n\nB: INS/OUTS RIBBON CABLE (2x17 Connectors)\n\nC: Horizontal CONNECTION RIBBON CABLE (2x8 Connectors)\n\nD: Vertical CONNECTION RIBBON CABLE (2x8 Connectors)",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OTHER CONFIGURATIONS</p>\n<p>18x18 Configuration</p>\n<p>With 3 sets of ADDAC814 plus 6 ADDAC814C one can grow the matrix to a 18x18 configuration.\nThis will take an overall of 83HP in each 3 rows.\nCustom ribbon cables will be necessary, contact us directly if planning to go this BIG.</p>\n<p>JUMPERS: INPUTS 1 to 6 (SYNTH/LINE)</p>\n<p>JUMPERS: INPUTS 7 to 12 (SYNTH/LINE)</p>\n<p>JUMPERS: INPUTS 13 to 18 (SYNTH/LINE)</p>\n<p>JUMPERS: OUTPUTS 1 to 6 (SYNTH/LINE)</p>\n<p>JUMPERS: OUTPUTS 7 to 12 (SYNTH/LINE)</p>\n<p>JUMPERS: OUTPUTS 13 to 18 (SYNTH/LINE)</p>\n<p>A: POWER RAILS RIBBON CABLE</p>\n<p>B: INS/OUTS RIBBON CABLE (2x17 Connectors)</p>\n<p>C: Horizontal CONNECTION RIBBON CABLE (2x8 Connectors)</p>\n<p>D: Vertical CONNECTION RIBBON CABLE (2x8 Connectors)</p>"
+    },
+    {
+      "pageNum": 12,
+      "image": "/addac814-matrix/pages/page-012.png",
+      "title": "Page 12",
+      "sectionName": null,
+      "content": "OTHER CONFIGURATIONS\n\n18x24 Configuration\n\nWith 4 sets of ADDAC814 plus 8 ADDAC814C one can grow the matrix to a 18x24 configuration.\nThis will take an overall of 108HP in the top 2 rows + 116HP on the bottom row.\nCustom ribbon cables will be necessary, contact us directly if planning to go this BIG.\n\nJUMPERS: INPUTS 1 to 6 (SYNTH/LINE)\n\nJUMPERS: INPUTS 7 to 12 (SYNTH/LINE)\n\nJUMPERS: INPUTS 13 to 18 (SYNTH/LINE)\n\nJUMPERS: OUTPUTS 1 to 6 (SYNTH/LINE)\n\nJUMPERS: OUTPUTS 7 to 12 (SYNTH/LINE)\n\nJUMPERS: OUTPUTS 13 to 18 (SYNTH/LINE)\n\nA: POWER RAILS RIBBON CABLE\n\nB: INS/OUTS RIBBON CABLE (2x17 Connectors)\n\nC: Horizontal CONNECTION RIBBON CABLE (2x8 Connectors)\n\nD: Vertical CONNECTION RIBBON CABLE (2x8 Connectors)",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>OTHER CONFIGURATIONS</p>\n<p>18x24 Configuration</p>\n<p>With 4 sets of ADDAC814 plus 8 ADDAC814C one can grow the matrix to a 18x24 configuration.\nThis will take an overall of 108HP in the top 2 rows + 116HP on the bottom row.\nCustom ribbon cables will be necessary, contact us directly if planning to go this BIG.</p>\n<p>JUMPERS: INPUTS 1 to 6 (SYNTH/LINE)</p>\n<p>JUMPERS: INPUTS 7 to 12 (SYNTH/LINE)</p>\n<p>JUMPERS: INPUTS 13 to 18 (SYNTH/LINE)</p>\n<p>JUMPERS: OUTPUTS 1 to 6 (SYNTH/LINE)</p>\n<p>JUMPERS: OUTPUTS 7 to 12 (SYNTH/LINE)</p>\n<p>JUMPERS: OUTPUTS 13 to 18 (SYNTH/LINE)</p>\n<p>A: POWER RAILS RIBBON CABLE</p>\n<p>B: INS/OUTS RIBBON CABLE (2x17 Connectors)</p>\n<p>C: Horizontal CONNECTION RIBBON CABLE (2x8 Connectors)</p>\n<p>D: Vertical CONNECTION RIBBON CABLE (2x8 Connectors)</p>"
+    },
+    {
+      "pageNum": 13,
+      "image": "/addac814-matrix/pages/page-013.png",
+      "title": "Page 13",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com\n\nADDAC814 USER’S GUIDE\nRevision.02 March.2026",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC814 USER’S GUIDE\nRevision.02 March.2026</p>"
+    }
+  ]
+}

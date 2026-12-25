@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC105 4 VOICE CLUSTER ユーザーズガイド（表紙）",
+    "url": "/addac105-cluster/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "全体の機能 ADDAC103 T-Networksに続くこの新しいモジュールは、そのシンプルさに着想を得ています。VCA、FMスイッチ、入力トリガーに対するスルー・ディケイを備えた4ボイスの矩形波オシレーターです。すべてのボイスはミックスされ、マルチモード・フィルターで処理されます。 各ボイスには専用のVCA入力があり、どんな信号（Trigger、Gate、CV）でも受け付けます。[DECAY]は入力信号にかかるスルー・ディケイを設定し、[DECAY]を左いっぱいに回すとミュートとしても機能します。 [FM ON]スイッチは、前のボイスから来るFM入力を有効／無効にします。ボイス1のFMはボイス4から、ボイス2のFMはボイス1から、というように来るため、4つすべてをFMループでつなぐことができます。 4ボイスはすべて合算され、フィルターに送られます。フィルターには[CUTOFF]（CV入力用のアッテヌバーター付き）と[RESONANCE]のコントロールがあります。フィルター出力は[LOWPASS]、[BANDPASS]、[HIGHPASS]の3つです。 [EXTERNAL",
+    "url": "/addac105-cluster/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "コントロールの説明 Frequency: 各ボイスのピッチを調整します 各ボイスのスルー・ディケイを設定します（DECAY） FM on/offスイッチ 独立したトリガー入力 フィルターのカットオフ周波数を設定します フィルターのレゾナンスを設定します Cutoff CV Attenuverter: 入力CVの極性とゲインを設定します Filter Cutoff CV Input この入力は次のどちらかへ送るようルーティングできます: 1. オーディオ信号をフィルターへ 2. CV信号を周波数コントロールへ Lowpass Filter Output Bandpass Filter Output Highpass Filter Output",
+    "url": "/addac105-cluster/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "ADDAC105 4 VOICE CLUSTER シグナルフロー図 各ボイス（VOICE 1〜4）の構成: TRIGGER 1 → SLEW GENERATOR（DECAYで設定） → VCA FREQUENCY → SQUARE OSCILLATOR → VCA FM ON（ボイス4から） → オシレーター FM 1 OUT（ボイス2へ） 4つのVCA出力 → SUMMING MIXER → FILTER（CUTOFF、RESONANCE、CUTOFF CV INPUT + CUTOFF ATTENUVERTER） → LP OUTPUT／BP OUTPUT／HP OUTPUT EXTERNAL INPUT → ROUTING JUMPER → FREQUENCY CV またはフィルターへのオーディオ",
+    "url": "/addac105-cluster/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください: addac@addacsystem.com ADDAC105 ユーザーズガイド Revision.01 2019年10月",
+    "url": "/addac105-cluster/page/5"
+  }
+]

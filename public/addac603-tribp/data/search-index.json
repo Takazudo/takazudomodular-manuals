@@ -1,0 +1,10 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC603 VC TRIPLE BANDPASS FILTER シグナルフロー図 Revision.01 2020年1月 FILTER 1（FILTER 2、FILTER 3も同じ構成） AUDIO INPUT 1 / AUDIO INPUT 2（ノーマル接続）/ AUDIO INPUT 3（ノーマル接続）: オーディオ入力。何も挿さない入力には前の入力の信号が送られます GAIN SWITCH: 入力ゲインの倍率（GAIN FACTOR）をx3 / x100で切り替え LEVEL KNOB: 入力レベル FREQUENCY KNOB: 周波数（CV入力とアッテヌバーター付き） BANDWIDTH KNOB: 帯域幅（CV入力とアッテヌバーター付き） FEEDBACK KNOB: フィードバック BANDPASS FILTER 1: バンドパス・フィルター VCA（LEVEL CONTROL）: LEVEL KNOB、CV入力とアッテヌバーター付き PHASE SWITCH（PHASE INVERTER）: 位相反転 FILTER 1 OUTPUT / FILTER 2",
+    "url": "/addac603-tribp/page/1"
+  }
+]

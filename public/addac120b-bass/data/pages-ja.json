@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-24T23:30:33.980Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac120b-bass/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "INTRODUCING\n\nADDAC120B BASS HEADSTOCK & BRIDGE\n\nユーザーズガイド REV01（2026年8月）\n\nInstruments for Sonic Expression. Est.2009\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>INTRODUCING</p>\n<p>ADDAC120B BASS HEADSTOCK &#x26; BRIDGE</p>\n<p>ユーザーズガイド REV01（2026年8月）</p>\n<p>Instruments for Sonic Expression. Est.2009</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac120b-bass/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "WELCOME\n\nこれは弦モジュールの土台となる、ヘッドストックとブリッジのモジュールです。.110までの弦ゲージに対応します。\n\n弦はギターと同じように取り付けます。どの弦を張り、どのチューニングにするかは自由に選べます。\n\nヘッドストックには4つのベース用チューナーを搭載しています。\n\n強度を確保するため、どちらのパネルも2mm厚のステンレス鋼です。\n\n付属パーツ\n\n- 弦セット .045〜.100\n- Bow Arch attachment（ボウアーチ・アタッチメント）\n\nHEADSTOCK: 17HP\n\nBRIDGE: 6HP",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>WELCOME</p>\n<p>これは弦モジュールの土台となる、ヘッドストックとブリッジのモジュールです。.110までの弦ゲージに対応します。</p>\n<p>弦はギターと同じように取り付けます。どの弦を張り、どのチューニングにするかは自由に選べます。</p>\n<p>ヘッドストックには4つのベース用チューナーを搭載しています。</p>\n<p>強度を確保するため、どちらのパネルも2mm厚のステンレス鋼です。</p>\n<p>付属パーツ</p>\n<ul>\n<li>弦セット .045〜.100</li>\n<li>Bow Arch attachment（ボウアーチ・アタッチメント）</li>\n</ul>\n<p>HEADSTOCK: 17HP</p>\n<p>BRIDGE: 6HP</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac120b-bass/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください: addac@addacsystem.com\n\nADDAC120B ユーザーズガイド Revision.01 2026年8月",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください: <a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC120B ユーザーズガイド Revision.01 2026年8月</p>"
+    }
+  ]
+}

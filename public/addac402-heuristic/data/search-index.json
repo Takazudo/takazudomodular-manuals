@@ -1,0 +1,146 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC402 HEURISTIC RHYTHM GENERATOR ユーザーズガイド",
+    "url": "/addac402-heuristic/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "INTRODUCTION（はじめに） ADDAC402 4-Voice Heuristic Rhythm Generatorは、その名のとおり、一連のルール、すなわち「ヒューリスティクス（heuristics）」に従って決定される間隔で、4つの独立したチャンネルのゲートまたはトリガーを生成するよう設計されたEurorackフォーマットのモジュールです。 402が生成するリズムパターンは、入力されるクロック、選択したアルゴリズム（「モード」）、そして個々のパラメーターの設定によって決まります。マルチファンクションディスプレイには、アルゴリズムに関する情報と、現在のパラメーター設定およびその結果として得られるパターンを示すグラフィックが表示されます。 本ガイドでは、別売りのMIDI拡張モジュールについては扱いません。こちらはモジュールのWebページから入手できる別の.pdfファイルで解説されています。 http://addacsystem.com/",
+    "url": "/addac402-heuristic/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "OVERVIEW（概要） FRONTPANEL（フロントパネル）: Indicator Led × 4 ポジション付きToggle Switch × 4 照光式Push Button × 1 ミニチュアPush Button × 1 Push Button × 10 Knob × 10 入出力Jack × 16 OLEDスクリーン FEATURES（機能）: 6種類のリズム生成アルゴリズム プリセット付きのGate Sequencerモード すべてのアルゴリズムで使えるSwing機能 すべてのボイスで異なるステップサイズを設定可能 MIDI Bridgeモード（ADDAC402B Expansionと組み合わせて使用可能） 4つのチャンネルが「U」字型に配置されている点に注目してください。この配置は、ディスプレイ上のチャンネルパラメーターのレイアウトにも概ね反映されています。 POWERING UP（電源投入） 電源が供給されると、モジュールはLEDで短いアニメーションを表示し、最後に選択していたプリセットを読み込みます。また、すべてのコンフィギュレーション設定も読み込みます。",
+    "url": "/addac402-heuristic/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "FRONT PANEL（フロントパネル） ボイス状態表示LED（Voices State Indicator Leds） Mode Info / 入力ボタン / Configuration Menu プリセットセレクター / Menu Scroll Knob Swing / Assign コントロール＆アッテネーターKnob Play/Pause Push Button OLEDディスプレイ Steps / Parameter A コントロールKnob Fills / Parameter B コントロール＆アッテネーターKnob Gate / Trigger Switch Skip Step Push Button Reset Push Button Master Reset Push Button Mode Selector ミニチュアPush Button Fills / Parameter B CV入力 反転Gate出力（Inverted Gate Outputs） Gate出力（Gate Outputs） Play/Pause Trigger入力 Clock",
+    "url": "/addac402-heuristic/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "Description（各部の説明） Indicator Leds これら4つのLEDは4つのメイン出力の状態を表示します。点灯しているときはGate出力がハイになっています。 Mode Info, Input Button & Configuration Menu このPush Buttonには3つの異なる機能があります。 押すと、現在選択されているモードに関する情報を表示します。 コンフィギュレーションメニューおよびプリセットメニューでは、Enterボタンとして機能します。 3秒間長押しすると、Configuration Menuに入ります。 Preset Selector & Menu Scroll Knob このKnobには2つの異なる機能があります。 特定のモードで動かすと、プリセット選択メニューを表示します。 Configuration Menu内ではスクロールとして機能します。 Swing / Assign Control & Attenuator Knob Swing/Assign CV",
+    "url": "/addac402-heuristic/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "Rhythm Generation Modes（リズム生成モード） 7種類の異なるモードがあり、それぞれが独自のルールとコントロールを持っています。 Mode Selectボタンを使って、次の順番で各モードを切り替えます。 Euclidean Gate sequencer Game of Life Golomb Rulers Probabilistic Footwork Pong MIDI Bridge ADDAC402B MIDI拡張モジュールが接続されていない場合、MIDI Bridgeモードは画面に一瞬表示された後、次のモード（Euclidean）に進みます。 Mode Brief Description（モードの簡易説明） Menuボタンを押すと、モードとコントロールの簡単な説明が書かれた3ページを表示し、ページを切り替えていきます。 Knob Pick-up Between Modes（モード間のKnobピックアップ） モードを切り替えた後、Knobを回してもすぐには反応しない場合があります。 各Knobを、現在の値を横切るところまで回すと効果が現れるようになります。",
+    "url": "/addac402-heuristic/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "ご意見、ご感想、問題などがございましたら、以下までご連絡ください。 addac@addacsystem.com Special thanks to（謝辞）: Bill Buttler（別名「Jumbuktu」） 本書の出発点となった非公式ユーザーガイドを作成するために時間を割いてくださったことに感謝します。",
+    "url": "/addac402-heuristic/page/7"
+  },
+  {
+    "id": "8",
+    "pageNum": 8,
+    "title": "Page 8",
+    "sectionName": null,
+    "body": "Euclidean Generator Mode（Euclideanジェネレーターモード） Godfried Toussaintの論文「The Euclidean Algorithm Generates Traditional Musical Rhythms」に基づいています。 ユークリッドのアルゴリズムは、2つの整数（この場合はSTEPSとFILLS）の最大公約数を計算します。すべてのコントロールはパネルに印刷されているとおりに機能します。プリセットを使うには、Scroll Knobを回してメニューに入ります。 Notes（補足）: 各パターンのFill数は、チャンネルのCV入力を使ってコントロールできます。 「Skip」ボタンは、押すたびにパターンを時間的に1ステップ前方へ回転（ローテート）させます。 「Steps」（パターンの長さ）と「Skip」（パターンのローテート）は、Swing/Assign CV入力を使うことである程度CVでコントロールできます。詳しくはAssignの章を参照してください。 EUCLIDEAN CONTROLS（Euclideanのコントロール）",
+    "url": "/addac402-heuristic/page/8"
+  },
+  {
+    "id": "9",
+    "pageNum": 9,
+    "title": "Page 9",
+    "sectionName": null,
+    "body": "Gate Sequencer Mode（Gate Sequencerモード） ボイスごとに独立した小節サイズを持つ、最大32ステップの標準的なGateシーケンサーです。 STEPSで小節数を設定します。 FILLSで編集カーソルを移動します。 SKIPSでステップをアクティブ化／クリアします。 RESETSは通常どおり機能します。 プリセットを使うには、Scroll Knobを回してメニューに入ります。このモードでは16個のプリセットが使用できます。 Notes（補足）: 反応時間がやや遅いため、カーソルを目的のセルに合わせる操作は少し扱いにくい場合があります。 白で塗りつぶされたセルがトリガーまたはゲートを生成します。黒で塗りつぶされたセルは背景です（トリガーは生成されません）。 Sequencer CONTROLS（Sequencerのコントロール） 1：Preset selector（プリセットセレクター） 2：Swing / Assign コントロール＆アッテネーターKnob 3：Play/Pause Push Button 緑：ボイスごとの小節サイズ",
+    "url": "/addac402-heuristic/page/9"
+  },
+  {
+    "id": "10",
+    "pageNum": 10,
+    "title": "Page 10",
+    "sectionName": null,
+    "body": "Game of Life Mode（Game of Lifeモード） ライフゲーム（Game of Life）は、イギリスの数学者John Conwayが1970年に考案したセル・オートマトンです。 STEPSは無効です。 FILLSで小節数を設定します。 SKIPSは通常どおり機能します。 MST RESETで次のGame of Lifeパターンを計算します。 個別のRESETSで新しい初期パターンを生成します。 Notes（補足）: このモードで生成されるパターンは静的で、現在のパターンをモジュレーションする手段はありません。ただし、Master Resetを押すと現在のパターンに関連した新しいパターンが生成されるため、パターンを「進化」させることができます。 G.O.L. CONTROLS（Game of Lifeのコントロール） 1：Swing / Assign コントロール＆アッテネーターKnob 2：Play/Pause Push Button 黄：ボイスごとの小節サイズ オレンジ：Gate / Trigger セレクター 紫：1ステップ前方へスキップ 青：新しいGame",
+    "url": "/addac402-heuristic/page/10"
+  },
+  {
+    "id": "11",
+    "pageNum": 11,
+    "title": "Page 11",
+    "sectionName": null,
+    "body": "Golomb Rulers Mode（Golomb Rulersモード） パターン上に配置された一連のマークで、どの2組のマークの間隔も互いに等しくならないものです。 このモードではSTEPSは無効です。 FILLSでルーラー／パターンを選択します。 その他のコントロールはすべてパネルに印刷されているとおりに機能します。 GOLOMB CONTROLS（Golombのコントロール） 1：Swing / Assign コントロール＆アッテネーターKnob 2：Play/Pause Push Button 黄：ルーラー／パターンを選択 オレンジ：Gate / Trigger セレクター 紫：1ステップ前方へスキップ 青：Master Reset および個別Reset Push Button",
+    "url": "/addac402-heuristic/page/11"
+  },
+  {
+    "id": "12",
+    "pageNum": 12,
+    "title": "Page 12",
+    "sectionName": null,
+    "body": "Probabilistic Mode（Probabilisticモード） 確率とは、ある事象が起こる可能性の見積もりであり、それが起こる見込みを0〜100%の値で表したものです。 このモードではSTEPSは無効です。 FILLSで確率（%）を設定します。 その他のコントロールはすべてパネルに印刷されているとおりに機能します。 Notes（補足）: チャンネル間の確率の関係が正確にどうなっているかは定かではありませんが、1つのチャンネルを高く設定しすぎると、後続のチャンネルが使える確率を「食いつぶして」しまいます。 PROBABILISTIC CONTROLS（Probabilisticのコントロール） 1：Swing / Assign コントロール＆アッテネーターKnob 2：Play/Pause Push Button 黄：確率（%）を設定 オレンジ：Gate / Trigger セレクター 紫：1ステップ前方へスキップ 青：Master Reset および個別Reset Push Button",
+    "url": "/addac402-heuristic/page/12"
+  },
+  {
+    "id": "13",
+    "pageNum": 13,
+    "title": "Page 13",
+    "sectionName": null,
+    "body": "Footwork Mode（Footworkモード） このモードの動作は、非常にリズミカルであることが判明したコードのバグに基づいています。 このモードではGate/Trigger、SKIPS、RESETSは無効です。 STEPSで各チャンネルのトリガーの長さを決めます。 FILLSの機能はメイン画面に表示されます。 Notes（補足）: 「Steps」Knobを上げすぎると、何も起こらなくなります。最初は反時計回りいっぱい近くから始めるのがよいでしょう。 Events、Factor、Offsetの各コントロールは、時間の経過とともにアルゴリズムに影響を与えるだけなので、直感的に分かりにくい場合があります。 FOOTWORK CONTROLS（Footworkのコントロール） 白：Play/Pause Push Button 緑：各ゲートの長さ オレンジ：全体のスピード 黄：Events 紫：Factor 青：Offset",
+    "url": "/addac402-heuristic/page/13"
+  },
+  {
+    "id": "14",
+    "pageNum": 14,
+    "title": "Page 14",
+    "sectionName": null,
+    "body": "Pong Mode（Pongモード） このPongゲームのシミュレーションは、ボールが4つの壁のいずれかに当たるたびに、それに基づいてリズムパターンを生成します。 左の壁 = Gate 1 上の壁 = Gate 2 右の壁 = Gate 3 下の壁 = Gate 4 PONG CONTROLS（Pongのコントロール） 1：Swing / Assign コントロール＆アッテネーターKnob 2：Play/Pause Push Button 黄：左右のパッドのコントロール 緑：ボールのスピード（クロック逓倍） 紫：パッドのサイズ オレンジ：Gate / Trigger セレクター 青：ゲームのスコアをリセット",
+    "url": "/addac402-heuristic/page/14"
+  },
+  {
+    "id": "15",
+    "pageNum": 15,
+    "title": "Page 15",
+    "sectionName": null,
+    "body": "Modes Quick Reference Guide（モード早見表） | MODE | STEPS | FILLS | SKIP | INDIVIDUAL RESETS | MASTER RESET | GATE / TRIGGER | |---|---|---|---|---|---|---| | EUCLIDEAN | パターンの長さ | Fill数 | 前方へローテート | チャンネルをリセット | 全チャンネルをリセット | 有効 | | GATE SEQUENCER | パターンの長さ | カーソル移動 | ステップをアクティブ化 | チャンネルをリセット | 全チャンネルをリセット | 有効 | | GAME OF LIFE | — | パターンの長さ | 前方へローテート | 新しいパターン | パターンを進める | 有効 | | GOLOMB RULERS | — | ルーラーの長さ | 前方へローテート | チャンネルをリセット | 全チャンネルをリセット | 有効 | | PROBABILISTIC | — | チャンネルの確率 | — | — | — | 有効",
+    "url": "/addac402-heuristic/page/15"
+  },
+  {
+    "id": "16",
+    "pageNum": 16,
+    "title": "Page 16",
+    "sectionName": null,
+    "body": "Configuration Menu（コンフィギュレーションメニュー） Menuボタン（12）を長押しすると、コンフィギュレーションメニューが開きます。 Menu Knobを回すと、次のサブメニュー項目をスクロールできます。 CONFIG + ASSIGNS MIDI GENERAL CONFIG MIDI IN CONFIG MIDI OUT CONFIG Menuボタン（12）を短く押すと、選択したサブメニューが開きます。 ADDAC402B Expansionが接続されていない場合、MIDIサブメニューにはアクセスできません。 Configuration sub-menu: CONFIG + ASSIGNS（コンフィギュレーションサブメニュー：CONFIG + ASSIGNS） このメニューでは、ゲートとトリガーの時間を設定でき、Swing/Assign Knobに1つ以上の機能をアサインできます。 各オプションはUp/Downボタン（Skip Step 3と4）で選択し、変更は即座に反映されます。 Menu Items（メニュー項目）: TRIGGER",
+    "url": "/addac402-heuristic/page/16"
+  },
+  {
+    "id": "17",
+    "pageNum": 17,
+    "title": "Page 17",
+    "sectionName": null,
+    "body": "Swing / Assign 「SWING」はこのKnobにアサインされているデフォルトの機能ですが、この機能はConfiguration Menuで変更できます。そこでは、このKnobとCV入力を、PRESETS、MIDI VEL.（ベロシティ）、STEPS、Gate/Trigger、Skips、Resetsといった他の機能にアサインできます。MIDI Velocityは、MIDIエキスパンダーが接続されている場合にのみ意味を持ちます。 複数のアサインを同時に有効にできます。 Gate/Triggers、Skips、Resetsはバイナリー値（つまり「on」か「off」）を持ちます。これらのうち1つ以上がKnobにアサインされている場合、Knobはスイッチとして動作し、12時の位置より反時計回り側が「off」、12時の位置より時計回り側が「on」になります。 Note（補足）: Knobを手動でコントロールするだけであれば、バイナリー機能をKnobにアサインしてもあまり役に立ちません。たとえば「Reset」をonにすると、該当するチャンネルがクロックごとにリセットされ続けるだけです。",
+    "url": "/addac402-heuristic/page/17"
+  },
+  {
+    "id": "18",
+    "pageNum": 18,
+    "title": "Page 18",
+    "sectionName": null,
+    "body": "Inverted Outputs（反転出力） 反転ゲート出力は、文字どおり、対応するゲート出力を反転したものです。 たとえば上記の例では、Gate出力はクロックパルス1、4、7、10、13で始まるトリガーまたはゲートを出力します。対応するInverted出力は、クロックパルス2、5、8、11、14でトリガーまたはゲートを出力します。ゲートを使ってエンベロープやドラムヒットをトリガーしている場合、反転出力はメイン出力と同じパターンを、1クロックパルス遅れて出力することになります。",
+    "url": "/addac402-heuristic/page/18"
+  }
+]

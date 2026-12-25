@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC102 VC FM RADIO ユーザーズガイド（表紙）",
+    "url": "/addac102-fmradio/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ADDAC102 VC RADIO ユーザーズガイド André Gonçalves. 2012年2月 目次 RESET TUNE VOLUME SEEK SEARCH OUTPUTS TECH SPECS",
+    "url": "/addac102-fmradio/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "RESET機能 RESETは、内部のデジタルラジオを再起動するための機能です。 システムの電源を入れてもラジオがすぐに起動しない場合や、再生中に停止してしまった場合は、次の操作を行います。 SEEKボタンとMUTEボタンを同時に押します 4秒後に起動します。 RESET COMBO（リセットの同時押し）",
+    "url": "/addac102-fmradio/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "TUNE機能 INITIAL KNOB チューニングの初期位置を設定するノブで、範囲は86〜106MHzです。 例えば96に設定すると、CVは96〜106MHzの範囲だけを探索します。 CV ATT（アッテネーター）KNOB CVのアッテネーター・ノブです。ボリュームノブのように動作し、右いっぱいに回すと減衰なしになります。 Polarity Switch（極性スイッチ） TUNE CV INPUT",
+    "url": "/addac102-fmradio/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "VOLUME機能 INITIAL KNOB 音量の初期設定です。半分の位置に設定すると、CVは残りの範囲だけに作用します。 CV ATT（アッテネーター）KNOB CVのアッテネーター・ノブです。ボリュームノブのように動作し、右いっぱいに回すと減衰なしになります。 Polarity Switch（極性スイッチ） 0〜+10VのCVにはPOSITIVEを使用します。 -10〜+10VのCVにはBIPOLARを使用します。 VOLUME CV INPUT",
+    "url": "/addac102-fmradio/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "MUTEの状態 MUTEはON/OFFの2状態を持ちます。 MUTEの状態を切り替えるには、次のいずれかを行います。 SWITCHボタンを押す GATE/TRIGGER信号を入力する 操作を受けると、次のように切り替わります。 MUTEがONならOFFに MUTEがOFFならONに MUTE SWITCH LEDが点灯しているとき、MUTEは有効（ON）です。 MUTE GATE INPUT",
+    "url": "/addac102-fmradio/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "SEEK機能 SEEK機能は、次の「良好な」放送局を探します。 STATE（状態） この機能にはUPとDOWNの2つの状態があります。 UP: より高い周波数の放送局を探します DOWN: より低い周波数の放送局を探します どちらの状態もラップアラウンドします。例えば上方向に探索して周波数の上限に達すると、下限の周波数に戻って上方向への探索を続けます（逆方向も同様です）。 「GO」TRIGGER STATEで設定した上下の方向へ、SEEK機能を「GO（実行）」させるトリガーです。 SEEK STATE PUSH-SWITCH 手動で状態を選ぶスイッチです。UPならDOWNに、DOWNならUPに切り替わります。 SEEK STATE LED MONITOR: UPのときLEDが点灯し、DOWNのとき消灯します。 SEEK「GO」PUSH-SWITCH 選択している状態に従って、次または前の放送局へ移動する手動トリガーです。 STATE GATE INPUT 状態の選択用のGATE/TRIGGER入力です。UPならDOWNに、DOWNならUPに切り替わります。 TRIGGER「GO」CV",
+    "url": "/addac102-fmradio/page/7"
+  },
+  {
+    "id": "8",
+    "pageNum": 8,
+    "title": "Page 8",
+    "sectionName": null,
+    "body": "SEARCH機能 SEARCH機能は、周波数を上下に動かします。 STATE（状態） この機能にはUPとDOWNの2つの状態があります。 UP: より高いチューニング周波数へ進みます DOWN: より低いチューニング周波数へ戻ります どちらの状態もラップアラウンドします。例えば上方向に動かして周波数の上限に達すると、下限の周波数に戻って上方向への移動を続けます（逆方向も同様です）。 「GO」TRIGGER STATEで設定した上下の方向へ、SEARCH機能を「GO（実行）」させるトリガーです。 SEARCH STATE PUSH-SWITCH 手動で状態を選ぶスイッチです。UPならDOWNに、DOWNならUPに切り替わります。 SEEK STATE LED MONITOR: UPのときLEDが点灯し、DOWNのとき消灯します。 SEARCH「GO」PUSH-SWITCH UP/DOWNの状態に従って、チューニング周波数を上げる／下げる手動トリガーです。 STATE GATE INPUT",
+    "url": "/addac102-fmradio/page/8"
+  },
+  {
+    "id": "9",
+    "pageNum": 9,
+    "title": "Page 9",
+    "sectionName": null,
+    "body": "OUTPUTS（出力） オーディオ出力は2つあります: LEFTとRIGHT STEREO LED STEREO LEDは次のように点灯します。 ステレオで受信しているときON モノラルで受信しているときOFF LEFT OUTPUT／RIGHT OUTPUT",
+    "url": "/addac102-fmradio/page/9"
+  },
+  {
+    "id": "10",
+    "pageNum": 10,
+    "title": "Page 10",
+    "sectionName": null,
+    "body": "ADDAC102 VC FM RADIO ユーザーズガイド 2012年2月",
+    "url": "/addac102-fmradio/page/10"
+  }
+]

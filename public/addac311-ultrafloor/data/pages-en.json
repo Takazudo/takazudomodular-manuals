@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:24:52.250Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac311-ultrafloor/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "April.2022\n\nUSER’S GUIDE . REV01\n\nADDAC311\nULTRA\nFLOOR\nCONTROL\n\nINTRODUCING",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>April.2022</p>\n<p>USER’S GUIDE . REV01</p>\n<p>ADDAC311\nULTRA\nFLOOR\nCONTROL</p>\n<p>INTRODUCING</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac311-ultrafloor/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC311 ULTRA FLOOR CONTROL USER’S GUIDE\n\nApril.2022 Revision.01\n\nWelcome to:\n\nDESCRIPTION\n\nMost musicians use their feet as an extension of their playing, either pushing piano pedals, sustain pedals, guitar pedals...\n\nWe find that feet have been underrated while using modulars, in the past we released a series of modules using sustain and expression pedals for triggering or controlling signals to help breaking the ice. While these are small and still usefull for simple uses we wanted to create something more specific this time.\n\nOur new solution features 5 footswitches and 5 inputs for external expression pedals with independent controls for each.\n\nWe wanted to save HP rack space and so created an external floor pedal with all the footswitches and controls keeping the module HP to the minimum possible featuring only the 10 outputs and the connector to the external floor pedal.\n\nFeatures:\n\n8Hp module\n\nExternal floor pedal\n\n3 meters DB25 connector cable (optional)\n\n5 Footswitches with 0 +5v Gate outputs and state led monitor\n\n5 Expression pedals inputs with -5v +5v CV outputs and 2 state led monitors\n\nExpression Pedals standards, TRS, RTS, TS, what???\n\nThere are many expression pedals in the market and although the most common one is the TRS pedal there are 2 other standards: RTS and TS.\n\nAll five ADDAC311 inputs expect TRS pedals, if you’re looking into buying one choose a TRS pedal.\n\nIf you already have other pedals channel 4 features jumpers that can be switched in order to be used with a RTS pedal.\n\nChannel 5 features a jumper that can be switched in order to be used with a TS pedal.\n\nExternal expression pedals are required for their outputs to work.\n\nExternal expression pedals are not included.\n\nTech Specs:\n\n8HP\n\n2.5cm deep\n\n100mA +12V\n\n50mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC311 ULTRA FLOOR CONTROL USER’S GUIDE</p>\n<p>April.2022 Revision.01</p>\n<p>Welcome to:</p>\n<p>DESCRIPTION</p>\n<p>Most musicians use their feet as an extension of their playing, either pushing piano pedals, sustain pedals, guitar pedals...</p>\n<p>We find that feet have been underrated while using modulars, in the past we released a series of modules using sustain and expression pedals for triggering or controlling signals to help breaking the ice. While these are small and still usefull for simple uses we wanted to create something more specific this time.</p>\n<p>Our new solution features 5 footswitches and 5 inputs for external expression pedals with independent controls for each.</p>\n<p>We wanted to save HP rack space and so created an external floor pedal with all the footswitches and controls keeping the module HP to the minimum possible featuring only the 10 outputs and the connector to the external floor pedal.</p>\n<p>Features:</p>\n<p>8Hp module</p>\n<p>External floor pedal</p>\n<p>3 meters DB25 connector cable (optional)</p>\n<p>5 Footswitches with 0 +5v Gate outputs and state led monitor</p>\n<p>5 Expression pedals inputs with -5v +5v CV outputs and 2 state led monitors</p>\n<p>Expression Pedals standards, TRS, RTS, TS, what???</p>\n<p>There are many expression pedals in the market and although the most common one is the TRS pedal there are 2 other standards: RTS and TS.</p>\n<p>All five ADDAC311 inputs expect TRS pedals, if you’re looking into buying one choose a TRS pedal.</p>\n<p>If you already have other pedals channel 4 features jumpers that can be switched in order to be used with a RTS pedal.</p>\n<p>Channel 5 features a jumper that can be switched in order to be used with a TS pedal.</p>\n<p>External expression pedals are required for their outputs to work.</p>\n<p>External expression pedals are not included.</p>\n<p>Tech Specs:</p>\n<p>8HP</p>\n<p>2.5cm deep</p>\n<p>100mA +12V</p>\n<p>50mA -12V</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac311-ultrafloor/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "FOOTSWITCHES CONTROLS:\n\nACTION INVERSION TOGGLE SWITCH\nON TO OFF > PUSHDOWN = GATE OFF\nOFF TO ON > PUSHDOWN = GATE ON\n\nACTION MODE SLIDE SWITCH\nG = GATE: turns output On/Off while the footswitch is pressed down\nT = TRIGGER: pulses a Trigger on the output when the pedal is pressed\nL = LATCH: when pressed changes the state of the output\n\nEXTERNAL EXPRESSION PEDAL CONTROLS:\n\nPEDAL ACTION MODE TOGGLE SWITCH\nTOE TO HEEL: TOE 0v / HEEL +5v\nMUTE: 0v\nHEEL TO TOE: HEEL 0v / TOE +5v\n\nATTENUVERTER\nAttenuverter allows to attenuate and invert the incoming 0 to +5v pedal range to:\nPositive: 0 to +5v max range\nNegative: 0 to -5v max range\n\nEXPRESSION PEDAL INPUT ATTENUVERTER\nPEDAL ACTION\nTOE TO HEEL / MUTE / HEEL TO TOE CV OUTPUT\nMONITOR LEDS\n\nEXPRESSION PEDAL SIGNAL FLOW DIAGRAM\n\nFOOTSWITCH SIGNAL FLOW DIAGRAM\n\nFOOTSWITCH ACTION MODE\nGATE / TRIGGER / LATCH\nFOOTSWITCH ACTION\nPUSH TO OFF / PUSH TO ON GATE OUTPUT\nMONITOR LED\n\nADDAC311\nULTRA FLOOR CONTROL CONTROLS",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>FOOTSWITCHES CONTROLS:</p>\n<p>ACTION INVERSION TOGGLE SWITCH\nON TO OFF > PUSHDOWN = GATE OFF\nOFF TO ON > PUSHDOWN = GATE ON</p>\n<p>ACTION MODE SLIDE SWITCH\nG = GATE: turns output On/Off while the footswitch is pressed down\nT = TRIGGER: pulses a Trigger on the output when the pedal is pressed\nL = LATCH: when pressed changes the state of the output</p>\n<p>EXTERNAL EXPRESSION PEDAL CONTROLS:</p>\n<p>PEDAL ACTION MODE TOGGLE SWITCH\nTOE TO HEEL: TOE 0v / HEEL +5v\nMUTE: 0v\nHEEL TO TOE: HEEL 0v / TOE +5v</p>\n<p>ATTENUVERTER\nAttenuverter allows to attenuate and invert the incoming 0 to +5v pedal range to:\nPositive: 0 to +5v max range\nNegative: 0 to -5v max range</p>\n<p>EXPRESSION PEDAL INPUT ATTENUVERTER\nPEDAL ACTION\nTOE TO HEEL / MUTE / HEEL TO TOE CV OUTPUT\nMONITOR LEDS</p>\n<p>EXPRESSION PEDAL SIGNAL FLOW DIAGRAM</p>\n<p>FOOTSWITCH SIGNAL FLOW DIAGRAM</p>\n<p>FOOTSWITCH ACTION MODE\nGATE / TRIGGER / LATCH\nFOOTSWITCH ACTION\nPUSH TO OFF / PUSH TO ON GATE OUTPUT\nMONITOR LED</p>\n<p>ADDAC311\nULTRA FLOOR CONTROL CONTROLS</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac311-ultrafloor/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "FOOTSWITCH 1 OUTPUT\n\nFOOTSWITCH 3 OUTPUT\n\nFOOTSWITCH 5 OUTPUT\n\nEXPRESSION PEDAL 1 OUTPUT\n\nEXPRESSION PEDAL 2 OUTPUT\n\nEXPRESSION PEDAL 3 OUTPUT\n\nFOOTSWITCH 2 OUTPUT\n\nFOOTSWITCH 4 OUTPUT\n\nDB25 CONNECTOR\nCONNECTS TO EXTERNAL PEDAL\n\nEXPRESSION PEDAL 4 OUTPUT\n\nEXPRESSION PEDAL 5 OUTPUT\n\nADDAC311\nULTRA FLOOR CONTROL MODULE OVERVIEW",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>FOOTSWITCH 1 OUTPUT</p>\n<p>FOOTSWITCH 3 OUTPUT</p>\n<p>FOOTSWITCH 5 OUTPUT</p>\n<p>EXPRESSION PEDAL 1 OUTPUT</p>\n<p>EXPRESSION PEDAL 2 OUTPUT</p>\n<p>EXPRESSION PEDAL 3 OUTPUT</p>\n<p>FOOTSWITCH 2 OUTPUT</p>\n<p>FOOTSWITCH 4 OUTPUT</p>\n<p>DB25 CONNECTOR\nCONNECTS TO EXTERNAL PEDAL</p>\n<p>EXPRESSION PEDAL 4 OUTPUT</p>\n<p>EXPRESSION PEDAL 5 OUTPUT</p>\n<p>ADDAC311\nULTRA FLOOR CONTROL MODULE OVERVIEW</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac311-ultrafloor/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "ADDAC311\nULTRA FLOOR CONTROL EXTERNAL PEDAL OVERVIEW\n\nFOOTSWITCH 5\n\nFOOTSWITCH 4\n\nFOOTSWITCH 3\n\nFOOTSWITCH 2\n\nFOOTSWITCH 1\n\nFOOTSWITCH\nCONTROLS\n\nEXPRESSION PEDAL\nCONTROLS\n\nBACK FRONT\n\nTRS EXPRESSION\nPEDAL INPUT 5\n(OPTIONAL TS WITH JUMPER)\n\nTRS EXPRESSION\nPEDAL INPUT 4\n(OPTIONAL RTS WITH JUMPER)\n\nDB25 CONNECTOR\nCONNECTS TO MODULE\n\nTRS EXPRESSION\nPEDAL INPUT 3\n\nTRS EXPRESSION\nPEDAL INPUT 2\n\nTRS EXPRESSION\nPEDAL INPUT 1",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC311\nULTRA FLOOR CONTROL EXTERNAL PEDAL OVERVIEW</p>\n<p>FOOTSWITCH 5</p>\n<p>FOOTSWITCH 4</p>\n<p>FOOTSWITCH 3</p>\n<p>FOOTSWITCH 2</p>\n<p>FOOTSWITCH 1</p>\n<p>FOOTSWITCH\nCONTROLS</p>\n<p>EXPRESSION PEDAL\nCONTROLS</p>\n<p>BACK FRONT</p>\n<p>TRS EXPRESSION\nPEDAL INPUT 5\n(OPTIONAL TS WITH JUMPER)</p>\n<p>TRS EXPRESSION\nPEDAL INPUT 4\n(OPTIONAL RTS WITH JUMPER)</p>\n<p>DB25 CONNECTOR\nCONNECTS TO MODULE</p>\n<p>TRS EXPRESSION\nPEDAL INPUT 3</p>\n<p>TRS EXPRESSION\nPEDAL INPUT 2</p>\n<p>TRS EXPRESSION\nPEDAL INPUT 1</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac311-ultrafloor/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "ADDAC311\nULTRA FLOOR CONTROL EXTERNAL PEDAL CONTROLS\n\nOUTPUT STATE LED MONITOR\n0v=OFF 5v=ON\n\nACTION INVERSION SWITCH\n\nACTION MODE SWITCH\nG: GATE\nT: TRIGGER\nL: LATCH\n\nOUTPUT STATE LED MONITOR\nGREEN:-5v to 0v\nRED:0 to +5v\n\nPEDAL ACTION MODE:\nTOE TO HEEL\nMUTE = 0v OUTPUT\nHEEL TO TOE\n\nEXPRESSION PEDAL\nATTENUVERTER\nMAX RANGE: -5v to 0v | 0v to +5v",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC311\nULTRA FLOOR CONTROL EXTERNAL PEDAL CONTROLS</p>\n<p>OUTPUT STATE LED MONITOR\n0v=OFF 5v=ON</p>\n<p>ACTION INVERSION SWITCH</p>\n<p>ACTION MODE SWITCH\nG: GATE\nT: TRIGGER\nL: LATCH</p>\n<p>OUTPUT STATE LED MONITOR\nGREEN:-5v to 0v\nRED:0 to +5v</p>\n<p>PEDAL ACTION MODE:\nTOE TO HEEL\nMUTE = 0v OUTPUT\nHEEL TO TOE</p>\n<p>EXPRESSION PEDAL\nATTENUVERTER\nMAX RANGE: -5v to 0v | 0v to +5v</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac311-ultrafloor/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com\n\nADDAC311 USER’S GUIDE\nApril.2022 Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC311 USER’S GUIDE\nApril.2022 Revision.01</p>"
+    }
+  ]
+}

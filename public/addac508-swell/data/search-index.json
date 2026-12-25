@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC System Instruments for Sonic Expression Est.2009 INTRODUCING ADDAC508 SWELL PHYSICS USER'S GUIDE . REV01 January.2024 From Portugal with Love!",
+    "url": "/addac508-swell/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ようこそ： ADDAC508 SWELL PHYSICS USER'S GUIDE WELCOME ADDC503 Marble Physics に続く、新たな物理システムのシミュレーションです。今回は、海の真ん中の小さなエリアを想像してください。このエリアに、等間隔に並んだ 4 つのブイを海底に係留します。この仕組みでは、ブイ同士の間隔をコントロールできます。さらに、自然の力を操って思いのままに海水をかき乱せると想像してください。すると水面の動きに合わせて、ブイが上下に動きます。 最後に、ブイがそれぞれの絶対的な高さをワイヤレスでモジュールの出力に直接送信し、それが電圧信号にマッピングされると想像してください。 （図：ブイ 1、2、3、4） 2D の波の生成の原動力として、Gerstner Wave を使用しています。流体力学において Gerstner Wave は「無限の深さを持つ非圧縮性流体の表面における、永続的な形状の進行波」と説明されています。Gerstner Wave",
+    "url": "/addac508-swell/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "MODULE DESCRIPTION まず上から順に、[SWELL Size] は海のうねりの仮想的な高さ、より正確には最も高い波頭と最も低い波底の間の最大振幅をコントロールします。 （図：Small Swell Size / Big Swell Size） [AGITATION] は風と二次的なうねりをコントロールする独特なマクロで、より複雑な干渉波を生み出します。 （図：Low Agitation / High Agitation）",
+    "url": "/addac508-swell/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "MODULE DESCRIPTION [SPREAD] ブイ間の距離を設定します。Spread が小さいほど各出力の関連性が高く互いに近い値になり、Spread が大きいほど各出力の関連性は低くなります。 （図：Small Spread / Big Spread） [SIMULATION SPEED] シミュレーションの計算速度をコントロールします。LFO の Frequency コントロールと同じようなものです。 [OFFSET] と [OUTPUT GAIN] により、4 つの CV 出力すべてを ±5V または 0〜+10V の間の任意の電圧範囲に設定できます。 この 2 つの機能に対して CV 入力は 1 つしかありません。[CV IN] スイッチで、入力を好みの機能にルーティングできます。",
+    "url": "/addac508-swell/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "MODULE DESCRIPTION [BIPOLAR / POSITIVE] スイッチで、すべての出力の電圧範囲を ±5V または 0〜+10V のいずれかに設定します。 [A / B MODE] 動作モードを設定します： A - Scrolling Mode B - Evolving Mode Clipping Mode の設定にも使用します（Page 8）。 [GATE 1<2] 出力 1 が出力 2 より小さい間、+5V の Gate On を出力します。 [GATE 3>4] 出力 3 が出力 4 より大きい間、+5V の Gate On を出力します。 [OUTPUTS 1 to 4] 16 bit の CV 出力です。 [AVERAGE OUTPUT] 4 つの CV 出力すべての平均です。 [TOP LEDS] 赤の LED はすべての出力のバイポーラー状態を、黄色の LED は 2 つのゲートの状態を表示します。 （図：1 2 3 4、GATE 1<2、GATE 3>4）",
+    "url": "/addac508-swell/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "A B MODES MODE A - SCROLLING Scrolling は Gerstner Wave を計算する特殊な方法です。各ステップで、最も左のポイントにおける 1 つの波の位置だけを計算し、それまでに生成されたすべてのポイントを前方へ押し出します。 これにより、すべてのブイがまったく同じ軌跡をたどります。このモードでは [SPREAD] がディレイとして機能します。 以下は、Mode A におけるすべてのブイの時間変化のプロットです。 （図：+5V / -5V） 以下は、読みやすくするためにチャンネルをオフセットした同じプロットです。 MODE B - EVOLVING Evolving は Gerstner Wave の通常の計算方法です。すべてのステップで、波のすべてのポイントが設定と近くのポイントに応じて計算されます。近くのポイント同士も互いに影響し合う 共生的な関係にあり、その結果、すべてのブイは異なる軌跡をたどり、設定に応じて多かれ少なかれ互いに関連した動きになります。 以下は、Mode B におけるすべてのブイの時間変化のプロットです。 （図：+5V /",
+    "url": "/addac508-swell/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "OUTPUTS - WATER SURFACE 出力は常に水面の状態を反映します。用意されたコントロールにより、この水面を池のような静けさから、荒れ狂う外洋の嵐のような複雑さまで設定できます。 [SWELL SIZE] を反時計回りいっぱいにして完全に静止した状態では、Bipolar モードか Positive モードかによって、すべての出力が 0 または +5v のいずれかになります。[SWELL SIZE] と [AGITATION] のコントロールを上げていくにつれて、水面はより複雑になります。 以下は、複雑さの順に並べた Mode B のプロットです。 （図：+5V / -5V） 以下は、複雑さの順に並べた水面のスチルです。",
+    "url": "/addac508-swell/page/7"
+  },
+  {
+    "id": "8",
+    "pageNum": 8,
+    "title": "Page 8",
+    "sectionName": null,
+    "body": "CLIPPING MODES Swell Size を 12 時より上に設定すると、波形をクリップさせることができます。 クリッピングモードを変更するには、MODE A/B スイッチを 1/2 秒より速く往復させます。 現在のモードは表示されませんが、出力に反映されます。 使用できるクリッピングモードは 3 種類です： Fold（デフォルト） 一般的なウェーブフォルダーと同様に、最大/最小範囲を上回る/下回ると方向を反転させて波を折り返します。 Thru Thru は、波を最小/最大範囲を突き抜けさせ、反対側の端へ移動させます。 Limit 波を最小/最大範囲に単純に制限します。",
+    "url": "/addac508-swell/page/8"
+  },
+  {
+    "id": "9",
+    "pageNum": 9,
+    "title": "Page 9",
+    "sectionName": null,
+    "body": "SIGNAL FLOW DIAGRAM SIZE CV IN → SIZE ATTENUVERTER、SWELL SIZE INITIAL → MCU AGITATION CV IN → AGITATION ATTENUVERTER、AGITATION INITIAL → MCU SPREAD CV IN → SPREAD ATTENUVERTER、SPREAD INITIAL → MCU SPEED CV IN → SPEED ATTENUVERTER、SIMULATION SPEED INITIAL → MCU OFFSET / GAIN CV IN → OFFSET / GAIN SWITCH、OFFSET INITIAL、OUTPUT GAIN INITIAL → MCU POSITIVE / BIPOLAR SWITCH、MODE A / B SWITCH → MCU MCU → LOGIC: 3 > 4 → GATE OUTPUT MCU → LOGIC: 1 < 2 → GATE OUTPUT MCU → OFFSET CONTROL → GAIN CONTROL →",
+    "url": "/addac508-swell/page/9"
+  },
+  {
+    "id": "10",
+    "pageNum": 10,
+    "title": "Page 10",
+    "sectionName": null,
+    "body": "フィードバック、コメント、問題点については、以下までご連絡ください： addac@addacsystem.com",
+    "url": "/addac508-swell/page/10"
+  }
+]

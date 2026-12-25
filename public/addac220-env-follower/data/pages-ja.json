@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:59:24.213Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac220-env-follower/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC220 DUAL ENVELOPE FOLLOWER+\n\nUSER'S GUIDE . REV01\nApril.2025\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC220 DUAL ENVELOPE FOLLOWER+</p>\n<p>USER'S GUIDE . REV01\nApril.2025</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac220-env-follower/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to:\nADDAC220 DUAL ENVELOPE FOLLOWER+ USER'S GUIDE\nRevision.01 April.2025\n\nWELCOME\n\nこれは当社の新しいステレオEnvelope Followerで、より優れたダイナミックレンジ解析を行うアナログ／デジタルのハイブリッド設計です。\n入力されたオーディオ信号のゲインは[GAIN]コントロールで設定できます。信号はその後全波整流され、固定の短いアタックとディケイを持つアナログEnvelope Followerを通過します。\nこのアナログ信号は次にMCU（マイクロコントローラーユニット）の12bit ADC（アナログ・デジタル・コンバーター）に送られ、ここから先は信号がデジタル処理されます。ADCがクリッピングを検出すると、[CLIP] LEDが点灯します。\n\nデジタル化された信号は次にSavitsky-Golayフィルターを通過し、ノイズを低減して入力信号を滑らかにします。\n次に、[ATTACK]と[DECAY]コントロールで信号にスルーがかけられます。\nMCUは直近のサンプリングポイントの履歴を保持し、現在のダイナミックレンジを反映する信号の最小値と最大値を検出して、信号の最小振幅と最大振幅を0Vと検出された最大電圧にマッピングします。これにより、アナログのエンベロープ用コンデンサーの放電を回避します。\n\nこの新たにマッピングされた信号は次に[RESPONSE CURVE]コントロールで処理され、LOG/EXPコントロールを持つ標準的なADエンベロープと同じようにレスポンスのバランスを調整します。\n\n[ENV. GAIN]アッテヌバーターコントロールは最大x2の増幅まで可能で、出力レンジの減衰／増幅率を設定します。赤いLEDがこのレベルをモニターします。このLEDはPWM制御を使用しており、応答が速く、出力レンジ全域にわたって出力信号をよりわかりやすく視覚化します。\n最後に、[OFFSET]で信号の電圧を上下にずらすことができます。\n\n[THRESHOLD]コントロールは出力信号と比較するレベルを設定し、信号がスレッショルドを上回ると[GATE]出力をONにします。\n[GATE LED]は出力の状態を表示します。\n\n[CV OUT]はエンベロープ信号（0〜+10V）を出力し、[INV. CV]出力はその信号の反転（-10V〜0v）を出力します。\n\n[AVG. OUT]は左右両方のCVの平均（0〜+10V）を出力し、[INV. AVG.]は反転した平均信号（-10V〜0v）を出力します。\n\n[STEREO / DUAL MONO]スイッチを使うと、ステレオ動作のために左チャンネルのコントロールで右チャンネルを操作するか、デュアルモノとしてそれぞれ独立させるかを選べます。\nStereoモードでは、右チャンネルのゲインのみが独立します。\n\n左入力は右入力にノーマライズされています。\n\n（図：LEFT CHANNEL / RIGHT CHANNEL）\n\nTech Specs:\n10HP\n4.5cm deep\n70mA +12V\n40mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to:\nADDAC220 DUAL ENVELOPE FOLLOWER+ USER'S GUIDE\nRevision.01 April.2025</p>\n<p>WELCOME</p>\n<p>これは当社の新しいステレオEnvelope Followerで、より優れたダイナミックレンジ解析を行うアナログ／デジタルのハイブリッド設計です。\n入力されたオーディオ信号のゲインは[GAIN]コントロールで設定できます。信号はその後全波整流され、固定の短いアタックとディケイを持つアナログEnvelope Followerを通過します。\nこのアナログ信号は次にMCU（マイクロコントローラーユニット）の12bit ADC（アナログ・デジタル・コンバーター）に送られ、ここから先は信号がデジタル処理されます。ADCがクリッピングを検出すると、[CLIP] LEDが点灯します。</p>\n<p>デジタル化された信号は次にSavitsky-Golayフィルターを通過し、ノイズを低減して入力信号を滑らかにします。\n次に、[ATTACK]と[DECAY]コントロールで信号にスルーがかけられます。\nMCUは直近のサンプリングポイントの履歴を保持し、現在のダイナミックレンジを反映する信号の最小値と最大値を検出して、信号の最小振幅と最大振幅を0Vと検出された最大電圧にマッピングします。これにより、アナログのエンベロープ用コンデンサーの放電を回避します。</p>\n<p>この新たにマッピングされた信号は次に[RESPONSE CURVE]コントロールで処理され、LOG/EXPコントロールを持つ標準的なADエンベロープと同じようにレスポンスのバランスを調整します。</p>\n<p>[ENV. GAIN]アッテヌバーターコントロールは最大x2の増幅まで可能で、出力レンジの減衰／増幅率を設定します。赤いLEDがこのレベルをモニターします。このLEDはPWM制御を使用しており、応答が速く、出力レンジ全域にわたって出力信号をよりわかりやすく視覚化します。\n最後に、[OFFSET]で信号の電圧を上下にずらすことができます。</p>\n<p>[THRESHOLD]コントロールは出力信号と比較するレベルを設定し、信号がスレッショルドを上回ると[GATE]出力をONにします。\n[GATE LED]は出力の状態を表示します。</p>\n<p>[CV OUT]はエンベロープ信号（0〜+10V）を出力し、[INV. CV]出力はその信号の反転（-10V〜0v）を出力します。</p>\n<p>[AVG. OUT]は左右両方のCVの平均（0〜+10V）を出力し、[INV. AVG.]は反転した平均信号（-10V〜0v）を出力します。</p>\n<p>[STEREO / DUAL MONO]スイッチを使うと、ステレオ動作のために左チャンネルのコントロールで右チャンネルを操作するか、デュアルモノとしてそれぞれ独立させるかを選べます。\nStereoモードでは、右チャンネルのゲインのみが独立します。</p>\n<p>左入力は右入力にノーマライズされています。</p>\n<p>（図：LEFT CHANNEL / RIGHT CHANNEL）</p>\n<p>Tech Specs:\n10HP\n4.5cm deep\n70mA +12V\n40mA -12V</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac220-env-follower/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "ADDAC220 User's Guide\n\nSIGNAL FLOW DIAGRAM\n\n（ブロック図）\nANALOG：AUDIO INPUT → INPUT GAIN → FULL RECTIFICATION → ENVELOPE FOLLOWER\n\nDIGITAL：12BIT ADC（ANALOG TO DIGITAL CONVERTER）→ CLIPPING LED MONITOR\n→ SAVITSKY-GOLAY FILTER（FOR SIGNAL NOISE REDUCTION）→ ATTACK / DECAY → DYNAMIC RANGE DETECTION & MAPPING → CURVE RESPONSE → ENVELOPE GAIN（x2 ATTENUVERTER）→ PWM CONTROLLED LED OUTPUT MONITOR\n→ ENVELOPE OFFSET → GATE THRESHOLD → GATE LED / GATE OUTPUT\n→ 16BIT DAC（DIGITAL TO ANALOG CONVERTER）\n\nANALOG：CV OUTPUT / INVERTED CV OUTPUT\n\n（グラフ）\nAUDIO INPUT POST GAIN / FULL RECTIFICATION / ANALOG ENVELOPE OUTPUT / ADC CAPTURE（ADC INPUT RANGE +5v〜-5v、CLIP LED）\n\nADC ENVELOPE INPUT / MAPPED ENVELOPE OUTPUT（Maximum detected / DYNAMIC RANGE / Minimum detected、+5v〜0v）\n\nLOGARITHMIC / LINEAR / EXPONENTIAL（+5v〜0v）\n\nVIRTUAL ENVELOPE GAIN CONTROL（+10v〜0v）\n\nVIRTUAL ENVELOPE OFFSET CONTROL / GATE THRESHOLD（+10v〜-10v、THRESH、GATE OUT）\n\nOUTPUT / INVERTED OUTPUT（+5v〜-5v）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC220 User's Guide</p>\n<p>SIGNAL FLOW DIAGRAM</p>\n<p>（ブロック図）\nANALOG：AUDIO INPUT → INPUT GAIN → FULL RECTIFICATION → ENVELOPE FOLLOWER</p>\n<p>DIGITAL：12BIT ADC（ANALOG TO DIGITAL CONVERTER）→ CLIPPING LED MONITOR\n→ SAVITSKY-GOLAY FILTER（FOR SIGNAL NOISE REDUCTION）→ ATTACK / DECAY → DYNAMIC RANGE DETECTION &#x26; MAPPING → CURVE RESPONSE → ENVELOPE GAIN（x2 ATTENUVERTER）→ PWM CONTROLLED LED OUTPUT MONITOR\n→ ENVELOPE OFFSET → GATE THRESHOLD → GATE LED / GATE OUTPUT\n→ 16BIT DAC（DIGITAL TO ANALOG CONVERTER）</p>\n<p>ANALOG：CV OUTPUT / INVERTED CV OUTPUT</p>\n<p>（グラフ）\nAUDIO INPUT POST GAIN / FULL RECTIFICATION / ANALOG ENVELOPE OUTPUT / ADC CAPTURE（ADC INPUT RANGE +5v〜-5v、CLIP LED）</p>\n<p>ADC ENVELOPE INPUT / MAPPED ENVELOPE OUTPUT（Maximum detected / DYNAMIC RANGE / Minimum detected、+5v〜0v）</p>\n<p>LOGARITHMIC / LINEAR / EXPONENTIAL（+5v〜0v）</p>\n<p>VIRTUAL ENVELOPE GAIN CONTROL（+10v〜0v）</p>\n<p>VIRTUAL ENVELOPE OFFSET CONTROL / GATE THRESHOLD（+10v〜-10v、THRESH、GATE OUT）</p>\n<p>OUTPUT / INVERTED OUTPUT（+5v〜-5v）</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac220-env-follower/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ADDAC220 User's Guide\n\nDC COUPLED INPUTS\n\n両方の信号入力はDCカップリングされているため、CV信号もモジュールに入力でき、ノーマライズ、スルー（attack / decay）、出力カーブ（log / exp）のコントロールが可能です。\n\nまた、本モジュールをオーディオフィルターとして使用することもでき、非常に破壊的なオーディオエフェクトが得られます。\n\n左入力は右入力にノーマライズされています。\n\nAVERAGE OUTPUTS\n\nAVERAGE OUTPUTS\n2つのAverage Output（通常と反転）はアナログ領域で処理されます。左右両方のDAC出力が合算され、2で割られます。\n\nこの信号が通常出力に送られ、さらにこの出力が反転されて反転出力に送られます。\n\n（図：LEFT CV OUTPUT / RIGHT CV OUTPUT → LEFT + RIGHT SUM → ATTENUATION 2:1 (/2) → AVERAGE OUTPUT → INVERTER → INVERTED AVERAGE OUTPUT、ANALOG、OUTPUTS：AVG. OUT / INV. AVG.）\n\n[AVERAGE OUTPUT]\n両チャンネルの平均：(LEFT + RIGHT) / 2\n（グラフ：LEFT OUTPUT / RIGHT OUTPUT / AVERAGE、+5v〜0v）\n\n[INVERTED AVERAGE OUTPUT]\n反転した平均信号\n（グラフ：AVERAGE / INVERTED AVERAGE、+5v〜-5v）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC220 User's Guide</p>\n<p>DC COUPLED INPUTS</p>\n<p>両方の信号入力はDCカップリングされているため、CV信号もモジュールに入力でき、ノーマライズ、スルー（attack / decay）、出力カーブ（log / exp）のコントロールが可能です。</p>\n<p>また、本モジュールをオーディオフィルターとして使用することもでき、非常に破壊的なオーディオエフェクトが得られます。</p>\n<p>左入力は右入力にノーマライズされています。</p>\n<p>AVERAGE OUTPUTS</p>\n<p>AVERAGE OUTPUTS\n2つのAverage Output（通常と反転）はアナログ領域で処理されます。左右両方のDAC出力が合算され、2で割られます。</p>\n<p>この信号が通常出力に送られ、さらにこの出力が反転されて反転出力に送られます。</p>\n<p>（図：LEFT CV OUTPUT / RIGHT CV OUTPUT → LEFT + RIGHT SUM → ATTENUATION 2:1 (/2) → AVERAGE OUTPUT → INVERTER → INVERTED AVERAGE OUTPUT、ANALOG、OUTPUTS：AVG. OUT / INV. AVG.）</p>\n<p>[AVERAGE OUTPUT]\n両チャンネルの平均：(LEFT + RIGHT) / 2\n（グラフ：LEFT OUTPUT / RIGHT OUTPUT / AVERAGE、+5v〜0v）</p>\n<p>[INVERTED AVERAGE OUTPUT]\n反転した平均信号\n（グラフ：AVERAGE / INVERTED AVERAGE、+5v〜-5v）</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac220-env-follower/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "ADDAC220 User's Guide\n\nDYNAMIC RANGE DETECTION\n\n入力されたアナログエンベロープは、連続ループでバッファーにサンプリングされます。\n不要なノイズのトランジェントを取り除き、バッファー信号を滑らかにするために、Savitsky-Golayフィルターを適用します。このフィルターは、その設計上、信号の方向ベクトルを歪ませません。\n\nこのフィルター処理されたバッファーは継続的に評価され、最大および最小の電圧レベルを探すことで現在のダイナミックレンジを検出します。\n\n検出されたダイナミックレンジは、次に新しいレンジにマッピング、つまり「引き伸ばされ」ます。これにより、標準的なEnvelope Followerにつきものの DC Offsetが取り除かれ、60dbの範囲内のあらゆる音量で、常により広いダイナミックレンジが保たれます。\n\nマッピングモードは2つ用意されています。モードを切り替えるには、[STEREO/DUAL MONO]スイッチを1秒以内に往復させます。\nLeft>Right>Left で左チャンネルのModeが切り替わります。\nRight>Left>Right で右チャンネルのModeが切り替わります。\nチャンネルの[CLIP] LEDは、Dynamic Modeでは1回、Normalized Modeでは2回、OFF Modeでは3回点滅します。\n\n[STEREO/DUAL MONO]スイッチがStereoのときは、左チャンネルのモードが両チャンネルに使用されます。\n\nDYNAMIC MODE\n信号は0vから検出された最大値までにマッピングされ、新しいレンジに「引き伸ばされ」ます。\n[CLIP] LEDは1回点滅します。\n\nNORMALIZED MODE\n信号はフル電圧レンジにマッピングされ、新しい最小値が0v、最大値が+5vに一致するように「引き伸ばされ」ます。\n[CLIP] LEDは2回点滅します。\n\nOFF MODE\nこのDynamic Rangeの検出とマッピングは無効になり、代わりに入力されたアナログEnvelope Followerの信号が使用されます。\n[CLIP] LEDは3回点滅します。\n\n（グラフ：EXAMPLE #1 - DYNAMIC MODE / EXAMPLE #2 - NORMALIZED MODE / DYNAMIC MODE / NORMALIZED MODE / OFF。凡例：ADC ENVELOPE INPUT、MAPPED ENVELOPE OUTPUT、OUTPUT。ラベル：Maximum detected、DYNAMIC RANGE、Minimum detected、+5v、0v）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC220 User's Guide</p>\n<p>DYNAMIC RANGE DETECTION</p>\n<p>入力されたアナログエンベロープは、連続ループでバッファーにサンプリングされます。\n不要なノイズのトランジェントを取り除き、バッファー信号を滑らかにするために、Savitsky-Golayフィルターを適用します。このフィルターは、その設計上、信号の方向ベクトルを歪ませません。</p>\n<p>このフィルター処理されたバッファーは継続的に評価され、最大および最小の電圧レベルを探すことで現在のダイナミックレンジを検出します。</p>\n<p>検出されたダイナミックレンジは、次に新しいレンジにマッピング、つまり「引き伸ばされ」ます。これにより、標準的なEnvelope Followerにつきものの DC Offsetが取り除かれ、60dbの範囲内のあらゆる音量で、常により広いダイナミックレンジが保たれます。</p>\n<p>マッピングモードは2つ用意されています。モードを切り替えるには、[STEREO/DUAL MONO]スイッチを1秒以内に往復させます。\nLeft>Right>Left で左チャンネルのModeが切り替わります。\nRight>Left>Right で右チャンネルのModeが切り替わります。\nチャンネルの[CLIP] LEDは、Dynamic Modeでは1回、Normalized Modeでは2回、OFF Modeでは3回点滅します。</p>\n<p>[STEREO/DUAL MONO]スイッチがStereoのときは、左チャンネルのモードが両チャンネルに使用されます。</p>\n<p>DYNAMIC MODE\n信号は0vから検出された最大値までにマッピングされ、新しいレンジに「引き伸ばされ」ます。\n[CLIP] LEDは1回点滅します。</p>\n<p>NORMALIZED MODE\n信号はフル電圧レンジにマッピングされ、新しい最小値が0v、最大値が+5vに一致するように「引き伸ばされ」ます。\n[CLIP] LEDは2回点滅します。</p>\n<p>OFF MODE\nこのDynamic Rangeの検出とマッピングは無効になり、代わりに入力されたアナログEnvelope Followerの信号が使用されます。\n[CLIP] LEDは3回点滅します。</p>\n<p>（グラフ：EXAMPLE #1 - DYNAMIC MODE / EXAMPLE #2 - NORMALIZED MODE / DYNAMIC MODE / NORMALIZED MODE / OFF。凡例：ADC ENVELOPE INPUT、MAPPED ENVELOPE OUTPUT、OUTPUT。ラベル：Maximum detected、DYNAMIC RANGE、Minimum detected、+5v、0v）</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac220-env-follower/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "ADDAC220 User's Guide\n\nNORMALIZING CV SIGNALS\n\nオーディオ領域におけるノーマライズとは、入力信号のダイナミクスを変えずに一定のゲインをかけて、信号を目標レベル（ノルム、通常は0db）まで引き上げる処理のことです。\nこれにより、オーディオの振幅レンジを最大限に活用できます。\n\nNormalizedモードでは、あらゆるCVソースをノーマライズでき、入力レンジにかかわらず、出力は0v〜5v、または[OFFSET]と[ENV. GAIN]コントロールで設定した任意のレンジになります。\n\nこのノーマライズはリアルタイムで行われ、常に自動更新されます。新しい最小点または最大点が検出されると、現在のポイントと新たに検出されたポイントの間を補間するため、ダイナミックレンジの値を更新する際に急激な変化は起こりません。\n\nCVソースのレンジが時間とともに大きく変化し、ノーマライズが必要な場合、この機能により、出力が常に望みの「スイートスポット」のレンジに収まるようになります。\n\n（グラフ：NORMALIZED MODE ×2。凡例：ADC ENVELOPE INPUT、MAPPED ENVELOPE OUTPUT。ラベル：Maximum detected、DYNAMIC RANGE、Minimum detected、Minimum point、Maximum point、+5v、0v）\n\nCURVE RESPONSE - LOG/LIN/EXP\n\n[LOG/LIN/EXP]コントロールを使うと、入力信号の出力カーブに重み付けができます。\nこれは、両方のステージが同じカーブ（exp/exp、lin/lin、またはlog/log）を持つAD（attack / decay）エンベロープと同じ原理です。カーブの類似性は、三角波を入力した下の拡大グラフで確認できます。\n\n[RESPONSE CONTROL]を反時計回りいっぱいに回すと、すべてのデジタル処理が無視され、アナログのエンベロープ入力が使用されます。\n\n（図：OUTPUT / INPUT のカーブグラフ、LOG/LIN/EXP、LOG・EXP、RESPONSE CURVE、LOG/LIN/EXP PLOT 0〜255）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC220 User's Guide</p>\n<p>NORMALIZING CV SIGNALS</p>\n<p>オーディオ領域におけるノーマライズとは、入力信号のダイナミクスを変えずに一定のゲインをかけて、信号を目標レベル（ノルム、通常は0db）まで引き上げる処理のことです。\nこれにより、オーディオの振幅レンジを最大限に活用できます。</p>\n<p>Normalizedモードでは、あらゆるCVソースをノーマライズでき、入力レンジにかかわらず、出力は0v〜5v、または[OFFSET]と[ENV. GAIN]コントロールで設定した任意のレンジになります。</p>\n<p>このノーマライズはリアルタイムで行われ、常に自動更新されます。新しい最小点または最大点が検出されると、現在のポイントと新たに検出されたポイントの間を補間するため、ダイナミックレンジの値を更新する際に急激な変化は起こりません。</p>\n<p>CVソースのレンジが時間とともに大きく変化し、ノーマライズが必要な場合、この機能により、出力が常に望みの「スイートスポット」のレンジに収まるようになります。</p>\n<p>（グラフ：NORMALIZED MODE ×2。凡例：ADC ENVELOPE INPUT、MAPPED ENVELOPE OUTPUT。ラベル：Maximum detected、DYNAMIC RANGE、Minimum detected、Minimum point、Maximum point、+5v、0v）</p>\n<p>CURVE RESPONSE - LOG/LIN/EXP</p>\n<p>[LOG/LIN/EXP]コントロールを使うと、入力信号の出力カーブに重み付けができます。\nこれは、両方のステージが同じカーブ（exp/exp、lin/lin、またはlog/log）を持つAD（attack / decay）エンベロープと同じ原理です。カーブの類似性は、三角波を入力した下の拡大グラフで確認できます。</p>\n<p>[RESPONSE CONTROL]を反時計回りいっぱいに回すと、すべてのデジタル処理が無視され、アナログのエンベロープ入力が使用されます。</p>\n<p>（図：OUTPUT / INPUT のカーブグラフ、LOG/LIN/EXP、LOG・EXP、RESPONSE CURVE、LOG/LIN/EXP PLOT 0〜255）</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac220-env-follower/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "ADDAC220 User's Guide\n\nGATE OUTPUT\n\nOFF MODE\nOFF Modeでは、[THRESHOLD]コントロールは一般的なスレッショルドとまったく同じように動作し、その値を出力値と比較して、出力値がスレッショルド値を上回っている間Gate Onを出力します。\n\n（図：ENV. GAIN / OFFSET / THRESHOLD、+10v / 0v / -10v）\n\nDYNAMIC & NORMALIZED MODES\nこれらのモードでは、[THRESHOLD]コントロールは選択されたMODEと[ENV. GAIN]アッテヌバーターの影響を受けます。\nスレッショルドは検出されたダイナミックレンジに対してのみ、パーセンテージとして作用し、[OFFSET]コントロールはスレッショルドに影響しません。\n[THRESHOLD]コントロールは、12時の位置でダイナミックレンジの最小値を設定し、時計回りいっぱいでダイナミックレンジの最大値を設定します。\n\n（図：DYNAMIC RANGE DETECTION、Maximum detected / DYNAMIC RANGE / Minimum detected、THRESHOLD、+5v / 0v）\n\n[GATE]出力の動作には、4通りの組み合わせがあります：\n\nPOSITIVE [ENV. GAIN] & [THRESHOLD]\n両方のコントロールが正の範囲で動作している場合、信号が[THRESHOLD]を上回るとモジュールはGate Onを出力します。\n\nPOSITIVE [ENV. GAIN] & NEGATIVE [THRESHOLD]\n[THRESHOLD]コントロールが負の側で動作している場合、Gateの動作が反転し、信号が[THRESHOLD]を下回るとモジュールはGate Onを出力します。\n\nNEGATIVE [ENV. GAIN] & POSITIVE [THRESHOLD]\n[ENV. GAIN]コントロールが負の側で動作している場合、電圧の解析が反転し（-4vは-3vよりも大きな負の電圧とみなされます）、信号が[THRESHOLD]を下回るとモジュールはGate Onを出力します。\n\nNEGATIVE [ENV. GAIN] & [THRESHOLD]\n両方のコントロールが負の範囲で動作している場合、信号が[THRESHOLD]を上回るとモジュールはGate Onを出力します。\n\n（各グラフ：ENV. GAIN / THRESHOLD、OUTPUT / THRESHOLD、+5v / 0v / -5v、GATE OUT）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC220 User's Guide</p>\n<p>GATE OUTPUT</p>\n<p>OFF MODE\nOFF Modeでは、[THRESHOLD]コントロールは一般的なスレッショルドとまったく同じように動作し、その値を出力値と比較して、出力値がスレッショルド値を上回っている間Gate Onを出力します。</p>\n<p>（図：ENV. GAIN / OFFSET / THRESHOLD、+10v / 0v / -10v）</p>\n<p>DYNAMIC &#x26; NORMALIZED MODES\nこれらのモードでは、[THRESHOLD]コントロールは選択されたMODEと[ENV. GAIN]アッテヌバーターの影響を受けます。\nスレッショルドは検出されたダイナミックレンジに対してのみ、パーセンテージとして作用し、[OFFSET]コントロールはスレッショルドに影響しません。\n[THRESHOLD]コントロールは、12時の位置でダイナミックレンジの最小値を設定し、時計回りいっぱいでダイナミックレンジの最大値を設定します。</p>\n<p>（図：DYNAMIC RANGE DETECTION、Maximum detected / DYNAMIC RANGE / Minimum detected、THRESHOLD、+5v / 0v）</p>\n<p>[GATE]出力の動作には、4通りの組み合わせがあります：</p>\n<p>POSITIVE [ENV. GAIN] &#x26; [THRESHOLD]\n両方のコントロールが正の範囲で動作している場合、信号が[THRESHOLD]を上回るとモジュールはGate Onを出力します。</p>\n<p>POSITIVE [ENV. GAIN] &#x26; NEGATIVE [THRESHOLD]\n[THRESHOLD]コントロールが負の側で動作している場合、Gateの動作が反転し、信号が[THRESHOLD]を下回るとモジュールはGate Onを出力します。</p>\n<p>NEGATIVE [ENV. GAIN] &#x26; POSITIVE [THRESHOLD]\n[ENV. GAIN]コントロールが負の側で動作している場合、電圧の解析が反転し（-4vは-3vよりも大きな負の電圧とみなされます）、信号が[THRESHOLD]を下回るとモジュールはGate Onを出力します。</p>\n<p>NEGATIVE [ENV. GAIN] &#x26; [THRESHOLD]\n両方のコントロールが負の範囲で動作している場合、信号が[THRESHOLD]を上回るとモジュールはGate Onを出力します。</p>\n<p>（各グラフ：ENV. GAIN / THRESHOLD、OUTPUT / THRESHOLD、+5v / 0v / -5v、GATE OUT）</p>"
+    },
+    {
+      "pageNum": 8,
+      "image": "/addac220-env-follower/pages/page-008.png",
+      "title": "Page 8",
+      "sectionName": null,
+      "content": "ADDAC220 User's Guide\n\nOVERALL SIGNAL FLOW DIAGRAM\n\n（ブロック図：すべての入力とコントロールがADDAC220 ENGINEに入り、ENGINEから各出力とLEDへ送られます）\n\n入力：\nLEFT INPUT（INPUT GAIN、CV INPUT）→ LEFT FULL WAVE RECTIFIER AND ENVELOPE FOLLOWER\nRIGHT INPUT（INPUT GAIN、CV INPUT）→ RIGHT FULL WAVE RECTIFIER AND ENVELOPE FOLLOWER\n（LEFT INPUTのCV INPUTはRIGHT INPUTのCV INPUTにノーマライズ）\nSTEREO / DUAL MONO（MODE SELECTOR）\n\nLEFT CHANNEL：ATTACK、DECAY、ENV. GAIN、ENV. OFFSET、GATE THRESHOLD、RESPONSE CURVE、CV INPUT\n\nRIGHT CHANNEL：ATTACK、DECAY、ENV. GAIN、ENV. OFFSET、GATE THRESHOLD、RESPONSE CURVE、CV INPUT\n\nADDAC220 ENGINE\n\n出力：\nLEFT GATE LED、LEFT GATE OUTPUT、LEFT CLIP LED、LEFT PWM MONITOR LED、LEFT CV OUTPUT → LEFT INVERTED OUTPUT\nAVERAGE CV OUTPUT → INVERTED AVERAGE CV OUTPUT\nRIGHT CV OUTPUT → RIGHT INVERTED OUTPUT、RIGHT PWM MONITOR LED、RIGHT CLIPPING LED、RIGHT GATE OUTPUT、RIGHT GATE LED",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC220 User's Guide</p>\n<p>OVERALL SIGNAL FLOW DIAGRAM</p>\n<p>（ブロック図：すべての入力とコントロールがADDAC220 ENGINEに入り、ENGINEから各出力とLEDへ送られます）</p>\n<p>入力：\nLEFT INPUT（INPUT GAIN、CV INPUT）→ LEFT FULL WAVE RECTIFIER AND ENVELOPE FOLLOWER\nRIGHT INPUT（INPUT GAIN、CV INPUT）→ RIGHT FULL WAVE RECTIFIER AND ENVELOPE FOLLOWER\n（LEFT INPUTのCV INPUTはRIGHT INPUTのCV INPUTにノーマライズ）\nSTEREO / DUAL MONO（MODE SELECTOR）</p>\n<p>LEFT CHANNEL：ATTACK、DECAY、ENV. GAIN、ENV. OFFSET、GATE THRESHOLD、RESPONSE CURVE、CV INPUT</p>\n<p>RIGHT CHANNEL：ATTACK、DECAY、ENV. GAIN、ENV. OFFSET、GATE THRESHOLD、RESPONSE CURVE、CV INPUT</p>\n<p>ADDAC220 ENGINE</p>\n<p>出力：\nLEFT GATE LED、LEFT GATE OUTPUT、LEFT CLIP LED、LEFT PWM MONITOR LED、LEFT CV OUTPUT → LEFT INVERTED OUTPUT\nAVERAGE CV OUTPUT → INVERTED AVERAGE CV OUTPUT\nRIGHT CV OUTPUT → RIGHT INVERTED OUTPUT、RIGHT PWM MONITOR LED、RIGHT CLIPPING LED、RIGHT GATE OUTPUT、RIGHT GATE LED</p>"
+    },
+    {
+      "pageNum": 9,
+      "image": "/addac220-env-follower/pages/page-009.png",
+      "title": "Page 9",
+      "sectionName": null,
+      "content": "フィードバック、ご意見、問題がございましたら、以下までご連絡ください：\naddac@addacsystem.com\n\nADDAC220 USER'S GUIDE\nRevision.01 April.2025",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>フィードバック、ご意見、問題がございましたら、以下までご連絡ください：\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC220 USER'S GUIDE\nRevision.01 April.2025</p>"
+    }
+  ]
+}

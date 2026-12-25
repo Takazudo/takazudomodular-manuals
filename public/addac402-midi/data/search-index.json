@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC402 HEURISTIC RHYTHM GENERATOR MIDI Expansionガイド",
+    "url": "/addac402-midi/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "INTRODUCTION ADDAC402B MIDI Expansionは、ADDAC402をMIDIでフルにI/Oコントロールできるようにするとともに、次のような強力なMIDIインターフェースを利用可能にします。 Midi Sync: 外部MIDIデバイスのClockに同期させることができます。play、stop、continueといったトランスポートメッセージにも対応します。 CV to MIDI: 5つのCV入力（Fills 1〜4とAssign）をMIDI Noteおよび/またはCCメッセージに変換します。NoteとCCの番号は、Configuration Menuでそれぞれ個別に設定できます。 これらのCV入力は独立したMIDI Channelで送信できます。例：Fills 1〜4をMIDI Channel 1、AssignをMIDI Channel 2で送信。 MIDI Controller: すべてのパネルコントロール（9個のKnob、4個のトグルスイッチ、11個のプッシュボタン）をCCコントロールとしてMIDI",
+    "url": "/addac402-midi/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "MENU Description MIDI設定を行うには、CONFIG Menuに入る必要があります。MODE INFO / CONFIGプッシュボタンを3秒間押すと、画面に最初のMenuページが表示されます。 CONFIG + ASSIGNS：常に利用可能 MIDI GENERAL CONFIG：402B expansion接続時のみ利用可能 MIDI IN CONFIG：402B expansion接続時のみ利用可能 MIDI OUT CONFIG：402B expansion接続時のみ利用可能 CONFIG + ASSIGNS: このページでは402のさまざまな設定にアクセスでき、Swing/Assign入力を任意のパラメーターにアサインすることもできます。 MIDI GENERAL CONFIG: このページには、ほとんどの一般的なMIDI設定があります。 MIDI IN CONFIG: このページには、受信するMIDIメッセージに関するすべての設定があります。 MIDI OUT CONFIG: このページには、送信するMIDIメッセージに関するすべての設定があります。",
+    "url": "/addac402-midi/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "MIDI GENERAL CONFIGURATION General Configuration Menuページでは、次の項目を設定できます。 MIDI SOFT THRU: ON / OFF CLOCK TYPE: OFF / SLAVE CLOCK DIV: 6 to 48 REMOTE CONTROL: ON / OFF CV1 MIDI CH: OFF to 16 CV2 MIDI CH: OFF to 16 CV3 MIDI CH: OFF to 16 CV4 MIDI CH: OFF to 16 CV5 MIDI CH: OFF to 16 MIDI SOFT THRU: MIDI INから受信したあらゆるメッセージをMIDI OUTへルーティングします。MIDIデバイスをデイジーチェーン接続する場合に必要です。 CLOCK TYPE: モジュールを自身のClock入力で動作させるか（OFF）、外部MIDIデバイスのClockに同期させるか（SLAVE）を選択します。 CLOCK DIV: これはほとんどのMIDIデバイスにはない実験的な機能で、受信するMIDI",
+    "url": "/addac402-midi/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "MIDI IN CONFIGURATION MENU MIDI CHANNEL: OFF to 16 MODE CHG CC: OFF to 119 PRESET CHG: OFF to 119 CLOCK CC: OFF to 119 PLAY/PAUSE CC: OFF to 119 SWING/ASSIGN CC: OFF to 119 GATE OUT1 CC: OFF to 119 GATE OUT2 CC: OFF to 119 GATE OUT3 CC: OFF to 119 GATE OUT4 CC: OFF to 119 GATE OUT1 NOTE: OFF to 119 GATE OUT2 NOTE: OFF to 119 GATE OUT3 NOTE: OFF to 119 GATE OUT4 NOTE: OFF to 119 MASTER RESET: OFF to 119 STEPS 1 CC: OFF to 119 FILLS 1 CC: OFF to 119 G/T 1 CC: OFF to 119 SKIP 1 CC: OFF to 119",
+    "url": "/addac402-midi/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "MIDI IN CONFIGURATION MENU MIDI CHANNEL: OFF to 16 MODE CHG CC: OFF to 119 PRESET CHG: OFF to 119 CLOCK CC: OFF to 119 PLAY/PAUSE CC: OFF to 119 SWING/ASSIGN CC: OFF to 119 GATE OUT1 CC: OFF to 119 GATE OUT2 CC: OFF to 119 GATE OUT3 CC: OFF to 119 GATE OUT4 CC: OFF to 119 GATE OUT1 NOTE: OFF to 119 GATE OUT2 NOTE: OFF to 119 GATE OUT3 NOTE: OFF to 119 GATE OUT4 NOTE: OFF to 119 MASTER RESET: OFF to 119 STEPS 1 CC: OFF to 119 FILLS 1 CC: OFF to 119 G/T 1 CC: OFF to 119 SKIP 1 CC: OFF to 119",
+    "url": "/addac402-midi/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "MIDI OUT CONFIGURATION MENU MIDI CHANNEL: OFF to 16 MODE CHG CC: OFF to 119 PRESET CHG: OFF to 119 CLOCK CC: OFF to 119 PLAY/PAUSE CC: OFF to 119 SWING/ASSIGN CC: OFF to 119 GATE OUT1 CC: OFF to 119 GATE OUT2 CC: OFF to 119 GATE OUT3 CC: OFF to 119 GATE OUT4 CC: OFF to 119 GATE OUT1 NOTE: OFF to 119 GATE OUT2 NOTE: OFF to 119 GATE OUT3 NOTE: OFF to 119 GATE OUT4 NOTE: OFF to 119 MASTER RESET: OFF to 119 STEPS 1 CC: OFF to 119 FILLS 1 CC: OFF to 119 G/T 1 CC: OFF to 119 SKIP 1 CC: OFF to 119",
+    "url": "/addac402-midi/page/7"
+  },
+  {
+    "id": "8",
+    "pageNum": 8,
+    "title": "Page 8",
+    "sectionName": null,
+    "body": "MIDI OUT CONFIGURATION MENU MIDI CHANNEL: OFF to 16 MODE CHG CC: OFF to 119 PRESET CHG: OFF to 119 CLOCK CC: OFF to 119 PLAY/PAUSE CC: OFF to 119 SWING/ASSIGN CC: OFF to 119 GATE OUT1 CC: OFF to 119 GATE OUT2 CC: OFF to 119 GATE OUT3 CC: OFF to 119 GATE OUT4 CC: OFF to 119 GATE OUT1 NOTE: OFF to 119 GATE OUT2 NOTE: OFF to 119 GATE OUT3 NOTE: OFF to 119 GATE OUT4 NOTE: OFF to 119 MASTER RESET: OFF to 119 STEPS 1 CC: OFF to 119 FILLS 1 CC: OFF to 119 G/T 1 CC: OFF to 119 SKIP 1 CC: OFF to 119",
+    "url": "/addac402-midi/page/8"
+  },
+  {
+    "id": "9",
+    "pageNum": 9,
+    "title": "Page 9",
+    "sectionName": null,
+    "body": "フィードバック、ご意見、不具合については、以下までお問い合わせください。 addac@addacsystem.com",
+    "url": "/addac402-midi/page/9"
+  }
+]

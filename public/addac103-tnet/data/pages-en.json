@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-24T23:30:29.707Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac103-tnet/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC103 T-NETWORKS SIGNAL FLOW DIAGRAM\n\nRevision.01 August.2019\n\nVOICE 1 / VOICE 2 / VOICE 3 / VOICE 4\n\n- TRIGGER 1\n- FREQUENCY\n- FREQUENCY RANGE LOW/MOD/HIGH\n- GENERATOR\n- OUTPUT 1\n\nAUDIO SUM / MIX VOLUME / MIX OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC103 T-NETWORKS SIGNAL FLOW DIAGRAM</p>\n<p>Revision.01 August.2019</p>\n<p>VOICE 1 / VOICE 2 / VOICE 3 / VOICE 4</p>\n<ul>\n<li>TRIGGER 1</li>\n<li>FREQUENCY</li>\n<li>FREQUENCY RANGE LOW/MOD/HIGH</li>\n<li>GENERATOR</li>\n<li>OUTPUT 1</li>\n</ul>\n<p>AUDIO SUM / MIX VOLUME / MIX OUTPUT</p>"
+    }
+  ]
+}

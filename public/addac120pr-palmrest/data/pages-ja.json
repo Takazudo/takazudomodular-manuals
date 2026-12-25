@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-24T23:30:31.868Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac120pr-palmrest/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "INTRODUCING\n\nADDAC120PR PALM REST\n\nユーザーズガイド REV02（2026年9月）\n\nInstruments for Sonic Expression. Est.2009\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>INTRODUCING</p>\n<p>ADDAC120PR PALM REST</p>\n<p>ユーザーズガイド REV02（2026年9月）</p>\n<p>Instruments for Sonic Expression. Est.2009</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac120pr-palmrest/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "WELCOME\n\n6HP、パッシブモジュール\n\nこのモジュールは、指で弦を弾くときに手のひらを置くためのものです。\n\nブリッジ・モジュールの上に重ねて設置するため、追加のHPスペースを必要としません。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>WELCOME</p>\n<p>6HP、パッシブモジュール</p>\n<p>このモジュールは、指で弦を弾くときに手のひらを置くためのものです。</p>\n<p>ブリッジ・モジュールの上に重ねて設置するため、追加のHPスペースを必要としません。</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac120pr-palmrest/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "ADDAC120PR ユーザーズガイド（取り付け写真のページ）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC120PR ユーザーズガイド（取り付け写真のページ）</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac120pr-palmrest/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください: addac@addacsystem.com\n\nADDAC120PR ユーザーズガイド Revision.01 2026年9月",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください: <a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC120PR ユーザーズガイド Revision.01 2026年9月</p>"
+    }
+  ]
+}

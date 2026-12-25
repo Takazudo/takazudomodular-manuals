@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC506 VC STOCHASTIC FUNCTION GENERATOR & Expansion シグナルフロー図 WORKING DIAGRAM（動作図） RISE TIME MAXIMUM RISE TIME MINIMUM TRIGGER RISE/FALL RANDOM（Expansion） LOCK / UNLOCK CURVE LOG / LIN OVERALL SPEED MEDIUM / HIGH / LOW LOOP / ONESHOT SLEW / TRIGGER RISE TIME MAXIMUM RISE TIME MINIMUM MICRO CONTROLLER UNIT（マイクロコントローラー） HOLD RISE & FALL MIN & MAX VALUES（RISE／FALLのMIN／MAX値を保持） RISE RANDOM OUTPUT FALL RANDOM OUTPUT SELECTABLE JUMPER（切り替え用ジャンパー） RANDOM OUTPUT（Expansion） t RISE t FALL AMPLITUDE",
+    "url": "/addac506-stochastic/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ADDAC506 VC STOCHASTIC FUNCTION GENERATOR & Expansion フロントパネルの説明 RISE MIN & MAX RISE Minは最小のライズタイムを、RISE Maxは最大のライズタイムを設定します。 新しい入力があるたび、またはループするたびに、506はminとmaxの値で決まる範囲内でライズタイムをランダムに決定します。RISE MINIMUMがRISE MAXIMUMより大きい場合は、ライズタイムを固定値で設定するコントロールとして動作します。 ランダム化はサイクルの開始時にのみ行われます。サイクルの途中でコントロールを変更しても、新しいサイクルがトリガーされるまでは何も起こらず、その時点で新しいコントロール設定に基づいてランダム化が計算されます。 ExpansionのRandom入力を使うと、いつでもこれらの値のランダム化を再トリガーできます。 FALL Min &Maxも同じ原理で動作します。 RISE/FALL MIN/MAXの4つのコントロールすべてに、専用のアッテヌバーター付きCV入力があります。",
+    "url": "/addac506-stochastic/page/2"
+  }
+]

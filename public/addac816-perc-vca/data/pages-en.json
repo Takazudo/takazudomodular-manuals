@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:46.908Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac816-perc-vca/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC816 PERCUSSION VCA\n\nUSER’S GUIDE . REV01\nAugust.2025\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC816 PERCUSSION VCA</p>\n<p>USER’S GUIDE . REV01\nAugust.2025</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac816-perc-vca/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to: ADDAC816 PERCUSSION VCA USER’S GUIDE\nRevision.01 August.2025\n\nDESCRIPTION\n\nWhile deep in its soul there’s a standard VCA with exponential response that can be used as such, in its heart pulses an AD envelope with a sharp attack and a variable decay internally connected to the VCA control input. When it opens its mouth it can whisper in your ear but don’t let this soft demeanor fool you, if driven to the extreme it will show its teeth and gnarly bite and chew on your cochleas with all its might.\n\nThe AD envelope has a fixed short Attack, just enough to avoid the typical “click” that happens when using a Gate signal to control a VCA, while the envelope Decay can be controlled via its knob or voltage controlled using the CV input and attenuverter.\n\nWe named it Percussion VCA as most percussion intruments have sharp attacks with variable decays just as its AD Envelope however it can be used for any purpose where a VCA is needed including for CV signals due to it’s DC coupled signal path.\n\nFurthermore it also allows to be driven from a simple Gate signal while controlling its decay. This way it’s easy to plug a noise source, vco or any audio and turn that source into a percussive element.\n\nThis module will also be available as a full DIY kit..\n\nTech Specs:\n5HP\n4 cm deep\n80mA +12V\n80mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to: ADDAC816 PERCUSSION VCA USER’S GUIDE\nRevision.01 August.2025</p>\n<p>DESCRIPTION</p>\n<p>While deep in its soul there’s a standard VCA with exponential response that can be used as such, in its heart pulses an AD envelope with a sharp attack and a variable decay internally connected to the VCA control input. When it opens its mouth it can whisper in your ear but don’t let this soft demeanor fool you, if driven to the extreme it will show its teeth and gnarly bite and chew on your cochleas with all its might.</p>\n<p>The AD envelope has a fixed short Attack, just enough to avoid the typical “click” that happens when using a Gate signal to control a VCA, while the envelope Decay can be controlled via its knob or voltage controlled using the CV input and attenuverter.</p>\n<p>We named it Percussion VCA as most percussion intruments have sharp attacks with variable decays just as its AD Envelope however it can be used for any purpose where a VCA is needed including for CV signals due to it’s DC coupled signal path.</p>\n<p>Furthermore it also allows to be driven from a simple Gate signal while controlling its decay. This way it’s easy to plug a noise source, vco or any audio and turn that source into a percussive element.</p>\n<p>This module will also be available as a full DIY kit..</p>\n<p>Tech Specs:\n5HP\n4 cm deep\n80mA +12V\n80mA -12V</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac816-perc-vca/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "FRONTPANEL\n\nThe envelop features an input with an [ENV. GAIN] knob which at maximum can amplify the incoming signal by a factor of 50. **This is a very important control (more about it in the next page).**\n\nThe [ENV. IN] accepts any signal Trigger, Gate or CV.\nWhatever input is plugged in the signal is then fed through a slew circuit with a very short Attack and controllable Decay through the [ENV. DECAY] knob.\nThe Decay can also be controlled using the CV Input and Attenuverter knob.\n\nThe Decay Range can be set using the [TIME] switch.\nWith the Decay switch set to OFF only the short attack is kept and no decay is applied.\n\nThe resulting envelope signal is then used to control the VCA.\nThe envelope is also sent to the [CV OUT] as well as the LED monitor at the top.\n\nThe [VCA IN] input is a direct input to the VCA bypassing the AD envelope. In this case the [ENV. GAIN] works as an offset.\n\nThe [SIGNAL IN] & [SIGNAL OUT] carries the signal path, it can be used for audio or CV sources.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>FRONTPANEL</p>\n<p>The envelop features an input with an [ENV. GAIN] knob which at maximum can amplify the incoming signal by a factor of 50. <strong>This is a very important control (more about it in the next page).</strong></p>\n<p>The [ENV. IN] accepts any signal Trigger, Gate or CV.\nWhatever input is plugged in the signal is then fed through a slew circuit with a very short Attack and controllable Decay through the [ENV. DECAY] knob.\nThe Decay can also be controlled using the CV Input and Attenuverter knob.</p>\n<p>The Decay Range can be set using the [TIME] switch.\nWith the Decay switch set to OFF only the short attack is kept and no decay is applied.</p>\n<p>The resulting envelope signal is then used to control the VCA.\nThe envelope is also sent to the [CV OUT] as well as the LED monitor at the top.</p>\n<p>The [VCA IN] input is a direct input to the VCA bypassing the AD envelope. In this case the [ENV. GAIN] works as an offset.</p>\n<p>The [SIGNAL IN] &#x26; [SIGNAL OUT] carries the signal path, it can be used for audio or CV sources.</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac816-perc-vca/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ENVELOPE GAIN\n\nUsually Attack/Decay envelopes have a maximum voltage of +5v, no matter if the input gate is +5v or above the AD will clip at +5v. In this case we did not use this clipping method and instead allow the incoming voltage to determine the maximum AD voltage, meaning that if a +5v gate is present then the AD maximum voltage will be +5v but if a gate of +10v is sent then the AD maximum voltage will be +10v.\nThis also means that with higher input voltages the decay, although falling at the same speed, will be longer than with lower voltages as it has a longer range to go back to 0v.\nAs we mentioned before the [INPUT GAIN] knob can amplify the incoming input up to a factor of 2, allowing to use a standard +5v gate or envelope and being able to make the resultant AD go up to +10v.\n\nThe AD signal is responsible for opening the VCA.\nUp to +5v the VCA will open to unity gain above this value the VCA will start to amplify and eventually saturate and distort.\n\nVCA RESPONSE & LIMITER\n\nBelow we show a graphic showing the exponential response of the VCA.\nAlso shown are the knob positions with respective amplification factor, at about 1:30 o’clock the gain is 1:1 from this position up to fully CW the amplification will exponential grow up to it’s maximum amplification of 50 allowing to fully distort the input signal.\nTo avoid extreme volumes we use clipping diodes to limit the signal to aprox. ±5.5v\n\n- CV INPUT\n- AUDIO INPUT - TRIANGLE WAVE\n- AUDIO OUTPUT - EXPONENTIAL RESPONSE AND CLIPPING\n- CV OUTPUT (with Decay OFF)\n\n- x1 Amplification (Unity gain)\n- Amplification x2 Envelope x50 Signal",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ENVELOPE GAIN</p>\n<p>Usually Attack/Decay envelopes have a maximum voltage of +5v, no matter if the input gate is +5v or above the AD will clip at +5v. In this case we did not use this clipping method and instead allow the incoming voltage to determine the maximum AD voltage, meaning that if a +5v gate is present then the AD maximum voltage will be +5v but if a gate of +10v is sent then the AD maximum voltage will be +10v.\nThis also means that with higher input voltages the decay, although falling at the same speed, will be longer than with lower voltages as it has a longer range to go back to 0v.\nAs we mentioned before the [INPUT GAIN] knob can amplify the incoming input up to a factor of 2, allowing to use a standard +5v gate or envelope and being able to make the resultant AD go up to +10v.</p>\n<p>The AD signal is responsible for opening the VCA.\nUp to +5v the VCA will open to unity gain above this value the VCA will start to amplify and eventually saturate and distort.</p>\n<p>VCA RESPONSE &#x26; LIMITER</p>\n<p>Below we show a graphic showing the exponential response of the VCA.\nAlso shown are the knob positions with respective amplification factor, at about 1:30 o’clock the gain is 1:1 from this position up to fully CW the amplification will exponential grow up to it’s maximum amplification of 50 allowing to fully distort the input signal.\nTo avoid extreme volumes we use clipping diodes to limit the signal to aprox. ±5.5v</p>\n<ul>\n<li>\n<p>CV INPUT</p>\n</li>\n<li>\n<p>AUDIO INPUT - TRIANGLE WAVE</p>\n</li>\n<li>\n<p>AUDIO OUTPUT - EXPONENTIAL RESPONSE AND CLIPPING</p>\n</li>\n<li>\n<p>CV OUTPUT (with Decay OFF)</p>\n</li>\n<li>\n<p>x1 Amplification (Unity gain)</p>\n</li>\n<li>\n<p>Amplification x2 Envelope x50 Signal</p>\n</li>\n</ul>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac816-perc-vca/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "DECAY TIME\n\nThe Decay time is set using the [TIME] switch.\nThere’s 2 diferent ranges Short and Long while Off disables the Decay.\nShort range goes from 10 to 1000 milliseconds\nLong range goes from 1 to 10 seconds\n\nThese two ranges are factory calibrated via a trimmer on the side of the module. Users can change the factory setting in order to make the Decay ranges either shorter or longer.\n\nHere’s a couple graphics showing the Decay action when using a CV or Gate input\n\n- CV INPUT → ENVELOPE\n- GATE INPUT → ENVELOPE\n- SHORT: DECAY (aprox. 100 to 2500 milliseconds)\n- DECAY OFF\n- LONG: DECAY (aprox. 0.6 to 14 seconds)\n\nVCA INPUT\n\nThe VCA input bypasses the Envelope and goes straight into the VCA volume control with no attenuation. In this case the [ENV. GAIN] works as an offset to the VCA Input.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>DECAY TIME</p>\n<p>The Decay time is set using the [TIME] switch.\nThere’s 2 diferent ranges Short and Long while Off disables the Decay.\nShort range goes from 10 to 1000 milliseconds\nLong range goes from 1 to 10 seconds</p>\n<p>These two ranges are factory calibrated via a trimmer on the side of the module. Users can change the factory setting in order to make the Decay ranges either shorter or longer.</p>\n<p>Here’s a couple graphics showing the Decay action when using a CV or Gate input</p>\n<ul>\n<li>CV INPUT → ENVELOPE</li>\n<li>GATE INPUT → ENVELOPE</li>\n<li>SHORT: DECAY (aprox. 100 to 2500 milliseconds)</li>\n<li>DECAY OFF</li>\n<li>LONG: DECAY (aprox. 0.6 to 14 seconds)</li>\n</ul>\n<p>VCA INPUT</p>\n<p>The VCA input bypasses the Envelope and goes straight into the VCA volume control with no attenuation. In this case the [ENV. GAIN] works as an offset to the VCA Input.</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac816-perc-vca/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "SIGNAL FLOW DIAGRAM\n\nSIGNAL IN → VCA → SIGNAL OUTPUT\nVCA IN → VCA\n\nENVELOPE INPUT → ENV. GAIN (0 to x50) → VCA DECAY SLEW → VCA / LED MONITOR / ENVELOPE OUTPUT\n\n- DECAY INITIAL\n- DECAY CV IN → DECAY ATTENUVERTER (+ / -)\n- SHORT / OFF / LONG",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SIGNAL FLOW DIAGRAM</p>\n<p>SIGNAL IN → VCA → SIGNAL OUTPUT\nVCA IN → VCA</p>\n<p>ENVELOPE INPUT → ENV. GAIN (0 to x50) → VCA DECAY SLEW → VCA / LED MONITOR / ENVELOPE OUTPUT</p>\n<ul>\n<li>DECAY INITIAL</li>\n<li>DECAY CV IN → DECAY ATTENUVERTER (+ / -)</li>\n<li>SHORT / OFF / LONG</li>\n</ul>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac816-perc-vca/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com\n\nADDAC816 USER’S GUIDE\nRevision.01 August.2025",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC816 USER’S GUIDE\nRevision.01 August.2025</p>"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:59:26.893Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac221-cv-to-cc/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "（表紙：ADDAC221パネル画像）\n\n10x9 CHANNEL CV TO CC MIDI SYSTEM ADDAC221\n\nADDAC System\n\nADDAC221 CV TO CC MIDI SYSTEM\nMIDI CONFIGURATION APPLICATION\nRevision.01 July.2017",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>（表紙：ADDAC221パネル画像）</p>\n<p>10x9 CHANNEL CV TO CC MIDI SYSTEM ADDAC221</p>\n<p>ADDAC System</p>\n<p>ADDAC221 CV TO CC MIDI SYSTEM\nMIDI CONFIGURATION APPLICATION\nRevision.01 July.2017</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac221-cv-to-cc/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC System\n\nADDAC221 MIDI CONFIGURATION\nJuly.2017\n\nApplication Interface\n\n（画面図：ADDAC221 MIDI CONFIGURATION REV.002、CONNECTION: INACTIVE、MIDI INPUT、MIDI OUTPUT、PRESETS 1〜9、Button / Ch / CC の表（01〜10）、save to disk、load from file、request preset、upload preset、request all presets、upload all presets）\n\n(1) 接続モニター。接続状態（Active / Inactive）を表示します。\n\n(2) MIDI Input Source。モジュールのMIDI Inポートを選択します。\n\n(3) Midi Output Source。モジュールのMIDI Outポートを選択します。\n\n(4) Presets選択。設定するプリセットを選びます。\n\n(5) モジュールの入力チャンネル\n\n(6) MIDIチャンネルの設定\n\n(7) MIDI Control Change（CC）番号\n\n(8) 全プリセットのファイルをディスクに保存します。\n\n(9) 全プリセットのファイルをディスクから読み込みます。\n\n(10) 現在のプリセットをモジュールからリクエストします。\n\n(11) 現在のプリセット設定をモジュールにアップロードします。\n\n(12) 全プリセットをモジュールからリクエストします。\n\n(13) 全プリセットをモジュールにアップロードします。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System</p>\n<p>ADDAC221 MIDI CONFIGURATION\nJuly.2017</p>\n<p>Application Interface</p>\n<p>（画面図：ADDAC221 MIDI CONFIGURATION REV.002、CONNECTION: INACTIVE、MIDI INPUT、MIDI OUTPUT、PRESETS 1〜9、Button / Ch / CC の表（01〜10）、save to disk、load from file、request preset、upload preset、request all presets、upload all presets）</p>\n<p>(1) 接続モニター。接続状態（Active / Inactive）を表示します。</p>\n<p>(2) MIDI Input Source。モジュールのMIDI Inポートを選択します。</p>\n<p>(3) Midi Output Source。モジュールのMIDI Outポートを選択します。</p>\n<p>(4) Presets選択。設定するプリセットを選びます。</p>\n<p>(5) モジュールの入力チャンネル</p>\n<p>(6) MIDIチャンネルの設定</p>\n<p>(7) MIDI Control Change（CC）番号</p>\n<p>(8) 全プリセットのファイルをディスクに保存します。</p>\n<p>(9) 全プリセットのファイルをディスクから読み込みます。</p>\n<p>(10) 現在のプリセットをモジュールからリクエストします。</p>\n<p>(11) 現在のプリセット設定をモジュールにアップロードします。</p>\n<p>(12) 全プリセットをモジュールからリクエストします。</p>\n<p>(13) 全プリセットをモジュールにアップロードします。</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac221-cv-to-cc/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "ADDAC221 MIDI CONFIGURATION\n\nInstructions\nモジュールをEurorackフレームに取り付けて電源を供給し、モジュール前面からUSBケーブルをコンピューターに接続します。\nアプリを開き、モジュールのMIDI inとoutのポート(2)と(3)を選択します。正しいポートが選択されていれば、接続状態エリア(1)に「CONNECTION: ACTIVE」と表示されます。\n\n接続状態がActiveになると、アプリケーションはモジュールのメモリーからすべてのプリセットを取得し、中央の表に表示します。\n\nUsing the module for the first time\nまず作業したいPreset(4)を選択し、次に10個のCV入力(5)それぞれについて、MIDIチャンネル(6)とCC番号(7)を選んで表を編集します。\nその後、「Upload Preset」(11)ボタンをクリックすれば、すぐにプリセットをモジュールにアップロードできます。\nボタンを押すと、設定はモジュールのメモリーに保存され、電源をOFFにしても保持されます。\n\nUpdate a single Preset\nモジュールに現在保存されているプリセットに変更を加えたい場合は、ソフトウェアを開いてMIDI inとoutのポートを選択し、編集するプリセットを選んで必要な変更を行ってください。満足したら「Upload preset」(11)ボタンを押すだけです。\nボタンを押すと、設定はモジュールのメモリーに保存され、電源をOFFにしても保持されます。\n\nUpdate several Presets\n現在の設定の複数のプリセットに小さな変更を加えたい場合は、ソフトウェアを開いてMIDI inとoutのポートを選択し、任意のプリセットに必要な変更を行い、満足したら「Upload all presets」(13)ボタンを押すだけです。\nボタンを押すと、すべてのプリセットがモジュールのメモリーに保存され、電源をOFFにしても保持されます。\n\nSaving and loading a file\nいつでも「Save to disk」(8)ボタンを押して、プリセット設定をまとめて1つのファイルに保存できます。このファイルは、後で「Load from file」(9)ボタンを押してソフトウェアに読み込み直すことができます。\n\nWarning:\n「upload preset」(11)または「upload all presets」(13)ボタンを押すと、モジュールの現在のプリセット設定は完全に消去されます。この操作は元に戻せません。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC221 MIDI CONFIGURATION</p>\n<p>Instructions\nモジュールをEurorackフレームに取り付けて電源を供給し、モジュール前面からUSBケーブルをコンピューターに接続します。\nアプリを開き、モジュールのMIDI inとoutのポート(2)と(3)を選択します。正しいポートが選択されていれば、接続状態エリア(1)に「CONNECTION: ACTIVE」と表示されます。</p>\n<p>接続状態がActiveになると、アプリケーションはモジュールのメモリーからすべてのプリセットを取得し、中央の表に表示します。</p>\n<p>Using the module for the first time\nまず作業したいPreset(4)を選択し、次に10個のCV入力(5)それぞれについて、MIDIチャンネル(6)とCC番号(7)を選んで表を編集します。\nその後、「Upload Preset」(11)ボタンをクリックすれば、すぐにプリセットをモジュールにアップロードできます。\nボタンを押すと、設定はモジュールのメモリーに保存され、電源をOFFにしても保持されます。</p>\n<p>Update a single Preset\nモジュールに現在保存されているプリセットに変更を加えたい場合は、ソフトウェアを開いてMIDI inとoutのポートを選択し、編集するプリセットを選んで必要な変更を行ってください。満足したら「Upload preset」(11)ボタンを押すだけです。\nボタンを押すと、設定はモジュールのメモリーに保存され、電源をOFFにしても保持されます。</p>\n<p>Update several Presets\n現在の設定の複数のプリセットに小さな変更を加えたい場合は、ソフトウェアを開いてMIDI inとoutのポートを選択し、任意のプリセットに必要な変更を行い、満足したら「Upload all presets」(13)ボタンを押すだけです。\nボタンを押すと、すべてのプリセットがモジュールのメモリーに保存され、電源をOFFにしても保持されます。</p>\n<p>Saving and loading a file\nいつでも「Save to disk」(8)ボタンを押して、プリセット設定をまとめて1つのファイルに保存できます。このファイルは、後で「Load from file」(9)ボタンを押してソフトウェアに読み込み直すことができます。</p>\n<p>Warning:\n「upload preset」(11)または「upload all presets」(13)ボタンを押すと、モジュールの現在のプリセット設定は完全に消去されます。この操作は元に戻せません。</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac221-cv-to-cc/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "フィードバック、ご意見、問題がございましたら、以下までご連絡ください：\naddac@addacsystem.com\n\nThanks to: André Perrotta\n\nADDAC221 MIDI CONFIGURATION APPLICATION\nRevision.01 July.2017",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>フィードバック、ご意見、問題がございましたら、以下までご連絡ください：\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>Thanks to: André Perrotta</p>\n<p>ADDAC221 MIDI CONFIGURATION APPLICATION\nRevision.01 July.2017</p>"
+    }
+  ]
+}

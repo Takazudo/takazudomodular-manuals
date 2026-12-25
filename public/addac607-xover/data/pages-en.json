@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:30:29.436Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac607-xover/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "INTRODUCING\n\nADDAC607\n\nCROSSOVER\n\nUSER’S GUIDE . REV01\n\nMarch.2025\n\nFrom Portugal with Love!\n\nInstruments for Sonic Expression\n\nEst.2009",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>INTRODUCING</p>\n<p>ADDAC607</p>\n<p>CROSSOVER</p>\n<p>USER’S GUIDE . REV01</p>\n<p>March.2025</p>\n<p>From Portugal with Love!</p>\n<p>Instruments for Sonic Expression</p>\n<p>Est.2009</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac607-xover/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC607 CROSSOVER USER’S GUIDE\n\nMarch.2025 Revision.01\n\nWELCOME\n\nCommonly audio Crossovers split an audio signal into several frequency ranges so that each resulting signal is adequate for the speaker drivers they are connected to, usually low range is sent to the big woofers, mid range to smaller woofers and high range to the tweeters.\n\nHere we introduce our ADDAC607,a mono 3 band Crossover featuring 4 pole, 24db Sallen-Key active filters and volume controls for each band. Although ADDAC607 operates in Mono (for Stereo signals two modules can be used) there are 2 audio inputs that allow an easy way for Stereo to Mono summing. The [MONO SUM OUT] carries this summed signal. This output is pre-gain and can also be use as a buffered Thru output.\n\nThe possibility to split the signal into different bands makes possible several usefull processes, as examples:\n\n- Independently process specific frequency ranges like adding delay only on the high range band\n- Split a signal to feed 3 compressors for multiple band compression\n- By controlling the [GAIN] knobs they can act as “kill” switches in DJ mixers to remove a whole band from the mix\n\nThis module is also a great companion for our ADDAC220 Dual Envelope Follower+ allowing to extract the dynamics from any signal in a focused frequency range allowing to, as an example, separate a kick drum from a snare.\n\nThere are three switches to select the bands operating ranges:\n\n- 2KHz, 4KHz and 8KHz for the high range\n- 370Hz, 620Hz and 1KHz for the low range\n\nThe three [GAIN] controls set the volume for each band. At noon they are unity gain, fully CW they are x2 amplifiers.\n\nThe three last jacks carries the bands outputs.\n\nHere’s a graphical plot of the crossover slopes (GAIN, FREQUENCY, LOWS MIDS HIGHS)\n\nTech Specs:\n- 6HP\n- 4.5cm deep\n- 60mA +12V\n- 60mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC607 CROSSOVER USER’S GUIDE</p>\n<p>March.2025 Revision.01</p>\n<p>WELCOME</p>\n<p>Commonly audio Crossovers split an audio signal into several frequency ranges so that each resulting signal is adequate for the speaker drivers they are connected to, usually low range is sent to the big woofers, mid range to smaller woofers and high range to the tweeters.</p>\n<p>Here we introduce our ADDAC607,a mono 3 band Crossover featuring 4 pole, 24db Sallen-Key active filters and volume controls for each band. Although ADDAC607 operates in Mono (for Stereo signals two modules can be used) there are 2 audio inputs that allow an easy way for Stereo to Mono summing. The [MONO SUM OUT] carries this summed signal. This output is pre-gain and can also be use as a buffered Thru output.</p>\n<p>The possibility to split the signal into different bands makes possible several usefull processes, as examples:</p>\n<ul>\n<li>Independently process specific frequency ranges like adding delay only on the high range band</li>\n<li>Split a signal to feed 3 compressors for multiple band compression</li>\n<li>By controlling the [GAIN] knobs they can act as “kill” switches in DJ mixers to remove a whole band from the mix</li>\n</ul>\n<p>This module is also a great companion for our ADDAC220 Dual Envelope Follower+ allowing to extract the dynamics from any signal in a focused frequency range allowing to, as an example, separate a kick drum from a snare.</p>\n<p>There are three switches to select the bands operating ranges:</p>\n<ul>\n<li>2KHz, 4KHz and 8KHz for the high range</li>\n<li>370Hz, 620Hz and 1KHz for the low range</li>\n</ul>\n<p>The three [GAIN] controls set the volume for each band. At noon they are unity gain, fully CW they are x2 amplifiers.</p>\n<p>The three last jacks carries the bands outputs.</p>\n<p>Here’s a graphical plot of the crossover slopes (GAIN, FREQUENCY, LOWS MIDS HIGHS)</p>\n<p>Tech Specs:</p>\n<ul>\n<li>6HP</li>\n<li>4.5cm deep</li>\n<li>60mA +12V</li>\n<li>60mA -12V</li>\n</ul>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac607-xover/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "SIGNAL FLOW DIAGRAM\n\n- INPUT A, INPUT B, INPUTS SUM, MONO SUM OUTPUT\n- LOW RANGE FREQUENCY SWITCH 370Hz / 620Hz / 1KHz: LOW RANGE LP FILTER, MID RANGE HP FILTER\n- HIGH RANGE FREQUENCY SWITCH 2KHz / 4KHz / 8KHz: MID RANGE LP FILTER, HIGH RANGE HP FILTER\n- HIGH RANGE GAIN, MID RANGE GAIN, HIGH RANGE GAIN\n- LOW RANGE OUTPUT, MID RANGE OUTPUT, HIGH RANGE OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>SIGNAL FLOW DIAGRAM</p>\n<ul>\n<li>INPUT A, INPUT B, INPUTS SUM, MONO SUM OUTPUT</li>\n<li>LOW RANGE FREQUENCY SWITCH 370Hz / 620Hz / 1KHz: LOW RANGE LP FILTER, MID RANGE HP FILTER</li>\n<li>HIGH RANGE FREQUENCY SWITCH 2KHz / 4KHz / 8KHz: MID RANGE LP FILTER, HIGH RANGE HP FILTER</li>\n<li>HIGH RANGE GAIN, MID RANGE GAIN, HIGH RANGE GAIN</li>\n<li>LOW RANGE OUTPUT, MID RANGE OUTPUT, HIGH RANGE OUTPUT</li>\n</ul>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac607-xover/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\n\naddac@addacsystem.com\n\nADDAC607 USER’S GUIDE\n\nMarch.2025 Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:</p>\n<p><a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC607 USER’S GUIDE</p>\n<p>March.2025 Revision.01</p>"
+    }
+  ]
+}

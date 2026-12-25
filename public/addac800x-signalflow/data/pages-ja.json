@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:19.312Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac800x-signalflow/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC800X SIGNAL FLOW\n\nADDAC800X High-End Outputsの信号の流れの図です。\n\nパネル表記：HIGH-END OUTPUTS ADDAC800X\n\nHEADPHONES AMPLIFIER：VOLUME、STEREO OUT、LEFT IN、LEFT / RIGHT切り替えスイッチ、RIGHT IN\n\nTRASNFORMER ISOLATED LEFT OUTPUT：+6dB / -10dB切り替え、LIFT / FLOAT / GND切り替え、OVLD LED、INPUT、OUT 1\n\nTRANSFORMER ISOLATED RIGHT OUTPUT：+6dB / -10dB切り替え、LIFT / FLOAT / GND切り替え、OVLD LED、INPUT、OUT 2\n\nHEADPHONES SECTION（ヘッドホン部）\n\n- LEFT INPUT → HEADPHONES STEREO OUTPUT\n- LEFT INPUT → LEFT / RIGHTスイッチ → HEADPHONES STEREO OUTPUT\n- RIGHT INPUT → LEFT / RIGHTスイッチ\n- INPUT 1はLEFT INPUTへ、INPUT 2はRIGHT INPUTへも送られます。\n\nISOLATED OUTPUTS（アイソレート出力部）\n\n- INPUT 1 → +6db / -10db → XLR OUTPUT 1（CLIPPING LEDへも分岐）\n- INPUT 1 → LIFT / FLOAT / GND → XLR OUTPUT 1\n- INPUT 1 → INPUT 2（ノーマル接続）\n- INPUT 2 → +6db / -10db → XLR OUTPUT 2（CLIPPING LEDへも分岐）\n- INPUT 2 → LIFT / FLOAT / GND → XLR OUTPUT 2\n\nADDAC System . 2017",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC800X SIGNAL FLOW</p>\n<p>ADDAC800X High-End Outputsの信号の流れの図です。</p>\n<p>パネル表記：HIGH-END OUTPUTS ADDAC800X</p>\n<p>HEADPHONES AMPLIFIER：VOLUME、STEREO OUT、LEFT IN、LEFT / RIGHT切り替えスイッチ、RIGHT IN</p>\n<p>TRASNFORMER ISOLATED LEFT OUTPUT：+6dB / -10dB切り替え、LIFT / FLOAT / GND切り替え、OVLD LED、INPUT、OUT 1</p>\n<p>TRANSFORMER ISOLATED RIGHT OUTPUT：+6dB / -10dB切り替え、LIFT / FLOAT / GND切り替え、OVLD LED、INPUT、OUT 2</p>\n<p>HEADPHONES SECTION（ヘッドホン部）</p>\n<ul>\n<li>LEFT INPUT → HEADPHONES STEREO OUTPUT</li>\n<li>LEFT INPUT → LEFT / RIGHTスイッチ → HEADPHONES STEREO OUTPUT</li>\n<li>RIGHT INPUT → LEFT / RIGHTスイッチ</li>\n<li>INPUT 1はLEFT INPUTへ、INPUT 2はRIGHT INPUTへも送られます。</li>\n</ul>\n<p>ISOLATED OUTPUTS（アイソレート出力部）</p>\n<ul>\n<li>INPUT 1 → +6db / -10db → XLR OUTPUT 1（CLIPPING LEDへも分岐）</li>\n<li>INPUT 1 → LIFT / FLOAT / GND → XLR OUTPUT 1</li>\n<li>INPUT 1 → INPUT 2（ノーマル接続）</li>\n<li>INPUT 2 → +6db / -10db → XLR OUTPUT 2（CLIPPING LEDへも分岐）</li>\n<li>INPUT 2 → LIFT / FLOAT / GND → XLR OUTPUT 2</li>\n</ul>\n<p>ADDAC System . 2017</p>"
+    }
+  ]
+}

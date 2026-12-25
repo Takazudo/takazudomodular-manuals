@@ -6,7 +6,7 @@ Where each committed manual's currently-published revision lives, per brand — 
 
 ## Table of contents
 
-- [ADDAC System (28)](#addac-system-28)
+- [ADDAC System (78)](#addac-system-78)
 - [Weston Precision Audio (10)](#weston-precision-audio-10)
 - [OXI Instruments (7)](#oxi-instruments-7)
 - [AI Synthesis (6)](#ai-synthesis-6)
@@ -14,7 +14,7 @@ Where each committed manual's currently-published revision lives, per brand — 
 - [Recovery Effects And Devices (3)](#recovery-effects-and-devices-3)
 - [Single-manual brands (4)](#single-manual-brands-4)
 
-## ADDAC System (28)
+## ADDAC System (78)
 
 - **Site**: www.addacsystem.com — custom site (NOT Wix). User manuals are static links under `https://www.addacsystem.com/contents/productdownload/<FILENAME>.pdf`; DIY/assembly guides under `https://media.addacsystem.com/diy_guides/<MODULE>_DIYkit.pdf`.
 - **Versioning — two parallel schemes**: analogue modules print `Revision.NN` on the cover with a letter-generation filename suffix (`A_0`, `A_1`, `B_0`); microcontroller modules (ADDAC112, ADDAC207, ADDAC511) are **firmware-tied** — the product page lists one guide per firmware release (`FW1.6` … `FW2.0`) and keeps ALL older editions online. "Current" must be read from the newest product-page link text, never inferred from a filename.
@@ -23,6 +23,9 @@ Where each committed manual's currently-published revision lives, per brand — 
 
 | slug | product page | manual PDF (last known) |
 | --- | --- | --- |
+| addac005-cv2exp | https://www.addacsystem.com/en/products/standalone/cv-2-expression | contents/productdownload/ADDAC005_StandaloneCV2Expression.pdf — REV01, April 2026; 3 pages; fetched 2026-12-25 |
+| addac-mixology-pedal | https://www.addacsystem.com/en/products/standalone/mixology | contents/productdownload/ADDAC_MixologyPedal.pdf — Revision.01, October 2025; 15 pages; fetched 2026-12-25. Standalone pedal, not the Eurorack ADDAC815 Mixology |
+| addac-toe-twisters | https://www.addacsystem.com/en/products/standalone/addac-toe-twisters | contents/productdownload/ADDAC_ToeTwisters.pdf — Revision.01, November 2025; 5 pages; fetched 2026-12-25 |
 | addac006-rotary-exciter | https://www.addacsystem.com/en/products/standalone/rotary-exciter | contents/productdownload/ADDAC006_RotaryClamp_A_0.pdf — REV01, October 2026; 4 pages; user-provided PDF verified 2026-11-19. Standalone ADDAC006, not Eurorack ADDAC126 |
 | addac007-resonator | https://www.addacsystem.com/en/products/standalone/resonator | contents/productdownload/ADDAC007_ResonatorClamp.pdf — REV01, October 2026; 7 pages; user-provided PDF verified 2026-11-19. Covers ADDAC007 and ADDAC007W, not Eurorack ADDAC129 |
 | addac104-tnetw | addacsystem.com/en/products/modules/addac100-series/addac104 | contents/productdownload/ADDAC104_VCTNet_A_1.pdf |
@@ -41,9 +44,20 @@ Where each committed manual's currently-published revision lives, per brand — 
 | addac218-atten | .../addac200-series/addac218 | contents/productdownload/ADDAC218_Attenuverters_A_0-compressed.pdf |
 | addac219in-stereo-diy | .../addac200-series/addac219in | media.addacsystem.com/diy_guides/ADDAC219IN_DIYkit.pdf |
 | addac219out-stereo-diy | .../addac200-series/addac219out | media.addacsystem.com/diy_guides/ADDAC219OUT_DIYkit.pdf |
+| addac200ct-cable-tester | .../addac200-series/addac200ct | contents/productdownload/ADDAC200CT_CableTester_B_1.pdf — March 2024; downloaded 2026-12-24 |
+| addac200rm-rails-monitor | .../addac200-series/addac200rm | contents/productdownload/ADDAC200RM_RailsMonitor_4862.pdf — downloaded 2026-12-24 |
+| addac220-env-follower | .../addac200-series/addac220 | contents/productdownload/ADDAC220_StEnvFollow.pdf — downloaded 2026-12-24 |
+| addac221-cv-to-cc | .../addac200-series/addac221 | media.addacsystem.com/apps/ADDAC221_Guide.pdf (http link on the product page) — configuration app guide; downloaded 2026-12-24 |
 | addac222-cv-to-notes | .../addac200-series/addac222 | contents/productdownload/ADDAC222_UsersGuide_0.pdf — Revision.01, August 2019; 6 pages; verified as the product page's only User's Guide link 2026-12-05. Page also links ADDAC222_SignalFlow.pdf (a separate diagram, not ours) |
+| addac223-cv-to-dmx | .../addac200-series/addac223 | contents/productdownload/ADDAC223_CV2DMX.pdf — Revision.01, May 2025; downloaded 2026-12-24 |
 | addac304-manualgates-diy | .../addac300-series/addac304 | media.addacsystem.com/diy_guides/ADDAC304_DIYkit.pdf |
 | addac305-latches-diy | .../addac300-series/addac305 | media.addacsystem.com/diy_guides/ADDAC305_DIYkit.pdf |
+| addac300-starvation | .../addac300-series/addac300-rev02 | contents/productdownload/ADDAC300_PowerStarvation.pdf — REV.02 module, guide Revision.01 February 2025; 6 pages; fetched 2026-12-25 |
+| addac308-light2cv | .../addac300-series/addac308 | contents/productdownload/ADDAC308_LightCV_A_0-compressed.pdf — Revision.01, December 2020; 5 pages; fetched 2026-12-25 |
+| addac309-cv2exp | .../addac300-series/addac309 | contents/productdownload/ADDAC309_CV2Expression_A_1_.pdf — Revision.01, November 2023; 3 pages; fetched 2026-12-25 |
+| addac310-pressure2cv | .../addac300-series/addac310 | contents/productdownload/ADDAC310_Pressure2cv_B_1.pdf — Revision.01, June 2024; 6 pages; fetched 2026-12-25 |
+| addac311-ultrafloor | .../addac300-series/addac311 | contents/productdownload/ADDAC311_UltraFloor_A_1.pdf — Revision.01, April 2022; 7 pages; fetched 2026-12-25 |
+| addac320-servo | .../addac300-series/addac320 | contents/productdownload/ADDAC320_ServoControl.pdf — Revision.01, April 2025; 8 pages; fetched 2026-12-25 |
 | addac511-svgen | .../addac500-series/addac511 | contents/productdownload/ADDAC511_VCSVGenerator_FW20.pdf — firmware-tied, newest link wins |
 | addac604-filter | .../addac600-series/addac604 | contents/productdownload/ADDAC604_DualFilter_A_0_3077.pdf |
 | addac701-diy | .../addac700-series/addac701rev2 | media.addacsystem.com/diy_guides/ADDAC701_DIYkit.pdf |
@@ -51,6 +65,42 @@ Where each committed manual's currently-published revision lives, per brand — 
 | addac712-vintpre | .../addac700-series/addac712 | contents/productdownload/ADDAC712_VintagePre_A_1.pdf |
 | addac713-stereomix | .../addac700-series/addac713 | contents/productdownload/ADDAC713_StereoDiscreteMixer_A_2.pdf |
 | addac714-vintclip | .../addac700-series/addac714 | contents/productdownload/ADDAC714_VintageClipper_A_0.pdf |
+| addac402-heuristic | .../addac400-series/addac402 | contents/productdownload/ADDAC402_UsersGuide_A_0_web_6500.pdf — Revision.01; 18 pages; fetched 2026-12-25 |
+| addac402-midi | .../addac400-series/addac402 (402B page links an older `ADDAC402_MIDIguide_0.pdf`) | contents/productdownload/ADDAC402_MIDIguide_1.pdf — Revision.01, January 2017; 9 pages; the 402 page's link is the newer `_1` |
+| addac403-clock | .../addac400-series/addac403 | contents/productdownload/ADDAC403_ClockSources_REV02.pdf — Revision.02, April 2021; 13 pages |
+| addac405-relabi | .../addac400-series/addac405 | contents/productdownload/ADDAC405_RelabiGenerator_A_2.pdf — Revision.01, October 2020; 7 pages |
+| addac406-bender | .../addac400-series/addac406 | contents/productdownload/ADDAC406_ClockBender_1507.pdf — Revision.01; 12 pages (`_1507` is an upload alias) |
+| addac501-random | .../addac500-series/addac501 | contents/productdownload/ADDAC501_SignalFlow_A_0.pdf — 1-page signal flow; the module has no user's guide |
+| addac501b-setup | .../addac500-series/addac501b (501 page links `ADDAC501B_SetupGuide_0[1].pdf`) | contents/productdownload/ADDAC501B_SetupGuide.pdf — 1 page, image only (no text layer) |
+| addac506-stochastic | .../addac500-series/addac506 (506B shares it) | contents/productdownload/ADDAC506_SignalFlow.pdf — Revision.01, July 2018; 2 pages |
+| addac507-bezier | .../addac500-series/addac507 | contents/productdownload/ADDAC507_BezierWaves_A_2.pdf — 9 pages |
+| addac508-swell | .../addac500-series/addac508 | contents/productdownload/ADDAC508_SwellPhysics_A_1-compressed.pdf — 10 pages |
+| addac800x-signalflow | .../addac800-series/addac800x | contents/productdownload/ADDAC800X_SignalFlow.pdf — 1-page signal flow diagram; downloaded 2026-12-25 |
+| addac805-router | .../addac800-series/addac805vs2 | contents/productdownload/ADDAC805_VCSignalRouter_A_0.pdf — user's guide; downloaded 2026-12-25 (page also links the DIY kit guide, not ours) |
+| addac805-signalflow | .../addac800-series/addac805vs2 | contents/productdownload/ADDAC805_SignalFlow_A_1.pdf — signal flow diagrams; downloaded 2026-12-25 |
+| addac807-diagrams | .../addac800-series/addac807 | contents/productdownload/ADDAC807_StereoMixerDiagrams_A_1.pdf — signal flow diagrams; downloaded 2026-12-25 |
+| addac807-connections | .../addac800-series/addac807 (807 A+, C, C+ link the same file) | contents/productdownload/ADDAC807_connections_A_2.pdf — connections sheet; downloaded 2026-12-25. Front panel drawing on the same page is not ours |
+| addac809-chain-router | .../addac800-series/addac809 | contents/productdownload/ADDAC809_ChainRouter_A_0.pdf — Revision.01, June 2022; downloaded 2026-12-25 |
+| addac809s-chain-router | .../addac800-series/addac809s | contents/productdownload/ADDAC809S_StereoChainRouter.pdf — downloaded 2026-12-25 |
+| addac813-stereomix | .../addac800-series/addac813 | contents/productdownload/ADDAC813_StereoMixer_A_3.pdf — downloaded 2026-12-25 (DIY kit guide on the page is not ours) |
+| addac814-matrix | .../addac800-series/addac814 | contents/productdownload/ADDAC814_MatrixMixer_REV02_3366.pdf — REV02; downloaded 2026-12-25 (DIY kit guide on the page is not ours) |
+| addac815-mixology | .../addac800-series/addac815 | contents/productdownload/ADDAC816_Mixology.pdf — ADDAC's file name says 816 but it is the ADDAC815 Mixology guide (January 2026); downloaded 2026-12-25 |
+| addac816-perc-vca | .../addac800-series/addac816 | contents/productdownload/ADDAC816_PercussionVCA.pdf — downloaded 2026-12-25 |
+| addac102-fmradio | .../addac100-series/addac102 | contents/productdownload/ADDAC102_USERS_GUIDE_VS2_7182.pdf — product page read 2026-12-24 |
+| addac103-tnet | .../addac100-series/addac103 | contents/productdownload/ADDAC103_SignalFlow_A_0.pdf — product page read 2026-12-24 |
+| addac105-cluster | .../addac100-series/addac105 | contents/productdownload/ADDAC105_4VoiceCluster_A_0.pdf — product page read 2026-12-24 |
+| addac120b-bass | .../addac120-series/addac120b | contents/productdownload/ADDAC120B_BassHeadstock&Bridge.pdf — product page read 2026-12-24 |
+| addac120pr-palmrest | .../addac120-series/addac120pr | contents/productdownload/ADDAC120PR_PalmRest_REV02.pdf — product page read 2026-12-24 |
+| addac128-frets | .../addac120-series/addac128 | contents/productdownload/ADDAC128_Frets.pdf — product page read 2026-12-24 |
+| addac128m-mfrets | .../addac120-series/addac128m | contents/productdownload/ADDAC128M_MicrotonalFrets.pdf — product page read 2026-12-24 |
+| addac601-filterbank | .../addac600-series/addac601 | contents/productdownload/ADDAC601_USERS_GUIDE.pdf — product page read 2026-12-24 |
+| addac603-tribp | .../addac600-series/addac603 | contents/productdownload/ADDAC603_SignalFlow_A_0web_1268.pdf — product page read 2026-12-24 |
+| addac605-tilt | .../addac600-series/addac605 | contents/productdownload/ADDAC605_VCTILT.pdf — product page read 2026-12-24 |
+| addac607-xover | .../addac600-series/addac607 | contents/productdownload/ADDAC607_Xover_A_0_2176.pdf — product page read 2026-12-24 |
+| addac611-tube | .../addac600-series/addac611 | contents/productdownload/ADDAC611_SignalFlow.pdf — product page read 2026-12-24 |
+| addac710-balouts | .../addac700-series/addac710 | contents/productdownload/ADDAC710_BalancedOuts_A_0.pdf — product page read 2026-12-24 |
+| addac711-balins | .../addac700-series/addac711 | contents/productdownload/ADDAC711_BalancedIns_A_0.pdf — product page read 2026-12-24 |
+| addac911-patchbay | www.addacsystem.com/en/products/19-utility-racks/addac911 | contents/productdownload/ADDAC911_UtilityPatchBay_0.pdf (link text says ADDAC911_UtilityPatchBay.pdf) — product page read 2026-12-24 |
 
 ### Standalone clamp source notes (2026-11-19)
 

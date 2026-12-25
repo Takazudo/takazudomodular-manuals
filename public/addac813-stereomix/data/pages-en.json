@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:38.550Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac813-stereomix/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC813 STEREO MIXER +\n\nUSER’S GUIDE . REV01\nMarch.2024\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC813 STEREO MIXER +</p>\n<p>USER’S GUIDE . REV01\nMarch.2024</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac813-stereomix/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to: ADDAC813 STEREO MIXER + USER’S GUIDE\nRevision.01 March.2024\n\nDESCRIPTION\n\nADDAC813 is a straight forward stereo mixer.\nFeaturing 5 stereo channels, 4 of them with attenuators, a mono send/return path for parallel processing plus stereo and mono outputs\n\nInputs\n\nFour channels with stereo input and gain knob.\nFifth channel with stereo input without gain knob, which are the prefered inputs to cascade several ADDAC813s when more channels are needed.\n\nMaster Output\n\n[Master Output] controls the level of the Inputs mix.\nTwo leds monitor the inputs mix.\n\nMono Send / Return\n\nThis mono send return path allows for easy integration of mono effects in a stereo chain. Plug your favorite module through it (filter, bbd delay, spring reverb...) or any mono pedal.\nThe Return Gain works in parallel with the Master Output, just like regular wet / dry controls.\nThe send output can be configured to be line or synth level via a jumper in the back.\n\nMain Outputs\n\nStereo output sums the Inputs Mix with the Return signal.\nThe Mono output is the sum of Left and Right outputs\n\nEffect Pedals\n\nUsing the send output at Line level, the user can connect the send output directly into mono effect pedals and have the pedals output connected directly into the return input without the need of an attenuator/amplifier module.\n\nThis module will also be available as a DIY kit..\n\nTech Specs:\n8HP\n4 cm deep\n50mA +12V\n50mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to: ADDAC813 STEREO MIXER + USER’S GUIDE\nRevision.01 March.2024</p>\n<p>DESCRIPTION</p>\n<p>ADDAC813 is a straight forward stereo mixer.\nFeaturing 5 stereo channels, 4 of them with attenuators, a mono send/return path for parallel processing plus stereo and mono outputs</p>\n<p>Inputs</p>\n<p>Four channels with stereo input and gain knob.\nFifth channel with stereo input without gain knob, which are the prefered inputs to cascade several ADDAC813s when more channels are needed.</p>\n<p>Master Output</p>\n<p>[Master Output] controls the level of the Inputs mix.\nTwo leds monitor the inputs mix.</p>\n<p>Mono Send / Return</p>\n<p>This mono send return path allows for easy integration of mono effects in a stereo chain. Plug your favorite module through it (filter, bbd delay, spring reverb...) or any mono pedal.\nThe Return Gain works in parallel with the Master Output, just like regular wet / dry controls.\nThe send output can be configured to be line or synth level via a jumper in the back.</p>\n<p>Main Outputs</p>\n<p>Stereo output sums the Inputs Mix with the Return signal.\nThe Mono output is the sum of Left and Right outputs</p>\n<p>Effect Pedals</p>\n<p>Using the send output at Line level, the user can connect the send output directly into mono effect pedals and have the pedals output connected directly into the return input without the need of an attenuator/amplifier module.</p>\n<p>This module will also be available as a DIY kit..</p>\n<p>Tech Specs:\n8HP\n4 cm deep\n50mA +12V\n50mA -12V</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac813-stereomix/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "ADDAC813 STEREO MIXER+ SIGNAL FLOW DIAGRAM\n\nCH1 LEFT INPUT / CH1 RIGHT INPUT → GAIN CONTROL\nCH2 LEFT INPUT / CH2 RIGHT INPUT → GAIN CONTROL\nCH3 LEFT INPUT / CH3 RIGHT INPUT → GAIN CONTROL\nCH4 LEFT INPUT / CH4 RIGHT INPUT → GAIN CONTROL\nCH5 LEFT INPUT / CH5 RIGHT INPUT\n\nINPUTS MIX\n\nSEND MONO MIX → SYNTH/LINE SEND GAIN CONTROL (VIA BACK JUMPER) → SEND OUTPUT\n\nINPUTS MIX MASTER GAIN CONTROL (x2 AMPLIFICATION)\n\nRETURN INPUT → RETURN GAIN CONTROL (x5 AMPLIFICATION)\n\nINPUTS + RETURN MIX → LEFT OUTPUT / RIGHT OUTPUT\n\nMONO MIX → MONO OUTPUT\n\nEXTERNAL FX CHAIN: MONO EFFECT MODULE / PEDAL → MONO EFFECT MODULE / PEDAL",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC813 STEREO MIXER+ SIGNAL FLOW DIAGRAM</p>\n<p>CH1 LEFT INPUT / CH1 RIGHT INPUT → GAIN CONTROL\nCH2 LEFT INPUT / CH2 RIGHT INPUT → GAIN CONTROL\nCH3 LEFT INPUT / CH3 RIGHT INPUT → GAIN CONTROL\nCH4 LEFT INPUT / CH4 RIGHT INPUT → GAIN CONTROL\nCH5 LEFT INPUT / CH5 RIGHT INPUT</p>\n<p>INPUTS MIX</p>\n<p>SEND MONO MIX → SYNTH/LINE SEND GAIN CONTROL (VIA BACK JUMPER) → SEND OUTPUT</p>\n<p>INPUTS MIX MASTER GAIN CONTROL (x2 AMPLIFICATION)</p>\n<p>RETURN INPUT → RETURN GAIN CONTROL (x5 AMPLIFICATION)</p>\n<p>INPUTS + RETURN MIX → LEFT OUTPUT / RIGHT OUTPUT</p>\n<p>MONO MIX → MONO OUTPUT</p>\n<p>EXTERNAL FX CHAIN: MONO EFFECT MODULE / PEDAL → MONO EFFECT MODULE / PEDAL</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac813-stereomix/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION\n\n- Channel 1 Gain control\n- Channel 2 Gain control\n- Channel 3 Gain control\n- Channel 4 Gain control\n- Return Gain control\n- Led L+R level monitors\n- Master Mix Gain control\n- Channel 1 Inputs (Left normalled to Right)\n- Channel 2 Inputs (Left normalled to Right)\n- Channel 3 Inputs (Left normalled to Right)\n- Channel 4 Inputs (Left normalled to Right)\n- Channel 5 Inputs (Left normalled to Right)\n- Send Output\n- Return Input\n- Mono Output\n- Left Output\n- Right Output",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION</p>\n<ul>\n<li>Channel 1 Gain control</li>\n<li>Channel 2 Gain control</li>\n<li>Channel 3 Gain control</li>\n<li>Channel 4 Gain control</li>\n<li>Return Gain control</li>\n<li>Led L+R level monitors</li>\n<li>Master Mix Gain control</li>\n<li>Channel 1 Inputs (Left normalled to Right)</li>\n<li>Channel 2 Inputs (Left normalled to Right)</li>\n<li>Channel 3 Inputs (Left normalled to Right)</li>\n<li>Channel 4 Inputs (Left normalled to Right)</li>\n<li>Channel 5 Inputs (Left normalled to Right)</li>\n<li>Send Output</li>\n<li>Return Input</li>\n<li>Mono Output</li>\n<li>Left Output</li>\n<li>Right Output</li>\n</ul>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac813-stereomix/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com\n\nADDAC813 USER’S GUIDE\nRevision.01 March.2024",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC813 USER’S GUIDE\nRevision.01 March.2024</p>"
+    }
+  ]
+}

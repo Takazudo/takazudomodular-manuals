@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "（表紙：ADDAC221パネル画像） 10x9 CHANNEL CV TO CC MIDI SYSTEM ADDAC221 ADDAC System ADDAC221 CV TO CC MIDI SYSTEM MIDI CONFIGURATION APPLICATION Revision.01 July.2017",
+    "url": "/addac221-cv-to-cc/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ADDAC System ADDAC221 MIDI CONFIGURATION July.2017 Application Interface （画面図：ADDAC221 MIDI CONFIGURATION REV.002、CONNECTION: INACTIVE、MIDI INPUT、MIDI OUTPUT、PRESETS 1〜9、Button / Ch / CC の表（01〜10）、save to disk、load from file、request preset、upload preset、request all presets、upload all presets） (1) 接続モニター。接続状態（Active / Inactive）を表示します。 (2) MIDI Input Source。モジュールのMIDI Inポートを選択します。 (3) Midi Output Source。モジュールのMIDI Outポートを選択します。 (4) Presets選択。設定するプリセットを選びます。 (5) モジュールの入力チャンネル (6) MIDIチャンネルの設定 (7)",
+    "url": "/addac221-cv-to-cc/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "ADDAC221 MIDI CONFIGURATION Instructions モジュールをEurorackフレームに取り付けて電源を供給し、モジュール前面からUSBケーブルをコンピューターに接続します。 アプリを開き、モジュールのMIDI inとoutのポート(2)と(3)を選択します。正しいポートが選択されていれば、接続状態エリア(1)に「CONNECTION: ACTIVE」と表示されます。 接続状態がActiveになると、アプリケーションはモジュールのメモリーからすべてのプリセットを取得し、中央の表に表示します。 Using the module for the first time まず作業したいPreset(4)を選択し、次に10個のCV入力(5)それぞれについて、MIDIチャンネル(6)とCC番号(7)を選んで表を編集します。 その後、「Upload Preset」(11)ボタンをクリックすれば、すぐにプリセットをモジュールにアップロードできます。 ボタンを押すと、設定はモジュールのメモリーに保存され、電源をOFFにしても保持されます。 Update a single",
+    "url": "/addac221-cv-to-cc/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "フィードバック、ご意見、問題がございましたら、以下までご連絡ください： addac@addacsystem.com Thanks to: André Perrotta ADDAC221 MIDI CONFIGURATION APPLICATION Revision.01 July.2017",
+    "url": "/addac221-cv-to-cc/page/4"
+  }
+]

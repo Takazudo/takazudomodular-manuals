@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:24:48.179Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac309-cv2exp/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "November.2023\n\nUSER’S GUIDE . REV01\n\nADDAC309\nCV TO EXPRESSION\n\nINTRODUCING",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>November.2023</p>\n<p>USER’S GUIDE . REV01</p>\n<p>ADDAC309\nCV TO EXPRESSION</p>\n<p>INTRODUCING</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac309-cv2exp/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to:\n\nDESCRIPTION\n\nSIGNAL FLOW DIAGRAM\n\nADDAC309 CV to Expression allows a simple and straight forward connection between modular and effect pedals that features expression pedal TRS inputs.\n\nInstead of using an expression pedal into the effects pedal the user can use this module in between a CV source and the Effects pedal to be controlled.\n\nThis is a great way to control the available parameters on the effects pedals straight from a CV source.\n\nADDAC309 features 2 channels each with a CV Input with attenuator and a 1/4’ jack output.\n\nThis is a passive module, the power needed for operation is taken from the pedal power instead of the modular frame, this allows for perfect matching of the pedal’s operating voltage which can range from 3.3v to 9v.\n\nTech Specs:\n\n4HP\n3,5 cm deep\n0mA +12V\n0mA -12V\n\nTO PEDAL 2 EXPRESSION INPUT\nEFFECT PEDAL 2 EXPRESSION INPUT (TRS)\nCV INPUT 2　CV 2 ATTENUATOR\n\nTO PEDAL 1 EXPRESSION INPUT\nEFFECT PEDAL 1 EXPRESSION INPUT (TRS)\nCV INPUT 1　CV 1 ATTENUATOR\n\nChannel 1 Attenuator\n\nChannel 1 Output\n\nChannel 1 Input\n\nChannel 2 Attenuator\n\nChannel 2 Output\n\nChannel 2 Input",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to:</p>\n<p>DESCRIPTION</p>\n<p>SIGNAL FLOW DIAGRAM</p>\n<p>ADDAC309 CV to Expression allows a simple and straight forward connection between modular and effect pedals that features expression pedal TRS inputs.</p>\n<p>Instead of using an expression pedal into the effects pedal the user can use this module in between a CV source and the Effects pedal to be controlled.</p>\n<p>This is a great way to control the available parameters on the effects pedals straight from a CV source.</p>\n<p>ADDAC309 features 2 channels each with a CV Input with attenuator and a 1/4’ jack output.</p>\n<p>This is a passive module, the power needed for operation is taken from the pedal power instead of the modular frame, this allows for perfect matching of the pedal’s operating voltage which can range from 3.3v to 9v.</p>\n<p>Tech Specs:</p>\n<p>4HP\n3,5 cm deep\n0mA +12V\n0mA -12V</p>\n<p>TO PEDAL 2 EXPRESSION INPUT\nEFFECT PEDAL 2 EXPRESSION INPUT (TRS)\nCV INPUT 2　CV 2 ATTENUATOR</p>\n<p>TO PEDAL 1 EXPRESSION INPUT\nEFFECT PEDAL 1 EXPRESSION INPUT (TRS)\nCV INPUT 1　CV 1 ATTENUATOR</p>\n<p>Channel 1 Attenuator</p>\n<p>Channel 1 Output</p>\n<p>Channel 1 Input</p>\n<p>Channel 2 Attenuator</p>\n<p>Channel 2 Output</p>\n<p>Channel 2 Input</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac309-cv2exp/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\n\naddac@addacsystem.com\n\nADDAC309　USER’S GUIDE\n\nNovember.2023　Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:</p>\n<p><a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC309　USER’S GUIDE</p>\n<p>November.2023　Revision.01</p>"
+    }
+  ]
+}

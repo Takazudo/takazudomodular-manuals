@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC System Instruments for Sonic Expression Est.2009 INTRODUCING ADDAC507 RANDOM BÉZIER WAVES USER'S GUIDE . REV01 March.2024 コラボレーション： MONOTRAIL From Portugal with Love!",
+    "url": "/addac507-bezier/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ようこそ： ADDAC507 RANDOM BÉZIER WAVES USER'S GUIDE WELCOME このモジュールは、Monotrail こと Rijnder Kamerbeek のアイデアから生まれました。ランダムなポイント間を補間するシンプルなランダムジェネレーターで、いわば複雑で絶えず変化し続ける LFO のようなものです。 コンセプトはシンプルです。本機は同一のスムーズなランダム電圧ジェネレーターを 2 基搭載しています。それぞれに Frequency、Level、Offset、Curve のコントロールがあります。Frequency コントロールは、バイポーラーのランダム電圧が生成される一定のペースを設定します。Level コントロールは出力のアッテネーター/VCA として機能し、最大出力から完全に閉じた状態までをカバーします。Offset は波形全体を電圧範囲内で上下にシフトできます。Curve は補間のカーブ形状を決定します。メイン出力のバイポーラーの動きと Gate 出力は LED で視覚的に表示されます。 Frequency と Level",
+    "url": "/addac507-bezier/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "CONTROLS DESCRIPTION [FREQUENCY] ランダムステップ間のサイクル/インターバル時間を設定します。各サイクルごとに新しいランダム電圧が生成されます。そしてサイクル時間の間に、現在の値から新たに生成された値へと補間します。 （図：FREQUENCY CYCLE、INTERPOLATION、CURRENT VALUE、NEXT VALUE、WAVE OUTPUT、+5v / 0v / -5v） [LEVEL] 電圧出力の範囲を設定します。最大範囲は ±5V です。 [LIMIT/FOLD/THRU] 電圧が最大範囲に達したときの動作を設定します： LIMIT：値を最大 ±5v に制限します。 FOLD：一般的なウェーブフォルダーのように電圧を折り返します。この設定では、より多くの折り返しが起こるように出力電圧範囲が 2 倍になります。 THRU：電圧が反転し、反対の極性側に現れます。 （図：LIMIT、FOLD、THRU、+5v / 0v / -5v） [OFFSET] 電圧出力全体を上下に移動します。最大範囲は ±5V です。 [CURVE] 補間の",
+    "url": "/addac507-bezier/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "OUTPUTS DESCRIPTION [AB AVERAGE] & [INVERTED AVERAGE] チャンネル A と B の平均値と反転平均値です：(A+B)/2 （図：CHANNEL A、CHANNEL B、AVERAGE / AVERAGE、INVERTED AVERAGE） [WAVE] 「wave」の CV 出力です。 [INVERTED WAVE] 「wave」を反転した CV 出力です。 LEDS MONITOR 上部の LED は、各チャンネルの電圧と Gate 出力をモニターします。 （図：+ / − / G の LED）",
+    "url": "/addac507-bezier/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "GATE OUTPUT [GATE] 出力には、チャンネルによって 2 種類の動作があります。 CHANNEL A - CLOCK OUTPUT Gate 出力は、新しいサイクルごとに 15ms のトリガーを出力します。 CHANNEL B - COMPARATOR OUTPUT Gate 出力は、電圧出力がレンジの中央位置より上にあるときに ON になります。たとえば、Offset がかかっていない場合、正の側にある間はゲートが ON、負の側にある間は OFF になります。 （図：VOLTAGE、GATE A — CHANNEL A: CLOCKED、GATE B — CHANNEL B: COMPARATOR、+5v / 0v / -5v）",
+    "url": "/addac507-bezier/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "BÉZIER INTERPOLATION Wikipedia には次のように説明されています。「Bézier 曲線は、コンピューターグラフィックスで滑らかな曲線をモデル化するために広く使われています。曲線はそのコントロールポイントの凸包の中に完全に収まるため、コントロールポイントをグラフィカルに表示し、曲線を直感的に操作するために使うことができます」 本機では、これらのコントロールポイントを活用して 2 つのランダムポイント間を補間しています。コントロールポイントは非常に制御された方法で扱われます。コントロールノブを反時計回りに回すとコントロールポイントは垂直方向に移動し（2 つのランダムポイントの差の半分まで）、時計回りに回すと水平方向に移動します（サイクル周期の半分まで）。ノブが 12 時の位置では、補間はリニアになります。 右のグラフィックは、これらの原理の例をコントロールポイントを赤で示したものです。 （図：CURVE INTERPOLATION） 以下に、カーブ形状の時間変化の例を 3 つ示します。これはコントロールノブを、反時計回りいっぱい、12",
+    "url": "/addac507-bezier/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "CROSS PATCHING よりダイナミックで予測不能な動作を実現するため、本モジュールは出荷時の初期状態で、チャンネル A の出力がチャンネル B の Frequency と Level に内部ルーティングされ、同様にチャンネル B の出力がチャンネル A の Frequency と Level に内部ルーティングされています。 アッテヌバーターで各入力のゲインをコントロールします。 ご存じのとおり、アッテヌバーターで CV 入力を完全に減衰させることは物理的にほぼ不可能で、常にわずかな漏れが生じます。この効果が望ましくない場合は、裏面のジャンパーでこれらの内部ルーティングを無効にすることができます。 裏面 PCB 上のジャンパーの位置と、4 つのジャンパーそれぞれの希望する位置については、下の図を参照してください。 ジャックを挿入すると、この内部ルーティングは物理的に無効になります。 （図：DEFAULT STATE — ON / OFF CHANNEL 2 OUTPUT TO：FREQUENCY A、LEVEL A CHANNEL 1 OUTPUT TO：FREQUENCY",
+    "url": "/addac507-bezier/page/7"
+  },
+  {
+    "id": "8",
+    "pageNum": 8,
+    "title": "Page 8",
+    "sectionName": null,
+    "body": "SIGNAL FLOW DIAGRAM B TO A NORMALIZATION：ON / OFF BACK JUMPER → FREQUENCY A CV IN、ON / OFF BACK JUMPER → LEVEL A CV IN FREQUENCY A INITIAL、FREQUENCY A ATTENUVERTER、LEVEL A INITIAL、LEVEL A ATTENUVERTER、CLIPPING A: LIMIT / FOLD / THRU、OFFSET A、CURVE A → MCU A TO B NORMALIZATION：ON / OFF BACK JUMPER → FREQUENCY B CV IN、ON / OFF BACK JUMPER → LEVEL B CV IN FREQUENCY B INITIAL、FREQUENCY B ATTENUVERTER、LEVEL B INITIAL、LEVEL B ATTENUVERTER、OFFSET B、CURVE B、CLIPPING B: LIMIT / FOLD / THRU → MCU MCU (A)",
+    "url": "/addac507-bezier/page/8"
+  },
+  {
+    "id": "9",
+    "pageNum": 9,
+    "title": "Page 9",
+    "sectionName": null,
+    "body": "フィードバック、コメント、問題点については、以下までご連絡ください： addac@addacsystem.com",
+    "url": "/addac507-bezier/page/9"
+  }
+]

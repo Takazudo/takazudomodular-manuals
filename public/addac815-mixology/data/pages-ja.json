@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:44.163Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac815-mixology/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC815 MIXOLOGY\nUSER'S GUIDE . REV1\nJanuary.2026\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC815 MIXOLOGY\nUSER'S GUIDE . REV1\nJanuary.2026</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac815-mixology/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ようこそ：ADDAC815 MIXOLOGY ユーザーズガイド\n\nRevision.01 January.2026\n\nWELCOME\n\nこのモジュールはデュアルのエフェクトチェーン・ルーター兼フィードバッカーです。3x3のマトリクスミキサーと見ることもでき、10Hpというコンパクトなモジュールに収めながら、多様な構成を実現できるようにあらかじめ内部結線されています。\n\nこれがモジュールの基本的な信号経路です。モジュールの最初には2つの入力信号があり、それらはモノにミックスされ、[INPUT GAIN]ノブで減衰されます。\n\n入力信号は次にFX1、FX2、DRYへ送られます。\n\n両FXのReturn信号は、[FX1 | FX2]コントロールノブでバランスを調整できます。このノブにはAttenuverter付きのCV入力も備わっています。\n\nReturn MixとDryの信号は、[WET | DRY]コントロールノブでバランスを調整できます。このノブにもAttenuverter付きのCV入力が備わっています。\n\nこの最終的な信号がOutputへ送られます。\n\n図のラベル：INPUT 1 / INPUT 2 → INPUTS MONO SUM → INPUT GAIN → FX1 SEND / FX2 SEND、FX1 RETURN / FX2 RETURN → FX1 / FX2 CROSSFADE → WET / DRY CROSSFADE → OUTPUT\n\nTech Specs（仕様）：\n\n- 10HP\n- 奥行き4.5cm\n- 70mA +12V\n- 40mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ようこそ：ADDAC815 MIXOLOGY ユーザーズガイド</p>\n<p>Revision.01 January.2026</p>\n<p>WELCOME</p>\n<p>このモジュールはデュアルのエフェクトチェーン・ルーター兼フィードバッカーです。3x3のマトリクスミキサーと見ることもでき、10Hpというコンパクトなモジュールに収めながら、多様な構成を実現できるようにあらかじめ内部結線されています。</p>\n<p>これがモジュールの基本的な信号経路です。モジュールの最初には2つの入力信号があり、それらはモノにミックスされ、[INPUT GAIN]ノブで減衰されます。</p>\n<p>入力信号は次にFX1、FX2、DRYへ送られます。</p>\n<p>両FXのReturn信号は、[FX1 | FX2]コントロールノブでバランスを調整できます。このノブにはAttenuverter付きのCV入力も備わっています。</p>\n<p>Return MixとDryの信号は、[WET | DRY]コントロールノブでバランスを調整できます。このノブにもAttenuverter付きのCV入力が備わっています。</p>\n<p>この最終的な信号がOutputへ送られます。</p>\n<p>図のラベル：INPUT 1 / INPUT 2 → INPUTS MONO SUM → INPUT GAIN → FX1 SEND / FX2 SEND、FX1 RETURN / FX2 RETURN → FX1 / FX2 CROSSFADE → WET / DRY CROSSFADE → OUTPUT</p>\n<p>Tech Specs（仕様）：</p>\n<ul>\n<li>10HP</li>\n<li>奥行き4.5cm</li>\n<li>70mA +12V</li>\n<li>40mA -12V</li>\n</ul>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac815-mixology/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION（各部の説明）\n\n実際の信号経路は前のページで示したものより少し複雑です。各FXチャンネルは、その入力をDry Input信号か、反対側のFXのreturn信号のどちらかにルーティングできます。これによりパラレルまたはシリーズの構成や、FXの順序の入れ替え（例：FX1からFX2へ、またはFX2からFX1へ）が可能になります。\n\nさらに2つのフィードバックループがあります。つまり、各FXチェーンのreturnを自身のsendへ、または反対側のFXのsendへフィードバックでき、個別のフィードバックループや、シリーズのフィードバックループ（例：FX1からFX2へ送り、FX2をFX1へフィードバック）を作れます。\n\n出力の前には2つのクロスオーバーミックスがあります：\n[FX1 | FX2]はFX1とFX2の間をクロスフェードします。\n[WET | DRY]はFX1|FX2の入力とDry信号の間をクロスフェードします。\nこれらのコントロールにはどちらもCV InputとAttenuverterがあります。\nモニターLEDは両クロスオーバーの動作状態を表示します。\n\n図のラベル：INPUT 1 / INPUT 2 → INPUTS MONO SUM → INPUT GAIN、ROUTE FX2/DRY TO FX1 SEND、ROUTE DRY/FX1 TO FX2 SEND、FX1 SEND / FX1 RETURN、FX2 SEND / FX2 RETURN、ROUTE FEEDBACK TO FX1 / FX2、FX1 FEEDBACK、FX2 FEEDBACK、CV INPUT & ATTENUVERTER → FX1 / FX2 CROSSFADE、CV INPUT & ATTENUVERTER → WET / DRY CROSSFADE → OUTPUT\n\nMIXOLOGY DOSEAGES（ミクソロジーの配合例）\n\n両方のクロスフェーダーが出力信号にどう影響するかの例です。上段のWET | DRYノブはFX MIX ↔ INPUT、下段のFX MIXノブはFX2 ↔ FX1を表します。\n\n- INPUT: 0%　FX1: 0%　FX2: 100%\n- INPUT: 0%　FX1: 100%　FX2: 0%\n- INPUT: 0%　FX1: 50%　FX2: 50%\n- INPUT: 20%　FX1: 40%　FX2: 40%\n- INPUT: 50%　FX1: 25%　FX2: 25%\n- INPUT: 75%　FX1: 18.75%　FX2: 6.25%\n- INPUT: 100%　FX1: 0%　FX2: 0%",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION（各部の説明）</p>\n<p>実際の信号経路は前のページで示したものより少し複雑です。各FXチャンネルは、その入力をDry Input信号か、反対側のFXのreturn信号のどちらかにルーティングできます。これによりパラレルまたはシリーズの構成や、FXの順序の入れ替え（例：FX1からFX2へ、またはFX2からFX1へ）が可能になります。</p>\n<p>さらに2つのフィードバックループがあります。つまり、各FXチェーンのreturnを自身のsendへ、または反対側のFXのsendへフィードバックでき、個別のフィードバックループや、シリーズのフィードバックループ（例：FX1からFX2へ送り、FX2をFX1へフィードバック）を作れます。</p>\n<p>出力の前には2つのクロスオーバーミックスがあります：\n[FX1 | FX2]はFX1とFX2の間をクロスフェードします。\n[WET | DRY]はFX1|FX2の入力とDry信号の間をクロスフェードします。\nこれらのコントロールにはどちらもCV InputとAttenuverterがあります。\nモニターLEDは両クロスオーバーの動作状態を表示します。</p>\n<p>図のラベル：INPUT 1 / INPUT 2 → INPUTS MONO SUM → INPUT GAIN、ROUTE FX2/DRY TO FX1 SEND、ROUTE DRY/FX1 TO FX2 SEND、FX1 SEND / FX1 RETURN、FX2 SEND / FX2 RETURN、ROUTE FEEDBACK TO FX1 / FX2、FX1 FEEDBACK、FX2 FEEDBACK、CV INPUT &#x26; ATTENUVERTER → FX1 / FX2 CROSSFADE、CV INPUT &#x26; ATTENUVERTER → WET / DRY CROSSFADE → OUTPUT</p>\n<p>MIXOLOGY DOSEAGES（ミクソロジーの配合例）</p>\n<p>両方のクロスフェーダーが出力信号にどう影響するかの例です。上段のWET | DRYノブはFX MIX ↔ INPUT、下段のFX MIXノブはFX2 ↔ FX1を表します。</p>\n<ul>\n<li>INPUT: 0%　FX1: 0%　FX2: 100%</li>\n<li>INPUT: 0%　FX1: 100%　FX2: 0%</li>\n<li>INPUT: 0%　FX1: 50%　FX2: 50%</li>\n<li>INPUT: 20%　FX1: 40%　FX2: 40%</li>\n<li>INPUT: 50%　FX1: 25%　FX2: 25%</li>\n<li>INPUT: 75%　FX1: 18.75%　FX2: 6.25%</li>\n<li>INPUT: 100%　FX1: 0%　FX2: 0%</li>\n</ul>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac815-mixology/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "PROCESSING CONFIGURATIONS（処理の構成）\n\nINPUT PARALLEL PROCESSING（入力のパラレル処理）\n\nFX Sendスイッチを使ってパラレルチェーンを構成する最もシンプルな例です。INPUTはFX1とFX2の両方のChainを通ります。\n\n図の出力：INPUT>FX2、INPUT>FX1、INPUT\n\nINPUT SERIES PROCESSING（入力のシリーズ処理）\n\nFX Sendスイッチを使ってSERIESチェーンを構成する例です。INPUTはFX1 Chainを通り、その後FX2 Chainへルーティングされます（[FX2 SEND]スイッチをFX1に設定した場合）。\n\n図の出力：INPUT>FX1>FX2、INPUT>FX1、INPUT\n\nPARALLEL & SERIES (FEEDBACK) PROCESSING（パラレル＆シリーズ（フィードバック）処理）\n\nFX Sendスイッチを使って入力のパラレル処理チェーンを構成する例です。InputはFX1とFX2の両方のChainを通り、同時にFX1 Feedbackを使ってFX1 ChainをFX2 Chainへ合算します。\n\nその結果、Input信号は両方のFX Chainでパラレルに処理されます。\nただし、FX2 Chainは2つの信号を処理しています：\n\n1. Input信号（[FX2 SEND]スイッチをDRYに設定した場合）\n\n2. FX1 Chainの出力（[FEEDBACK ROUTING]スイッチをFX2に設定し、[FX1 FEEDBACK]ノブでFX2 Chainへ送る音量を設定した場合）\n\n2つ目の図は、FX1とFX2の順序を入れ替えた、まったく同じ構成を示しています。\n\n図の出力：INPUT>FX2 + INPUT>FX1>FEEDBACK>FX2、INPUT>FX1、INPUT／INPUT>FX2、INPUT>FX1 + INPUT>FX2>FEEDBACK>FX1、INPUT\n\n最終的な結果は、FX1とFX2のチェーン構成と、[FX1 FX2 MIX]および[WET DRY MIX]ノブとの複雑な組み合わせになります。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>PROCESSING CONFIGURATIONS（処理の構成）</p>\n<p>INPUT PARALLEL PROCESSING（入力のパラレル処理）</p>\n<p>FX Sendスイッチを使ってパラレルチェーンを構成する最もシンプルな例です。INPUTはFX1とFX2の両方のChainを通ります。</p>\n<p>図の出力：INPUT>FX2、INPUT>FX1、INPUT</p>\n<p>INPUT SERIES PROCESSING（入力のシリーズ処理）</p>\n<p>FX Sendスイッチを使ってSERIESチェーンを構成する例です。INPUTはFX1 Chainを通り、その後FX2 Chainへルーティングされます（[FX2 SEND]スイッチをFX1に設定した場合）。</p>\n<p>図の出力：INPUT>FX1>FX2、INPUT>FX1、INPUT</p>\n<p>PARALLEL &#x26; SERIES (FEEDBACK) PROCESSING（パラレル＆シリーズ（フィードバック）処理）</p>\n<p>FX Sendスイッチを使って入力のパラレル処理チェーンを構成する例です。InputはFX1とFX2の両方のChainを通り、同時にFX1 Feedbackを使ってFX1 ChainをFX2 Chainへ合算します。</p>\n<p>その結果、Input信号は両方のFX Chainでパラレルに処理されます。\nただし、FX2 Chainは2つの信号を処理しています：</p>\n<ol>\n<li>\n<p>Input信号（[FX2 SEND]スイッチをDRYに設定した場合）</p>\n</li>\n<li>\n<p>FX1 Chainの出力（[FEEDBACK ROUTING]スイッチをFX2に設定し、[FX1 FEEDBACK]ノブでFX2 Chainへ送る音量を設定した場合）</p>\n</li>\n</ol>\n<p>2つ目の図は、FX1とFX2の順序を入れ替えた、まったく同じ構成を示しています。</p>\n<p>図の出力：INPUT>FX2 + INPUT>FX1>FEEDBACK>FX2、INPUT>FX1、INPUT／INPUT>FX2、INPUT>FX1 + INPUT>FX2>FEEDBACK>FX1、INPUT</p>\n<p>最終的な結果は、FX1とFX2のチェーン構成と、[FX1 FX2 MIX]および[WET DRY MIX]ノブとの複雑な組み合わせになります。</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac815-mixology/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION（各部の説明）\n\n- FX MIX Monitor Leds：FX MIXのモニターLED\n- FX MIX X-Fade Initial Control：FX MIXのX-Fade初期値コントロール\n- FX MIX CV Attenuverter：FX MIXのCVアッテヌバーター\n- FX1 FEEDBACK Gain：FX1 FEEDBACKのゲイン\n- FX1 FEEDBACK Routing：FX1 FEEDBACKのルーティング\n- FX1 Send Source：FX1 Sendのソース\n- FX MIX CV Input：FX MIXのCV入力\n\n- WET/DRY MIX Monitor Leds：WET/DRY MIXのモニターLED\n- WET/DRY MIX X-Fade Initial Control：WET/DRY MIXのX-Fade初期値コントロール\n- WET/DRY MIX CV Attenuverter：WET/DRY MIXのCVアッテヌバーター\n- FX2 FEEDBACK Gain：FX2 FEEDBACKのゲイン\n- FX2 FEEDBACK Routing：FX2 FEEDBACKのルーティング\n- FX2 Send Source：FX2 Sendのソース\n- WET/DRY MIX CV Input：WET/DRY MIXのCV入力\n\n- EXTERNAL EFFECTS CHAIN 1：外部エフェクトチェーン1（SEND 1 / RETURN 1）\n- EXTERNAL EFFECTS CHAIN 2：外部エフェクトチェーン2（SEND 2 / RETURN 2）\n- INPUT 1 & 2：入力1と2\n- INPUT GAIN：入力ゲイン\n- OUTPUT：出力",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION（各部の説明）</p>\n<ul>\n<li>\n<p>FX MIX Monitor Leds：FX MIXのモニターLED</p>\n</li>\n<li>\n<p>FX MIX X-Fade Initial Control：FX MIXのX-Fade初期値コントロール</p>\n</li>\n<li>\n<p>FX MIX CV Attenuverter：FX MIXのCVアッテヌバーター</p>\n</li>\n<li>\n<p>FX1 FEEDBACK Gain：FX1 FEEDBACKのゲイン</p>\n</li>\n<li>\n<p>FX1 FEEDBACK Routing：FX1 FEEDBACKのルーティング</p>\n</li>\n<li>\n<p>FX1 Send Source：FX1 Sendのソース</p>\n</li>\n<li>\n<p>FX MIX CV Input：FX MIXのCV入力</p>\n</li>\n<li>\n<p>WET/DRY MIX Monitor Leds：WET/DRY MIXのモニターLED</p>\n</li>\n<li>\n<p>WET/DRY MIX X-Fade Initial Control：WET/DRY MIXのX-Fade初期値コントロール</p>\n</li>\n<li>\n<p>WET/DRY MIX CV Attenuverter：WET/DRY MIXのCVアッテヌバーター</p>\n</li>\n<li>\n<p>FX2 FEEDBACK Gain：FX2 FEEDBACKのゲイン</p>\n</li>\n<li>\n<p>FX2 FEEDBACK Routing：FX2 FEEDBACKのルーティング</p>\n</li>\n<li>\n<p>FX2 Send Source：FX2 Sendのソース</p>\n</li>\n<li>\n<p>WET/DRY MIX CV Input：WET/DRY MIXのCV入力</p>\n</li>\n<li>\n<p>EXTERNAL EFFECTS CHAIN 1：外部エフェクトチェーン1（SEND 1 / RETURN 1）</p>\n</li>\n<li>\n<p>EXTERNAL EFFECTS CHAIN 2：外部エフェクトチェーン2（SEND 2 / RETURN 2）</p>\n</li>\n<li>\n<p>INPUT 1 &#x26; 2：入力1と2</p>\n</li>\n<li>\n<p>INPUT GAIN：入力ゲイン</p>\n</li>\n<li>\n<p>OUTPUT：出力</p>\n</li>\n</ul>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac815-mixology/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "ADDAC815 MIXOLOGY SIGNAL FLOW DIAGRAM（信号の流れの図）\n\nINPUT 1とINPUT 2はまとめられてINPUT GAINへ送られます。INPUT GAINの出力は、ROUTE INPUT OR FX2 TO FX1 SEND、ROUTE INPUT OR FX2 TO FX2 SEND、そしてDRY / WET CROSSFADEのDRY側へ分配されます。\n\nFX1 SEND → EXTERNAL EFFECTS CHAIN 1 → FX1 RETURN。FX1 RETURNはFX1 / FX2 CROSSFADEへ送られるとともに、FX1 FEEDBACK → ROUTE FEEDBACK TO FX1 OR FX2を経て、FX1 SENDまたはFX2 SENDへ戻されます。\n\nFX2 SEND → EXTERNAL EFFECTS CHAIN 2 → FX2 RETURN。FX2 RETURNはFX1 / FX2 CROSSFADEへ送られるとともに、FX2 FEEDBACK → ROUTE FEEDBACK TO FX1 OR FX2を経て、FX1 SENDまたはFX2 SENDへ戻されます。\n\nFX1 / FX2 CROSSFADEはCV INPUT → ATTENUVERTERでコントロールされ、その出力はDRY / WET CROSSFADEへ送られます。DRY / WET CROSSFADEもCV INPUT → ATTENUVERTERでコントロールされ、OUTPUTへ出力されます。\n\nEFFECTS CHAIN SIGNAL FLOW DIAGRAM（エフェクトチェーンの信号の流れの図）\n\nFROM INPUT / FROM FX2 → ROUTE FX1 SEND → FX1 SEND → EXTERNAL EFFECTS CHAIN 1 → FX1 RETURN → TO FX MIX\n\nFX1 RETURN → FX1 FEEDBACK → ROUTE FEEDBACK TO FX1 OR FX2 → FX1 SEND、またはTO FX2 SEND",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC815 MIXOLOGY SIGNAL FLOW DIAGRAM（信号の流れの図）</p>\n<p>INPUT 1とINPUT 2はまとめられてINPUT GAINへ送られます。INPUT GAINの出力は、ROUTE INPUT OR FX2 TO FX1 SEND、ROUTE INPUT OR FX2 TO FX2 SEND、そしてDRY / WET CROSSFADEのDRY側へ分配されます。</p>\n<p>FX1 SEND → EXTERNAL EFFECTS CHAIN 1 → FX1 RETURN。FX1 RETURNはFX1 / FX2 CROSSFADEへ送られるとともに、FX1 FEEDBACK → ROUTE FEEDBACK TO FX1 OR FX2を経て、FX1 SENDまたはFX2 SENDへ戻されます。</p>\n<p>FX2 SEND → EXTERNAL EFFECTS CHAIN 2 → FX2 RETURN。FX2 RETURNはFX1 / FX2 CROSSFADEへ送られるとともに、FX2 FEEDBACK → ROUTE FEEDBACK TO FX1 OR FX2を経て、FX1 SENDまたはFX2 SENDへ戻されます。</p>\n<p>FX1 / FX2 CROSSFADEはCV INPUT → ATTENUVERTERでコントロールされ、その出力はDRY / WET CROSSFADEへ送られます。DRY / WET CROSSFADEもCV INPUT → ATTENUVERTERでコントロールされ、OUTPUTへ出力されます。</p>\n<p>EFFECTS CHAIN SIGNAL FLOW DIAGRAM（エフェクトチェーンの信号の流れの図）</p>\n<p>FROM INPUT / FROM FX2 → ROUTE FX1 SEND → FX1 SEND → EXTERNAL EFFECTS CHAIN 1 → FX1 RETURN → TO FX MIX</p>\n<p>FX1 RETURN → FX1 FEEDBACK → ROUTE FEEDBACK TO FX1 OR FX2 → FX1 SEND、またはTO FX2 SEND</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac815-mixology/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "ご意見、ご感想、不具合などについては、以下までお問い合わせください：\naddac@addacsystem.com\n\nADDAC815 USER'S GUIDE\nRevision.01 January.2026",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、不具合などについては、以下までお問い合わせください：\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC815 USER'S GUIDE\nRevision.01 January.2026</p>"
+    }
+  ]
+}

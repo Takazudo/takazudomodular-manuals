@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "February.2025 ユーザーズガイド . REV01 ADDAC300 REV.02 POWER STARVATION のご紹介 Est.2009",
+    "url": "/addac300-starvation/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "ADDAC300 POWER STARVATION REV.02 ユーザーズガイド February.2025 Revision.01 ようこそ 本製品は、Power Starvationモジュールのリビジョン02です。 他のモジュールをパワースターブさせるための「理想的な」方法を提供します。モジュールをスターブさせるとは、標準の±12V電源よりも低い電圧をモジュールに供給することを意味します。 パワースターブは、「DIY愛好家」が最初に覚えるハックです。また、サーキットベンディングにおいて、とりわけ興味深いサウンド効果を生み出せるハックのひとつでもあります。 ±200mA未満のモジュールであれば、本機を介して接続し、その供給電圧を独立して調整できます。 これは、フィルター、ディレイ、ミキサーなどのアナログモジュールで特に興味深い効果をもたらします。電流の不足により、無音になったり、耳をつんざくように叫び出して暴走したりすることもあれば、正常に動作することもあり、咳き込んだり、むせたり、痙攣したようになったりします。いわば、安全に引き起こす心臓発作のようなものです。",
+    "url": "/addac300-starvation/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "[POSITIVE RAIL] 正電圧の出力を、設定された最小電圧から最大電圧の範囲で設定します。 [ON / OFF] Onにするとパワースターブが有効になり、Offにするとバスボードの電源にバイパスします。 [SET MIN] 最小出力を設定します。 [POSITIVE LED] 信号の有無を表示します。電源がスターブされると、LEDはわずかに暗くなります。 [NEGATIVE LED] 信号の有無を表示します。電源がスターブされると、LEDはわずかに暗くなります。 [SET MIN] 最小出力を設定します。 [ON / OFF] Onにするとパワースターブが有効になり、Offにするとバスボードにバイパスします。 [NEGATIVE RAIL] 負電圧の出力を、設定された最小電圧から最大電圧の範囲で設定します。 コントロールの説明 リボンケーブルの接続 ADDAC300 ユーザーズガイド [POWER RAILS] リボンケーブルでバスボードに接続します。 [STARVING MODULE] リボンケーブルでスターブさせるモジュールに接続します。",
+    "url": "/addac300-starvation/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "電圧範囲 ADDAC300 ユーザーズガイド Eurorackの標準では、+12VをPositive Rail、-12VをNegative Railと呼びます。 デフォルトでは、モジュールの出力はPositive Railで+4.5vから+12v、Negative Railで-4.5vから-12vになるようにキャリブレーションされています。この範囲は、どんな信号もクリップさせ、どんなデジタルモジュールも停止させるのに十分です。 この工場出荷時の設定範囲は、基本的にユーザーがキャリブレーションする必要はありません。ただし、調整したい場合のために、この電圧範囲を決める2組のトリマーがあります。最小電圧はフロントパネルの [SET MIN] トリマーで設定しますが、このトリマーを調整すると最大電圧も変化します。 最大電圧を調整するには、モジュールの上面と側面にある [+MAX] と [-MAX] と記された別の2つのトリマーを使用します。 信号をキャリブレーションするには、トリマーを調整しながら2x8 IDCコネクターの出力を測定するための電圧計が必要です。",
+    "url": "/addac300-starvation/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "ADDAC300 ユーザーズガイド 全体の信号フロー図 BUSBOARD GND -12V +12V ADDAC300 POWER CONNECTOR（電源コネクター） ADDAC300 POWER STARVATION GND -12V +12V STEP UP REGULATOR（昇圧レギュレーター） +12Vから±15Vへ GND -15V +15V ANALOG REGULATORS（アナログレギュレーター） ±15Vから±12Vへ GND -12V +12V 2x8 IDC POWER CONNECTOR（電源コネクター） スターブさせるモジュールを接続 ON / OFF ON / OFF -12V STARVE 最大値の設定 （背面トリマー） 最小値の設定 （フロントパネルトリマー） +12V STARVE 最小値の設定 （フロントパネルトリマー） 最大値の設定 （背面トリマー）",
+    "url": "/addac300-starvation/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "ご意見、ご感想、不具合については、以下までご連絡ください。 addac@addacsystem.com ADDAC300 ユーザーズガイド February.2025 Revision.01",
+    "url": "/addac300-starvation/page/6"
+  }
+]

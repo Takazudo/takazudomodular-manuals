@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC System Instruments for Sonic Expression Est.2009 INTRODUCING ADDAC200CT CABLE TESTER USER'S GUIDE . REV01 March.2024 From Portugal with Love!",
+    "url": "/addac200ct-cable-tester/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "Welcome to: ADDAC200CT CABLE TESTER USER'S GUIDE Revision.01 March.2024 DESCRIPTION ADDACのCable Testerをご紹介します。これはモノラルジャックケーブルとリボンケーブルの両方の導通を確実にテストできるデスクトップ型ユーティリティで、すべての接続が確実で電気的に健全であることを確認できます。 個別ワイヤーテスト：リボンケーブル内の各ワイヤーをそれぞれ独立してテストでき、ワイヤーごとに専用のLEDを備えているため、各接続の状態を視覚的に明確に確認できます。また、各ワイヤーは隣接するワイヤーとの間でもテストされ、ショートを検出します。 本機はデスクトップ型デバイスです。ラックに接続できるよう、長い電源ケーブルが付属しています。 安全上の注意として、ケーブルをテストする必要があるときだけ本ボードに電源を入れてください。 常時ONのままにしておくと意図しない問題のある誤使用につながる可能性があり、最悪の場合、EurorackのPSUをショートさせてしまうおそれがあります。 ! WARNING !",
+    "url": "/addac200ct-cable-tester/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "ADDAC200CT User's Guide TEST PROCEDURE 電源を供給すると、±12V Monitor LEDが点灯します。 テストするケーブルが対応品であることを確認したら、赤いストライプを下側に保ったまま、リボンケーブルの一方の端を[A SIDE]に差し込み、もう一方の端を[B SIDE]側に差し込みます。 次にLEDを確認します。すべてのLEDが点灯していれば、ケーブルは正常です。 正しくテストを行うために： ヘッダーの向きには常に注意してください。 ケーブルをねじらないでください。 常に赤いストライプを下側にしてください。 テスト中、ケーブルが損傷していて1本以上のワイヤーがショートしている場合があります。その場合、該当するワイヤーによっては、いくつか、またはすべてのLEDが消灯します。このような場合は、そのケーブルを絶対にモジュールに使用しないでください。 本モジュールは、不良ケーブルによるショートから保護されています！ [A SIDE]のすべてのピンは[B",
+    "url": "/addac200ct-cable-tester/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "フィードバック、ご意見、問題がございましたら、以下までご連絡ください： addac@addacsystem.com ADDAC200CT USER'S GUIDE Revision.01 March.2024",
+    "url": "/addac200ct-cable-tester/page/4"
+  }
+]

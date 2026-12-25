@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:24:52.250Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac311-ultrafloor/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "2022年4月\n\nユーザーズガイド . REV01\n\nADDAC311\nULTRA FLOOR CONTROL\n\nのご紹介",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>2022年4月</p>\n<p>ユーザーズガイド . REV01</p>\n<p>ADDAC311\nULTRA FLOOR CONTROL</p>\n<p>のご紹介</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac311-ultrafloor/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC311 ULTRA FLOOR CONTROL ユーザーズガイド\n\n2022年4月　Revision.01\n\nようこそ\n\n概要\n\nほとんどのミュージシャンは、ピアノのペダル、サステインペダル、ギターペダルを踏むなど、足を演奏の延長として使っています。\n\n私たちは、モジュラーを扱う際に足が過小評価されてきたと考えています。以前、その突破口となるように、サステインペダルやエクスプレッションペダルを使って信号をトリガーしたりコントロールしたりする一連のモジュールをリリースしました。それらは小型で、シンプルな用途には今でも便利ですが、今回はより専用性の高いものを作りたいと考えました。\n\n新しいソリューションは、5つのフットスイッチと、外部エクスプレッションペダル用の5つの入力を備え、それぞれに独立したコントロールがあります。\n\nHPのラックスペースを節約するため、すべてのフットスイッチとコントロールを備えた外部フロアペダルを作り、モジュールには10個の出力と外部フロアペダルへのコネクターだけを配置して、HP数を最小限に抑えました。\n\n特長:\n\n- 8HPモジュール\n\n- 外部フロアペダル\n\n- 3メートルのDB25コネクターケーブル（オプション）\n\n- 0/+5vのGate出力と状態表示LEDモニターを備えた5つのフットスイッチ\n\n- -5v〜+5vのCV出力と2つの状態表示LEDモニターを備えた5系統のエクスプレッションペダル入力\n\nエクスプレッションペダルの規格: TRS、RTS、TS、何が違う？\n\n市場には多くのエクスプレッションペダルがあります。最も一般的なのはTRSペダルですが、ほかにRTSとTSという2つの規格があります。\n\nADDAC311の5つの入力はすべてTRSペダルを想定しています。これから購入する場合は、TRSペダルを選んでください。\n\nすでに別のペダルをお持ちの場合、チャンネル4にはRTSペダルを使えるように切り替え可能なジャンパーがあります。\n\nチャンネル5には、TSペダルを使えるように切り替え可能なジャンパーがあります。\n\n出力を動作させるには、外部エクスプレッションペダルが必要です。\n\n外部エクスプレッションペダルは付属しません。\n\n技術仕様:\n\n8HP\n\n奥行き2.5cm\n\n100mA +12V\n\n50mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC311 ULTRA FLOOR CONTROL ユーザーズガイド</p>\n<p>2022年4月　Revision.01</p>\n<p>ようこそ</p>\n<p>概要</p>\n<p>ほとんどのミュージシャンは、ピアノのペダル、サステインペダル、ギターペダルを踏むなど、足を演奏の延長として使っています。</p>\n<p>私たちは、モジュラーを扱う際に足が過小評価されてきたと考えています。以前、その突破口となるように、サステインペダルやエクスプレッションペダルを使って信号をトリガーしたりコントロールしたりする一連のモジュールをリリースしました。それらは小型で、シンプルな用途には今でも便利ですが、今回はより専用性の高いものを作りたいと考えました。</p>\n<p>新しいソリューションは、5つのフットスイッチと、外部エクスプレッションペダル用の5つの入力を備え、それぞれに独立したコントロールがあります。</p>\n<p>HPのラックスペースを節約するため、すべてのフットスイッチとコントロールを備えた外部フロアペダルを作り、モジュールには10個の出力と外部フロアペダルへのコネクターだけを配置して、HP数を最小限に抑えました。</p>\n<p>特長:</p>\n<ul>\n<li>\n<p>8HPモジュール</p>\n</li>\n<li>\n<p>外部フロアペダル</p>\n</li>\n<li>\n<p>3メートルのDB25コネクターケーブル（オプション）</p>\n</li>\n<li>\n<p>0/+5vのGate出力と状態表示LEDモニターを備えた5つのフットスイッチ</p>\n</li>\n<li>\n<p>-5v〜+5vのCV出力と2つの状態表示LEDモニターを備えた5系統のエクスプレッションペダル入力</p>\n</li>\n</ul>\n<p>エクスプレッションペダルの規格: TRS、RTS、TS、何が違う？</p>\n<p>市場には多くのエクスプレッションペダルがあります。最も一般的なのはTRSペダルですが、ほかにRTSとTSという2つの規格があります。</p>\n<p>ADDAC311の5つの入力はすべてTRSペダルを想定しています。これから購入する場合は、TRSペダルを選んでください。</p>\n<p>すでに別のペダルをお持ちの場合、チャンネル4にはRTSペダルを使えるように切り替え可能なジャンパーがあります。</p>\n<p>チャンネル5には、TSペダルを使えるように切り替え可能なジャンパーがあります。</p>\n<p>出力を動作させるには、外部エクスプレッションペダルが必要です。</p>\n<p>外部エクスプレッションペダルは付属しません。</p>\n<p>技術仕様:</p>\n<p>8HP</p>\n<p>奥行き2.5cm</p>\n<p>100mA +12V</p>\n<p>50mA -12V</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac311-ultrafloor/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "フットスイッチのコントロール:\n\nACTION INVERSIONトグルスイッチ\nON TO OFF > 踏み込む = GATEオフ\nOFF TO ON > 踏み込む = GATEオン\n\nACTION MODEスライドスイッチ\nG = GATE: フットスイッチを踏んでいる間、出力をオン/オフします\nT = TRIGGER: ペダルを踏むと、出力にTriggerパルスを送ります\nL = LATCH: 踏むたびに出力の状態が切り替わります\n\n外部エクスプレッションペダルのコントロール:\n\nPEDAL ACTION MODEトグルスイッチ\nTOE TO HEEL: つま先側 0v / かかと側 +5v\nMUTE: 0v\nHEEL TO TOE: かかと側 0v / つま先側 +5v\n\nATTENUVERTER\nAttenuverterでは、入力される0〜+5vのペダルの範囲を減衰および反転して、次の範囲にできます:\nPositive: 最大 0〜+5v\nNegative: 最大 0〜-5v\n\nエクスプレッションペダル入力　ATTENUVERTER\nPEDAL ACTION\nTOE TO HEEL / MUTE / HEEL TO TOE　CV出力\nモニターLED\n\nエクスプレッションペダルの信号フロー図\n\nフットスイッチの信号フロー図\n\nフットスイッチ　ACTION MODE\nGATE / TRIGGER / LATCH\nフットスイッチの動作\nPUSH TO OFF / PUSH TO ON　GATE出力\nモニターLED\n\nADDAC311\nULTRA FLOOR CONTROL コントロール",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>フットスイッチのコントロール:</p>\n<p>ACTION INVERSIONトグルスイッチ\nON TO OFF > 踏み込む = GATEオフ\nOFF TO ON > 踏み込む = GATEオン</p>\n<p>ACTION MODEスライドスイッチ\nG = GATE: フットスイッチを踏んでいる間、出力をオン/オフします\nT = TRIGGER: ペダルを踏むと、出力にTriggerパルスを送ります\nL = LATCH: 踏むたびに出力の状態が切り替わります</p>\n<p>外部エクスプレッションペダルのコントロール:</p>\n<p>PEDAL ACTION MODEトグルスイッチ\nTOE TO HEEL: つま先側 0v / かかと側 +5v\nMUTE: 0v\nHEEL TO TOE: かかと側 0v / つま先側 +5v</p>\n<p>ATTENUVERTER\nAttenuverterでは、入力される0〜+5vのペダルの範囲を減衰および反転して、次の範囲にできます:\nPositive: 最大 0〜+5v\nNegative: 最大 0〜-5v</p>\n<p>エクスプレッションペダル入力　ATTENUVERTER\nPEDAL ACTION\nTOE TO HEEL / MUTE / HEEL TO TOE　CV出力\nモニターLED</p>\n<p>エクスプレッションペダルの信号フロー図</p>\n<p>フットスイッチの信号フロー図</p>\n<p>フットスイッチ　ACTION MODE\nGATE / TRIGGER / LATCH\nフットスイッチの動作\nPUSH TO OFF / PUSH TO ON　GATE出力\nモニターLED</p>\n<p>ADDAC311\nULTRA FLOOR CONTROL コントロール</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac311-ultrafloor/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "FOOTSWITCH 1 出力\n\nFOOTSWITCH 3 出力\n\nFOOTSWITCH 5 出力\n\nEXPRESSION PEDAL 1 出力\n\nEXPRESSION PEDAL 2 出力\n\nEXPRESSION PEDAL 3 出力\n\nFOOTSWITCH 2 出力\n\nFOOTSWITCH 4 出力\n\nDB25コネクター\n外部ペダルに接続します\n\nEXPRESSION PEDAL 4 出力\n\nEXPRESSION PEDAL 5 出力\n\nADDAC311\nULTRA FLOOR CONTROL モジュール概要",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>FOOTSWITCH 1 出力</p>\n<p>FOOTSWITCH 3 出力</p>\n<p>FOOTSWITCH 5 出力</p>\n<p>EXPRESSION PEDAL 1 出力</p>\n<p>EXPRESSION PEDAL 2 出力</p>\n<p>EXPRESSION PEDAL 3 出力</p>\n<p>FOOTSWITCH 2 出力</p>\n<p>FOOTSWITCH 4 出力</p>\n<p>DB25コネクター\n外部ペダルに接続します</p>\n<p>EXPRESSION PEDAL 4 出力</p>\n<p>EXPRESSION PEDAL 5 出力</p>\n<p>ADDAC311\nULTRA FLOOR CONTROL モジュール概要</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac311-ultrafloor/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "ADDAC311\nULTRA FLOOR CONTROL 外部ペダル概要\n\nFOOTSWITCH 5\n\nFOOTSWITCH 4\n\nFOOTSWITCH 3\n\nFOOTSWITCH 2\n\nFOOTSWITCH 1\n\nフットスイッチの\nコントロール\n\nエクスプレッションペダルの\nコントロール\n\n背面　前面\n\nTRSエクスプレッション\nペダル入力 5\n（ジャンパーによりTSにも対応可能）\n\nTRSエクスプレッション\nペダル入力 4\n（ジャンパーによりRTSにも対応可能）\n\nDB25コネクター\nモジュールに接続します\n\nTRSエクスプレッション\nペダル入力 3\n\nTRSエクスプレッション\nペダル入力 2\n\nTRSエクスプレッション\nペダル入力 1",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC311\nULTRA FLOOR CONTROL 外部ペダル概要</p>\n<p>FOOTSWITCH 5</p>\n<p>FOOTSWITCH 4</p>\n<p>FOOTSWITCH 3</p>\n<p>FOOTSWITCH 2</p>\n<p>FOOTSWITCH 1</p>\n<p>フットスイッチの\nコントロール</p>\n<p>エクスプレッションペダルの\nコントロール</p>\n<p>背面　前面</p>\n<p>TRSエクスプレッション\nペダル入力 5\n（ジャンパーによりTSにも対応可能）</p>\n<p>TRSエクスプレッション\nペダル入力 4\n（ジャンパーによりRTSにも対応可能）</p>\n<p>DB25コネクター\nモジュールに接続します</p>\n<p>TRSエクスプレッション\nペダル入力 3</p>\n<p>TRSエクスプレッション\nペダル入力 2</p>\n<p>TRSエクスプレッション\nペダル入力 1</p>"
+    },
+    {
+      "pageNum": 6,
+      "image": "/addac311-ultrafloor/pages/page-006.png",
+      "title": "Page 6",
+      "sectionName": null,
+      "content": "ADDAC311\nULTRA FLOOR CONTROL 外部ペダルのコントロール\n\n出力状態LEDモニター\n0v=OFF 5v=ON\n\nACTION INVERSIONスイッチ\n\nACTION MODEスイッチ\nG: GATE\nT: TRIGGER\nL: LATCH\n\n出力状態LEDモニター\n緑: -5v〜0v\n赤: 0〜+5v\n\nPEDAL ACTION MODE:\nTOE TO HEEL\nMUTE = 0v出力\nHEEL TO TOE\n\nエクスプレッションペダル\nATTENUVERTER\n最大範囲: -5v〜0v | 0v〜+5v",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC311\nULTRA FLOOR CONTROL 外部ペダルのコントロール</p>\n<p>出力状態LEDモニター\n0v=OFF 5v=ON</p>\n<p>ACTION INVERSIONスイッチ</p>\n<p>ACTION MODEスイッチ\nG: GATE\nT: TRIGGER\nL: LATCH</p>\n<p>出力状態LEDモニター\n緑: -5v〜0v\n赤: 0〜+5v</p>\n<p>PEDAL ACTION MODE:\nTOE TO HEEL\nMUTE = 0v出力\nHEEL TO TOE</p>\n<p>エクスプレッションペダル\nATTENUVERTER\n最大範囲: -5v〜0v | 0v〜+5v</p>"
+    },
+    {
+      "pageNum": 7,
+      "image": "/addac311-ultrafloor/pages/page-007.png",
+      "title": "Page 7",
+      "sectionName": null,
+      "content": "ご意見、ご感想、不具合については、こちらまでご連絡ください:\naddac@addacsystem.com\n\nADDAC311 ユーザーズガイド\n2022年4月　Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、不具合については、こちらまでご連絡ください:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC311 ユーザーズガイド\n2022年4月　Revision.01</p>"
+    }
+  ]
+}

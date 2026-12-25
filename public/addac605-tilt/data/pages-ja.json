@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:30:26.950Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac605-tilt/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC605 VC SPECTRAL TILT ユーザーズガイド",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC605 VC SPECTRAL TILT ユーザーズガイド</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac605-tilt/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC605 VC SPECTRAL TILT ユーザーズガイドへようこそ\n\nRevision.01 2020年8月\n\nOVERALL FEATURES（全体の特徴）\n\nTILT EQのコンセプトは、1970年代にQuad Ltd社がプリアンプ「model 34」で初めて導入したものです。チルト・コントロールは、高域を持ち上げると同時に低域を下げる（またはその逆）ことで、オーディオ信号の周波数スペクトルを傾けます。シンプルに使えて、しかも強力なEQです。\n\nQuad Ltd社によると、これは全体の主観的な音量を変えずに、音楽の帯域全体でごくなだらかにバランスを変えるために設計されました。低域から高域（またはその逆）へなだらかに変化するため急な変化がなく、そのため音に「色付け」が加わりません。音はまったく自然なまま、少しだけ低域や高域が加わります。\n\n実際には、可聴帯域の周波数特性の大部分を1kHzを軸に回転させることで、聴感上の音量や音の「色」を変えずに、全体のバランスを温かい方向から冷たい方向へ変えます。\n\nADDAC605では、このアイデアをステレオ構成でモジュラーの世界に持ち込みました。Tiltコントロールにはアッテヌバーター付きのCV入力を加え、さらにSpectral Motionスイッチで、ステレオでスペクトルをそろえる使い方と、反転させる使い方を選べるようにしました。\n\nLeft=Right: 両チャンネルの方向をそろえます。つまり、左チャンネルが低域側に傾くと、右チャンネルも低域側に傾きます。\n\nLeft ≠ Right: 右チャンネルのスペクトルを反転させます。つまり、左チャンネルが低域側に傾くと、右チャンネルは逆に高域側に傾きます（その逆も同様です）。この使い方はステレオ・エフェクトとして使うと非常に面白く、言い換えればスペクトルEQのパンナーになります。\n\n（グラフ: 周波数特性。縦軸 dB −8〜+8、横軸 FREQUENCY 20Hz〜20kHz）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC605 VC SPECTRAL TILT ユーザーズガイドへようこそ</p>\n<p>Revision.01 2020年8月</p>\n<p>OVERALL FEATURES（全体の特徴）</p>\n<p>TILT EQのコンセプトは、1970年代にQuad Ltd社がプリアンプ「model 34」で初めて導入したものです。チルト・コントロールは、高域を持ち上げると同時に低域を下げる（またはその逆）ことで、オーディオ信号の周波数スペクトルを傾けます。シンプルに使えて、しかも強力なEQです。</p>\n<p>Quad Ltd社によると、これは全体の主観的な音量を変えずに、音楽の帯域全体でごくなだらかにバランスを変えるために設計されました。低域から高域（またはその逆）へなだらかに変化するため急な変化がなく、そのため音に「色付け」が加わりません。音はまったく自然なまま、少しだけ低域や高域が加わります。</p>\n<p>実際には、可聴帯域の周波数特性の大部分を1kHzを軸に回転させることで、聴感上の音量や音の「色」を変えずに、全体のバランスを温かい方向から冷たい方向へ変えます。</p>\n<p>ADDAC605では、このアイデアをステレオ構成でモジュラーの世界に持ち込みました。Tiltコントロールにはアッテヌバーター付きのCV入力を加え、さらにSpectral Motionスイッチで、ステレオでスペクトルをそろえる使い方と、反転させる使い方を選べるようにしました。</p>\n<p>Left=Right: 両チャンネルの方向をそろえます。つまり、左チャンネルが低域側に傾くと、右チャンネルも低域側に傾きます。</p>\n<p>Left ≠ Right: 右チャンネルのスペクトルを反転させます。つまり、左チャンネルが低域側に傾くと、右チャンネルは逆に高域側に傾きます（その逆も同様です）。この使い方はステレオ・エフェクトとして使うと非常に面白く、言い換えればスペクトルEQのパンナーになります。</p>\n<p>（グラフ: 周波数特性。縦軸 dB −8〜+8、横軸 FREQUENCY 20Hz〜20kHz）</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac605-tilt/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION（各部の説明）\n\n- Spectral Motion Direction: スペクトルの動く方向（Left=Right / Left ≠ Right）\n- TILT Control: チルト・コントロール\n- TILT ATTENUVERTER & CV Input: TILTのアッテヌバーターとCV入力\n- LEFT & RIGHT Inputs: 左右の入力（LeftはRightにノーマル接続）\n- LEFT & RIGHT Outputs: 左右の出力",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION（各部の説明）</p>\n<ul>\n<li>Spectral Motion Direction: スペクトルの動く方向（Left=Right / Left ≠ Right）</li>\n<li>TILT Control: チルト・コントロール</li>\n<li>TILT ATTENUVERTER &#x26; CV Input: TILTのアッテヌバーターとCV入力</li>\n<li>LEFT &#x26; RIGHT Inputs: 左右の入力（LeftはRightにノーマル接続）</li>\n<li>LEFT &#x26; RIGHT Outputs: 左右の出力</li>\n</ul>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac605-tilt/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ADDAC605 VC SPECTRAL TILT シグナルフロー図\n\n- SPECTRAL TILT KNOB: スペクトル・チルトのノブ\n- CV INPUT、ATTENUVERTER: CV入力とアッテヌバーター\n- SPECTRAL MOTION: 右チャンネル側のINVERTER（反転）を切り替えるスイッチ\n- LEFT INPUT → SPECTRAL TILT → LEFT OUTPUT（右チャンネルも同じ構成です。図では右チャンネルもLEFTと表記されています）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC605 VC SPECTRAL TILT シグナルフロー図</p>\n<ul>\n<li>SPECTRAL TILT KNOB: スペクトル・チルトのノブ</li>\n<li>CV INPUT、ATTENUVERTER: CV入力とアッテヌバーター</li>\n<li>SPECTRAL MOTION: 右チャンネル側のINVERTER（反転）を切り替えるスイッチ</li>\n<li>LEFT INPUT → SPECTRAL TILT → LEFT OUTPUT（右チャンネルも同じ構成です。図では右チャンネルもLEFTと表記されています）</li>\n</ul>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac605-tilt/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください。\n\naddac@addacsystem.com\n\nADDAC605 ユーザーズガイド\n\nRevision.01 2020年8月",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください。</p>\n<p><a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC605 ユーザーズガイド</p>\n<p>Revision.01 2020年8月</p>"
+    }
+  ]
+}

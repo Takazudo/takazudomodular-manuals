@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:24:48.179Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac309-cv2exp/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "November.2023\n\nユーザーガイド . REV01\n\nADDAC309\nCV TO EXPRESSION\n\nのご紹介",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>November.2023</p>\n<p>ユーザーガイド . REV01</p>\n<p>ADDAC309\nCV TO EXPRESSION</p>\n<p>のご紹介</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac309-cv2exp/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ようこそ\n\n概要\n\nシグナルフロー図\n\nADDAC309 CV to Expressionは、モジュラーと、エクスプレッションペダル用のTRS入力を備えたエフェクトペダルとを、シンプルかつ簡単に接続できるモジュールです。\n\nエクスプレッションペダルをエフェクトペダルにつなぐ代わりに、このモジュールをCVソースと、コントロールしたいエフェクトペダルとの間に接続して使用できます。\n\nエフェクトペダルで操作できるパラメーターを、CVソースから直接コントロールできる便利な方法です。\n\nADDAC309は2つのチャンネルを備え、それぞれにアッテネーター付きのCV Inputと1/4インチのジャック出力があります。\n\nこれはパッシブモジュールです。動作に必要な電力はモジュラーのフレームではなくペダルの電源から取るため、ペダルの動作電圧（3.3vから9vの範囲）に完全に合わせることができます。\n\n技術仕様:\n\n4HP\n奥行き 3,5 cm\n0mA +12V\n0mA -12V\n\nTO PEDAL 2 EXPRESSION INPUT\nEFFECT PEDAL 2 EXPRESSION INPUT (TRS)\nCV INPUT 2　CV 2 ATTENUATOR\n\nTO PEDAL 1 EXPRESSION INPUT\nEFFECT PEDAL 1 EXPRESSION INPUT (TRS)\nCV INPUT 1　CV 1 ATTENUATOR\n\nChannel 1 Attenuator\n\nChannel 1 Output\n\nChannel 1 Input\n\nChannel 2 Attenuator\n\nChannel 2 Output\n\nChannel 2 Input",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ようこそ</p>\n<p>概要</p>\n<p>シグナルフロー図</p>\n<p>ADDAC309 CV to Expressionは、モジュラーと、エクスプレッションペダル用のTRS入力を備えたエフェクトペダルとを、シンプルかつ簡単に接続できるモジュールです。</p>\n<p>エクスプレッションペダルをエフェクトペダルにつなぐ代わりに、このモジュールをCVソースと、コントロールしたいエフェクトペダルとの間に接続して使用できます。</p>\n<p>エフェクトペダルで操作できるパラメーターを、CVソースから直接コントロールできる便利な方法です。</p>\n<p>ADDAC309は2つのチャンネルを備え、それぞれにアッテネーター付きのCV Inputと1/4インチのジャック出力があります。</p>\n<p>これはパッシブモジュールです。動作に必要な電力はモジュラーのフレームではなくペダルの電源から取るため、ペダルの動作電圧（3.3vから9vの範囲）に完全に合わせることができます。</p>\n<p>技術仕様:</p>\n<p>4HP\n奥行き 3,5 cm\n0mA +12V\n0mA -12V</p>\n<p>TO PEDAL 2 EXPRESSION INPUT\nEFFECT PEDAL 2 EXPRESSION INPUT (TRS)\nCV INPUT 2　CV 2 ATTENUATOR</p>\n<p>TO PEDAL 1 EXPRESSION INPUT\nEFFECT PEDAL 1 EXPRESSION INPUT (TRS)\nCV INPUT 1　CV 1 ATTENUATOR</p>\n<p>Channel 1 Attenuator</p>\n<p>Channel 1 Output</p>\n<p>Channel 1 Input</p>\n<p>Channel 2 Attenuator</p>\n<p>Channel 2 Output</p>\n<p>Channel 2 Input</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac309-cv2exp/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "フィードバック、ご意見、不具合などは、以下までご連絡ください。\n\naddac@addacsystem.com\n\nADDAC309　ユーザーガイド\n\nNovember.2023　Revision.01",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>フィードバック、ご意見、不具合などは、以下までご連絡ください。</p>\n<p><a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC309　ユーザーガイド</p>\n<p>November.2023　Revision.01</p>"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-24T23:30:20.325Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac128-frets/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "INTRODUCING\n\nADDAC128 FRETS\n\nUSER’S GUIDE . REV01 August.2026\n\nInstruments for Sonic Expression. Est.2009\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>INTRODUCING</p>\n<p>ADDAC128 FRETS</p>\n<p>USER’S GUIDE . REV01 August.2026</p>\n<p>Instruments for Sonic Expression. Est.2009</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac128-frets/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "WELCOME\n\n3HP, Passive module\n\nThis module creates a freted position anywhere on the frame, it’s placement requires a tuner to get it to the right position for the intended pitch. Several modules can be placed for more notes.\n\nThe height of each module is calibrated using the 2 screws on the front, for non buzzing efficiency each fret needs to be slightly lower then the previous one. Once you set their order and heights the first time keep the same order for next the next uses as the plastic will slightly deform and may not recover from it’s first setup. We provide labeling circles for this purpose.",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>WELCOME</p>\n<p>3HP, Passive module</p>\n<p>This module creates a freted position anywhere on the frame, it’s placement requires a tuner to get it to the right position for the intended pitch. Several modules can be placed for more notes.</p>\n<p>The height of each module is calibrated using the 2 screws on the front, for non buzzing efficiency each fret needs to be slightly lower then the previous one. Once you set their order and heights the first time keep the same order for next the next uses as the plastic will slightly deform and may not recover from it’s first setup. We provide labeling circles for this purpose.</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac128-frets/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "page 3\tADDAC SYSTEM\nADDAC128 User’s Guide\n\n-- 1 of 1 --",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>page 3\tADDAC SYSTEM\nADDAC128 User’s Guide</p>\n<p>-- 1 of 1 --</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac128-frets/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at: addac@addacsystem.com\n\nADDAC128 USER’S GUIDE Revision.01 August.2026",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at: <a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC128 USER’S GUIDE Revision.01 August.2026</p>"
+    }
+  ]
+}

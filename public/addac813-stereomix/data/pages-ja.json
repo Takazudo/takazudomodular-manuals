@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:38.550Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac813-stereomix/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC813 STEREO MIXER +\n\nUSER'S GUIDE . REV01\nMarch.2024\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC813 STEREO MIXER +</p>\n<p>USER'S GUIDE . REV01\nMarch.2024</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac813-stereomix/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ようこそ：ADDAC813 STEREO MIXER + ユーザーズガイド\nRevision.01 March.2024\n\nDESCRIPTION（概要）\n\nADDAC813は、シンプルで分かりやすいステレオミキサーです。5つのステレオチャンネル（うち4つはアッテネーター付き）、パラレル処理用のモノラルSend/Returnパス、さらにステレオ出力とモノラル出力を備えています。\n\nInputs（入力）\n\n4つのチャンネルはステレオ入力とゲインノブを備えています。\n5番目のチャンネルはゲインノブのないステレオ入力で、さらに多くのチャンネルが必要な場合に複数のADDAC813をカスケード接続する際に推奨される入力です。\n\nMaster Output（マスター出力）\n\n[Master Output]は入力ミックスのレベルをコントロールします。\n2つのLEDが入力ミックスをモニターします。\n\nMono Send / Return（モノラルSend / Return）\n\nこのモノラルSend/Returnパスにより、ステレオチェーンにモノラルエフェクトを簡単に組み込むことができます。お気に入りのモジュール（フィルター、BBDディレイ、スプリングリバーブなど）や、任意のモノラルペダルを通して使用してください。\nReturn Gainは、一般的なウェット/ドライコントロールと同様に、Master Outputと並列に動作します。\nSend出力は、背面のジャンパーでラインレベルまたはシンセレベルに設定できます。\n\nMain Outputs（メイン出力）\n\nステレオ出力は、入力ミックスとReturn信号を合算したものです。\nMono出力は、Left出力とRight出力の合算です。\n\nEffect Pedals（エフェクトペダル）\n\nSend出力をラインレベルに設定すると、アッテネーター/アンプモジュールを使わずに、Send出力をモノラルエフェクトペダルに直接接続し、ペダルの出力をReturn入力に直接接続することができます。\n\n本モジュールはDIYキットとしても提供される予定です。\n\nTech Specs（技術仕様）：\n8HP\n奥行き4cm\n50mA +12V\n50mA -12V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ようこそ：ADDAC813 STEREO MIXER + ユーザーズガイド\nRevision.01 March.2024</p>\n<p>DESCRIPTION（概要）</p>\n<p>ADDAC813は、シンプルで分かりやすいステレオミキサーです。5つのステレオチャンネル（うち4つはアッテネーター付き）、パラレル処理用のモノラルSend/Returnパス、さらにステレオ出力とモノラル出力を備えています。</p>\n<p>Inputs（入力）</p>\n<p>4つのチャンネルはステレオ入力とゲインノブを備えています。\n5番目のチャンネルはゲインノブのないステレオ入力で、さらに多くのチャンネルが必要な場合に複数のADDAC813をカスケード接続する際に推奨される入力です。</p>\n<p>Master Output（マスター出力）</p>\n<p>[Master Output]は入力ミックスのレベルをコントロールします。\n2つのLEDが入力ミックスをモニターします。</p>\n<p>Mono Send / Return（モノラルSend / Return）</p>\n<p>このモノラルSend/Returnパスにより、ステレオチェーンにモノラルエフェクトを簡単に組み込むことができます。お気に入りのモジュール（フィルター、BBDディレイ、スプリングリバーブなど）や、任意のモノラルペダルを通して使用してください。\nReturn Gainは、一般的なウェット/ドライコントロールと同様に、Master Outputと並列に動作します。\nSend出力は、背面のジャンパーでラインレベルまたはシンセレベルに設定できます。</p>\n<p>Main Outputs（メイン出力）</p>\n<p>ステレオ出力は、入力ミックスとReturn信号を合算したものです。\nMono出力は、Left出力とRight出力の合算です。</p>\n<p>Effect Pedals（エフェクトペダル）</p>\n<p>Send出力をラインレベルに設定すると、アッテネーター/アンプモジュールを使わずに、Send出力をモノラルエフェクトペダルに直接接続し、ペダルの出力をReturn入力に直接接続することができます。</p>\n<p>本モジュールはDIYキットとしても提供される予定です。</p>\n<p>Tech Specs（技術仕様）：\n8HP\n奥行き4cm\n50mA +12V\n50mA -12V</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac813-stereomix/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "ADDAC813 STEREO MIXER+ SIGNAL FLOW DIAGRAM（シグナルフロー図）\n\n入力：\n- CH1 LEFT INPUT / CH1 RIGHT INPUT → GAIN CONTROL\n- CH2 LEFT INPUT / CH2 RIGHT INPUT → GAIN CONTROL\n- CH3 LEFT INPUT / CH3 RIGHT INPUT → GAIN CONTROL\n- CH4 LEFT INPUT / CH4 RIGHT INPUT → GAIN CONTROL\n- CH5 LEFT INPUT / CH5 RIGHT INPUT（ゲインコントロールなし）\n\n各チャンネルのLeft入力はRight入力にノーマル接続されています。すべてのチャンネルはINPUTS MIXに送られます。\n\nINPUTS MIX → SEND MONO MIX → SYNTH/LINE SEND GAIN CONTROL（背面ジャンパーで切替）→ SEND OUTPUT\n\nINPUTS MIX → INPUTS MIX MASTER GAIN CONTROL（x2 AMPLIFICATION / 2倍増幅）→ INPUTS + RETURN MIX\n\nRETURN INPUT → RETURN GAIN CONTROL（x5 AMPLIFICATION / 5倍増幅）→ INPUTS + RETURN MIX（Return信号はSEND MONO MIXにも送られます）\n\nINPUTS + RETURN MIX → LEFT OUTPUT / RIGHT OUTPUT\nLEFT + RIGHT → MONO MIX → MONO OUTPUT\n\nEXTERNAL FX CHAIN（外部エフェクトチェーン）：SEND OUTPUT → MONO EFFECT MODULE / PEDAL → MONO EFFECT MODULE / PEDAL → RETURN INPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC813 STEREO MIXER+ SIGNAL FLOW DIAGRAM（シグナルフロー図）</p>\n<p>入力：</p>\n<ul>\n<li>CH1 LEFT INPUT / CH1 RIGHT INPUT → GAIN CONTROL</li>\n<li>CH2 LEFT INPUT / CH2 RIGHT INPUT → GAIN CONTROL</li>\n<li>CH3 LEFT INPUT / CH3 RIGHT INPUT → GAIN CONTROL</li>\n<li>CH4 LEFT INPUT / CH4 RIGHT INPUT → GAIN CONTROL</li>\n<li>CH5 LEFT INPUT / CH5 RIGHT INPUT（ゲインコントロールなし）</li>\n</ul>\n<p>各チャンネルのLeft入力はRight入力にノーマル接続されています。すべてのチャンネルはINPUTS MIXに送られます。</p>\n<p>INPUTS MIX → SEND MONO MIX → SYNTH/LINE SEND GAIN CONTROL（背面ジャンパーで切替）→ SEND OUTPUT</p>\n<p>INPUTS MIX → INPUTS MIX MASTER GAIN CONTROL（x2 AMPLIFICATION / 2倍増幅）→ INPUTS + RETURN MIX</p>\n<p>RETURN INPUT → RETURN GAIN CONTROL（x5 AMPLIFICATION / 5倍増幅）→ INPUTS + RETURN MIX（Return信号はSEND MONO MIXにも送られます）</p>\n<p>INPUTS + RETURN MIX → LEFT OUTPUT / RIGHT OUTPUT\nLEFT + RIGHT → MONO MIX → MONO OUTPUT</p>\n<p>EXTERNAL FX CHAIN（外部エフェクトチェーン）：SEND OUTPUT → MONO EFFECT MODULE / PEDAL → MONO EFFECT MODULE / PEDAL → RETURN INPUT</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac813-stereomix/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION（コントロールの説明）\n\n- Channel 1 Gain control（INPUT 1 GAIN）：チャンネル1のゲインコントロール\n- Channel 2 Gain control（INPUT 2 GAIN）：チャンネル2のゲインコントロール\n- Channel 3 Gain control（INPUT 3 GAIN）：チャンネル3のゲインコントロール\n- Channel 4 Gain control（INPUT 4 GAIN）：チャンネル4のゲインコントロール\n- Return Gain control（RETURN GAIN）：Returnのゲインコントロール\n- Led L+R level monitors：L+Rレベルモニター用LED\n- Master Mix Gain control（MASTER OUTPUT）：マスターミックスのゲインコントロール\n- Channel 1 Inputs（IN1 LEFT / IN1 RIGHT）：チャンネル1入力（LeftはRightにノーマル接続）\n- Channel 2 Inputs（IN2 LEFT / IN2 RIGHT）：チャンネル2入力（LeftはRightにノーマル接続）\n- Channel 3 Inputs（IN3 LEFT / IN3 RIGHT）：チャンネル3入力（LeftはRightにノーマル接続）\n- Channel 4 Inputs（IN4 LEFT / IN4 RIGHT）：チャンネル4入力（LeftはRightにノーマル接続）\n- Channel 5 Inputs（IN 5 LEFT / IN 5 RIGHT）：チャンネル5入力（LeftはRightにノーマル接続）\n- Send Output（SEND）：Send出力\n- Return Input（RETURN）：Return入力\n- Mono Output（MONO OUT）：モノラル出力\n- Left Output（LEFT OUTPUT）：左出力\n- Right Output（RIGHT OUTPUT）：右出力",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION（コントロールの説明）</p>\n<ul>\n<li>Channel 1 Gain control（INPUT 1 GAIN）：チャンネル1のゲインコントロール</li>\n<li>Channel 2 Gain control（INPUT 2 GAIN）：チャンネル2のゲインコントロール</li>\n<li>Channel 3 Gain control（INPUT 3 GAIN）：チャンネル3のゲインコントロール</li>\n<li>Channel 4 Gain control（INPUT 4 GAIN）：チャンネル4のゲインコントロール</li>\n<li>Return Gain control（RETURN GAIN）：Returnのゲインコントロール</li>\n<li>Led L+R level monitors：L+Rレベルモニター用LED</li>\n<li>Master Mix Gain control（MASTER OUTPUT）：マスターミックスのゲインコントロール</li>\n<li>Channel 1 Inputs（IN1 LEFT / IN1 RIGHT）：チャンネル1入力（LeftはRightにノーマル接続）</li>\n<li>Channel 2 Inputs（IN2 LEFT / IN2 RIGHT）：チャンネル2入力（LeftはRightにノーマル接続）</li>\n<li>Channel 3 Inputs（IN3 LEFT / IN3 RIGHT）：チャンネル3入力（LeftはRightにノーマル接続）</li>\n<li>Channel 4 Inputs（IN4 LEFT / IN4 RIGHT）：チャンネル4入力（LeftはRightにノーマル接続）</li>\n<li>Channel 5 Inputs（IN 5 LEFT / IN 5 RIGHT）：チャンネル5入力（LeftはRightにノーマル接続）</li>\n<li>Send Output（SEND）：Send出力</li>\n<li>Return Input（RETURN）：Return入力</li>\n<li>Mono Output（MONO OUT）：モノラル出力</li>\n<li>Left Output（LEFT OUTPUT）：左出力</li>\n<li>Right Output（RIGHT OUTPUT）：右出力</li>\n</ul>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac813-stereomix/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "ご意見、ご感想、問題などがございましたら、こちらまでご連絡ください：\naddac@addacsystem.com\n\nADDAC813 ユーザーズガイド\nRevision.01 March.2024",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、問題などがございましたら、こちらまでご連絡ください：\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC813 ユーザーズガイド\nRevision.01 March.2024</p>"
+    }
+  ]
+}

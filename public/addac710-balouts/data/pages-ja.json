@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:30:34.299Z",
+    "language": "ja",
+    "translationMethod": "claude-code-subagent-page-by-page",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac710-balouts/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC710 BALANCED OUTPUTSのご紹介\n\nユーザーズガイド REV01\n\n2022年8月\n\nFrom Portugal with Love!\n\nInstruments for Sonic Expression\n\nEst.2009",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC710 BALANCED OUTPUTSのご紹介</p>\n<p>ユーザーズガイド REV01</p>\n<p>2022年8月</p>\n<p>From Portugal with Love!</p>\n<p>Instruments for Sonic Expression</p>\n<p>Est.2009</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac710-balouts/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "ADDAC710 BALANCED OUTPUTS ユーザーズガイドへようこそ\n\nRevision.01 2022年8月\n\nDESCRIPTION（説明）\n\nADDAC710は2チャンネルのアイソレーション付きDIボックスです。モジュラーから出る音を不要なノイズの干渉から守り、出力から得られる音がモジュラーが実際に作っている音そのままになるようにするためのモジュールです。モジュラー・システムと外部機器の間をガルバニック絶縁（電気的に絶縁）し、インピーダンスの不整合やグラウンドループによるハムを防ぎます。\n\nADDAC710の回路は、20Hz〜20kHzの帯域で動作する1:1のユニティ型の低価格オーディオ・トランスを中心に設計されています。このインピーダンス整合用のトランスにより、完全にバランスの取れた2つの出力（XLRコネクター）を備えています。\n\nADDAC710は、当社のADDAC800X High-End Outputsモジュールの低価格な代替品です。元の回路を小型で低価格なトランスを使って設計し直し、奥行きも浅くなったので、浅いEurorackケースにも収まります。\n\nモジュールには独立した2チャンネルがあり、それぞれ次のものを備えています。\n\n- オーディオ入力\n- LIFT/FLOAT/GNDトグルスイッチ\n- 信号オーバーロードの警告LED\n- XLR出力\n\nLIFT/FLOAT/GNDの3ポジション・スイッチで、リフト、グラウンド、フローティング・グラウンドを選べます。\n\nLIFTポジション（左）: モジュールの回路は、100Ωの抵抗と10nFのコンデンサーを通してグラウンドに「リフト」されます。\n\nFLOATポジション（中央）: グラウンドは共有されず、入力と出力のグラウンドが完全に分かれて、両方の信号が完全に絶縁されます。\n\nGNDポジション（右）: 入力と出力でグラウンドを共有します。この場合、アイソレーションは使われません。\n\nモジュラーとつなぐサウンドシステムとの間で起きるグラウンドループやその他の不要な干渉を避けるには、この3つのどれが最適かは状況によって変わります。それぞれの場面で、どれが一番うまくいくか試してみてください。\n\nこのモジュールはフルDIYキットとしても提供される予定です。\n\nTech Specs（技術仕様）:\n- 6HP\n- 奥行き4cm\n- +12V 40mA\n- -12V 40mA",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC710 BALANCED OUTPUTS ユーザーズガイドへようこそ</p>\n<p>Revision.01 2022年8月</p>\n<p>DESCRIPTION（説明）</p>\n<p>ADDAC710は2チャンネルのアイソレーション付きDIボックスです。モジュラーから出る音を不要なノイズの干渉から守り、出力から得られる音がモジュラーが実際に作っている音そのままになるようにするためのモジュールです。モジュラー・システムと外部機器の間をガルバニック絶縁（電気的に絶縁）し、インピーダンスの不整合やグラウンドループによるハムを防ぎます。</p>\n<p>ADDAC710の回路は、20Hz〜20kHzの帯域で動作する1:1のユニティ型の低価格オーディオ・トランスを中心に設計されています。このインピーダンス整合用のトランスにより、完全にバランスの取れた2つの出力（XLRコネクター）を備えています。</p>\n<p>ADDAC710は、当社のADDAC800X High-End Outputsモジュールの低価格な代替品です。元の回路を小型で低価格なトランスを使って設計し直し、奥行きも浅くなったので、浅いEurorackケースにも収まります。</p>\n<p>モジュールには独立した2チャンネルがあり、それぞれ次のものを備えています。</p>\n<ul>\n<li>オーディオ入力</li>\n<li>LIFT/FLOAT/GNDトグルスイッチ</li>\n<li>信号オーバーロードの警告LED</li>\n<li>XLR出力</li>\n</ul>\n<p>LIFT/FLOAT/GNDの3ポジション・スイッチで、リフト、グラウンド、フローティング・グラウンドを選べます。</p>\n<p>LIFTポジション（左）: モジュールの回路は、100Ωの抵抗と10nFのコンデンサーを通してグラウンドに「リフト」されます。</p>\n<p>FLOATポジション（中央）: グラウンドは共有されず、入力と出力のグラウンドが完全に分かれて、両方の信号が完全に絶縁されます。</p>\n<p>GNDポジション（右）: 入力と出力でグラウンドを共有します。この場合、アイソレーションは使われません。</p>\n<p>モジュラーとつなぐサウンドシステムとの間で起きるグラウンドループやその他の不要な干渉を避けるには、この3つのどれが最適かは状況によって変わります。それぞれの場面で、どれが一番うまくいくか試してみてください。</p>\n<p>このモジュールはフルDIYキットとしても提供される予定です。</p>\n<p>Tech Specs（技術仕様）:</p>\n<ul>\n<li>6HP</li>\n<li>奥行き4cm</li>\n<li>+12V 40mA</li>\n<li>-12V 40mA</li>\n</ul>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac710-balouts/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "DESCRIPTION（説明）\n\nオーディオ・トランスの重要性\n\nトランスによるバランス出力のアイソレーションには、グラウンドループの問題に対処するほかの安価な方法と比べて、多くの利点があります。この方法では、とてもシンプルでクリーンな回路で、ハムのないスムーズな信号伝達ができます。トランスは、信号のバランス化と、高インピーダンスから低インピーダンス（またはその逆）への変換を同時に行い、さらに磁気的なブリッジを通る信号から、迷い込んだDC電圧や無線周波数の干渉を取り除きます。トランスでは、絶縁された電線を磁性体のコアに巻いた2つ（以上）のコイル（巻線）によって、入力と出力が物理的につながっていません。入力側の巻線（一次側）にAC信号が流れると、出力側の巻線（二次側）にそれと正確に対応したAC信号が現れます。このように、信号は2つの巻線の間を誘導結合で伝わるため、このモジュールは入力と出力の間で非常に正確な電気的アイソレーションを実現します。両方のコイルの巻数が同じなので、一次側から二次側へ信号が伝わるときにゲインの損失はありません。さらに、2つの巻線は互いに絶縁されているため、トランスはこのモジュールをほかの機器から電気的に切り離し、外部のグラウンドから来るハムの問題を防ぎます。\n\n低価格なトランスのため、周波数特性は800Xほど平坦ではありませんが、50Hzでの−0.2dBの減衰はほとんど気にならない程度です。\n\n（グラフ: TRANSFORMER FREQUENCY RESPONSE、トランスの周波数特性。縦軸 −0.5〜+0.5dB、横軸 20Hz〜20kHz）\n\nファンタム電源\n\nモジュールの動作に+48Vのファンタム電源は必要ありません。いずれにしても、ファンタム電源がONになっていてもモジュールの動作には影響しません。",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>DESCRIPTION（説明）</p>\n<p>オーディオ・トランスの重要性</p>\n<p>トランスによるバランス出力のアイソレーションには、グラウンドループの問題に対処するほかの安価な方法と比べて、多くの利点があります。この方法では、とてもシンプルでクリーンな回路で、ハムのないスムーズな信号伝達ができます。トランスは、信号のバランス化と、高インピーダンスから低インピーダンス（またはその逆）への変換を同時に行い、さらに磁気的なブリッジを通る信号から、迷い込んだDC電圧や無線周波数の干渉を取り除きます。トランスでは、絶縁された電線を磁性体のコアに巻いた2つ（以上）のコイル（巻線）によって、入力と出力が物理的につながっていません。入力側の巻線（一次側）にAC信号が流れると、出力側の巻線（二次側）にそれと正確に対応したAC信号が現れます。このように、信号は2つの巻線の間を誘導結合で伝わるため、このモジュールは入力と出力の間で非常に正確な電気的アイソレーションを実現します。両方のコイルの巻数が同じなので、一次側から二次側へ信号が伝わるときにゲインの損失はありません。さらに、2つの巻線は互いに絶縁されているため、トランスはこのモジュールをほかの機器から電気的に切り離し、外部のグラウンドから来るハムの問題を防ぎます。</p>\n<p>低価格なトランスのため、周波数特性は800Xほど平坦ではありませんが、50Hzでの−0.2dBの減衰はほとんど気にならない程度です。</p>\n<p>（グラフ: TRANSFORMER FREQUENCY RESPONSE、トランスの周波数特性。縦軸 −0.5〜+0.5dB、横軸 20Hz〜20kHz）</p>\n<p>ファンタム電源</p>\n<p>モジュールの動作に+48Vのファンタム電源は必要ありません。いずれにしても、ファンタム電源がONになっていてもモジュールの動作には影響しません。</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac710-balouts/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "CONTROLS DESCRIPTION（各部の説明）\n\n- Channel 1 Input / Channel 2 Input: チャンネル1／2の入力\n- Channel 1 Grounding / Channel 2 Grounding: チャンネル1／2のグラウンド設定（LIFT/FLOAT/GND）\n- Channel 1 Clipping Led / Channel 2 Clipping Led: チャンネル1／2のクリップLED\n- Channel 1 Output / Channel 2 Output: チャンネル1／2の出力（XLR）",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>CONTROLS DESCRIPTION（各部の説明）</p>\n<ul>\n<li>Channel 1 Input / Channel 2 Input: チャンネル1／2の入力</li>\n<li>Channel 1 Grounding / Channel 2 Grounding: チャンネル1／2のグラウンド設定（LIFT/FLOAT/GND）</li>\n<li>Channel 1 Clipping Led / Channel 2 Clipping Led: チャンネル1／2のクリップLED</li>\n<li>Channel 1 Output / Channel 2 Output: チャンネル1／2の出力（XLR）</li>\n</ul>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac710-balouts/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください。\n\naddac@addacsystem.com\n\nADDAC710 ユーザーズガイド\n\nRevision.01 2022年8月",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ご意見、ご感想、問題などがありましたら、こちらまでご連絡ください。</p>\n<p><a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC710 ユーザーズガイド</p>\n<p>Revision.01 2022年8月</p>"
+    }
+  ]
+}

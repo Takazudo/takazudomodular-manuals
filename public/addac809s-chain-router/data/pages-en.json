@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "processedAt": "2026-12-25T00:51:35.822Z",
+    "language": "en",
+    "extractionMethod": "pdf-parse",
+    "imageFormat": "png",
+    "imageDPI": 300
+  },
+  "pages": [
+    {
+      "pageNum": 1,
+      "image": "/addac809s-chain-router/pages/page-001.png",
+      "title": "Page 1",
+      "sectionName": null,
+      "content": "ADDAC System\nInstruments for Sonic Expression\nEst.2009\n\nINTRODUCING\nADDAC809S STEREO CHAIN ROUTER\nUSER'S GUIDE . REV01\nApril.2026\n\nFrom Portugal with Love!",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC System\nInstruments for Sonic Expression\nEst.2009</p>\n<p>INTRODUCING\nADDAC809S STEREO CHAIN ROUTER\nUSER'S GUIDE . REV01\nApril.2026</p>\n<p>From Portugal with Love!</p>"
+    },
+    {
+      "pageNum": 2,
+      "image": "/addac809s-chain-router/pages/page-002.png",
+      "title": "Page 2",
+      "sectionName": null,
+      "content": "Welcome to:\nADDAC809S STEREO CHAIN ROUTER USER'S GUIDE\nRevision.01 April.2026\n\nDESCRIPTION\n\nADDAC809S is a dynamic CV operated I/O router that allows a Stereo source (Audio or two CVs) to be routed through 2 different chains (of one or more modules) before being sent to an output.\n\nSix routing patterns are allowed:\n1. IN > OUT\n2. IN > CHAIN A > OUT\n3. IN > CHAIN B > OUT\n4. IN > CHAIN A > CHAIN B > OUT\n5. IN > CHAIN B > CHAIN A > OUT\n6. IN > CHAIN A / CHAIN B > OUT\n\nA practical example is to have an audio source, a delay and a looper. And the question: should the delay be placed before or after the looper? Sometimes you may need the delay to be before the looper as you may want to sample the audio with the delay or sample the pure audio source and apply the delay afterwards.\nThis small utility module solves this issue on the fly without having to repatch anything.\n\nAUDIO INPUTS & OUTPUTS\n\nSTEREO INPUTS:\nConnect to your Input Source\n\nTO CHAIN A:\nConnect to your Chain A input\n\nFROM CHAIN A:\nConnect to your Chain A output\n\nTO CHAIN B:\nConnect to your Chain B input\n\nFROM CHAIN B:\nConnect to your Chain B output\n\nSTEREO OUTPUT:\nConnect to your Output Source",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>Welcome to:\nADDAC809S STEREO CHAIN ROUTER USER'S GUIDE\nRevision.01 April.2026</p>\n<p>DESCRIPTION</p>\n<p>ADDAC809S is a dynamic CV operated I/O router that allows a Stereo source (Audio or two CVs) to be routed through 2 different chains (of one or more modules) before being sent to an output.</p>\n<p>Six routing patterns are allowed:</p>\n<ol>\n<li>IN > OUT</li>\n<li>IN > CHAIN A > OUT</li>\n<li>IN > CHAIN B > OUT</li>\n<li>IN > CHAIN A > CHAIN B > OUT</li>\n<li>IN > CHAIN B > CHAIN A > OUT</li>\n<li>IN > CHAIN A / CHAIN B > OUT</li>\n</ol>\n<p>A practical example is to have an audio source, a delay and a looper. And the question: should the delay be placed before or after the looper? Sometimes you may need the delay to be before the looper as you may want to sample the audio with the delay or sample the pure audio source and apply the delay afterwards.\nThis small utility module solves this issue on the fly without having to repatch anything.</p>\n<p>AUDIO INPUTS &#x26; OUTPUTS</p>\n<p>STEREO INPUTS:\nConnect to your Input Source</p>\n<p>TO CHAIN A:\nConnect to your Chain A input</p>\n<p>FROM CHAIN A:\nConnect to your Chain A output</p>\n<p>TO CHAIN B:\nConnect to your Chain B input</p>\n<p>FROM CHAIN B:\nConnect to your Chain B output</p>\n<p>STEREO OUTPUT:\nConnect to your Output Source</p>"
+    },
+    {
+      "pageNum": 3,
+      "image": "/addac809s-chain-router/pages/page-003.png",
+      "title": "Page 3",
+      "sectionName": null,
+      "content": "ADDAC809S User's Guide\n\nROUTING PATTERNS\n\nThere are 2 ways to address the six routing patterns:\n\nButtons: using the frontpanel push buttons and/or dedicated trigger inputs to latch between 2 states.\n\nBYPASS:\nChooses between Pattern 1 and any other pattern\n\nPARALLEL:\nChooses between Pattern 6 and any other pattern\n\nORDER:\nChooses the order A before B or B before A\n\nDUAL/SINGLE:\nChooses to use a Dual (A>B or B>A) or Single chain (A or B)\n\nCV:\nThe dedicated CV input expects a 0 to +5v input and allows to jump to the precise routing pattern using a specific voltage interval in increments of aprox. 0.83V:\nPattern 1: 0v to 0.83v\nPattern 2: 0.83v to 1.66v\nPattern 3: 1.66v to 2.5v\nPattern 4: 2.5v to 3.33V\nPattern 5: 3.33v to 4.16V\nPattern 6: 4.16v to 5V",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC809S User's Guide</p>\n<p>ROUTING PATTERNS</p>\n<p>There are 2 ways to address the six routing patterns:</p>\n<p>Buttons: using the frontpanel push buttons and/or dedicated trigger inputs to latch between 2 states.</p>\n<p>BYPASS:\nChooses between Pattern 1 and any other pattern</p>\n<p>PARALLEL:\nChooses between Pattern 6 and any other pattern</p>\n<p>ORDER:\nChooses the order A before B or B before A</p>\n<p>DUAL/SINGLE:\nChooses to use a Dual (A>B or B>A) or Single chain (A or B)</p>\n<p>CV:\nThe dedicated CV input expects a 0 to +5v input and allows to jump to the precise routing pattern using a specific voltage interval in increments of aprox. 0.83V:\nPattern 1: 0v to 0.83v\nPattern 2: 0.83v to 1.66v\nPattern 3: 1.66v to 2.5v\nPattern 4: 2.5v to 3.33V\nPattern 5: 3.33v to 4.16V\nPattern 6: 4.16v to 5V</p>"
+    },
+    {
+      "pageNum": 4,
+      "image": "/addac809s-chain-router/pages/page-004.png",
+      "title": "Page 4",
+      "sectionName": null,
+      "content": "ADDAC809S CHAIN ROUTER\n\nI/O FLOW DIAGRAM\n\nINPUT (L / R) > ADDAC809S ROUTER > OUTPUT (L / R)\n\nADDAC809S ROUTER > TO A (L / R) > CHAIN A > FROM A (L / R) > ADDAC809S ROUTER\n\nADDAC809S ROUTER > TO B (L / R) > CHAIN B > FROM B (L / R) > ADDAC809S ROUTER\n\nSTATES\n\nINPUT > OUTPUT\n\nINPUT > CHAIN A > OUTPUT\n\nINPUT > CHAIN B > OUTPUT\n\nINPUT > CHAIN A > CHAIN B > OUTPUT\n\nINPUT > CHAIN B > CHAIN A > OUTPUT\n\nINPUT > CHAIN A / CHAIN B > OUTPUT",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>ADDAC809S CHAIN ROUTER</p>\n<p>I/O FLOW DIAGRAM</p>\n<p>INPUT (L / R) > ADDAC809S ROUTER > OUTPUT (L / R)</p>\n<p>ADDAC809S ROUTER > TO A (L / R) > CHAIN A > FROM A (L / R) > ADDAC809S ROUTER</p>\n<p>ADDAC809S ROUTER > TO B (L / R) > CHAIN B > FROM B (L / R) > ADDAC809S ROUTER</p>\n<p>STATES</p>\n<p>INPUT > OUTPUT</p>\n<p>INPUT > CHAIN A > OUTPUT</p>\n<p>INPUT > CHAIN B > OUTPUT</p>\n<p>INPUT > CHAIN A > CHAIN B > OUTPUT</p>\n<p>INPUT > CHAIN B > CHAIN A > OUTPUT</p>\n<p>INPUT > CHAIN A / CHAIN B > OUTPUT</p>"
+    },
+    {
+      "pageNum": 5,
+      "image": "/addac809s-chain-router/pages/page-005.png",
+      "title": "Page 5",
+      "sectionName": null,
+      "content": "For feedback, comments or problems please contact us at:\naddac@addacsystem.com\n\nADDAC809S USER'S GUIDE\nRevision.01 April.2026",
+      "hasContent": true,
+      "tags": [],
+      "contentHtml": "<p>For feedback, comments or problems please contact us at:\n<a href=\"mailto:addac@addacsystem.com\">addac@addacsystem.com</a></p>\n<p>ADDAC809S USER'S GUIDE\nRevision.01 April.2026</p>"
+    }
+  ]
+}

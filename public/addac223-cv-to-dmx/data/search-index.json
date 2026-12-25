@@ -1,0 +1,154 @@
+[
+  {
+    "id": "1",
+    "pageNum": 1,
+    "title": "Page 1",
+    "sectionName": null,
+    "body": "ADDAC System Instruments for Sonic Expression Est.2009 INTRODUCING ADDAC223 CV & MIDI TO DMX512 LIGHT CONTROL UNIVERSE USER'S GUIDE . REV01 May.2025 From Portugal with Love!",
+    "url": "/addac223-cv-to-dmx/page/1"
+  },
+  {
+    "id": "2",
+    "pageNum": 2,
+    "title": "Page 2",
+    "sectionName": null,
+    "body": "Welcome to: ADDAC223 CV & MIDI TO DMX512 LIGHT CONTROL UNIVERSE USER'S GUIDE Revision.01 May.2025 WELCOME 2010年、私たちはADDAC001 VCC Seriesの一部として最初のDMX出力モジュールADDAC008をリリースしました。そして今回、Eurorackフレームから直接あらゆるDMXのニーズに応える、シンプルで完全に設定可能、かつ非常に多用途なシステムとしてアップデートしたソリューションをお届けします。 MAIN FEATURES 任意のDMXチャンネルにルーティング可能な13系統のCV入力 5系統：Attenuator & Offsetノブ + positive/bipolarスイッチ付き 7系統：Attenuatorノブ付き 1系統：CV入力のみ 完全なブラックアウトのためのMASTER FADEコントロールノブ PRESETSコントロールノブ 設定およびMIDI to DMX用のUSB DMX出力用のXLR 3Pin ブラウザで設定可能",
+    "url": "/addac223-cv-to-dmx/page/2"
+  },
+  {
+    "id": "3",
+    "pageNum": 3,
+    "title": "Page 3",
+    "sectionName": null,
+    "body": "DMX512 INTRODUCTION DMX PROTOCOL DMX（Digital Multiplexing）は、世界中のあらゆる照明リグで使われている標準プロトコルです。最大規模の夏フェスから最小のライブハウス、さらにはホームオートメーションに至るまで、照明器具を使っている場所であれば、DMXがすべてのコントロールに使われています。 これはスモークマシン、ファン、モーター、紙吹雪ブロワー、スパーク発生器、さらには火工品といった他の機器にも及びます。 DMXプロトコルは非常にシンプルかつ多用途で、基本的には個別にアドレス指定でき、継続的に更新される512のチャンネルを備えています。512チャンネルのひとまとまりは通常「Universe」と呼ばれ、512チャンネルを超える必要があるリグでは複数のUniverseを使用できます。 DMX入力と出力のペアを備えた機器であれば、どれでもこのシステムと互換性があります。 DMX CHANNELS",
+    "url": "/addac223-cv-to-dmx/page/3"
+  },
+  {
+    "id": "4",
+    "pageNum": 4,
+    "title": "Page 4",
+    "sectionName": null,
+    "body": "DMX512 INTRODUCTION DMX MESSAGES DMX出力は、ネットワークに接続されたすべての機器に向けて、メッセージを絶え間なく送り続けるだけです。 各メッセージは2つの数値、つまりDMXチャンネル（1〜512）と値（0〜255）を持っています。 すべての機器がすべてのメッセージを受信するため、各機器は受信したメッセージが自分宛てかどうかを確認し、自分宛てであれば受信した値に従って対応する機能を更新します。 DMX FIXTURES どのDMX機器も、ユーザーズマニュアルにDMXチャンネル表を明記しています。 機器ごとのDMXチャンネル数は常に異なり、利用可能な機能をより細かく、あるいはより簡易にコントロールできるよう、複数のDMXモードを備えている機器もあります。 Example #1: シンプルなフォグマシンは、フォグ出力のオン/オフを切り替える1つのDMXチャンネルしか持たない場合があります。",
+    "url": "/addac223-cv-to-dmx/page/4"
+  },
+  {
+    "id": "5",
+    "pageNum": 5,
+    "title": "Page 5",
+    "sectionName": null,
+    "body": "DMX512 INTRODUCTION DMX DIMMERS DMX入出力を備えていない機器でも、ディマーを使えばコントロールできるものがあります。 これらは一般家庭用のランプのように、AC電源に接続すればすぐに動作するプラグ・アンド・プレイの機器です。機器を通常のコンセントに接続する代わりに、DMXディマーのソケットに直接接続します。ディマーが機器に供給する電力をコントロールします。ディマーには1つまたは複数のACソケットがあり、複数の機器を接続してコントロールできます。 これにより、あらゆる「プラグ・アンド・プレイ」のAC電源機器をコントロールできます。白熱電球、ファン、送風機、大型ACモーター、ヒーター、さらには電気ケトルや炊飯器まで、ディマーが供給できる最大電流次第で何でもコントロールできます。 どのディマーも、全体および各チャンネルの最大電流を明記しています。通常はヒューズが備わっており、電流の上限を超えると切れるようになっています。",
+    "url": "/addac223-cv-to-dmx/page/5"
+  },
+  {
+    "id": "6",
+    "pageNum": 6,
+    "title": "Page 6",
+    "sectionName": null,
+    "body": "ADDAC223 CV IMPLEMENTATION CV TO DMX 13系統のCV入力は、Google Chromeで設定用Webページを使うことで、512のDMXチャンネルのどれにでも割り当てることができます：http://media.addacsystem.com/ADDAC223/ 30種類の異なるアサインのための30個のSlotがあり、各アサインはCV入力とDMXチャンネルを1つずつ定義します。 CV入力は異なるDMXチャンネルに割り当てることができます。 CV TO DMX CONFIGURATION | | DMX CHANNEL (1 – 512) | SOURCE (CV1 – CV13) | RANGE MIN (0 – 255) | RANGE MAX (0 – 255) | LOG/LIN/EXP (0-50-100) | <- CV12 (ON – OFF) | MASTER FADE (ON – OFF) | USER NOTATION | | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+    "url": "/addac223-cv-to-dmx/page/6"
+  },
+  {
+    "id": "7",
+    "pageNum": 7,
+    "title": "Page 7",
+    "sectionName": null,
+    "body": "ADDAC223 CONFIGURATION EXAMPLE ここでは、前に説明した3台のディマーを設定する例を示します。 1 CHANNEL DIMMER DMX ADDRESS: 1 CH:1 HEATER 4 CHANNEL DIMMER DMX ADDRESS: 11 (11 to 114) CH:11 LIGHT BULB CH:12 PAR 56 #1 CH:13 PAR 56 #2 CH:14 FAN 8 CHANNEL DIMMER DMX ADDRESS: 21 (21 to 28) CH:21 LIGHT BULB CH:22 PAR 56 #3 CH:23 PAR 56 #4 CH:24 FAN CH:25 LIGHT BULB CH:26 PAR 56 #5 CH:27 PAR 56 #6 CH:28 FAN CV TO DMX CONFIGURATION | | DMX CHANNEL (1 – 512) | SOURCE (CV1 – CV13) | RANGE MIN (0 – 255) | RANGE MAX (0 – 255) |",
+    "url": "/addac223-cv-to-dmx/page/7"
+  },
+  {
+    "id": "8",
+    "pageNum": 8,
+    "title": "Page 8",
+    "sectionName": null,
+    "body": "ADDAC223 CONFIGURATION DMX RANGE Rangeのminimumとmaximumのコントロールにより、任意の0〜+5vを0〜255のDMXレンジの任意の区間にマッピングでき、信号の反転も可能です。Range MinがRange Maxより大きい場合、信号は反転します。Range Minを255、Range Maxを0に設定すると、フルレンジの反転になります。 （グラフ）CV INPUT（0v〜+5v）→ DMX MAPPED OUTPUT（0〜255、RANGE MIN〜RANGE MAXの範囲にマッピング）／ INVERTED DMX OUTPUT（RANGE MINが上、RANGE MAXが下の反転出力） DMX OUTPUT LINEARITY - LOG/LIN/EXP & CV12 光の出力はリニアではありません。人間の知覚は、明るさが高い範囲で変化するときよりも、低い範囲で変化するときのほうが大きな変化として感じます。ムービングヘッドのパンやチルトの位置をコントロールする場合、出力はリニアです。これは、機器のモーターに伝えられる特定の角度をコント",
+    "url": "/addac223-cv-to-dmx/page/8"
+  },
+  {
+    "id": "9",
+    "pageNum": 9,
+    "title": "Page 9",
+    "sectionName": null,
+    "body": "ADDAC223 CONFIGURATION MASTER FADE Master Fadeは、サウンドミキサーと同じように、DMX出力全体のMASTERコントロールです。 これにより、すべての入力CVをアッテネートする必要なく、合図に合わせて、あるいはパニックボタンとして、簡単にブラックアウトできます。 ブラックアウト時にすべての機器を暗転させたいとは限らないため、SlotをMaster Fadeにルーティングするには、Master Fadeチェックボックスをアクティブにする必要があります。Master FadeにルーティングされていないSlotは独立しており、常にライブの状態です。 Master Fadeを使うべきでないケース：ムービングヘッド・ビームをコントロールしていて、パンとチルトの値にMaster Fadeを有効にした場合、Master Fadeがフェードアウトし始めるとパンとチルトの値が変化し、位置がPan = 0、Tilt =",
+    "url": "/addac223-cv-to-dmx/page/9"
+  },
+  {
+    "id": "10",
+    "pageNum": 10,
+    "title": "Page 10",
+    "sectionName": null,
+    "body": "ADDAC223 CONFIGURATION WEBPAGE ADDAC223の設定はすべてGoogle Chromeを使って行います。設定用WebページはMIDI経由でモジュールに直接接続し、次のように動作します： Google ChromeでWebサイトにアクセスしてください： https://media.addacsystem.com/ADDAC223 SELECT DEVICE: 利用可能なMIDIデバイスの中からADDAC223を選択します。 DOWNLOAD / UPLOAD TO MODULE #A. [DOWNLOAD CONFIGURATION FROM ADDAC223]ボタンをクリックすると、モジュールで現在選択されているPresetの全データがテーブルに読み込まれます。 #B. [UPLOAD CONFIGURATION TO ADDAC223]ボタンをクリックすると、モジュールで現在選択されているプリセットをテーブルのデータで上書きすることを確認する警告メッセージがポップアップ表示されます。 SAVE / LOAD FROM DISK",
+    "url": "/addac223-cv-to-dmx/page/10"
+  },
+  {
+    "id": "11",
+    "pageNum": 11,
+    "title": "Page 11",
+    "sectionName": null,
+    "body": "ADDAC223 CONFIGURATION ADDAC223 DMX NETWORKS Examples ここでは、考えられるDMXネットワークの例をいくつか紹介します。 #1 Simplest Rig - シンプルなRGBW LEDストリップのコントロール ADDAC223 DMX OUTPUT → RGB LED STRIP DMX ADDRESS: 1 to 7 CV TO DMX CONFIGURATION | | DMX CHANNEL (1 – 512) | SOURCE (CV1 – CV13) | RANGE MIN (0 – 255) | RANGE MAX (0 – 255) | LOG/LIN/EXP (0-100) | <- CV12 (ON – OFF) | MASTER FADE (ON – OFF) | FIXTURE | | --- | --- | --- | --- | --- | --- | --- | --- | --- | | SLOT 1 | 1 | CV 1 | 0 | 255 | 50 | ON | ON | R DIMMER | |",
+    "url": "/addac223-cv-to-dmx/page/11"
+  },
+  {
+    "id": "12",
+    "pageNum": 12,
+    "title": "Page 12",
+    "sectionName": null,
+    "body": "ADDAC223 CONFIGURATION ADDAC223 DMX NETWORKS Examples #3 COMPLEX RIG, 自分のライトリグを構成する これはより複雑なネットワークで、Wireless DMXも使用しています。 前の例と同じ設定を、あらかじめ用意された劇場のリグではなく、ローカルに構築したネットワークで実現しています。 ADDAC223 DMX OUTPUT → DMX WIRELESS TRANSCEIVER → FOG MACHINE DMX ADDRESS: 1 to 3 → MOVING HEAD BEAM DMX ADDRESS: 21 to 36 → STROBE LIGHT #1 DMX ADDRESS: 41 to 44 → 120Ω TERMINATOR DMX WIRELESS RECEIVER #1 → RGB STRIP #1 DMX ADDRESS: 101 to 109 → RGB STRIP #2 DMX ADDRESS: 101 to 109 → STROBE LIGHT #2 DMX ADDRESS: 41 to 44",
+    "url": "/addac223-cv-to-dmx/page/12"
+  },
+  {
+    "id": "13",
+    "pageNum": 13,
+    "title": "Page 13",
+    "sectionName": null,
+    "body": "ADDAC223 MIDI IMPLEMENTATION MIDI TO DMX コンピューターに接続すると、MIDIをモジュール経由でDMXネットワークへ直接送ることができます。最初の4つのMIDIチャンネルのいずれかでCCメッセージを送ると、512のDMXチャンネルのいずれかをコントロールできます。 DMXの値はCC Value * 2になります（MIDIの分解能は0/127、DMXは0/255のため）。 MIDI CHANNEL 1 > CC 0 to 127 --> DMX CHANNEL 1 to 128 MIDI CHANNEL 2 > CC 0 to 127 --> DMX CHANNEL 129 to 256 MIDI CHANNEL 3 > CC 0 to 127 --> DMX CHANNEL 257 to 384 MIDI CHANNEL 4 > CC 0 to 127 --> DMX CHANNEL 385 to 512",
+    "url": "/addac223-cv-to-dmx/page/13"
+  },
+  {
+    "id": "14",
+    "pageNum": 14,
+    "title": "Page 14",
+    "sectionName": null,
+    "body": "SIGNAL FLOW DIAGRAM USB MIDI INPUT: USB B → ADDAC223 ENGINE CV INPUT 1 – CV INPUT 5: MANUAL CONTROL / ATTENUATOR, OFFSET, POSITIVE / BIPOLAR, CV INPUT → ADDAC223 ENGINE CV INPUT 6 – CV INPUT 12: MANUAL CONTROL / ATTENUATOR, CV INPUT → ADDAC223 ENGINE CV INPUT 13: CV INPUT → ADDAC223 ENGINE PRESETS: MANUAL CONTROL / ATTENUATOR, CV INPUT → ADDAC223 ENGINE MASTER FADE: MANUAL CONTROL / ATTENUATOR, CV INPUT → ADDAC223 ENGINE ADDAC223 ENGINE → DMX OUTPUT (MALE 3PIN XLR)",
+    "url": "/addac223-cv-to-dmx/page/14"
+  },
+  {
+    "id": "15",
+    "pageNum": 15,
+    "title": "Page 15",
+    "sectionName": null,
+    "body": "DMX CHANNEL REFERENCE SHEET EXAMPLE このようなフォームを使うと、DMXネットワーク全体をすばやく視覚的に把握できます。 （色分けされたチャンネル表の凡例） FOG MACHINE: 1 – 3 MOVING HEAD BEAM: 21 – 36 STROBE LIGHT #1 AND #2: 41 – 44 RGB STRIP #1 AND #2: 101 – 109 4 CHANNEL DIMMER: 201 – 204 LASER: 221 – 235 SPOT LIGHT: 241 – 249 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | | 21 | 22 |",
+    "url": "/addac223-cv-to-dmx/page/15"
+  },
+  {
+    "id": "16",
+    "pageNum": 16,
+    "title": "Page 16",
+    "sectionName": null,
+    "body": "DMX CHANNEL REFERENCE SHEET | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 |",
+    "url": "/addac223-cv-to-dmx/page/16"
+  },
+  {
+    "id": "17",
+    "pageNum": 17,
+    "title": "Page 17",
+    "sectionName": null,
+    "body": "ADDAC223 CV TO DMX CONFIGURATION ブラウザ設定用スプレッドシート（Browser Configuration spreadsheet） CV TO DMX CONFIGURATION | | DMX CHANNEL (1 – 512) | SOURCE (CV1 – CV13) | RANGE MIN (0 – 255) | RANGE MAX (0 – 255) | LOG/LIN/EXP (0-100) | <- CV12 (ON – OFF) | MASTER FADE (ON – OFF) | FIXTURE | FUNCTION | CV SOURCE | | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | | SLOT 1 | | | | | | | | | | | | SLOT 2 | | | | | | | | | | | | SLOT 3 | | | | | | | | | | | | SLOT 4 | | | | | | | | | | | |",
+    "url": "/addac223-cv-to-dmx/page/17"
+  },
+  {
+    "id": "18",
+    "pageNum": 18,
+    "title": "Page 18",
+    "sectionName": null,
+    "body": "DMX CHANNEL TO MIDI (CHANNEL, CC) CHEAT SHEET （DMXチャンネルとMIDIチャンネル・CCの対応表） | DMX CH | MIDI CH | MIDI CC | DMX CH | MIDI CH | MIDI CC | DMX CH | MIDI CH | MIDI CC | DMX CH | MIDI CH | MIDI CC | DMX CH | MIDI CH | MIDI CC | DMX CH | MIDI CH | MIDI CC | DMX CH | MIDI CH | MIDI CC | DMX CH | MIDI CH | MIDI CC | | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | | 1 | 1 | 0 | 65 | 1 | 64 | 129 | 2 | 0 | 193",
+    "url": "/addac223-cv-to-dmx/page/18"
+  },
+  {
+    "id": "19",
+    "pageNum": 19,
+    "title": "Page 19",
+    "sectionName": null,
+    "body": "フィードバック、ご意見、問題については、こちらまでお問い合わせください： addac@addacsystem.com ADDAC223 USER'S GUIDE Revision.01 May.2025",
+    "url": "/addac223-cv-to-dmx/page/19"
+  }
+]
